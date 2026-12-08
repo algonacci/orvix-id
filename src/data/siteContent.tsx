@@ -595,6 +595,7 @@ export const navItems = [
   { label: "Beranda", path: "/" },
   { label: "Harga", path: "/harga" },
   { label: "Layanan", path: "/layanan" },
+  { label: "Blog", path: "/blog" },
   { label: "Tentang", path: "/tentang" },
   { label: "Kontak", path: "/kontak" },
 ];

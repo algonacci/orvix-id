@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "node scripts/generate-sitemap.mjs && vite build && node scripts/prerender.mjs",
+  "buildCommand": "node scripts/blog.mjs && node scripts/generate-sitemap.mjs && vite build && node scripts/prerender.mjs",
   "headers": [
     {
       "source": "/og/(.*)",

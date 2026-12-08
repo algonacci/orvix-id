@@ -20,6 +20,8 @@ import Coding from "./pages/products/Coding";
 import ApiStore from "./pages/products/ApiStore";
 import Domain from "./pages/products/Domain";
 import AiPlan from "./pages/AiPlan";
+import Blog from "./pages/Blog";
+import BlogPost from "./pages/BlogPost";
 
 const queryClient = new QueryClient();
 function SiteNavigation() {
@@ -53,6 +55,8 @@ const App = () => (
             <Route path="/tentang" element={<Tentang />} />
             <Route path="/kontak" element={<Kontak />} />
             <Route path="/layanan" element={<Layanan />} />
+            <Route path="/blog" element={<Blog />} />
+            <Route path="/blog/:slug" element={<BlogPost />} />
             {/* End C3 routes */}
             <Route path="/about" element={<Tentang />} />
             <Route path="/services" element={<Layanan />} />

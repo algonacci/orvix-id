@@ -13,8 +13,8 @@ export function getServiceSlugs() {
 export function getAllPages() {
   return Object.keys(metadata).filter((path) => path !== "/404").map((path) => ({
     path,
-    changefreq: ["/", "/harga", "/ai-gateway", "/coding", "/api-store"].includes(path) ? "weekly" : "monthly",
-    priority: path === "/" ? "1.0" : path.startsWith("/services/") ? "0.8" : "0.9",
+    changefreq: ["/", "/harga", "/ai-gateway", "/coding", "/api-store", "/blog"].includes(path) ? "weekly" : "monthly",
+    priority: path === "/" ? "1.0" : path.startsWith("/services/") || path.startsWith("/blog/") ? "0.8" : "0.9",
   }));
 }
 export function getPrerenderPaths() {

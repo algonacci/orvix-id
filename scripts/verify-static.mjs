@@ -5,7 +5,8 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { JSDOM } from "jsdom";
 import { getPrerenderPaths, getAllPages, getServiceSlugs, ROOT, SITE } from "./routes.mjs";
-import { canonicalPath, getMetadata, metadata } from "./seo-metadata.mjs";
+import { canonicalPath, getMetadata, getPost, metadata } from "./seo-metadata.mjs";
+import { posts } from "../src/data/blog.generated.mjs";
 
 export const htmlFile = (path, dist = join(ROOT, "dist")) => join(dist, path === "/" ? "index.html" : `${path}/index.html`);
 export function sourceFingerprint() {
@@ -25,7 +26,7 @@ export function sourceFingerprint() {
 export function verifyRouteContract() {
   const app = readFileSync(join(ROOT, "src/App.tsx"), "utf8");
   const routes = [...app.matchAll(/<Route path="([^"]+)"/g)].map((m) => m[1]);
-  const concrete = routes.flatMap((path) => path === "*" ? ["/404"] : path === "/services/:slug" ? getServiceSlugs().map((slug) => `/services/${slug}`) : [path]);
+  const concrete = routes.flatMap((path) => path === "*" ? ["/404"] : path === "/services/:slug" ? getServiceSlugs().map((slug) => `/services/${slug}`) : path === "/blog/:slug" ? posts.map((post) => `/blog/${post.slug}`) : [path]);
   assert.deepEqual(getPrerenderPaths().sort(), concrete.sort(), "App routes and prerender inventory must agree");
   for (const [path, meta] of Object.entries(metadata)) {
     assert(meta.title.length > 0 && meta.title.length <= 60, `${path}: title exceeds 60 characters`);
@@ -50,7 +51,7 @@ export function verifyHtml(html, path) {
     one("title", null, meta.title);
     one('meta[name="description"]', "content", meta.description);
     one('link[rel="canonical"]', "href", canonical);
-    for (const [key, value] of Object.entries({ title: meta.title, description: meta.description, url: canonical, image: `${SITE}${meta.image}`, "image:secure_url": `${SITE}${meta.image}`, "image:width": "1200", "image:height": "630", "image:alt": meta.title, "image:type": meta.image.endsWith(".webp") ? "image/webp" : "image/jpeg", type: "website", locale: "id_ID", site_name: "Orvix.id" })) one(`meta[property="og:${key}"]`, "content", value);
+    for (const [key, value] of Object.entries({ title: meta.title, description: meta.description, url: canonical, image: `${SITE}${meta.image}`, "image:secure_url": `${SITE}${meta.image}`, "image:width": "1200", "image:height": "630", "image:alt": meta.title, "image:type": meta.image.endsWith(".webp") ? "image/webp" : "image/jpeg", type: getPost(canonicalPath(path)) ? "article" : "website", locale: "id_ID", site_name: "Orvix.id" })) one(`meta[property="og:${key}"]`, "content", value);
     for (const [key, value] of Object.entries({ title: meta.title, description: meta.description, image: `${SITE}${meta.image}`, "image:alt": meta.title, card: "summary_large_image" })) one(`meta[name="twitter:${key}"]`, "content", value);
     one('meta[name="robots"]', "content", path === "/404" ? "noindex, nofollow" : "index, follow, max-image-preview:large, max-snippet:-1");
     assert(doc.querySelector("#root h1"), `${path}: empty app shell`);
@@ -73,6 +74,9 @@ export function verifyHtml(html, path) {
       const address = graph.find((node) => node["@type"] === "Organization").address;
       assert.deepEqual(address, { "@type": "PostalAddress", addressLocality: "Jakarta", addressCountry: "ID" }, "City-level address only, no street address");
     }
+    const articles = graph.filter((node) => node["@type"] === "BlogPosting");
+    assert.equal(articles.length, getPost(canonicalPath(path)) ? 1 : 0, `${path}: BlogPosting only on articles`);
+    for (const article of articles) assert(article.headline && article.datePublished && article.author && article.publisher, `${path}: incomplete BlogPosting`);
     const faq = graph.filter((node) => node["@type"] === "FAQPage");
     assert.equal(faq.length, path === "/" || path === "/harga" ? 1 : 0, `${path}: FAQ only where rendered`);
     const bodyText = doc.querySelector("#root").textContent.replace(/\s+/g, " ");

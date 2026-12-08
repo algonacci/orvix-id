@@ -2,7 +2,7 @@ import { Helmet } from "react-helmet-async";
 import { useLocation } from "react-router-dom";
 import { emailPlaceholder, faqs, pricingFaqs, siteLocale, siteName, siteUrl, whatsappNumber } from "@/data/siteContent";
 import { aiPlan, allPlans, formatNumber, formatTokens, formatValidity, pricingCopy, tokenPlans } from "@/data/pricing";
-import { canonicalPath, getMetadata } from "../../scripts/seo-metadata.mjs";
+import { canonicalPath, getMetadata, getPost } from "../../scripts/seo-metadata.mjs";
 
 type SEOHeadProps = {
   title?: string;
@@ -50,14 +50,17 @@ function pricingProducts() {
   });
 }
 
-const SEOHead = ({ path, image, type = "website", noindex = false }: SEOHeadProps) => {
+const SEOHead = ({ path, image, noindex = false }: SEOHeadProps) => {
   const location = useLocation();
   const pathname = noindex ? "/404" : canonicalPath(path ?? location.pathname);
   const meta = getMetadata(pathname);
   const canonical = `${siteUrl}${pathname}`;
   const ogImage = image ?? `${siteUrl}${meta.image}`;
+  const post = noindex ? undefined : getPost(pathname);
+  const type = post ? "article" : "website";
   const items = [{ name: "Beranda", item: `${siteUrl}/` }];
   if (pathname.startsWith("/services/")) items.push({ name: "Layanan enterprise", item: `${siteUrl}/layanan` });
+  if (post) items.push({ name: "Blog", item: `${siteUrl}/blog` });
   items.push({ name: meta.title, item: canonical });
   const pageFaqs = pathname === "/" ? faqs : pathname === "/harga" ? pricingFaqs : [];
   const graph = [
@@ -71,6 +74,12 @@ const SEOHead = ({ path, image, type = "website", noindex = false }: SEOHeadProp
     },
     ...(!noindex && pathname !== "/" ? [{
       "@type": "BreadcrumbList", itemListElement: items.map((item, index) => ({ "@type": "ListItem", position: index + 1, ...item })),
+    }] : []),
+    ...(post ? [{
+      "@type": "BlogPosting", "@id": `${canonical}#article`, headline: post.title, description: post.description,
+      url: canonical, mainEntityOfPage: { "@id": `${canonical}#webpage` }, image: ogImage, inLanguage: "id-ID",
+      datePublished: post.date, dateModified: post.updated, keywords: post.keyword,
+      author: { "@id": organization["@id"] }, publisher: { "@id": organization["@id"] },
     }] : []),
     ...(pathname === "/harga" ? pricingProducts() : []),
     ...(pageFaqs.length ? [{
@@ -87,6 +96,8 @@ const SEOHead = ({ path, image, type = "website", noindex = false }: SEOHeadProp
       <link rel="canonical" href={canonical} />
       <meta name="robots" content={noindex ? "noindex, nofollow" : "index, follow, max-image-preview:large, max-snippet:-1"} />
       <meta property="og:type" content={type} />
+      {post && <meta property="article:published_time" content={post.date} />}
+      {post && <meta property="article:modified_time" content={post.updated} />}
       <meta property="og:site_name" content={siteName} />
       <meta property="og:locale" content={siteLocale} />
       <meta property="og:title" content={meta.title} />

@@ -5,6 +5,15 @@ import puppeteer from "puppeteer-core";
 import { browserOptions } from "./browser.mjs";
 import { ROOT } from "./routes.mjs";
 import { getMetadata } from "./seo-metadata.mjs";
+import { posts } from "../src/data/blog.generated.mjs";
+
+// Article titles split onto two lines at the question mark/colon, else mid-title.
+const splitTitle = (title) => {
+  const at = title.search(/[?:] /);
+  if (at > 0) return [title.slice(0, at + 1), title.slice(at + 2)];
+  const words = title.split(" "), half = Math.ceil(words.length / 2);
+  return [words.slice(0, half).join(" "), words.slice(half).join(" ")];
+};
 
 export const banners = [
   ["home", "", "ORVIX CLOUD PLATFORM · AI-FIRST", "Akses AI,", "bangun aplikasi Anda.", "AI Gateway, paket AI dan coding, API data Indonesia,<br>serta domain dengan billing rupiah."],
@@ -26,7 +35,11 @@ export const banners = [
     ["private-hybrid-cloud", "Arsitektur cloud", "untuk kebutuhan bisnis."],
     ["ai-saas-infrastructure", "Fondasi infrastruktur", "aplikasi AI dan SaaS."],
   ].map(([slug, line1, line2]) => [`service-${slug}`, `/services/${slug}`, "LAYANAN ENTERPRISE · SESUAI SCOPE", line1, line2, getMetadata(`/services/${slug}`).description]),
+  ["blog", "/blog", "BLOG ORVIX", "Panduan AI API", "untuk developer Indonesia.", "AI gateway, API kompatibel OpenAI, cloud,<br>dan pengembangan aplikasi."],
+  ...posts.map((post) => [`blog-${post.slug}`, `/blog/${post.slug}`, "BLOG ORVIX", ...splitTitle(post.title), post.description]),
 ];
+// `node scripts/generate-og.mjs blog` renders only banners whose name starts with "blog".
+const only = process.argv[2];
 
 const logoMark = readFileSync(join(ROOT, "public/logo.svg")).toString("base64");
 const font = (weight) => readFileSync(join(ROOT, `node_modules/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-${weight}-normal.woff2`)).toString("base64");
@@ -34,7 +47,7 @@ const browser = await puppeteer.launch(await browserOptions());
 try {
   const page = await browser.newPage();
   await page.setViewport({ width: 1200, height: 630, deviceScaleFactor: 1 });
-  for (const [name, path, label, line1, line2, description] of banners) {
+  for (const [name, path, label, line1, line2, description] of banners.filter(([name]) => !only || name.startsWith(only))) {
     await page.setContent(`<!doctype html><html><head><style>
       @font-face{font-family:Jakarta;src:url(data:font/woff2;base64,${font(400)});font-weight:400}
       @font-face{font-family:Jakarta;src:url(data:font/woff2;base64,${font(800)});font-weight:800}
