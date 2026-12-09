@@ -111,3 +111,22 @@ export const domainContent = { tlds: domainTlds, totalTlds: domainTldCount, plat
 export const billing = { status: "live" as const, currency: "IDR", paymentMethod: "QRIS", platformUrl: `${platformUrl}/balance`, title: "Saldo rupiah per organisasi", description: "Isi saldo melalui QRIS. Kelola organisasi, proyek, dan anggota di platform Orvix.", features: ["Saldo per organisasi", "Top-up QRIS", "Organisasi, proyek, dan anggota"] };
 export const community = { name: communityCampaignName, description: "Orvix mensponsori token untuk para builder dalam kampanye komunitas ini." };
 export const roadmapIntro = "Segera hadir. Produk berikut masih dalam roadmap dan belum tersedia untuk digunakan.";
+
+export const gatewayFaqs = [
+  {
+    question: "Bagaimana cara mulai memakai Orvix AI Gateway?",
+    answer: "Buat API key di platform Orvix, lalu gunakan base URL yang tercantum di quickstart. Anda bisa menggunakan OpenAI SDK seperti pada contoh JavaScript di halaman ini.",
+  },
+  {
+    question: "Apa bedanya failover dan pemilihan model otomatis?",
+    answer: "Failover mencoba rute lain ketika sebuah rute gagal. Pemilihan model otomatis memilih model berdasarkan request, dan nama model yang digunakan tercantum dalam respons.",
+  },
+  {
+    question: "Bisakah saya memakai API key dari penyedia model sendiri?",
+    answer: "Bisa. Untuk BYOK, tambahkan API key Anda sendiri di platform, lalu gunakan ID asli model tanpa awalan orvix/. Model managed menggunakan awalan orvix/.",
+  },
+  {
+    question: "Di mana saya bisa mencoba dan melihat model yang tersedia?",
+    answer: "Gunakan playground untuk mencoba model. Katalog model di platform menampilkan model dan ID yang tersedia untuk proyek Anda.",
+  },
+];

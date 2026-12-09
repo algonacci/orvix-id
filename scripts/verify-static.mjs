@@ -78,7 +78,7 @@ export function verifyHtml(html, path) {
     assert.equal(articles.length, getPost(canonicalPath(path)) ? 1 : 0, `${path}: BlogPosting only on articles`);
     for (const article of articles) assert(article.headline && article.datePublished && article.author && article.publisher, `${path}: incomplete BlogPosting`);
     const faq = graph.filter((node) => node["@type"] === "FAQPage");
-    assert.equal(faq.length, path === "/" || path === "/harga" ? 1 : 0, `${path}: FAQ only where rendered`);
+    assert.equal(faq.length, ["/", "/harga", "/ai-gateway"].includes(path) ? 1 : 0, `${path}: FAQ only where rendered`);
     const bodyText = doc.querySelector("#root").textContent.replace(/\s+/g, " ");
     for (const question of faq[0]?.mainEntity ?? []) {
       assert.equal(question["@type"], "Question");

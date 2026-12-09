@@ -2,6 +2,7 @@ import { Helmet } from "react-helmet-async";
 import { useLocation } from "react-router-dom";
 import { emailPlaceholder, faqs, pricingFaqs, siteLocale, siteName, siteUrl, whatsappNumber } from "@/data/siteContent";
 import { aiPlan, allPlans, formatNumber, formatTokens, formatValidity, pricingCopy, tokenPlans } from "@/data/pricing";
+import { gatewayFaqs } from "@/data/products";
 import { canonicalPath, getMetadata, getPost } from "../../scripts/seo-metadata.mjs";
 
 type SEOHeadProps = {
@@ -19,6 +20,7 @@ const organization = {
   name: siteName, alternateName: "Orvix", url: siteUrl,
   logo: `${siteUrl}/logo.png`, image: `${siteUrl}/og.jpg`,
   description: getMetadata("/").description,
+  parentOrganization: { "@id": "https://algonetwork.id/#organization" },
   telephone: `+${whatsappNumber}`, email: emailPlaceholder,
   // City and country only (founder, 15 Oct 2026); no street address is published.
   address: { "@type": "PostalAddress", addressLocality: "Jakarta", addressCountry: "ID" },
@@ -62,7 +64,7 @@ const SEOHead = ({ path, image, noindex = false }: SEOHeadProps) => {
   if (pathname.startsWith("/services/")) items.push({ name: "Layanan enterprise", item: `${siteUrl}/layanan` });
   if (post) items.push({ name: "Blog", item: `${siteUrl}/blog` });
   items.push({ name: meta.title, item: canonical });
-  const pageFaqs = pathname === "/" ? faqs : pathname === "/harga" ? pricingFaqs : [];
+  const pageFaqs = pathname === "/" ? faqs : pathname === "/harga" ? pricingFaqs : pathname === "/ai-gateway" ? gatewayFaqs : [];
   const graph = [
     // Define each referenced entity once in this page's graph; no global shell graph.
     ...(!noindex ? [organization, website] : []),

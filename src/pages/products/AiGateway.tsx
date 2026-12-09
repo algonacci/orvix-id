@@ -1,10 +1,10 @@
 import { Link } from "react-router-dom";
-import { gatewayExamples, gatewayFeatures, gatewayIntegration, gatewayLinks } from "@/data/products";
-import { formatNumber, modelCount, modelFamilies, pricingCopy } from "@/data/pricing";
+import { gatewayExamples, gatewayFaqs, gatewayFeatures, gatewayIntegration, gatewayLinks } from "@/data/products";
+import { modelFamilies, pricingCopy } from "@/data/pricing";
 import ProductLayout, { CodeExample, PlatformLink } from "./ProductLayout";
 
 const AiGateway = () => (
-  <ProductLayout title="Orvix AI Gateway" description={`Akses ${formatNumber(modelCount)} model melalui satu API key dengan API kompatibel OpenAI. Coba model, integrasikan ke aplikasi, dan lihat pemakaian berdasarkan proyek.`} actions={<><PlatformLink href={gatewayLinks.apiKeys}>Buat API key</PlatformLink><a href={gatewayIntegration.quickstartUrl} className="text-sm font-semibold text-primary hover:underline">Baca quickstart →</a></>}>
+  <ProductLayout title="Orvix AI Gateway" description="Orvix AI Gateway memberi developer akses ke berbagai model AI lewat satu API key dan API yang kompatibel dengan OpenAI. Developer bisa mencoba model di playground, mengintegrasikannya ke aplikasi, dan melihat pemakaian per proyek." actions={<><PlatformLink href={gatewayLinks.apiKeys}>Buat API key</PlatformLink><a href={gatewayIntegration.quickstartUrl} className="text-sm font-semibold text-primary hover:underline">Baca quickstart →</a></>}>
     <section aria-labelledby="integration-title">
       <h2 id="integration-title" className="text-3xl font-bold">Mulai dari request pertama</h2>
       <p className="mt-4 max-w-3xl leading-relaxed text-text-secondary">Buat API key di platform, lalu gunakan base URL <code className="break-all text-sm font-semibold text-foreground">{gatewayIntegration.baseUrl}</code>. Contoh ini memakai <code>{gatewayIntegration.model}</code> agar gateway memilih model untuk request Anda.</p>
@@ -35,6 +35,19 @@ const AiGateway = () => (
       </div>
       <p className="mt-6 text-sm leading-relaxed text-text-secondary">{pricingCopy.tokenRate} <Link to="/harga" className="font-semibold text-primary underline underline-offset-4">Bandingkan paket</Link>.</p>
       <div className="mt-6 flex flex-wrap gap-4"><PlatformLink href={gatewayLinks.models}>Lihat katalog model</PlatformLink><PlatformLink href={gatewayLinks.playground}>Coba di playground</PlatformLink></div>
+    </section>
+    <section aria-labelledby="service-faq-title" className="bg-background text-foreground">
+      <div>
+        <h2 id="service-faq-title" className="text-3xl font-bold">Pertanyaan umum</h2>
+        <div className="mt-6 space-y-5">
+          {gatewayFaqs.map(({ question, answer }) => (
+            <div key={question}>
+              <h3 className="text-lg font-semibold">{question}</h3>
+              <p className="mt-2 leading-relaxed text-text-secondary">{answer}</p>
+            </div>
+          ))}
+        </div>
+      </div>
     </section>
   </ProductLayout>
 );
