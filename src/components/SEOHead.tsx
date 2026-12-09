@@ -17,7 +17,7 @@ type SEOHeadProps = {
 
 const organization = {
   "@type": "Organization", "@id": `${siteUrl}/#organization`,
-  name: siteName, alternateName: "Orvix", url: siteUrl,
+  name: siteName, alternateName: "Orvix", url: `${siteUrl}/`,
   logo: `${siteUrl}/logo.png`, image: `${siteUrl}/og.jpg`,
   description: getMetadata("/").description,
   parentOrganization: { "@id": "https://algonetwork.id/#organization" },
