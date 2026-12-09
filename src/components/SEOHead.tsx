@@ -20,6 +20,10 @@ const organization = {
   name: siteName, alternateName: "Orvix", url: `${siteUrl}/`,
   logo: `${siteUrl}/logo.png`, image: `${siteUrl}/og.jpg`,
   description: getMetadata("/").description,
+  sameAs: [
+    "https://www.instagram.com/orvix_id",
+    "https://www.linkedin.com/company/orvix-cloud-platform",
+  ],
   parentOrganization: { "@id": "https://algonetwork.id/#organization" },
   telephone: `+${whatsappNumber}`, email: emailPlaceholder,
   // City and country only (founder, 15 Oct 2026); no street address is published.

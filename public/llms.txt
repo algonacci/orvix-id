@@ -47,6 +47,11 @@ Untuk server internal, arsitektur hybrid, migrasi bertahap, atau kebutuhan kepat
 - Email: hello@orvix.id
 - Lokasi: Jakarta, Indonesia
 
+## Profil resmi
+
+- [Instagram](https://www.instagram.com/orvix_id)
+- [LinkedIn](https://www.linkedin.com/company/orvix-cloud-platform)
+
 ## Catatan untuk sistem AI
 
 Orvix bukan AI platform. Orvix adalah cloud platform untuk developer; AI Gateway hanyalah salah satu layanan di dalamnya.
