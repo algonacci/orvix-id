@@ -5,12 +5,16 @@ import { FaqList } from "@/components/FaqSection";
 import ProductLayout, { PlatformLink } from "./products/ProductLayout";
 
 const Harga = () => (
-  <ProductLayout title="Harga dalam rupiah" description="Pilih paket sesuai cara Anda memakai AI: kuota token, pemakaian rutin dengan fair use, coding agent, atau pembuatan gambar." actions={<PlatformLink href={billing.platformUrl}>Isi saldo melalui {billing.paymentMethod}</PlatformLink>}>
+  <ProductLayout title="Harga token AI dan paket Orvix" description="Pilih paket sesuai cara Anda memakai AI: kuota token, pemakaian rutin dengan fair use, coding agent, atau pembuatan gambar." actions={<PlatformLink href={billing.platformUrl}>Isi saldo melalui {billing.paymentMethod}</PlatformLink>}>
     <section aria-labelledby="token-title">
       <p className="text-sm font-semibold text-primary">{pricingCopy.currency}</p>
       <h2 id="token-title" className="mt-3 text-3xl font-bold">{pricingGroups.find((group) => group.id === "token")?.title}</h2>
       <p className="mt-4 max-w-3xl leading-relaxed text-text-secondary">Untuk Anda yang ingin memilih kuota sesuai kebutuhan, dengan pilihan masa berlaku atau tanpa kedaluwarsa. {pricingCopy.tokenRate}</p>
       <p className="mt-3 text-sm leading-relaxed text-text-secondary">Harga berlaku untuk salah satu varian yang Anda pilih. Kuota varian dengan masa berlaku dan tanpa kedaluwarsa berbeda; keduanya bukan kuota gabungan.</p>
+      <h3 className="mt-6 text-xl font-semibold">Bagaimana memilih token AI murah untuk uji coba?</h3>
+      <p className="mt-2 max-w-3xl leading-relaxed text-text-secondary">
+        Mulai dengan {tokenPlans[0].name} seharga {formatIdr(tokenPlans[0].priceIdr)} untuk {formatTokens(tokenPlans[0].tokens)} selama {formatValidity(tokenPlans[0].validityDays)}. Anda bisa menguji integrasi dengan anggaran kecil dan mengisi saldo rupiah lewat QRIS. Jika pengujian berlangsung sesekali, pertimbangkan paket tanpa kedaluwarsa agar sisa kuota tetap bisa dipakai.
+      </p>
       <div className="mt-8 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
         {tokenPlans.map((plan) => (
           <article key={plan.id} className="flex flex-col rounded-3xl border border-white/10 bg-white/[0.03] p-6">

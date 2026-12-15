@@ -1,11 +1,36 @@
-import { useState } from "react";
+import { lazy, Suspense, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
 import { ArrowRight, ChevronDown, Menu, X } from "lucide-react";
 import { navigation } from "@/data/siteContent";
 
+const loadMenu = () => import("./ProductMenu");
+const ProductMenu = lazy(loadMenu);
+
 const Navbar = () => {
   const [open, setOpen] = useState(false);
+  const [menuInput, setMenuInput] = useState<"pointer" | "keyboard" | null>(null);
+  // The desktop popup and positioning code aren't used by mobile navigation.
+  const trigger = (
+    <button
+      type="button"
+      aria-haspopup="menu"
+      {...(!menuInput && { "aria-expanded": false })}
+      onFocus={() => void loadMenu()}
+      onPointerEnter={() => void loadMenu()}
+      onClick={(event) => {
+        if (!menuInput) setMenuInput(event.detail ? "pointer" : "keyboard");
+      }}
+      onKeyDown={(event) => {
+        if (!menuInput && event.key === "ArrowDown") {
+          event.preventDefault();
+          setMenuInput("keyboard");
+        }
+      }}
+      className="group flex items-center gap-1 text-[13px] font-medium text-text-secondary outline-none hover:text-foreground focus-visible:ring-2 focus-visible:ring-primary"
+    >
+      {navigation.productsLabel}<ChevronDown size={13} className="transition group-data-[state=open]:rotate-180" />
+    </button>
+  );
   const location = useLocation();
   const items = navigation.items.filter((item) => item.path !== "/");
 
@@ -17,20 +42,11 @@ const Navbar = () => {
             <img src="/logo.svg" alt="" className="h-7 w-7" aria-hidden="true" />Orvix<span className="-ml-2.5 text-primary">.id</span>
           </Link>
           <div className="hidden items-center gap-6 md:flex lg:gap-7">
-            <DropdownMenu.Root>
-              <DropdownMenu.Trigger className="group flex items-center gap-1 text-[13px] font-medium text-text-secondary outline-none hover:text-foreground focus-visible:ring-2 focus-visible:ring-primary">
-                {navigation.productsLabel}<ChevronDown size={13} className="transition group-data-[state=open]:rotate-180" />
-              </DropdownMenu.Trigger>
-              <DropdownMenu.Portal>
-                <DropdownMenu.Content sideOffset={20} className="z-[60] w-52 rounded-xl border border-white/10 bg-[#0a1224] p-2 shadow-2xl">
-                  {navigation.products.map((item) => (
-                    <DropdownMenu.Item key={item.path} asChild>
-                      <Link to={item.path} className="block rounded-lg px-3 py-2.5 text-sm text-text-secondary outline-none data-[highlighted]:bg-white/[0.06] data-[highlighted]:text-foreground">{item.label}</Link>
-                    </DropdownMenu.Item>
-                  ))}
-                </DropdownMenu.Content>
-              </DropdownMenu.Portal>
-            </DropdownMenu.Root>
+            {menuInput ? (
+              <Suspense fallback={trigger}>
+                <ProductMenu keyboard={menuInput === "keyboard"}>{trigger}</ProductMenu>
+              </Suspense>
+            ) : trigger}
             {items.map((item) => (
               <Link key={item.path} to={item.path} aria-current={location.pathname === item.path ? "page" : undefined} className={`text-[13px] font-medium transition ${location.pathname === item.path ? "text-foreground" : "text-text-secondary hover:text-foreground"}`}>{item.label}</Link>
             ))}
