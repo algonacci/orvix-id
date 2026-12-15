@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { posts } from "@/data/blog.generated.mjs";
+import { posts } from "../../scripts/seo-metadata.mjs";
 import SEOHead from "@/components/SEOHead";
 
 export const coverSrc = (url: string, width: number) => `${url}&w=${width}&q=75&auto=format&fit=crop&ar=16:9`;

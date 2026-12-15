@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { posts } from "@/data/blog.generated.mjs";
+import { posts } from "../../scripts/seo-metadata.mjs";
 
 export default function BlogGuides() {
   return (

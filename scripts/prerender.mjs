@@ -117,7 +117,7 @@ async function renderRoute(browser, routePath) {
     // React root is sufficient for static metadata and is deterministic locally
     // and in Vercel's build container.
     await page.goto(`${ORIGIN}${routePath}`, { waitUntil: "domcontentloaded", timeout: 30000 });
-    await step("root", () => page.waitForSelector("#root > *", { timeout: 30000 }));
+    await step("root", () => page.waitForSelector("main h1", { timeout: 30000 }));
 
     // Guard against silently shipping the shell's tags: SEOHead must have taken
     // over the head by now; aliases must point to their canonical counterparts.

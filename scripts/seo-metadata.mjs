@@ -1,5 +1,6 @@
 // Browser-safe route metadata, shared by SEOHead, prerender validation and OG generation.
-import { posts } from "../src/data/blog.generated.mjs";
+import { posts } from "../src/data/blog.generated.mjs?summary";
+export { posts };
 export const SITE = "https://orvix.id";
 export const aliases = { "/services": "/layanan", "/about": "/tentang", "/contact": "/kontak" };
 export const canonicalPath = (path) => aliases[path.replace(/\/+$/, "") || "/"] ?? (path.replace(/\/+$/, "") || "/");
