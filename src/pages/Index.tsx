@@ -1,3 +1,4 @@
+import BlogGuides from "@/components/BlogGuides";
 import SEOHead from "@/components/SEOHead";
 import HeroSection from "@/components/HeroSection";
 import PlatformSection from "@/components/PlatformSection";
@@ -21,6 +22,7 @@ const Index = () => (
     <EnterpriseSection />
     <OrvixOneSection />
     <RoadmapSection />
+    <BlogGuides />
     <FaqSection />
     <FinalCtaSection />
   </>
