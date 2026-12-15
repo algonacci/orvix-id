@@ -1,3 +1,4 @@
+import BlogGuides from "@/components/BlogGuides";
 import { Link } from "react-router-dom";
 import { gatewayExamples, gatewayFaqs, gatewayFeatures, gatewayIntegration, gatewayLinks } from "@/data/products";
 import { modelFamilies, pricingCopy } from "@/data/pricing";
@@ -36,6 +37,7 @@ const AiGateway = () => (
       <p className="mt-6 text-sm leading-relaxed text-text-secondary">{pricingCopy.tokenRate} <Link to="/harga" className="font-semibold text-primary underline underline-offset-4">Bandingkan paket</Link>.</p>
       <div className="mt-6 flex flex-wrap gap-4"><PlatformLink href={gatewayLinks.models}>Lihat katalog model</PlatformLink><PlatformLink href={gatewayLinks.playground}>Coba di playground</PlatformLink></div>
     </section>
+    <BlogGuides />
     <section aria-labelledby="service-faq-title" className="bg-background text-foreground">
       <div>
         <h2 id="service-faq-title" className="text-3xl font-bold">Pertanyaan umum</h2>
