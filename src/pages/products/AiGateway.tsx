@@ -4,7 +4,7 @@ import { modelFamilies, pricingCopy } from "@/data/pricing";
 import ProductLayout, { CodeExample, PlatformLink } from "./ProductLayout";
 
 const AiGateway = () => (
-  <ProductLayout title="Orvix AI Gateway" description="Orvix AI Gateway memberi developer akses ke berbagai model AI lewat satu API key dan API yang kompatibel dengan OpenAI. Developer bisa mencoba model di playground, mengintegrasikannya ke aplikasi, dan melihat pemakaian per proyek." actions={<><PlatformLink href={gatewayLinks.apiKeys}>Buat API key</PlatformLink><a href={gatewayIntegration.quickstartUrl} className="text-sm font-semibold text-primary hover:underline">Baca quickstart →</a></>}>
+  <ProductLayout title="AI Gateway Indonesia dari Orvix" description="Orvix AI Gateway memberi developer akses ke berbagai model AI lewat satu API key dan API yang kompatibel dengan OpenAI. Developer bisa mencoba model di playground, mengintegrasikannya ke aplikasi, dan melihat pemakaian per proyek." actions={<><PlatformLink href={gatewayLinks.apiKeys}>Buat API key</PlatformLink><a href={gatewayIntegration.quickstartUrl} className="text-sm font-semibold text-primary hover:underline">Baca quickstart →</a></>}>
     <section aria-labelledby="integration-title">
       <h2 id="integration-title" className="text-3xl font-bold">Mulai dari request pertama</h2>
       <p className="mt-4 max-w-3xl leading-relaxed text-text-secondary">Buat API key di platform, lalu gunakan base URL <code className="break-all text-sm font-semibold text-foreground">{gatewayIntegration.baseUrl}</code>. Contoh ini memakai <code>{gatewayIntegration.model}</code> agar gateway memilih model untuk request Anda.</p>
