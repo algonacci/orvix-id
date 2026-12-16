@@ -13,6 +13,7 @@ type SEOHeadProps = {
   image?: string;
   type?: "website" | "article";
   noindex?: boolean;
+  planFaqs?: typeof pricingFaqs;
 };
 
 const organization = {
@@ -34,18 +35,23 @@ const website = {
   url: `${siteUrl}/`, inLanguage: "id-ID", publisher: { "@id": organization["@id"] },
 };
 
-function pricingProducts() {
-  return allPlans.map((plan) => {
+function pricingProducts(path: string, canonical: string, image: string) {
+  const plans = {
+    "/harga": allPlans,
+    "/ai-plan": [aiPlan],
+    "/token-plan": tokenPlans,
+  }[path] ?? [];
+  return plans.map((plan) => {
     const variants = tokenPlans.find((token) => token.id === plan.id)?.variants ?? [plan];
     const detail = plan.id === aiPlan.id ? `${pricingCopy.fairUse} ${aiPlan.lineupNote}` : pricingCopy.tokenRate;
     return {
-      "@type": "Product", "@id": `${siteUrl}/harga#${plan.id}`,
+      "@type": "Product", "@id": `${canonical}#${plan.id}`,
       name: plan.name, description: `${plan.audience} ${plan.id === aiPlan.id ? detail : ""}`.trim(),
-      image: `${siteUrl}/og/banner_harga.webp`, brand: { "@type": "Brand", name: "Orvix" },
+      image, brand: { "@type": "Brand", name: "Orvix" },
       offers: variants.map((variant) => {
         const quota = variant.tokens !== null ? formatTokens(variant.tokens) : plan.credits !== null ? `${formatNumber(plan.credits)} kredit` : "Fair use";
         return {
-          "@type": "Offer", "@id": `${siteUrl}/harga#${plan.id}-${variant.id}-offer`,
+          "@type": "Offer", "@id": `${canonical}#${plan.id}-${variant.id}-offer`,
           name: `${plan.name} — ${quota} · ${formatValidity(variant.validityDays)}`,
           description: `${quota}. ${formatValidity(variant.validityDays)}. ${plan.category === "token" || plan.category === "ai" ? detail : plan.audience} ${pricingCopy.footnote}`,
           price: plan.priceIdr, priceCurrency: "IDR", url: plan.platformUrl,
@@ -56,7 +62,7 @@ function pricingProducts() {
   });
 }
 
-const SEOHead = ({ path, image, noindex = false }: SEOHeadProps) => {
+const SEOHead = ({ path, image, noindex = false, planFaqs }: SEOHeadProps) => {
   const location = useLocation();
   const pathname = noindex ? "/404" : canonicalPath(path ?? location.pathname);
   const meta = getMetadata(pathname);
@@ -70,7 +76,7 @@ const SEOHead = ({ path, image, noindex = false }: SEOHeadProps) => {
   if (api) items.push({ name: "API Store", item: `${siteUrl}/api-store` });
   if (post) items.push({ name: "Blog", item: `${siteUrl}/blog` });
   items.push({ name: meta.title, item: canonical });
-  const pageFaqs = pathname === "/" ? faqs : pathname === "/harga" ? pricingFaqs : pathname === "/ai-gateway" ? gatewayFaqs : [];
+  const pageFaqs = planFaqs ?? (pathname === "/" ? faqs : pathname === "/harga" ? pricingFaqs : pathname === "/ai-gateway" ? gatewayFaqs : []);
   const graph = [
     // Define each referenced entity once in this page's graph; no global shell graph.
     ...(!noindex ? [organization, website] : []),
@@ -100,7 +106,7 @@ const SEOHead = ({ path, image, noindex = false }: SEOHeadProps) => {
       datePublished: post.date, dateModified: post.updated, keywords: post.keyword,
       author: { "@id": organization["@id"] }, publisher: { "@id": organization["@id"] },
     }] : []),
-    ...(pathname === "/harga" ? pricingProducts() : []),
+    ...pricingProducts(pathname, canonical, ogImage),
     ...(pageFaqs.length ? [{
       "@type": "FAQPage", "@id": `${canonical}#faq`,
       mainEntity: pageFaqs.map((faq) => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })),

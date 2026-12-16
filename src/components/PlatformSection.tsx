@@ -20,7 +20,7 @@ const PlatformSection = () => (
           <p className="mt-3 text-2xl font-semibold text-foreground">{pricingCopy.aiPlanPrice}</p>
           <p className="mt-1 text-sm text-text-secondary">{aiPlan.tagline}</p>
           <p className="mt-3 text-xs leading-6 text-text-muted">{pricingCopy.fairUse}</p>
-          <Link to="/harga" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-primary">Lihat harga <ArrowRight size={15} /></Link>
+          <Link to="/ai-plan" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-primary">Lihat AI Plan <ArrowRight size={15} /></Link>
         </div>
       </div>
       <div className="mt-12 grid gap-4 md:grid-cols-3">
@@ -32,7 +32,7 @@ const PlatformSection = () => (
       <div className="mt-10 rounded-2xl border border-white/10 bg-[#080e1a]/90 p-5 sm:p-7">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div><p className="text-sm font-semibold text-foreground">Keluarga model</p><p className="mt-1 text-xs text-text-muted">Model teks dan gambar melalui AI Gateway.</p></div>
-          <Link to="/harga" className="rounded-full border border-primary/20 bg-primary/[0.05] px-3 py-2 text-xs font-medium text-primary hover:border-primary/50">{pricingCopy.startingPrice} <ArrowRight size={13} className="ml-1 inline" /></Link>
+          <Link to="/token-plan" className="rounded-full border border-primary/20 bg-primary/[0.05] px-3 py-2 text-xs font-medium text-primary hover:border-primary/50">{pricingCopy.startingPrice} <ArrowRight size={13} className="ml-1 inline" /></Link>
         </div>
         <div className="mt-5 flex flex-wrap gap-2">
           {Object.values(modelFamilies).flat().map((family) => <span key={family} className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.035] px-3 py-1.5 text-xs text-text-secondary"><Check size={12} className="text-primary" />{family}</span>)}

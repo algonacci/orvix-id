@@ -6,9 +6,10 @@ import { JSDOM } from "jsdom";
 import { getPrerenderPaths, ROOT } from "../../scripts/routes.mjs";
 import { getMetadata } from "../../scripts/seo-metadata.mjs";
 import { htmlFile, verifyHtml, verifyStatic } from "../../scripts/verify-static.mjs";
-import { aiPlan, allPlans, formatNumber, formatTokens, formatValidity, pricingCopy, tokenPlans } from "@/data/pricing";
+import { aiPlan, allPlans, formatIdr, formatNumber, formatTokens, formatValidity, pricingCopy, tokenPlans } from "@/data/pricing";
 import { faqs, pricingFaqs } from "@/data/siteContent";
 import { apiCatalog, apiStore } from "@/data/products";
+import { aiPlanFaqs, tokenPlanFaqs } from "@/data/plans";
 
 describe("serialized production HTML (run build:static first)", () => {
   it("has fresh complete route output, unique tags, canonical aliases, sitemap and valid schema", () => {
@@ -27,11 +28,23 @@ describe("serialized production HTML (run build:static first)", () => {
     expect(() => verifyHtml(html.replace("</head>", '<meta property="og:image" content="stale.jpg"></head>'), "/harga")).toThrow();
     expect(() => verifyHtml(html.replace('"priceCurrency":"IDR"', '"priceCurrency":"USD"'), "/harga")).toThrow();
   });
-  it("matches every paid plan, variant, validity and fair-use limit to source data", () => {
-    const graph = verifyHtml(readFileSync(htmlFile("/harga"), "utf8"), "/harga");
+  it.each([
+    ["/harga", allPlans],
+    ["/token-plan", tokenPlans],
+    ["/ai-plan", [aiPlan]],
+  ] as const)("matches %s plan prices, variants, validity and fair use to source data", (path, plans) => {
+    const html = readFileSync(htmlFile(path), "utf8");
+    const graph = verifyHtml(html, path);
+    const dom = new JSDOM(html);
+    const main = dom.window.document.querySelector("main");
+    expect(main.querySelectorAll("h1")).toHaveLength(1);
+    if (path === "/ai-plan") expect(main.textContent).not.toMatch(/unlimited|\b\d+\+?\s+model\b/i);
+    const text = main.textContent;
+    dom.window.close();
     const products = graph.filter((node) => node["@type"] === "Product");
-    expect(products.map((product) => product.name)).toEqual(allPlans.map((plan) => plan.name));
-    for (const plan of allPlans) {
+    expect(products.map((product) => product.name)).toEqual(plans.map((plan) => plan.name));
+    for (const plan of plans) {
+      expect(text).toContain(formatIdr(plan.priceIdr));
       const product = products.find((product) => product.name === plan.name);
       const variants = tokenPlans.find((token) => token.id === plan.id)?.variants ?? [plan];
       expect(product.offers).toHaveLength(variants.length);
@@ -50,7 +63,7 @@ describe("serialized production HTML (run build:static first)", () => {
       });
     }
   });
-  it.each([["/", faqs], ["/harga", pricingFaqs]] as const)("matches %s FAQ schema to the visible data contract", (path, data) => {
+  it.each([["/", faqs], ["/harga", pricingFaqs], ["/ai-plan", aiPlanFaqs], ["/token-plan", tokenPlanFaqs]] as const)("matches %s FAQ schema to the visible data contract", (path, data) => {
     const graph = verifyHtml(readFileSync(htmlFile(path), "utf8"), path);
     expect(graph.find((node) => node["@type"] === "FAQPage").mainEntity).toEqual(data.map((faq) => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })));
   });

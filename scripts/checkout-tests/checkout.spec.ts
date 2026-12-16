@@ -32,13 +32,18 @@ for (const width of [390, 1440]) {
       }
       const titles = { form: "Mulai dengan email Anda", qr: "Scan QRIS untuk membayar", paid: "Pembayaran diterima", fulfilled: "AI Plan Anda aktif", expired: "QRIS sudah kedaluwarsa", failed: "Aktivasi perlu bantuan", invalid: "Buka kembali checkout", missing: "Buka kembali checkout" };
       await expect(page.getByRole("heading", { name: titles[state] })).toBeVisible();
-      await expect(page.locator("body")).not.toContainText("Coding Plan");
+      await expect(page.locator("#checkout")).not.toContainText("Coding Plan");
+      await expect(page.getByRole("link", { name: /Lihat Coding Plan/ })).toHaveAttribute("href", "/coding");
+      await expect(page.getByRole("link", { name: /Lihat Token Plan/ })).toHaveAttribute("href", "/token-plan");
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
       await page.evaluate(() => document.fonts.ready);
       await mkdir("docs/screenshots/ai-plan", { recursive: true });
       await page.screenshot({ path: `docs/screenshots/ai-plan/${width}-${state}.png`, fullPage: true });
       if (width === 390 && state === "form") {
-        const fairUse = page.getByRole("region", { name: "Ritme harian, dengan fair use." });
+        await expect(page.locator("main h1")).toBeInViewport();
+        await expect(page.locator("#checkout-email")).toBeInViewport();
+        await expect(page.locator("#checkout button")).toBeInViewport();
+        const fairUse = page.getByRole("region", { name: "Batas pemakaian wajar (fair use)" });
         await expect(fairUse).toContainText("Hingga 20 juta token terhitung per hari");
         await fairUse.scrollIntoViewIfNeeded();
         await page.screenshot({ path: "docs/screenshots/ai-plan/390-landing-fair-use.png" });
@@ -97,5 +102,50 @@ test("QR refresh restoration, paid continues polling, fulfilled Purchase is dedu
   await writeFile("docs/screenshots/ai-plan/pixel-evidence.json", `${JSON.stringify(evidence, null, 2)}\n`);
   expect(JSON.stringify(queue)).not.toContain("example.com");
   expect(await page.evaluate((key) => sessionStorage.getItem(key), storageKey)).toBeNull();
-  await page.reload(); expect(await page.evaluate(() => (window as unknown as { fbq: { queue: unknown[][] } }).fbq.queue.filter((e) => e[1] === "Purchase"))).toHaveLength(0);
+  await page.reload();
+  // Reload can finish before the lazy page mounts and starts Pixel in its effect.
+  await expect(page.locator("#checkout-email")).toBeVisible();
+  await page.waitForFunction(() => window.fbq?.queue.some((call) => call[1] === "ViewContent"));
+  const reloadedEvents = await page.evaluate(() => window.fbq.queue.map((event) => event[1]));
+  expect(reloadedEvents).toContain("PageView");
+  expect(reloadedEvents).not.toContain("Purchase");
+
+  // Leave the AI checkout document (and its already-loaded Pixel) behind.
+  await page.getByRole("link", { name: /Lihat Token Plan/ }).click();
+  await expect(page.getByRole("radio", { name: "Berjangka" })).toBeVisible();
+  expect(await page.evaluate(() => "fbq" in window)).toBe(false);
+});
+
+test("Token Plan switches variants by keyboard without loading checkout or Meta Pixel", async ({ page }) => {
+  const requests: string[] = [];
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator, "webdriver", { get: () => false });
+    Object.defineProperty(navigator, "userAgent", { get: () => "Mozilla/5.0 Chrome/130 Safari/537.36" });
+  });
+  await page.route("**/*", async (route) => {
+    const url = new URL(route.request().url());
+    if (url.hostname === "127.0.0.1") return route.continue();
+    requests.push(url.hostname);
+    return route.abort();
+  });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/token-plan");
+  const expiring = page.getByRole("radio", { name: "Berjangka" });
+  const noExpiry = page.getByRole("radio", { name: "Tanpa kedaluwarsa" });
+  await expect(expiring).toBeChecked();
+  await expiring.focus();
+  await page.keyboard.press("ArrowRight");
+  await expect(noExpiry).toBeChecked();
+  const ember = page.getByRole("article").filter({ hasText: "Ember" });
+  await expect(ember).toContainText("Hanya tersedia");
+  await expect(ember.getByRole("link")).toHaveCount(0);
+  await expect(page.getByText("12 juta token", { exact: true })).toBeVisible();
+  await page.keyboard.press("ArrowLeft");
+  await expect(expiring).toBeChecked();
+  await expect(page.getByText("17 juta token", { exact: true })).toBeVisible();
+  await expect(ember.getByRole("link")).toHaveAttribute("href", "https://platform.orvix.id/token-plan");
+  await expect(page.locator("#checkout")).toHaveCount(0);
+  expect(await page.evaluate(() => "fbq" in window)).toBe(false);
+  expect(requests).not.toContain("connect.facebook.net");
+  expect(requests).not.toContain("checkout.invalid");
 });

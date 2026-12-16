@@ -25,6 +25,8 @@ Keyword berikut adalah pilihan editorial berdasarkan intent, **bukan klaim volum
 | --- | --- | --- |
 | `cloud platform indonesia` | Primary beranda | Umbrella brand tetap cloud platform |
 | `ai api indonesia` | Primary AI Gateway; secondary beranda | Produk live yang memimpin |
+| `langganan ai murah`, `paket ai bulanan` | AI Plan | Pencarian biaya pemakaian rutin, kuota harian dan pembayaran QRIS. Halaman menyatakan masa aktif dalam hari. |
+| `paket token ai`, `beli token ai rupiah` | Token Plan | Perbandingan harga dan masa berlaku untuk pembelian sekali bayar di platform. |
 | `openai compatible api indonesia` | Primary/variasi AI Gateway | Istilah integrasi yang spesifik |
 | `api gpt indonesia` | Secondary AI Gateway | Keluarga GPT ada dalam katalog; bukan seluruh positioning dan lineup dapat berubah |
 | `harga api ai rupiah` | Primary Harga | Intent membandingkan paket dan pembayaran lokal |
@@ -71,7 +73,8 @@ Sumber title/description/OG: **`scripts/seo-metadata.mjs`**. Semua title ≤60 k
 | `/` | cloud platform indonesia; AI API Indonesia | `og.jpg` |
 | `/harga` | harga api ai rupiah | `og/banner_harga.webp` |
 | `/ai-gateway` | ai api indonesia; openai compatible api indonesia | `og/banner_ai-gateway.webp` |
-| `/ai-plan` | ai plan qris kuota harian | `og/banner_ai-gateway.webp` |
+| `/ai-plan` | langganan ai murah, paket ai bulanan | `og/banner_ai-gateway.webp` |
+| `/token-plan` | paket token ai, beli token ai rupiah | `og/banner_harga.webp` |
 | `/coding` | coding ai indonesia | `og/banner_coding.webp` |
 | `/api-store` | api data indonesia | `og/banner_api-store.webp` |
 | `/api-store/ktp-ocr` | api ocr ktp | `og/banner_api-store.webp` |
@@ -108,7 +111,8 @@ Aliases `/services` → `/layanan`, `/about` → `/tentang`, `/contact` → `/ko
 - `BreadcrumbList` pada halaman selain home, dengan parent enterprise `/layanan` untuk detail layanan.
 - Halaman produk API Store memakai metadata dari `src/data/apiCatalog.json` dan breadcrumb melalui `/api-store`. Setiap produk ekstraksi memiliki satu `Product` dengan satu `Offer` per ekstraksi berhasil. Tarif IDR mengikuti `apiStorePricing`. API gratis memakai `WebPage` dan `BreadcrumbList` tanpa penawaran berbayar. Lihat [dokumentasi API Store](https://docs.orvix.id/api-store) untuk batas serta cakupan akses.
 - `/harga`: satu `Product` per plan dari `pricing.ts`; setiap varian Token Plan menjadi `Offer` terpisah dengan kuota dan masa berlaku sendiri, harga integer IDR, dan URL platform dari data. AI Plan mencantumkan seluruh fair use dan lineup note; coding/image mencantumkan kuota serta masa berlaku. Tidak ada offer domain atau harga roadmap. Masa berlaku paket bukan `priceValidUntil` dan bukan langganan bulanan kalender.
-- `FAQPage` hanya home dan Harga, dari array FAQ yang sama dengan UI. Pertanyaan/jawaban harus cocok persis. Prerender membuka FAQ home untuk memperoleh markup jawaban yang lazy-mounted, lalu menyimpannya dalam panel tertutup/hidden yang dapat dibuka pengguna. Harga memakai native details. Schema tidak menjanjikan eligibility rich result Google.
+- Halaman `/ai-plan` menampilkan satu `Product` untuk AI Plan. Halaman `/token-plan` menampilkan satu `Product` per paket dan satu `Offer` per varian. Keduanya memakai data harga dan kuota yang sama dengan `/harga`.
+- `FAQPage` di beranda, Harga, AI Gateway, AI Plan dan Token Plan memakai data FAQ yang sama dengan UI. Pertanyaan/jawaban harus cocok persis. Prerender membuka FAQ home untuk memperoleh markup jawaban yang lazy-mounted, lalu menyimpannya dalam panel tertutup/hidden yang dapat dibuka pengguna. Halaman paket menggunakan komponen FAQ bersama. Schema tidak menjanjikan eligibility rich result Google.
 - Tidak ada rating, review, customer count, sertifikasi, atau free-AI offer yang dibuat-buat. Daftar gratis berarti pendaftaran akun, bukan pemakaian AI gratis.
 
 ## Build, gambar, dan verifikasi

@@ -2,9 +2,11 @@ import { describe, expect, it } from "vitest";
 import { getAllPages } from "../../scripts/routes.mjs";
 import { getMetadata } from "../../scripts/seo-metadata.mjs";
 import { extractions, requestExamples } from "./apiExamples";
-import { aiPlan, apiStorePricing, formatIdr, allPlans, codingPlan, imageCredits, lastVerified, lowestPaidProductPriceIdr, modelCount, startingPriceIdr, startingPriceScope, tokenPlans } from "./pricing";
+import { aiPlan, apiStorePricing, allPlans, codingPlan, formatIdr, formatTokens, imageCredits, lastVerified, lowestPaidProductPriceIdr, modelCount, pricingCopy, startingPriceIdr, startingPriceScope, tokenPlans } from "./pricing";
 import { apiCatalog, apiStore, dataApis, documentApis, billing, gatewayExamples, heroBadges, heroProducts, liveProducts, platformProducts, roadmapProducts } from "./products";
 import { heroContent, heroMetrics, orvixOne } from "./siteContent";
+import { aiIntro, aiPlanFaqs, aiSteps, aiUseCases, fairUseLimits, planComparison, tokenIntro, tokenPlanFaqs } from "./plans";
+import { getPrerenderPaths } from "../../scripts/routes.mjs";
 
 describe("public product contract", () => {
   it("links every live product and billing to its matching platform page", () => {
@@ -43,6 +45,35 @@ describe("public product contract", () => {
   it("uses the verified model count in hero copy", () => {
     expect(modelCount).toBe(33);
     expect(heroContent.description).toContain(`${modelCount} model`);
+  });
+});
+
+describe("AI Plan and Token Plan landing pages", () => {
+  it.each([
+    ["/token-plan", tokenPlanFaqs, "paket token ai"],
+    ["/ai-plan", aiPlanFaqs, "langganan ai murah"],
+  ] as const)("provides a canonical %s route with metadata and complete answers", (path, questions, keyword) => {
+    expect(getPrerenderPaths().filter((route) => route === path)).toHaveLength(1);
+    expect(liveProducts.find((product) => product.id === path.slice(1))?.path).toBe(path);
+    const meta = getMetadata(path);
+    expect(meta.keyword).toContain(keyword);
+    expect(meta.title.length).toBeLessThanOrEqual(60);
+    expect(meta.description.length).toBeLessThanOrEqual(155);
+    expect(questions.length).toBeGreaterThan(0);
+    for (const item of questions) {
+      expect(item.question.trim()).not.toBe("");
+      expect(item.answer.trim()).not.toBe("");
+    }
+  });
+
+  it("uses the current prices and daily allowance without advertising a model count", () => {
+    expect(tokenIntro.title).toContain(formatIdr(startingPriceIdr));
+    expect(planComparison.map((row) => row.price)).toEqual([
+      pricingCopy.aiPlanPrice, `Mulai ${formatIdr(startingPriceIdr)}`, pricingCopy.codingPlanPrice,
+    ]);
+    expect(aiIntro.daily).toContain(formatTokens(aiPlan.fairUse.dailyTokens));
+    const copy = JSON.stringify([aiIntro, aiSteps, aiUseCases, aiPlanFaqs, fairUseLimits, planComparison]);
+    expect(copy).not.toMatch(/unlimited|\b\d+\+?\s+model\b/i);
   });
 });
 

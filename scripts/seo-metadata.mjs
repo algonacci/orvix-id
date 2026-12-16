@@ -9,7 +9,8 @@ const page = (title, description, image, keyword) => ({ title, description, imag
 const apiBanner = "/og/banner_api-store.webp";
 const apiPages = Object.entries({ ...apiCatalog.document, ...apiCatalog.data });
 export const metadata = {
-  "/ai-plan": page("AI Plan — Kuota AI Reset Harian, Bayar QRIS | Orvix", "AI Plan untuk agent pribadi dan proyek rutin, dengan kuota reset harian dan fair use. Beli langsung lewat QRIS; link masuk dikirim ke email.", "/og/banner_ai-gateway.webp", "ai plan qris kuota harian"),
+  "/ai-plan": page("AI Plan — Langganan AI dengan Kuota Harian | Orvix", "Mencari langganan AI murah atau paket AI bulanan? Cek kuota harian untuk agent pribadi, OpenCode, dan Orvix One. Bayar dengan QRIS tanpa login.", "/og/banner_ai-gateway.webp", "langganan ai murah, paket ai bulanan"),
+  "/token-plan": page("Paket Token AI — Beli Token dalam Rupiah | Orvix", "Bayar sekali untuk model pilihan Anda. Bandingkan kuota dan masa berlaku Ember, Flame, Blaze, dan Inferno, lalu beli Token Plan di platform.", "/og/banner_harga.webp", "paket token ai, beli token ai rupiah"),
   "/": page("Orvix Cloud Platform — AI API Indonesia", "Orvix Cloud Platform untuk developer Indonesia: AI Gateway, paket AI dan coding, API data Indonesia, serta domain dengan billing rupiah.", "/og.jpg", "cloud platform indonesia"),
   "/harga": page("Harga Token AI dan Paket Coding dalam Rupiah | Orvix", "Bandingkan harga token AI, pilihan kuota, dan masa berlaku paket Orvix. Lihat juga AI Plan dan Coding Plan. Isi saldo rupiah lewat QRIS.", "/og/banner_harga.webp", "harga token ai"),
   "/ai-gateway": page("AI Gateway Indonesia, Kompatibel OpenAI | Orvix", "Gunakan satu API key untuk berbagai model AI dengan format kompatibel OpenAI. Coba di playground, pantau pemakaian tiap proyek, dan bayar dalam rupiah.", "/og/banner_ai-gateway.webp", "ai gateway indonesia"),

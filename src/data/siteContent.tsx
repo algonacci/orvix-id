@@ -600,7 +600,7 @@ export const navItems = [
   { label: "Kontak", path: "/kontak" },
 ];
 export const productNavItems = liveProducts
-  .filter((product) => ["ai-gateway", "coding-plan", "api-store", "domain"].includes(product.id))
+  .filter((product) => ["ai-gateway", "token-plan", "ai-plan", "coding-plan", "api-store", "domain"].includes(product.id))
   .map((product) => ({ label: product.id === "coding-plan" ? "Coding" : product.short, path: product.path! }));
 export const navigation = { productsLabel: "Produk", products: productNavItems, items: navItems, login: { label: "Masuk", url: platformUrl } };
 export const footerCopy = { copyright: `© ${lastVerified.slice(0, 4)} ${siteName}`, billing: "Saldo rupiah, top-up melalui QRIS" };
