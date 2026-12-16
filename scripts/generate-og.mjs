@@ -20,7 +20,7 @@ export const banners = [
   ["harga", "/harga", "HARGA DALAM RUPIAH", "Pilih paket AI", "sesuai kebutuhan Anda.", "Token Plan, AI Plan dengan fair use,<br>Coding Plan, dan Image Credits."],
   ["ai-gateway", "/ai-gateway", "AI GATEWAY · INDONESIA", "Satu API key.", "Pilihan model AI Anda.", "API kompatibel OpenAI, failover otomatis,<br>BYOK, dan billing rupiah."],
   ["coding", "/coding", "CODING PLAN · INDONESIA", "AI untuk alur", "kerja coding Anda.", "Plugin untuk OpenCode, Pi, dan omp.<br>Paket token dengan endpoint coding khusus."],
-  ["api-store", "/api-store", "API STORE · INDONESIA", "Data lokal.", "Ide aplikasi Anda.", "Wilayah, sekolah, hari libur, BMKG, KBLI, dan NIK Parser.<br>Gratis saat ini."],
+  ["api-store", "/api-store", "API STORE · INDONESIA", "Ekstraksi dokumen", "dan data Indonesia", "Baca KTP, NPWP, dan CV dalam format JSON.<br>Akses API data Indonesia secara gratis."],
   ["domain", "/domain", "DOMAIN · INDONESIA", "Nama untuk ide Anda.", "Saldo yang sama.", "Daftar domain .id dan ekstensi lainnya.<br>Cek ketersediaan dan harga terbaru di platform."],
   ["about", "/tentang", "TENTANG ORVIX", "Cloud platform", "untuk developer Indonesia.", "AI-first, billing rupiah, dan visi developer cloud.<br>Kenali produk serta jalur enterprise Orvix."],
   ["contact", "/kontak", "KONTAK ORVIX", "Mari bicarakan", "kebutuhan Anda.", "Pertanyaan produk, billing, atau proyek enterprise.<br>Hubungi tim melalui WhatsApp atau email."],

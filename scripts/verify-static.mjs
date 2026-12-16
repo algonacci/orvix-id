@@ -4,7 +4,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { JSDOM } from "jsdom";
-import { getPrerenderPaths, getAllPages, getServiceSlugs, ROOT, SITE } from "./routes.mjs";
+import { apiStorePaths, documentPaths, getPrerenderPaths, getAllPages, getServiceSlugs, ROOT, SITE } from "./routes.mjs";
 import { canonicalPath, getMetadata, getPost, metadata } from "./seo-metadata.mjs";
 import { posts } from "../src/data/blog.generated.mjs";
 
@@ -26,7 +26,13 @@ export function sourceFingerprint() {
 export function verifyRouteContract() {
   const app = readFileSync(join(ROOT, "src/App.tsx"), "utf8");
   const routes = [...app.matchAll(/<Route path="([^"]+)"/g)].map((m) => m[1]);
-  const concrete = routes.flatMap((path) => path === "*" ? ["/404"] : path === "/services/:slug" ? getServiceSlugs().map((slug) => `/services/${slug}`) : path === "/blog/:slug" ? posts.map((post) => `/blog/${post.slug}`) : [path]);
+  const concrete = routes.flatMap((path) => {
+    if (path === "*") return ["/404"];
+    if (path === "/services/:slug") return getServiceSlugs().map((slug) => `/services/${slug}`);
+    if (path === "/blog/:slug") return posts.map((post) => `/blog/${post.slug}`);
+    if (path === "/api-store/:slug") return apiStorePaths;
+    return [path];
+  });
   assert.deepEqual(getPrerenderPaths().sort(), concrete.sort(), "App routes and prerender inventory must agree");
   for (const [path, meta] of Object.entries(metadata)) {
     assert(meta.title.length > 0 && meta.title.length <= 60, `${path}: title exceeds 60 characters`);
@@ -87,7 +93,8 @@ export function verifyHtml(html, path) {
       assert(bodyText.includes(question.acceptedAnswer.text), `${path}: FAQ answer missing from content`);
     }
     const products = graph.filter((node) => node["@type"] === "Product");
-    assert.equal(products.length > 0, path === "/harga");
+    assert.equal(products.length > 0, path === "/harga" || documentPaths.includes(path));
+    if (documentPaths.includes(path)) assert.equal(products.length, 1);
     for (const product of products) {
       assert(product.name && product.description && product.image);
       assert(Array.isArray(product.offers) && product.offers.length);

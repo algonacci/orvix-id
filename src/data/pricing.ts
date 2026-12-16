@@ -10,6 +10,20 @@ export const formatIdr = (value: number) => `Rp${formatNumber(value)}`;
 export const formatTokens = (value: number) => `${formatNumber(value / 1_000_000)} juta token`;
 export const formatValidity = (days: number | null) => days === null ? "Tanpa kedaluwarsa" : `${formatNumber(days)} hari`;
 
+// https://docs.orvix.id/api-store — separate from prepaid plans.
+export const apiStorePricing = {
+  lastVerified: "2026-12-16",
+  pricePerSuccessIdr: 300,
+  exampleVolumes: [1_000, 100_000],
+  requestsPerMinute: { data: 60, document: 30 },
+  sharedDirectoryCalls: 1_000,
+  directoryWindowHours: 24,
+  maxUploadMb: 10,
+  timeoutSeconds: 120,
+  rejectedImagesPerHour: 8,
+  concurrentImages: 10,
+};
+
 export type PlanCategory = "token" | "ai" | "coding" | "image";
 export type PlanVariant = {
   id: "expiring" | "no-expiry";

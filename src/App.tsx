@@ -16,6 +16,7 @@ const Harga = lazy(() => import("./pages/Harga"));
 const AiGateway = lazy(() => import("./pages/products/AiGateway"));
 const Coding = lazy(() => import("./pages/products/Coding"));
 const ApiStore = lazy(() => import("./pages/products/ApiStore"));
+const ApiStoreProduct = lazy(() => import("./pages/products/ApiStoreProduct"));
 const Domain = lazy(() => import("./pages/products/Domain"));
 const AiPlan = lazy(() => import("./pages/AiPlan"));
 const Blog = lazy(() => import("./pages/Blog"));
@@ -45,6 +46,7 @@ const App = () => (
           <Route path="/ai-plan" element={<AiPlan />} />
           <Route path="/coding" element={<Coding />} />
           <Route path="/api-store" element={<ApiStore />} />
+          <Route path="/api-store/:slug" element={<ApiStoreProduct />} />
           <Route path="/domain" element={<Domain />} />
           <Route path="/tentang" element={<Tentang />} />
           <Route path="/kontak" element={<Kontak />} />

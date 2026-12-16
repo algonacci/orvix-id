@@ -8,6 +8,7 @@ import { getMetadata } from "../../scripts/seo-metadata.mjs";
 import { htmlFile, verifyHtml, verifyStatic } from "../../scripts/verify-static.mjs";
 import { aiPlan, allPlans, formatNumber, formatTokens, formatValidity, pricingCopy, tokenPlans } from "@/data/pricing";
 import { faqs, pricingFaqs } from "@/data/siteContent";
+import { apiCatalog, apiStore } from "@/data/products";
 
 describe("serialized production HTML (run build:static first)", () => {
   it("has fresh complete route output, unique tags, canonical aliases, sitemap and valid schema", () => {
@@ -52,5 +53,21 @@ describe("serialized production HTML (run build:static first)", () => {
   it.each([["/", faqs], ["/harga", pricingFaqs]] as const)("matches %s FAQ schema to the visible data contract", (path, data) => {
     const graph = verifyHtml(readFileSync(htmlFile(path), "utf8"), path);
     expect(graph.find((node) => node["@type"] === "FAQPage").mainEntity).toEqual(data.map((faq) => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })));
+  });
+});
+
+describe("API Store offer markup", () => {
+  it.each(apiCatalog)("matches $name to its page and billing unit", (api) => {
+    const html = readFileSync(htmlFile(api.path), "utf8");
+    const graph = verifyHtml(html, api.path);
+    const products = graph.filter((node) => node["@type"] === "Product");
+    expect(graph.find((node) => node["@type"] === "BreadcrumbList").itemListElement[1].item).toBe("https://orvix.id/api-store");
+    expect(products).toHaveLength(api.group === "document" ? 1 : 0);
+    if (api.group === "document") {
+      expect(products[0].name).toBe(api.name);
+      expect(products[0].offers).toEqual([expect.objectContaining({
+        price: api.priceIdr, priceCurrency: "IDR", url: api.platformUrl, description: apiStore.priceLabel,
+      })]);
+    }
   });
 });

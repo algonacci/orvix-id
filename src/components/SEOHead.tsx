@@ -2,7 +2,7 @@ import { Helmet } from "react-helmet-async";
 import { useLocation } from "react-router-dom";
 import { emailPlaceholder, faqs, pricingFaqs, siteLocale, siteName, siteUrl, whatsappNumber } from "@/data/siteContent";
 import { aiPlan, allPlans, formatNumber, formatTokens, formatValidity, pricingCopy, tokenPlans } from "@/data/pricing";
-import { gatewayFaqs } from "@/data/products";
+import { apiCatalog, apiStore, gatewayFaqs } from "@/data/products";
 import { canonicalPath, getMetadata, getPost } from "../../scripts/seo-metadata.mjs";
 
 type SEOHeadProps = {
@@ -64,8 +64,10 @@ const SEOHead = ({ path, image, noindex = false }: SEOHeadProps) => {
   const ogImage = image ?? `${siteUrl}${meta.image}`;
   const post = noindex ? undefined : getPost(pathname);
   const type = post ? "article" : "website";
+  const api = apiCatalog.find((item) => item.path === pathname);
   const items = [{ name: "Beranda", item: `${siteUrl}/` }];
   if (pathname.startsWith("/services/")) items.push({ name: "Layanan enterprise", item: `${siteUrl}/layanan` });
+  if (api) items.push({ name: "API Store", item: `${siteUrl}/api-store` });
   if (post) items.push({ name: "Blog", item: `${siteUrl}/blog` });
   items.push({ name: meta.title, item: canonical });
   const pageFaqs = pathname === "/" ? faqs : pathname === "/harga" ? pricingFaqs : pathname === "/ai-gateway" ? gatewayFaqs : [];
@@ -80,6 +82,17 @@ const SEOHead = ({ path, image, noindex = false }: SEOHeadProps) => {
     },
     ...(!noindex && pathname !== "/" ? [{
       "@type": "BreadcrumbList", itemListElement: items.map((item, index) => ({ "@type": "ListItem", position: index + 1, ...item })),
+    }] : []),
+    ...(api?.group === "document" ? [{
+      "@type": "Product", "@id": `${canonical}#product`,
+      name: api.name, description: api.description, image: ogImage, url: canonical,
+      mainEntityOfPage: { "@id": `${canonical}#webpage` },
+      brand: { "@type": "Brand", name: "Orvix" },
+      offers: [{
+        "@type": "Offer", "@id": `${canonical}#offer`, name: api.name,
+        description: apiStore.priceLabel, price: api.priceIdr, priceCurrency: "IDR",
+        url: api.platformUrl, seller: { "@id": organization["@id"] },
+      }],
     }] : []),
     ...(post ? [{
       "@type": "BlogPosting", "@id": `${canonical}#article`, headline: post.title, description: post.description,

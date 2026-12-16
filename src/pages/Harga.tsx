@@ -1,4 +1,6 @@
-import { aiPlan, aiPlanModelFamilies, codingPlan, formatIdr, formatNumber, formatTokens, formatValidity, imageCredits, pricingCopy, pricingGroups, tokenPlans } from "@/data/pricing";
+import { Link } from "react-router-dom";
+import { DocumentCards } from "@/components/ApiStoreCards";
+import { aiPlan, apiStorePricing, aiPlanModelFamilies, codingPlan, formatIdr, formatNumber, formatTokens, formatValidity, imageCredits, pricingCopy, pricingGroups, tokenPlans } from "@/data/pricing";
 import { billing, codingPlugins } from "@/data/products";
 import { pricingFaqs } from "@/data/siteContent";
 import { FaqList } from "@/components/FaqSection";
@@ -77,6 +79,14 @@ const Harga = () => (
     </div>
 
     <p className="border-y border-white/10 py-5 text-sm leading-relaxed text-text-secondary">{pricingCopy.footnote}</p>
+
+    <section aria-labelledby="api-store-title">
+      <h2 id="api-store-title" className="text-3xl font-bold">API Store</h2>
+      <p className="mb-7 mt-4 leading-relaxed text-text-secondary">
+        Harga per {apiStorePricing.lastVerified}. Anda hanya membayar ekstraksi yang berhasil. Semua <Link className="text-primary underline underline-offset-4" to="/api-store">API data Indonesia</Link> tersedia gratis.
+      </p>
+      <DocumentCards />
+    </section>
 
     <section id="pertanyaan" aria-labelledby="faq-title" className="max-w-4xl">
       <h2 id="faq-title" className="text-3xl font-bold">Pertanyaan tentang paket</h2>

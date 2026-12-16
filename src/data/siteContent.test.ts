@@ -1,6 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { aiPlan, allPlans, codingPlan, imageCredits, lastVerified, lowestPaidProductPriceIdr, modelCount, startingPriceIdr, startingPriceScope, tokenPlans } from "./pricing";
-import { billing, gatewayExamples, heroBadges, heroProducts, liveProducts, platformProducts, roadmapProducts } from "./products";
+import { getAllPages } from "../../scripts/routes.mjs";
+import { getMetadata } from "../../scripts/seo-metadata.mjs";
+import { extractions, requestExamples } from "./apiExamples";
+import { aiPlan, apiStorePricing, formatIdr, allPlans, codingPlan, imageCredits, lastVerified, lowestPaidProductPriceIdr, modelCount, startingPriceIdr, startingPriceScope, tokenPlans } from "./pricing";
+import { apiCatalog, apiStore, dataApis, documentApis, billing, gatewayExamples, heroBadges, heroProducts, liveProducts, platformProducts, roadmapProducts } from "./products";
 import { heroContent, heroMetrics, orvixOne } from "./siteContent";
 
 describe("public product contract", () => {
@@ -96,5 +99,48 @@ describe("gateway integration examples", () => {
     expect(lines[3]).toMatch(/^ {2}-d '\{"model":"orvix\/auto"/);
     expect(gatewayExamples.curl).not.toMatch(/\n\+/);
     expect(gatewayExamples.curl).not.toContain("diff --git");
+  });
+});
+
+describe("API Store", () => {
+  it("exposes one route, source, scope and distinct metadata per product", () => {
+    const paths = getAllPages().map(({ path }) => path).filter((path) => path.startsWith("/api-store/"));
+    expect(apiCatalog).toHaveLength(11);
+    expect(new Set(apiCatalog.map((api) => api.id)).size).toBe(apiCatalog.length);
+    expect(paths.sort()).toEqual(apiCatalog.map((api) => api.path).sort());
+    expect(new Set(paths.map((path) => getMetadata(path).title)).size).toBe(paths.length);
+    for (const api of apiCatalog) {
+      expect(api.path).toBe(`/api-store/${api.id}`);
+      expect(api.docsUrl).toBe(`https://docs.orvix.id${api.path}`);
+      expect(api.platformUrl).toBe("https://platform.orvix.id/api-store");
+      expect(api.scope).toMatch(api.group === "document" ? /:extract$/ : /:read$/);
+      expect(api.source).toBeTruthy();
+      expect(requestExamples(api).curl).toContain(`https://api.orvix.id/v1${api.endpoint}`);
+      expect(getMetadata(api.path)).toMatchObject({
+        title: `${api.title} | Orvix`, description: api.description, keyword: api.keyword, image: "/og/banner_api-store.webp",
+      });
+      expect(api.related.length).toBeGreaterThan(0);
+      for (const id of api.related) expect(apiCatalog.some((item) => item.id === id && item !== api)).toBe(true);
+    }
+  });
+
+  it("keeps extraction prices, examples and data quotas aligned with pricing", () => {
+    expect(apiStorePricing.pricePerSuccessIdr).toBe(300);
+    expect(apiStorePricing.sharedDirectoryCalls).toBe(1_000);
+    expect(apiStore.priceLabel).toContain(formatIdr(apiStorePricing.pricePerSuccessIdr));
+    expect(documentApis).toHaveLength(3);
+    for (const api of documentApis) {
+      expect(api.priceIdr).toBe(apiStorePricing.pricePerSuccessIdr);
+      expect(api.requestsPerMinute).toBe(apiStorePricing.requestsPerMinute.document);
+      const { curl, javascript, python } = requestExamples(api);
+      expect(curl).toContain(`-F "file=@${extractions[api.id].file}"`);
+      expect(javascript).toContain('form.append("file"');
+      expect(python).toContain('files={"file":');
+      expect(extractions[api.id].questions.length).toBeGreaterThanOrEqual(3);
+    }
+    expect(dataApis.filter((api) => api.sharedQuota).map((api) => api.id)).toEqual(["hospitals-indonesia", "universities-indonesia"]);
+    expect(dataApis.every((api) => api.priceIdr === 0 && api.requestsPerMinute === apiStorePricing.requestsPerMinute.data)).toBe(true);
+    const store = liveProducts.find((product) => product.id === "api-store");
+    expect(JSON.stringify([store, apiStore, getMetadata("/api-store")])).not.toMatch(/gratis saat ini/i);
   });
 });
