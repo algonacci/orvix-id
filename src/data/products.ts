@@ -1,6 +1,7 @@
+import catalog from "./apiCatalog.json";
 import type { LucideIcon } from "lucide-react";
 import { BarChart3, Bot, Boxes, Container, Database, Globe, HardDrive, Image, KeyRound, Layers, Rocket, Terminal, Zap } from "lucide-react";
-import { aiPlan, codingPlan, communityCampaignName, docsUrl, domainTldCount, formatNumber, formatTokens, imageCredits, modelCount, modelFamilies, platformUrl, pricingCopy } from "./pricing";
+import { aiPlan, apiStorePricing, codingPlan, communityCampaignName, docsUrl, domainTldCount, formatIdr, formatNumber, formatTokens, imageCredits, modelCount, modelFamilies, platformUrl, pricingCopy } from "./pricing";
 
 type ProductBase = {
   id: string;
@@ -17,6 +18,57 @@ export type PlatformProduct = ProductBase & (
   | { status: "live"; platformUrl: string }
   | { status: "segera"; platformUrl?: never }
 );
+type ApiBase = {
+  name: string;
+  title: string;
+  keyword: string;
+  description: string;
+  scope: string;
+  endpoint: string;
+  source: string;
+  related: string[];
+  path: string;
+  docsUrl: string;
+  platformUrl: string;
+  requestsPerMinute: number;
+  priceIdr: number;
+};
+export type DocumentApi = ApiBase & {
+  group: "document";
+  id: keyof typeof catalog.document;
+  method: "POST";
+};
+export type DataApi = ApiBase & {
+  group: "data";
+  id: keyof typeof catalog.data;
+  method: "GET" | "POST";
+  query?: string;
+  usage: string;
+  disclaimer?: string;
+  sharedQuota?: boolean;
+};
+export type StoreApi = DocumentApi | DataApi;
+
+const storeUrl = `${platformUrl}/api-store`;
+const storeDocs = `${docsUrl}/api-store`;
+const apiLinks = (id: string) => ({ path: `/api-store/${id}`, docsUrl: `${storeDocs}/${id}`, platformUrl: storeUrl });
+export const documentApis = (Object.keys(catalog.document) as DocumentApi["id"][]).map((id): DocumentApi => ({
+  id, ...catalog.document[id], ...apiLinks(id), group: "document", method: "POST", source: "Orvix",
+  requestsPerMinute: apiStorePricing.requestsPerMinute.document, priceIdr: apiStorePricing.pricePerSuccessIdr,
+}));
+export const dataApis = (Object.keys(catalog.data) as DataApi["id"][]).map((id): DataApi => ({
+  id, ...catalog.data[id], ...apiLinks(id), group: "data", method: id === "nik-parser-indonesia" ? "POST" : "GET",
+  requestsPerMinute: apiStorePricing.requestsPerMinute.data, priceIdr: 0,
+}));
+export const apiCatalog: StoreApi[] = [...documentApis, ...dataApis];
+export const apiStore = {
+  count: apiCatalog.length,
+  priceLabel: `${formatIdr(apiStorePricing.pricePerSuccessIdr)} per ekstraksi berhasil`,
+  description: `Ubah foto KTP, kartu NPWP, dan CV PDF menjadi JSON. Untuk data Indonesia, pilih dari ${formatNumber(dataApis.length)} API gratis, mulai dari wilayah hingga perguruan tinggi.`,
+  platformUrl: storeUrl,
+  docsUrl: storeDocs,
+};
+
 export const platformProducts: PlatformProduct[] = [
   { id: "ai-gateway", name: "Orvix AI Gateway", short: "AI Gateway", tagline: "Satu API key untuk banyak model.",
     description: `Akses ${formatNumber(modelCount)} model melalui API kompatibel OpenAI, dengan failover otomatis dan penggunaan per proyek.`,
@@ -30,8 +82,8 @@ export const platformProducts: PlatformProduct[] = [
     description: `${formatTokens(codingPlan.tokens)} melalui endpoint coding khusus.`, points: ["OpenCode", "Pi", "omp"], icon: Terminal, accent: "bg-svc-purple", status: "live", path: "/coding", platformUrl: codingPlan.platformUrl },
   { id: "image-credits", name: imageCredits.name, short: "Image Credits", tagline: "Kredit untuk pembuatan gambar.",
     description: pricingCopy.imageCreditsPrice, points: modelFamilies.image, icon: Image, accent: "bg-svc-indigo", status: "live", path: "/harga", platformUrl: imageCredits.platformUrl },
-  { id: "api-store", name: "API Store", short: "API Store", tagline: "API data Indonesia, gratis saat ini.",
-    description: "Data wilayah, sekolah, hari libur, BMKG, KBLI, dan parser NIK untuk aplikasi Anda.", points: ["Data Indonesia", "Gratis saat ini"], icon: Boxes, accent: "bg-svc-cyan", status: "live", path: "/api-store", platformUrl: `${platformUrl}/api-store` },
+  { id: "api-store", name: "API Store", short: "API Store", tagline: "Ekstraksi dokumen dan data Indonesia.",
+    description: apiStore.description, points: [apiStore.priceLabel, "API data gratis"], icon: Boxes, accent: "bg-svc-cyan", status: "live", path: "/api-store", platformUrl: apiStore.platformUrl },
   { id: "domain", name: "Domain", short: "Domain", tagline: "Daftarkan domain dari saldo Orvix.",
     description: `Pilihan ${formatNumber(domainTldCount)} TLD. Periksa harga terbaru di platform.`, points: ["Dibayar dari saldo Orvix", "Dikelola melalui akun Orvix"], icon: Globe, accent: "bg-svc-blue", status: "live", path: "/domain", platformUrl: `${platformUrl}/domains` },
   ...([
@@ -70,6 +122,7 @@ export const gatewayIntegration = {
   quickstartUrl: `${docsUrl}/quickstart`,
   modelsDocsUrl: `${docsUrl}/models`,
 };
+export const apiBasePath = new URL(gatewayIntegration.baseUrl).pathname;
 export const gatewayExamples = {
   curl: `curl ${gatewayIntegration.baseUrl}/chat/completions \\\n  -H "Authorization: Bearer ${gatewayIntegration.apiKeyPlaceholder}" \\\n  -H "Content-Type: application/json" \\\n  -d '{"model":"${gatewayIntegration.model}","messages":[{"role":"user","content":"Halo Orvix!"}]}'`,
   javascript: `import OpenAI from "openai";
@@ -97,15 +150,6 @@ export const codingEndpoint = "https://api.orvix.id/coding/v1";
 export const codingKeyEnv = 'export ORVIX_CODING_API_KEY="orv-sk_live_..."';
 export const codingIntro = "Coding agent adalah asisten AI yang membantu Anda mengerjakan kode melalui alat pengembangan. Coding Plan digunakan lewat plugin pada endpoint coding khusus.";
 export const codingSetup = { description: "Buka halaman Coding di platform dan ikuti panduan plugin untuk alat yang Anda gunakan.", url: codingPlan.platformUrl };
-export const apiCatalog = [
-  { id: "regional-indonesia", name: "Regional Indonesia", description: "Data wilayah Indonesia." },
-  { id: "schools-indonesia", name: "Schools Indonesia", description: "Data sekolah Indonesia." },
-  { id: "national-holidays", name: "National Holidays", description: "Data hari libur nasional." },
-  { id: "bmkg-indonesia", name: "BMKG Indonesia", description: "API data BMKG Indonesia." },
-  { id: "kbli-indonesia", name: "KBLI Indonesia", description: "Data klasifikasi lapangan usaha Indonesia." },
-  { id: "nik-parser-indonesia", name: "NIK Parser Indonesia", description: "Parser NIK Indonesia." },
-].map((api) => ({ ...api, platformUrl: `${platformUrl}/api-store` }));
-export const apiStore = { count: apiCatalog.length, priceLabel: "Gratis saat ini", description: `${formatNumber(apiCatalog.length)} API data Indonesia, gratis saat ini.`, platformUrl: `${platformUrl}/api-store`, docsUrl };
 export const domainTlds = [".id", ".my.id", ".biz.id", ".web.id", ".com", ".net", ".org", ".co", ".xyz", ".site", ".click", ".biz"];
 export const domainContent = { tlds: domainTlds, totalTlds: domainTldCount, platformUrl: `${platformUrl}/domains`, description: "Daftarkan domain menggunakan saldo Orvix dan kelola melalui akun yang sama.", priceNote: "Harga domain mengikuti registrar. Periksa harga terbaru di platform." };
 export const billing = { status: "live" as const, currency: "IDR", paymentMethod: "QRIS", platformUrl: `${platformUrl}/balance`, title: "Saldo rupiah per organisasi", description: "Isi saldo melalui QRIS. Kelola organisasi, proyek, dan anggota di platform Orvix.", features: ["Saldo per organisasi", "Top-up QRIS", "Organisasi, proyek, dan anggota"] };

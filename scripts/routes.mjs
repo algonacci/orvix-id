@@ -1,9 +1,12 @@
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import apiCatalog from "../src/data/apiCatalog.json" with { type: "json" };
 import { aliases, metadata } from "./seo-metadata.mjs";
 export { SITE } from "./seo-metadata.mjs";
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+export const documentPaths = Object.keys(apiCatalog.document).map((id) => `/api-store/${id}`);
+export const apiStorePaths = [...documentPaths, ...Object.keys(apiCatalog.data).map((id) => `/api-store/${id}`)];
 export function getServiceSlugs() {
   const source = readFileSync(join(ROOT, "src/data/siteContent.tsx"), "utf8");
   const slugs = [...source.matchAll(/^\s{4}slug:\s*"([a-z0-9-]+)",$/gm)].map((m) => m[1]);
@@ -14,7 +17,7 @@ export function getAllPages() {
   return Object.keys(metadata).filter((path) => path !== "/404").map((path) => ({
     path,
     changefreq: ["/", "/harga", "/ai-gateway", "/coding", "/api-store", "/blog"].includes(path) ? "weekly" : "monthly",
-    priority: path === "/" ? "1.0" : path.startsWith("/services/") || path.startsWith("/blog/") ? "0.8" : "0.9",
+    priority: path === "/" ? "1.0" : path.startsWith("/services/") || path.startsWith("/blog/") || apiStorePaths.includes(path) ? "0.8" : "0.9",
   }));
 }
 export function getPrerenderPaths() {

@@ -39,7 +39,7 @@ Edit **`src/data/pricing.ts`** setelah memverifikasi harga terbaru. Harga menggu
 
 Perbarui `lastVerified` dan angka terkait; `pricingCopy`, teks produk, dan FAQ akan mengikuti data. Gunakan `formatIdr`, `formatTokens`, `formatNumber`, dan `formatValidity` saat merender angka.
 
-**Makna “mulai dari”:** `startingPriceIdr` adalah minimum dari **Token Plan**, bukan dari semua pembelian. Pasangkan dengan `startingPriceScope` atau gunakan `pricingCopy.startingPrice`. `lowestPaidProductPriceIdr` adalah minimum dari semua paket berbayar, termasuk Image Credits. API Store “gratis saat ini” berada di katalog produk, bukan paket berbayar. Harga domain tidak dicetak karena mengikuti registrar.
+**Makna “mulai dari”:** `startingPriceIdr` adalah minimum dari **Token Plan**, bukan dari semua pembelian. Pasangkan dengan `startingPriceScope` atau gunakan `pricingCopy.startingPrice`. `lowestPaidProductPriceIdr` adalah minimum dari semua paket berbayar, termasuk Image Credits. API Store memakai tarif per ekstraksi yang berhasil di `apiStorePricing`, terpisah dari harga paket. Katalog `apiCatalog.json` dipakai bersama oleh `products.ts`, metadata, dan prerender. Harga domain tidak dicetak karena mengikuti registrar.
 
 Jalankan test, lint, dan build statis setelah memperbarui data. Verifikasi juga tampilan desktop/mobile jika perubahan memengaruhi layout.
 

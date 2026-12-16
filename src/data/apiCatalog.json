@@ -1,0 +1,130 @@
+{
+  "document": {
+    "ktp-ocr": {
+      "name": "KTP OCR",
+      "title": "API OCR KTP dari Foto ke JSON",
+      "keyword": "api ocr ktp",
+      "description": "Ambil NIK, nama, tanggal lahir, dan alamat dari foto e-KTP. Periksa peringatan format dan koreksi wilayah sebelum mengisi formulir.",
+      "scope": "ktp:extract",
+      "endpoint": "/ktp/extract",
+      "related": ["npwp-ocr", "cv-extractor", "nik-parser-indonesia", "regional-indonesia"]
+    },
+    "npwp-ocr": {
+      "name": "NPWP OCR",
+      "title": "API OCR NPWP untuk mengubah foto kartu menjadi JSON",
+      "keyword": "api ocr npwp",
+      "description": "Baca nomor NPWP, nama, NIK, alamat, dan KPP dari kartu wajib pajak. Lihat juga alamat asli dan kode KPP dari nomor NPWP.",
+      "scope": "npwp:extract",
+      "endpoint": "/npwp/extract",
+      "related": ["ktp-ocr", "cv-extractor", "kbli-indonesia"]
+    },
+    "cv-extractor": {
+      "name": "CV Extractor",
+      "title": "API CV Parser untuk mengubah CV PDF menjadi JSON",
+      "keyword": "api cv parser",
+      "description": "Ubah CV PDF dengan lapisan teks menjadi data kandidat. Ambil kontak, keahlian, riwayat kerja, pendidikan, serta teks asli CV.",
+      "scope": "cv:extract",
+      "endpoint": "/cv/extract",
+      "related": ["ktp-ocr", "npwp-ocr", "universities-indonesia"]
+    }
+  },
+  "data": {
+    "regional-indonesia": {
+      "name": "Regional Indonesia",
+      "title": "API Data Wilayah Indonesia dan Kode Pos",
+      "keyword": "api data wilayah indonesia",
+      "description": "Susun pilihan alamat dari provinsi sampai desa atau kelurahan. Cari kode pos dari alamat lengkap atau temukan lokasi dari kode pos.",
+      "scope": "regions:read",
+      "endpoint": "/regions/provinces",
+      "source": "API Wilayah Indonesia / Emsifa. Data kode pos berasal dari sooluh/kodepos dengan lisensi Apache-2.0 dan dihosting oleh Orvix.",
+      "usage": "Mulai dari daftar provinsi. Gunakan ID pilihan pengguna untuk mengambil kabupaten atau kota, lalu kecamatan dan desa. Pencarian kode pos membutuhkan nama keempat tingkat wilayah dan bisa menghasilkan beberapa lokasi.",
+      "related": ["nik-parser-indonesia", "ktp-ocr", "bmkg-indonesia"]
+    },
+    "schools-indonesia": {
+      "name": "Indonesia Schools",
+      "title": "API Data Sekolah Indonesia lewat Nama atau NPSN",
+      "keyword": "api data sekolah indonesia",
+      "description": "Cari sekolah berdasarkan nama atau ambil detail sekolah dengan Nomor Pokok Sekolah Nasional (NPSN).",
+      "scope": "schools:read",
+      "endpoint": "/schools",
+      "query": "search=Jakarta&page=1&size=20",
+      "source": "Kemendikdasmen",
+      "usage": "Isi search dengan nama sekolah. Gunakan meta.pagination untuk berpindah halaman. Untuk detail, tambahkan NPSN ke path /schools/{npsn}. NPSN harus terdiri dari delapan huruf ASCII atau angka. Kode yang tidak ditemukan menghasilkan 404 not_found.",
+      "related": ["universities-indonesia", "regional-indonesia", "national-holidays"]
+    },
+    "national-holidays": {
+      "name": "National Holidays",
+      "title": "API Hari Libur Nasional dan Cuti Bersama",
+      "keyword": "api hari libur nasional",
+      "description": "Buat kalender libur Indonesia, periksa tanggal tertentu, atau cari hari libur berikutnya. Pisahkan libur nasional dari cuti bersama.",
+      "scope": "holidays:read",
+      "endpoint": "/holidays",
+      "query": "year=2026&kind=cuti_bersama",
+      "source": "SKB 3 Menteri",
+      "usage": "Pilih tahun lewat year dan filter dengan kind=libur_nasional atau kind=cuti_bersama. Tanpa filter, Anda mendapat keduanya. Jika data tahun tersebut belum terbit, API mengembalikan dataset_not_available. Jangan anggap tahun itu tanpa hari libur.",
+      "related": ["regional-indonesia", "schools-indonesia", "bmkg-indonesia"]
+    },
+    "bmkg-indonesia": {
+      "name": "BMKG Indonesia",
+      "title": "API BMKG Indonesia untuk Cuaca dan Gempa",
+      "keyword": "api bmkg indonesia",
+      "description": "Ambil data gempa terbaru, daftar gempa yang dirasakan, atau cuaca di desa dan kelurahan berdasarkan kode wilayah Kemendagri.",
+      "scope": "bmkg:read",
+      "endpoint": "/bmkg/weather",
+      "query": "adm4=31.71.01.1001",
+      "source": "Data terbuka BMKG",
+      "usage": "Gunakan kode desa dengan format NN.NN.NN.NNNN pada adm4. Untuk gempa terbaru, gunakan /bmkg/earthquakes/latest. Periksa meta.cache sebelum menampilkan cuaca. Saat sumber terganggu, API dapat menyajikan data lama hingga enam jam.",
+      "related": ["regional-indonesia", "national-holidays"]
+    },
+    "kbli-indonesia": {
+      "name": "KBLI 2025",
+      "title": "API KBLI 2025 untuk Pencarian Kode Usaha",
+      "keyword": "api kbli 2025",
+      "description": "Cari kode Klasifikasi Baku Lapangan Usaha Indonesia dari judul kegiatan usaha, lalu telusuri kategori dan rincian kodenya.",
+      "scope": "kbli:read",
+      "endpoint": "/kbli/codes",
+      "query": "q=software&page=1&size=20",
+      "source": "BPS KBLI 2025",
+      "usage": "Gunakan q untuk mencari judul. Batasi hasil dengan level atau parent untuk menelusuri turunan kode. Jika kode sudah diketahui, minta detail di /kbli/codes/{code} dengan satu hingga lima digit.",
+      "related": ["regional-indonesia", "npwp-ocr"]
+    },
+    "nik-parser-indonesia": {
+      "name": "NIK Parser Indonesia",
+      "title": "API NIK Parser Indonesia untuk Cek Struktur NIK",
+      "keyword": "api nik parser indonesia",
+      "description": "Periksa struktur NIK 16 digit dan baca wilayah serta perkiraan tanggal lahir. Gunakan daftar masalah untuk menandai isian yang perlu diperbaiki.",
+      "scope": "nik:read",
+      "endpoint": "/nik/parse",
+      "source": "Salinan kode administratif yang dihosting Orvix. Cakupan wilayah dapat tertinggal dari perubahan administrasi.",
+      "usage": "Kirim NIK lewat body JSON dari variabel NIK, jangan lewat URL. Tahun lahir merupakan perkiraan. Meski status HTTP 200, periksa structurally_valid dan issues untuk menemukan tanggal atau kode wilayah yang tidak dikenali.",
+      "disclaimer": "Parser hanya memeriksa struktur. Layanan ini tidak menghubungi Dukcapil, memverifikasi identitas atau kepemilikan NIK, maupun melakukan KYC.",
+      "related": ["ktp-ocr", "regional-indonesia", "npwp-ocr"]
+    },
+    "hospitals-indonesia": {
+      "name": "Hospitals Indonesia",
+      "title": "API Data Rumah Sakit Indonesia per Wilayah",
+      "keyword": "api data rumah sakit indonesia",
+      "description": "Cari rumah sakit berdasarkan nama, kelas, kepemilikan, atau wilayah. Gunakan kode Kemenkes untuk mengambil detail satu rumah sakit.",
+      "scope": "hospitals:read",
+      "endpoint": "/hospitals",
+      "query": "class=B&size=20",
+      "source": "SumoPod API Services",
+      "usage": "Filter daftar dengan class dan ownership. Isi province_code dan regency_code dengan kode Kemendagri dari Regional Indonesia. Gunakan /hospitals/{code} untuk rincian rumah sakit dari kode Kemenkes.",
+      "sharedQuota": true,
+      "related": ["regional-indonesia", "universities-indonesia"]
+    },
+    "universities-indonesia": {
+      "name": "Universities Indonesia",
+      "title": "API Data Perguruan Tinggi Indonesia",
+      "keyword": "api data perguruan tinggi indonesia",
+      "description": "Temukan universitas dan perguruan tinggi lain berdasarkan nama, kelompok, provinsi, atau kabupaten dan kota.",
+      "scope": "universities:read",
+      "endpoint": "/universities",
+      "query": "group=PTN&size=20",
+      "source": "SumoPod API Services",
+      "usage": "Filter dengan group untuk PTN, PTS, PTA, atau PTK. Ambil detail lewat /universities/{id}. ID berasal dari penyedia data dan bisa berubah ketika data dimuat ulang. Hindari memakainya sebagai kunci permanen atau kode PDDikti.",
+      "sharedQuota": true,
+      "related": ["schools-indonesia", "regional-indonesia", "hospitals-indonesia"]
+    }
+  }
+}
