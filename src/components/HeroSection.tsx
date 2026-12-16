@@ -1,6 +1,6 @@
 import { ArrowRight, Check, CircleDot, Code2, WalletCards } from "lucide-react";
 import { Link } from "react-router-dom";
-import { heroBadges, heroContent, heroMetrics, platformUrl } from "@/data/siteContent";
+import { heroProducts, heroContent, heroMetrics, platformUrl } from "@/data/siteContent";
 import { billing, gatewayIntegration } from "@/data/products";
 
 const HeroSection = () => (
@@ -77,7 +77,11 @@ const HeroSection = () => (
         ))}
       </div>
       <div className="mt-8 flex flex-wrap justify-center gap-2">
-        {heroBadges.map((item) => <span key={item} className="rounded-full border border-white/10 bg-white/[0.025] px-4 py-2 text-xs text-text-muted">{item}</span>)}
+        {heroProducts.map((item) => (
+          <Link key={item.id} to={item.path} className="rounded-full border border-white/10 bg-white/[0.025] px-4 py-2 text-xs text-text-muted hover:border-primary/50 hover:text-primary">
+            {item.short}
+          </Link>
+        ))}
       </div>
       <div className="mt-5 flex items-center justify-center gap-2 text-xs text-text-muted"><WalletCards size={14} className="text-primary" />{billing.title} · {billing.paymentMethod}</div>
     </div>

@@ -19,12 +19,13 @@ const ApiStore = lazy(() => import("./pages/products/ApiStore"));
 const ApiStoreProduct = lazy(() => import("./pages/products/ApiStoreProduct"));
 const Domain = lazy(() => import("./pages/products/Domain"));
 const AiPlan = lazy(() => import("./pages/AiPlan"));
+const TokenPlan = lazy(() => import("./pages/TokenPlan"));
 const Blog = lazy(() => import("./pages/Blog"));
 const BlogPost = lazy(() => import("./pages/BlogPost"));
 
 function SiteNavigation() {
   const { pathname } = useLocation();
-  return pathname.replace(/\/$/, "") === "/ai-plan" ? <header className="absolute inset-x-0 top-0 z-10 border-b border-white/10"><nav aria-label="Navigasi AI Plan" className="container mx-auto flex h-20 items-center justify-between px-5"><Link to="/" className="text-2xl font-bold tracking-tight">orvix<span className="text-primary">.</span></Link><a href="#checkout" className="text-sm font-semibold text-primary">Aktifkan AI Plan →</a></nav></header> : <Navbar />;
+  return pathname.replace(/\/$/, "") === "/ai-plan" ? <header className="absolute inset-x-0 top-0 z-10 border-b border-white/10"><nav aria-label="Navigasi AI Plan" className="container mx-auto flex h-16 items-center justify-between px-5 sm:h-20"><Link to="/" className="text-2xl font-bold tracking-tight">orvix<span className="text-primary">.</span></Link><a href="#checkout" className="text-sm font-semibold text-primary">Aktifkan AI Plan →</a></nav></header> : <Navbar />;
 }
 function SiteFooter() {
   const { pathname } = useLocation();
@@ -44,6 +45,7 @@ const App = () => (
           <Route path="/harga" element={<Harga />} />
           <Route path="/ai-gateway" element={<AiGateway />} />
           <Route path="/ai-plan" element={<AiPlan />} />
+          <Route path="/token-plan" element={<TokenPlan />} />
           <Route path="/coding" element={<Coding />} />
           <Route path="/api-store" element={<ApiStore />} />
           <Route path="/api-store/:slug" element={<ApiStoreProduct />} />
