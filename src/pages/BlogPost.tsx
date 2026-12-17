@@ -2,7 +2,7 @@ import { Link, useParams } from "react-router-dom";
 import { posts } from "@/data/blog.generated.mjs";
 import SEOHead from "@/components/SEOHead";
 import NotFound from "./NotFound";
-import { coverSrc, formatDate } from "./Blog";
+import { coverSrc, coverSrcSet, formatDate } from "@/lib/blog";
 
 const BlogPost = () => {
   const { slug } = useParams();
@@ -18,7 +18,7 @@ const BlogPost = () => {
         <p className="mt-4 text-sm text-text-muted">Tim Orvix · <time dateTime={post.date}>{formatDate(post.date)}</time> · {post.readingMinutes} menit baca</p>
         {post.cover && (
           <figure className="mt-8">
-            <img src={coverSrc(post.cover.url, 1200)} srcSet={`${coverSrc(post.cover.url, 720)} 720w, ${coverSrc(post.cover.url, 1200)} 1200w, ${coverSrc(post.cover.url, 1800)} 1800w`} sizes="(min-width: 768px) 720px, 100vw" width={1200} height={675} alt={post.cover.alt} fetchPriority="high" className="aspect-video w-full rounded-2xl border border-white/10 object-cover" />
+            <img src={coverSrc(post.cover.url, 1200)} srcSet={coverSrcSet(post.cover.url, [720, 1200, 1800])} sizes="(min-width: 768px) 720px, 100vw" width={1200} height={675} alt={post.cover.alt} fetchPriority="high" className="aspect-video w-full rounded-2xl border border-white/10 object-cover" />
             <figcaption className="mt-2 text-xs text-text-muted">Foto oleh <a href={post.cover.authorUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">{post.cover.author}</a> di <a href={post.cover.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Unsplash</a></figcaption>
           </figure>
         )}

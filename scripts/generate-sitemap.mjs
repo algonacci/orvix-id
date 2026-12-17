@@ -7,11 +7,11 @@ import { getAllPages, ROOT, SITE } from "./routes.mjs";
 
 const TODAY = new Date().toISOString().split("T")[0];
 
-function urlEntry({ path, changefreq, priority }) {
+function urlEntry({ path, changefreq, priority, lastmod = TODAY }) {
   return [
     "  <url>",
     `    <loc>${SITE}${path}</loc>`,
-    `    <lastmod>${TODAY}</lastmod>`,
+    `    <lastmod>${lastmod}</lastmod>`,
     `    <changefreq>${changefreq}</changefreq>`,
     `    <priority>${priority}</priority>`,
     "  </url>",
@@ -27,4 +27,4 @@ ${pages.map(urlEntry).join("\n")}
 `;
 
 writeFileSync(join(ROOT, "public", "sitemap.xml"), xml, "utf-8");
-console.log(`sitemap.xml — ${pages.length} URLs (lastmod=${TODAY})`);
+console.log(`sitemap.xml — ${pages.length} URLs`);
