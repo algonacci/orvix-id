@@ -15,6 +15,18 @@ describe("serialized production HTML (run build:static first)", () => {
   it("has fresh complete route output, unique tags, canonical aliases, sitemap and valid schema", () => {
     expect(verifyStatic()).toBe(getPrerenderPaths().length);
   });
+  it.each(["/", "/ai-gateway"])("keeps core guides discoverable without JavaScript on %s", (path) => {
+    const dom = new JSDOM(readFileSync(htmlFile(path), "utf8"));
+    const links = dom.window.document.querySelectorAll('section[aria-labelledby="guides-title"] li a');
+    const hrefs = Array.from(links, (link) => link.getAttribute("href"));
+    expect(hrefs).toEqual(expect.arrayContaining([
+      "/blog/apa-itu-ai-gateway",
+      "/blog/token-ai-murah",
+      "/blog/opencode-api-orvix",
+    ]));
+    expect(new Set(hrefs).size).toBe(hrefs.length);
+    dom.window.close();
+  });
   it("keeps the source fallback aligned with home and free of global schema", () => {
     const dom = new JSDOM(readFileSync(join(ROOT, "index.html"), "utf8"));
     const doc = dom.window.document;
