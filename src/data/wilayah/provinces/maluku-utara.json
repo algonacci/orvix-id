@@ -1,0 +1,688 @@
+{
+  "code": "82",
+  "name": "Maluku Utara",
+  "slug": "maluku-utara",
+  "capital": "Sofifi",
+  "regencies": [
+    {
+      "code": "82.01",
+      "name": "Kabupaten Halmahera Barat",
+      "slug": "kabupaten-halmahera-barat",
+      "type": "kabupaten",
+      "capital": "Jailolo",
+      "districts": [
+        {
+          "code": "82.01.01",
+          "name": "Jailolo",
+          "postalCodes": ["97752"]
+        },
+        {
+          "code": "82.01.02",
+          "name": "Loloda",
+          "postalCodes": ["97755"]
+        },
+        {
+          "code": "82.01.03",
+          "name": "Ibu",
+          "postalCodes": ["97754"]
+        },
+        {
+          "code": "82.01.04",
+          "name": "Sahu",
+          "postalCodes": ["97753"]
+        },
+        {
+          "code": "82.01.05",
+          "name": "Jailolo Selatan",
+          "postalCodes": ["97751"]
+        },
+        {
+          "code": "82.01.07",
+          "name": "Ibu Utara",
+          "postalCodes": ["97757"]
+        },
+        {
+          "code": "82.01.08",
+          "name": "Ibu Selatan",
+          "postalCodes": ["97756"]
+        },
+        {
+          "code": "82.01.09",
+          "name": "Sahu Timur",
+          "postalCodes": ["97758"]
+        },
+        {
+          "code": "82.01.10",
+          "name": "Loloda Tengah",
+          "postalCodes": ["97755"]
+        }
+      ]
+    },
+    {
+      "code": "82.02",
+      "name": "Kabupaten Halmahera Tengah",
+      "slug": "kabupaten-halmahera-tengah",
+      "type": "kabupaten",
+      "capital": "Weda",
+      "districts": [
+        {
+          "code": "82.02.01",
+          "name": "Weda",
+          "postalCodes": ["97850"]
+        },
+        {
+          "code": "82.02.02",
+          "name": "Patani",
+          "postalCodes": ["97855"]
+        },
+        {
+          "code": "82.02.03",
+          "name": "Pulau Gebe",
+          "postalCodes": ["97859"]
+        },
+        {
+          "code": "82.02.04",
+          "name": "Weda Utara",
+          "postalCodes": ["97854"]
+        },
+        {
+          "code": "82.02.05",
+          "name": "Weda Selatan",
+          "postalCodes": ["97851"]
+        },
+        {
+          "code": "82.02.06",
+          "name": "Patani Utara",
+          "postalCodes": ["97858"]
+        },
+        {
+          "code": "82.02.07",
+          "name": "Weda Tengah",
+          "postalCodes": ["97853"]
+        },
+        {
+          "code": "82.02.08",
+          "name": "Patani Barat",
+          "postalCodes": ["97856"]
+        },
+        {
+          "code": "82.02.09",
+          "name": "Weda Timur",
+          "postalCodes": ["97852"]
+        },
+        {
+          "code": "82.02.10",
+          "name": "Patani Timur",
+          "postalCodes": ["97857"]
+        }
+      ]
+    },
+    {
+      "code": "82.03",
+      "name": "Kabupaten Halmahera Utara",
+      "slug": "kabupaten-halmahera-utara",
+      "type": "kabupaten",
+      "capital": "Tobelo",
+      "districts": [
+        {
+          "code": "82.03.04",
+          "name": "Galela",
+          "postalCodes": ["97761"]
+        },
+        {
+          "code": "82.03.05",
+          "name": "Tobelo",
+          "postalCodes": ["97762"]
+        },
+        {
+          "code": "82.03.06",
+          "name": "Tobelo Selatan",
+          "postalCodes": ["97768"]
+        },
+        {
+          "code": "82.03.07",
+          "name": "Kao",
+          "postalCodes": ["97764"]
+        },
+        {
+          "code": "82.03.08",
+          "name": "Malifut",
+          "postalCodes": ["97766"]
+        },
+        {
+          "code": "82.03.09",
+          "name": "Loloda Utara",
+          "postalCodes": ["97763"]
+        },
+        {
+          "code": "82.03.10",
+          "name": "Tobelo Utara",
+          "postalCodes": ["97767"]
+        },
+        {
+          "code": "82.03.11",
+          "name": "Tobelo Tengah",
+          "postalCodes": ["97768"]
+        },
+        {
+          "code": "82.03.12",
+          "name": "Tobelo Timur",
+          "postalCodes": ["97767"]
+        },
+        {
+          "code": "82.03.13",
+          "name": "Tobelo Barat",
+          "postalCodes": ["97762"]
+        },
+        {
+          "code": "82.03.14",
+          "name": "Galela Barat",
+          "postalCodes": ["97761"]
+        },
+        {
+          "code": "82.03.15",
+          "name": "Galela Utara",
+          "postalCodes": ["97769"]
+        },
+        {
+          "code": "82.03.16",
+          "name": "Galela Selatan",
+          "postalCodes": ["97769"]
+        },
+        {
+          "code": "82.03.19",
+          "name": "Loloda Kepulauan",
+          "postalCodes": ["97763"]
+        },
+        {
+          "code": "82.03.20",
+          "name": "Kao Utara",
+          "postalCodes": ["97764"]
+        },
+        {
+          "code": "82.03.21",
+          "name": "Kao Barat",
+          "postalCodes": ["97764"]
+        },
+        {
+          "code": "82.03.22",
+          "name": "Kao Teluk",
+          "postalCodes": ["97765"]
+        }
+      ]
+    },
+    {
+      "code": "82.04",
+      "name": "Kabupaten Halmahera Selatan",
+      "slug": "kabupaten-halmahera-selatan",
+      "type": "kabupaten",
+      "capital": "Labuha",
+      "districts": [
+        {
+          "code": "82.04.01",
+          "name": "Pulau Makian",
+          "postalCodes": ["97785"]
+        },
+        {
+          "code": "82.04.02",
+          "name": "Kayoa",
+          "postalCodes": ["97780"]
+        },
+        {
+          "code": "82.04.03",
+          "name": "Gane Timur",
+          "postalCodes": ["97783"]
+        },
+        {
+          "code": "82.04.04",
+          "name": "Gane Barat",
+          "postalCodes": ["97782"]
+        },
+        {
+          "code": "82.04.05",
+          "name": "Obi Selatan",
+          "postalCodes": ["97792"]
+        },
+        {
+          "code": "82.04.06",
+          "name": "Obi",
+          "postalCodes": ["97792"]
+        },
+        {
+          "code": "82.04.07",
+          "name": "Bacan Timur",
+          "postalCodes": ["97791"]
+        },
+        {
+          "code": "82.04.08",
+          "name": "Bacan",
+          "postalCodes": ["97791"]
+        },
+        {
+          "code": "82.04.09",
+          "name": "Bacan Barat",
+          "postalCodes": ["97791"]
+        },
+        {
+          "code": "82.04.10",
+          "name": "Makian Barat",
+          "postalCodes": ["97784"]
+        },
+        {
+          "code": "82.04.11",
+          "name": "Kayoa Barat",
+          "postalCodes": ["97781"]
+        },
+        {
+          "code": "82.04.12",
+          "name": "Kayoa Selatan",
+          "postalCodes": ["97780"]
+        },
+        {
+          "code": "82.04.13",
+          "name": "Kayoa Utara",
+          "postalCodes": ["97781"]
+        },
+        {
+          "code": "82.04.14",
+          "name": "Bacan Barat Utara",
+          "postalCodes": ["97791"]
+        },
+        {
+          "code": "82.04.15",
+          "name": "Kasiruta Barat",
+          "postalCodes": ["97790"]
+        },
+        {
+          "code": "82.04.16",
+          "name": "Kasiruta Timur",
+          "postalCodes": ["97790"]
+        },
+        {
+          "code": "82.04.17",
+          "name": "Bacan Selatan",
+          "postalCodes": ["97791"]
+        },
+        {
+          "code": "82.04.18",
+          "name": "Kepulauan Botanglomang",
+          "postalCodes": ["97790"]
+        },
+        {
+          "code": "82.04.19",
+          "name": "Mandioli Selatan",
+          "postalCodes": ["97791"]
+        },
+        {
+          "code": "82.04.20",
+          "name": "Mandioli Utara",
+          "postalCodes": ["97791", "97792"]
+        },
+        {
+          "code": "82.04.21",
+          "name": "Bacan Timur Selatan",
+          "postalCodes": ["97791"]
+        },
+        {
+          "code": "82.04.22",
+          "name": "Bacan Timur Tengah",
+          "postalCodes": ["97791"]
+        },
+        {
+          "code": "82.04.23",
+          "name": "Gane Barat Selatan",
+          "postalCodes": ["97782"]
+        },
+        {
+          "code": "82.04.24",
+          "name": "Gane Barat Utara",
+          "postalCodes": ["97789"]
+        },
+        {
+          "code": "82.04.25",
+          "name": "Kepulauan Joronga",
+          "postalCodes": ["97786"]
+        },
+        {
+          "code": "82.04.26",
+          "name": "Gane Timur Selatan",
+          "postalCodes": ["97787"]
+        },
+        {
+          "code": "82.04.27",
+          "name": "Gane Timur Tengah",
+          "postalCodes": ["97788"]
+        },
+        {
+          "code": "82.04.28",
+          "name": "Obi Barat",
+          "postalCodes": ["97792"]
+        },
+        {
+          "code": "82.04.29",
+          "name": "Obi Timur",
+          "postalCodes": ["97792"]
+        },
+        {
+          "code": "82.04.30",
+          "name": "Obi Utara",
+          "postalCodes": ["97792"]
+        }
+      ]
+    },
+    {
+      "code": "82.05",
+      "name": "Kabupaten Kepulauan Sula",
+      "slug": "kabupaten-kepulauan-sula",
+      "type": "kabupaten",
+      "capital": "Sanana",
+      "districts": [
+        {
+          "code": "82.05.01",
+          "name": "Mangoli Timur",
+          "postalCodes": ["97793"]
+        },
+        {
+          "code": "82.05.02",
+          "name": "Sanana",
+          "postalCodes": ["97795"]
+        },
+        {
+          "code": "82.05.03",
+          "name": "Sulabesi Barat",
+          "postalCodes": ["97797"]
+        },
+        {
+          "code": "82.05.06",
+          "name": "Mangoli Barat",
+          "postalCodes": ["97793"]
+        },
+        {
+          "code": "82.05.07",
+          "name": "Sulabesi Tengah",
+          "postalCodes": ["97799"]
+        },
+        {
+          "code": "82.05.08",
+          "name": "Sulabesi Timur",
+          "postalCodes": ["97795"]
+        },
+        {
+          "code": "82.05.09",
+          "name": "Sulabesi Selatan",
+          "postalCodes": ["97798"]
+        },
+        {
+          "code": "82.05.10",
+          "name": "Mangoli Utara Timur",
+          "postalCodes": ["97793"]
+        },
+        {
+          "code": "82.05.11",
+          "name": "Mangoli Tengah",
+          "postalCodes": ["97793"]
+        },
+        {
+          "code": "82.05.12",
+          "name": "Mangoli Selatan",
+          "postalCodes": ["97793"]
+        },
+        {
+          "code": "82.05.13",
+          "name": "Mangoli Utara",
+          "postalCodes": ["97793"]
+        },
+        {
+          "code": "82.05.18",
+          "name": "Sanana Utara",
+          "postalCodes": ["97796"]
+        }
+      ]
+    },
+    {
+      "code": "82.06",
+      "name": "Kabupaten Halmahera Timur",
+      "slug": "kabupaten-halmahera-timur",
+      "type": "kabupaten",
+      "capital": "Maba",
+      "districts": [
+        {
+          "code": "82.06.01",
+          "name": "Wasile",
+          "postalCodes": ["97865"]
+        },
+        {
+          "code": "82.06.02",
+          "name": "Maba",
+          "postalCodes": ["97860", "97862"]
+        },
+        {
+          "code": "82.06.03",
+          "name": "Maba Selatan",
+          "postalCodes": ["97861"]
+        },
+        {
+          "code": "82.06.04",
+          "name": "Wasile Selatan",
+          "postalCodes": ["97866"]
+        },
+        {
+          "code": "82.06.05",
+          "name": "Wasile Tengah",
+          "postalCodes": ["97867"]
+        },
+        {
+          "code": "82.06.06",
+          "name": "Wasile Utara",
+          "postalCodes": ["97869"]
+        },
+        {
+          "code": "82.06.07",
+          "name": "Wasile Timur",
+          "postalCodes": ["97868"]
+        },
+        {
+          "code": "82.06.08",
+          "name": "Maba Tengah",
+          "postalCodes": ["97863"]
+        },
+        {
+          "code": "82.06.09",
+          "name": "Maba Utara",
+          "postalCodes": ["97864"]
+        },
+        {
+          "code": "82.06.10",
+          "name": "Kota Maba",
+          "postalCodes": []
+        }
+      ]
+    },
+    {
+      "code": "82.07",
+      "name": "Kabupaten Pulau Morotai",
+      "slug": "kabupaten-pulau-morotai",
+      "type": "kabupaten",
+      "capital": "Daruba",
+      "districts": [
+        {
+          "code": "82.07.01",
+          "name": "Morotai Selatan",
+          "postalCodes": ["97771"]
+        },
+        {
+          "code": "82.07.02",
+          "name": "Morotai Selatan Barat",
+          "postalCodes": ["97770"]
+        },
+        {
+          "code": "82.07.03",
+          "name": "Morotai Jaya",
+          "postalCodes": ["97772"]
+        },
+        {
+          "code": "82.07.04",
+          "name": "Morotai Utara",
+          "postalCodes": ["97773"]
+        },
+        {
+          "code": "82.07.05",
+          "name": "Morotai Timur",
+          "postalCodes": ["97771", "97772", "97773", "97774", "97775", "97776", "97777"]
+        },
+        {
+          "code": "82.07.06",
+          "name": "Pulau Rao",
+          "postalCodes": ["97770"]
+        }
+      ]
+    },
+    {
+      "code": "82.08",
+      "name": "Kabupaten Pulau Taliabu",
+      "slug": "kabupaten-pulau-taliabu",
+      "type": "kabupaten",
+      "capital": "Bobong",
+      "districts": [
+        {
+          "code": "82.08.01",
+          "name": "Taliabu Barat",
+          "postalCodes": ["97794"]
+        },
+        {
+          "code": "82.08.02",
+          "name": "Taliabu Barat Laut",
+          "postalCodes": ["97794"]
+        },
+        {
+          "code": "82.08.03",
+          "name": "Lede",
+          "postalCodes": ["97794"]
+        },
+        {
+          "code": "82.08.04",
+          "name": "Taliabu Utara",
+          "postalCodes": ["97794"]
+        },
+        {
+          "code": "82.08.05",
+          "name": "Taliabu Timur",
+          "postalCodes": ["97794"]
+        },
+        {
+          "code": "82.08.06",
+          "name": "Taliabu Timur Selatan",
+          "postalCodes": ["97794"]
+        },
+        {
+          "code": "82.08.07",
+          "name": "Taliabu Selatan",
+          "postalCodes": ["97794"]
+        },
+        {
+          "code": "82.08.08",
+          "name": "Tabona",
+          "postalCodes": ["97794"]
+        }
+      ]
+    },
+    {
+      "code": "82.71",
+      "name": "Kota Ternate",
+      "slug": "kota-ternate",
+      "type": "kota",
+      "capital": "Ternate",
+      "districts": [
+        {
+          "code": "82.71.01",
+          "name": "Pulau Ternate",
+          "postalCodes": ["97747"]
+        },
+        {
+          "code": "82.71.02",
+          "name": "Kota Ternate Selatan",
+          "postalCodes": ["97713", "97715", "97716", "97717", "97718", "97719", "97733", "97734"]
+        },
+        {
+          "code": "82.71.03",
+          "name": "Kota Ternate Utara",
+          "postalCodes": ["97723", "97725", "97726", "97727", "97728", "97729", "97735", "97736", "97737", "97738"]
+        },
+        {
+          "code": "82.71.04",
+          "name": "Moti",
+          "postalCodes": ["97741"]
+        },
+        {
+          "code": "82.71.05",
+          "name": "Pulau Batang Dua",
+          "postalCodes": ["97743"]
+        },
+        {
+          "code": "82.71.06",
+          "name": "Kota Ternate Tengah",
+          "postalCodes": ["97711", "97712", "97713", "97714", "97721", "97722", "97723", "97724", "97731", "97732"]
+        },
+        {
+          "code": "82.71.07",
+          "name": "Pulau Hiri",
+          "postalCodes": ["97745"]
+        },
+        {
+          "code": "82.71.08",
+          "name": "Ternate Barat",
+          "postalCodes": ["97747"]
+        }
+      ]
+    },
+    {
+      "code": "82.72",
+      "name": "Kota Tidore Kepulauan",
+      "slug": "kota-tidore-kepulauan",
+      "type": "kota",
+      "capital": "Tidore Kepulauan",
+      "districts": [
+        {
+          "code": "82.72.01",
+          "name": "Tidore",
+          "postalCodes": ["97811", "97812", "97813"]
+        },
+        {
+          "code": "82.72.02",
+          "name": "Oba Utara",
+          "postalCodes": ["97827"]
+        },
+        {
+          "code": "82.72.03",
+          "name": "Oba",
+          "postalCodes": ["97824"]
+        },
+        {
+          "code": "82.72.04",
+          "name": "Tidore Selatan",
+          "postalCodes": ["97821"]
+        },
+        {
+          "code": "82.72.05",
+          "name": "Tidore Utara",
+          "postalCodes": ["97823"]
+        },
+        {
+          "code": "82.72.06",
+          "name": "Oba Tengah",
+          "postalCodes": ["97826"]
+        },
+        {
+          "code": "82.72.07",
+          "name": "Oba Selatan",
+          "postalCodes": ["97825"]
+        },
+        {
+          "code": "82.72.08",
+          "name": "Tidore Timur",
+          "postalCodes": ["97822"]
+        }
+      ]
+    }
+  ]
+}

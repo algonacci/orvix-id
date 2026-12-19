@@ -1,0 +1,1754 @@
+{
+  "code": "73",
+  "name": "Sulawesi Selatan",
+  "slug": "sulawesi-selatan",
+  "capital": "Makassar",
+  "regencies": [
+    {
+      "code": "73.01",
+      "name": "Kabupaten Kepulauan Selayar",
+      "slug": "kabupaten-kepulauan-selayar",
+      "type": "kabupaten",
+      "capital": "Benteng",
+      "districts": [
+        {
+          "code": "73.01.01",
+          "name": "Benteng",
+          "postalCodes": ["92812"]
+        },
+        {
+          "code": "73.01.02",
+          "name": "Bontoharu",
+          "postalCodes": ["92811"]
+        },
+        {
+          "code": "73.01.03",
+          "name": "Bontomatene",
+          "postalCodes": ["92854"]
+        },
+        {
+          "code": "73.01.04",
+          "name": "Bontomanai",
+          "postalCodes": ["92851"]
+        },
+        {
+          "code": "73.01.05",
+          "name": "Bontosikuyu",
+          "postalCodes": ["92855"]
+        },
+        {
+          "code": "73.01.06",
+          "name": "Pasimasunggu",
+          "postalCodes": ["92811", "92861"]
+        },
+        {
+          "code": "73.01.07",
+          "name": "Pasimarannu",
+          "postalCodes": ["92862"]
+        },
+        {
+          "code": "73.01.08",
+          "name": "Taka Bonerate",
+          "postalCodes": ["92860"]
+        },
+        {
+          "code": "73.01.09",
+          "name": "Pasilambena",
+          "postalCodes": ["92863"]
+        },
+        {
+          "code": "73.01.10",
+          "name": "Pasimasunggu Timur",
+          "postalCodes": ["92861"]
+        },
+        {
+          "code": "73.01.11",
+          "name": "Buki",
+          "postalCodes": ["92851", "92854"]
+        }
+      ]
+    },
+    {
+      "code": "73.02",
+      "name": "Kabupaten Bulukumba",
+      "slug": "kabupaten-bulukumba",
+      "type": "kabupaten",
+      "capital": "Bulukumba",
+      "districts": [
+        {
+          "code": "73.02.01",
+          "name": "Gantarang",
+          "postalCodes": []
+        },
+        {
+          "code": "73.02.02",
+          "name": "Ujung Bulu",
+          "postalCodes": ["92511", "92513", "92514", "92517", "92518"]
+        },
+        {
+          "code": "73.02.03",
+          "name": "Bonto Bahari",
+          "postalCodes": ["92571"]
+        },
+        {
+          "code": "73.02.04",
+          "name": "Bonto Tiro",
+          "postalCodes": ["92572"]
+        },
+        {
+          "code": "73.02.05",
+          "name": "Herlang",
+          "postalCodes": ["92573"]
+        },
+        {
+          "code": "73.02.06",
+          "name": "Kajang",
+          "postalCodes": ["92574"]
+        },
+        {
+          "code": "73.02.07",
+          "name": "Bulukumpa",
+          "postalCodes": ["92552"]
+        },
+        {
+          "code": "73.02.08",
+          "name": "Kindang",
+          "postalCodes": ["92517"]
+        },
+        {
+          "code": "73.02.09",
+          "name": "Ujungloe",
+          "postalCodes": ["92562"]
+        },
+        {
+          "code": "73.02.10",
+          "name": "Rilauale",
+          "postalCodes": ["92553"]
+        }
+      ]
+    },
+    {
+      "code": "73.03",
+      "name": "Kabupaten Bantaeng",
+      "slug": "kabupaten-bantaeng",
+      "type": "kabupaten",
+      "capital": "Bantaeng",
+      "districts": [
+        {
+          "code": "73.03.01",
+          "name": "Bissappu",
+          "postalCodes": ["92451"]
+        },
+        {
+          "code": "73.03.02",
+          "name": "Bantaeng",
+          "postalCodes": ["92411", "92412", "92413", "92415"]
+        },
+        {
+          "code": "73.03.03",
+          "name": "Eremerasa",
+          "postalCodes": ["92414", "92415"]
+        },
+        {
+          "code": "73.03.04",
+          "name": "Tompo Bulu",
+          "postalCodes": ["92462"]
+        },
+        {
+          "code": "73.03.05",
+          "name": "Pajukukang",
+          "postalCodes": ["92460"]
+        },
+        {
+          "code": "73.03.06",
+          "name": "Uluere",
+          "postalCodes": ["92452"]
+        },
+        {
+          "code": "73.03.07",
+          "name": "Gantarang Keke",
+          "postalCodes": ["92461"]
+        },
+        {
+          "code": "73.03.08",
+          "name": "Sinoa",
+          "postalCodes": ["92450"]
+        }
+      ]
+    },
+    {
+      "code": "73.04",
+      "name": "Kabupaten Jeneponto",
+      "slug": "kabupaten-jeneponto",
+      "type": "kabupaten",
+      "capital": "Bontosunggu",
+      "districts": [
+        {
+          "code": "73.04.01",
+          "name": "Bangkala",
+          "postalCodes": ["92352"]
+        },
+        {
+          "code": "73.04.02",
+          "name": "Tamalatea",
+          "postalCodes": ["92350"]
+        },
+        {
+          "code": "73.04.03",
+          "name": "Binamu",
+          "postalCodes": ["92311", "92314", "92315", "92316"]
+        },
+        {
+          "code": "73.04.04",
+          "name": "Batang",
+          "postalCodes": ["92360"]
+        },
+        {
+          "code": "73.04.05",
+          "name": "Kelara",
+          "postalCodes": ["92371"]
+        },
+        {
+          "code": "73.04.06",
+          "name": "Bangkala Barat",
+          "postalCodes": ["92353"]
+        },
+        {
+          "code": "73.04.07",
+          "name": "Bontoramba",
+          "postalCodes": ["92351"]
+        },
+        {
+          "code": "73.04.08",
+          "name": "Turatea",
+          "postalCodes": ["92312", "92313"]
+        },
+        {
+          "code": "73.04.09",
+          "name": "Arungkeke",
+          "postalCodes": ["92361"]
+        },
+        {
+          "code": "73.04.10",
+          "name": "Rumbia",
+          "postalCodes": ["92314", "92371", "92516", "92572"]
+        },
+        {
+          "code": "73.04.11",
+          "name": "Tarowang",
+          "postalCodes": ["92362"]
+        }
+      ]
+    },
+    {
+      "code": "73.05",
+      "name": "Kabupaten Takalar",
+      "slug": "kabupaten-takalar",
+      "type": "kabupaten",
+      "capital": "Pattallassang",
+      "districts": [
+        {
+          "code": "73.05.01",
+          "name": "Mappakasunggu",
+          "postalCodes": ["92232"]
+        },
+        {
+          "code": "73.05.02",
+          "name": "Mangarabombang",
+          "postalCodes": ["92261"]
+        },
+        {
+          "code": "73.05.03",
+          "name": "Polongbangkeng Selatan",
+          "postalCodes": []
+        },
+        {
+          "code": "73.05.04",
+          "name": "Polongbangkeng Utara",
+          "postalCodes": []
+        },
+        {
+          "code": "73.05.05",
+          "name": "Galesong Selatan",
+          "postalCodes": ["92254"]
+        },
+        {
+          "code": "73.05.06",
+          "name": "Galesong Utara",
+          "postalCodes": ["92255"]
+        },
+        {
+          "code": "73.05.07",
+          "name": "Pattallassang",
+          "postalCodes": ["92211"]
+        },
+        {
+          "code": "73.05.08",
+          "name": "Sanrobone",
+          "postalCodes": ["92231"]
+        },
+        {
+          "code": "73.05.09",
+          "name": "Galesong",
+          "postalCodes": ["92254", "92255"]
+        },
+        {
+          "code": "73.05.10",
+          "name": "Kepulauan Tanakeke",
+          "postalCodes": ["92232"]
+        },
+        {
+          "code": "73.05.11",
+          "name": "Polongbangkeng Timur",
+          "postalCodes": ["92221"]
+        },
+        {
+          "code": "73.05.12",
+          "name": "Laikang",
+          "postalCodes": ["92261"]
+        }
+      ]
+    },
+    {
+      "code": "73.06",
+      "name": "Kabupaten Gowa",
+      "slug": "kabupaten-gowa",
+      "type": "kabupaten",
+      "capital": "Sungguminasa",
+      "districts": [
+        {
+          "code": "73.06.01",
+          "name": "Bontonompo",
+          "postalCodes": ["92153"]
+        },
+        {
+          "code": "73.06.02",
+          "name": "Bajeng",
+          "postalCodes": ["92152"]
+        },
+        {
+          "code": "73.06.03",
+          "name": "Tompobulu",
+          "postalCodes": []
+        },
+        {
+          "code": "73.06.04",
+          "name": "Tinggimoncong",
+          "postalCodes": ["92178"]
+        },
+        {
+          "code": "73.06.05",
+          "name": "Parangloe",
+          "postalCodes": ["92179"]
+        },
+        {
+          "code": "73.06.06",
+          "name": "Bontomarannu",
+          "postalCodes": ["92171"]
+        },
+        {
+          "code": "73.06.07",
+          "name": "Pallangga",
+          "postalCodes": []
+        },
+        {
+          "code": "73.06.08",
+          "name": "Somba Opu",
+          "postalCodes": []
+        },
+        {
+          "code": "73.06.09",
+          "name": "Bungaya",
+          "postalCodes": ["92177"]
+        },
+        {
+          "code": "73.06.10",
+          "name": "Tombolopao",
+          "postalCodes": ["92170"]
+        },
+        {
+          "code": "73.06.11",
+          "name": "Biringbulu",
+          "postalCodes": ["90244"]
+        },
+        {
+          "code": "73.06.12",
+          "name": "Barombong",
+          "postalCodes": ["90225"]
+        },
+        {
+          "code": "73.06.13",
+          "name": "Pattallasang",
+          "postalCodes": []
+        },
+        {
+          "code": "73.06.14",
+          "name": "Manuju",
+          "postalCodes": ["92173"]
+        },
+        {
+          "code": "73.06.15",
+          "name": "Bontolempangang",
+          "postalCodes": ["92176"]
+        },
+        {
+          "code": "73.06.16",
+          "name": "Bontonompo Selatan",
+          "postalCodes": ["92154"]
+        },
+        {
+          "code": "73.06.17",
+          "name": "Parigi",
+          "postalCodes": ["92174"]
+        },
+        {
+          "code": "73.06.18",
+          "name": "Bajeng Barat",
+          "postalCodes": ["92151"]
+        }
+      ]
+    },
+    {
+      "code": "73.07",
+      "name": "Kabupaten Sinjai",
+      "slug": "kabupaten-sinjai",
+      "type": "kabupaten",
+      "capital": "Balangnipa",
+      "districts": [
+        {
+          "code": "73.07.01",
+          "name": "Sinjai Barat",
+          "postalCodes": ["92653"]
+        },
+        {
+          "code": "73.07.02",
+          "name": "Sinjai Selatan",
+          "postalCodes": ["92661"]
+        },
+        {
+          "code": "73.07.03",
+          "name": "Sinjai Timur",
+          "postalCodes": ["92671"]
+        },
+        {
+          "code": "73.07.04",
+          "name": "Sinjai Tengah",
+          "postalCodes": ["92652"]
+        },
+        {
+          "code": "73.07.05",
+          "name": "Sinjai Utara",
+          "postalCodes": ["92611", "92612", "92613", "92614", "92615", "92616"]
+        },
+        {
+          "code": "73.07.06",
+          "name": "Bulupoddo",
+          "postalCodes": ["92654"]
+        },
+        {
+          "code": "73.07.07",
+          "name": "Sinjai Borong",
+          "postalCodes": ["92662"]
+        },
+        {
+          "code": "73.07.08",
+          "name": "Tellu Limpoe",
+          "postalCodes": ["92681"]
+        },
+        {
+          "code": "73.07.09",
+          "name": "Pulau Sembilan",
+          "postalCodes": ["92616"]
+        }
+      ]
+    },
+    {
+      "code": "73.08",
+      "name": "Kabupaten Bone",
+      "slug": "kabupaten-bone",
+      "type": "kabupaten",
+      "capital": "Watampone",
+      "districts": [
+        {
+          "code": "73.08.01",
+          "name": "Bontocani",
+          "postalCodes": ["92767", "92768"]
+        },
+        {
+          "code": "73.08.02",
+          "name": "Kahu",
+          "postalCodes": ["92714", "92754", "92761", "92767"]
+        },
+        {
+          "code": "73.08.03",
+          "name": "Kajuara",
+          "postalCodes": ["92777"]
+        },
+        {
+          "code": "73.08.04",
+          "name": "Salomekko",
+          "postalCodes": ["92775"]
+        },
+        {
+          "code": "73.08.05",
+          "name": "Tonra",
+          "postalCodes": ["92774"]
+        },
+        {
+          "code": "73.08.06",
+          "name": "Libureng",
+          "postalCodes": ["92766"]
+        },
+        {
+          "code": "73.08.07",
+          "name": "Mare",
+          "postalCodes": ["92773"]
+        },
+        {
+          "code": "73.08.08",
+          "name": "Sibulue",
+          "postalCodes": ["92781"]
+        },
+        {
+          "code": "73.08.09",
+          "name": "Barebbo",
+          "postalCodes": ["90225", "92771"]
+        },
+        {
+          "code": "73.08.10",
+          "name": "Cina",
+          "postalCodes": ["92772"]
+        },
+        {
+          "code": "73.08.11",
+          "name": "Ponre",
+          "postalCodes": ["92765"]
+        },
+        {
+          "code": "73.08.12",
+          "name": "Lappariaja",
+          "postalCodes": ["92760"]
+        },
+        {
+          "code": "73.08.13",
+          "name": "Lamuru",
+          "postalCodes": ["92764"]
+        },
+        {
+          "code": "73.08.14",
+          "name": "Ulaweng",
+          "postalCodes": ["92762"]
+        },
+        {
+          "code": "73.08.15",
+          "name": "Palakka",
+          "postalCodes": ["92761"]
+        },
+        {
+          "code": "73.08.16",
+          "name": "Awangpone",
+          "postalCodes": ["92776"]
+        },
+        {
+          "code": "73.08.17",
+          "name": "Tellu Siattinge",
+          "postalCodes": ["92752"]
+        },
+        {
+          "code": "73.08.18",
+          "name": "Ajangale",
+          "postalCodes": ["92755"]
+        },
+        {
+          "code": "73.08.19",
+          "name": "Dua Boccoe",
+          "postalCodes": ["92753"]
+        },
+        {
+          "code": "73.08.20",
+          "name": "Cenrana",
+          "postalCodes": ["92754"]
+        },
+        {
+          "code": "73.08.21",
+          "name": "Tanete Riattang",
+          "postalCodes": ["92711", "92712", "92713", "92714", "92721"]
+        },
+        {
+          "code": "73.08.22",
+          "name": "Tanete Riattang Barat",
+          "postalCodes": ["92731", "92732", "92733", "92734", "92735"]
+        },
+        {
+          "code": "73.08.23",
+          "name": "Tanete Riattang Timur",
+          "postalCodes": ["92715", "92716", "92717", "92718", "92719"]
+        },
+        {
+          "code": "73.08.24",
+          "name": "Amali",
+          "postalCodes": ["92756"]
+        },
+        {
+          "code": "73.08.25",
+          "name": "Tellulimpoe",
+          "postalCodes": ["92771"]
+        },
+        {
+          "code": "73.08.26",
+          "name": "Bengo",
+          "postalCodes": ["92763"]
+        },
+        {
+          "code": "73.08.27",
+          "name": "Patimpeng",
+          "postalCodes": ["92768"]
+        }
+      ]
+    },
+    {
+      "code": "73.09",
+      "name": "Kabupaten Maros",
+      "slug": "kabupaten-maros",
+      "type": "kabupaten",
+      "capital": "Turikale",
+      "districts": [
+        {
+          "code": "73.09.01",
+          "name": "Mandai",
+          "postalCodes": ["90552"]
+        },
+        {
+          "code": "73.09.02",
+          "name": "Camba",
+          "postalCodes": ["90562"]
+        },
+        {
+          "code": "73.09.03",
+          "name": "Bantimurung",
+          "postalCodes": ["90561"]
+        },
+        {
+          "code": "73.09.04",
+          "name": "Maros Baru",
+          "postalCodes": ["90511", "90512", "90515", "90516"]
+        },
+        {
+          "code": "73.09.05",
+          "name": "Bontoa",
+          "postalCodes": ["90554"]
+        },
+        {
+          "code": "73.09.06",
+          "name": "Malllawa",
+          "postalCodes": ["90563"]
+        },
+        {
+          "code": "73.09.07",
+          "name": "Tanralili",
+          "postalCodes": ["90553"]
+        },
+        {
+          "code": "73.09.08",
+          "name": "Marusu",
+          "postalCodes": ["90551"]
+        },
+        {
+          "code": "73.09.09",
+          "name": "Simbang",
+          "postalCodes": ["90560"]
+        },
+        {
+          "code": "73.09.10",
+          "name": "Cenrana",
+          "postalCodes": ["90524"]
+        },
+        {
+          "code": "73.09.11",
+          "name": "Tompobulu",
+          "postalCodes": ["90565"]
+        },
+        {
+          "code": "73.09.12",
+          "name": "Lau",
+          "postalCodes": ["90513", "90514"]
+        },
+        {
+          "code": "73.09.13",
+          "name": "Moncongloe",
+          "postalCodes": ["90564"]
+        },
+        {
+          "code": "73.09.14",
+          "name": "Turikale",
+          "postalCodes": ["90511", "90512", "90516"]
+        }
+      ]
+    },
+    {
+      "code": "73.10",
+      "name": "Kabupaten Pangkajene dan Kepulauan",
+      "slug": "kabupaten-pangkajene-dan-kepulauan",
+      "type": "kabupaten",
+      "capital": "Pangkajene",
+      "districts": [
+        {
+          "code": "73.10.01",
+          "name": "Liukang Tangaya",
+          "postalCodes": ["90673"]
+        },
+        {
+          "code": "73.10.02",
+          "name": "Liukang Kalmas",
+          "postalCodes": ["90672"]
+        },
+        {
+          "code": "73.10.03",
+          "name": "Liukang Tupabbiring",
+          "postalCodes": ["90671"]
+        },
+        {
+          "code": "73.10.04",
+          "name": "Pangkajene",
+          "postalCodes": ["90611", "90612", "90613", "90616", "90617"]
+        },
+        {
+          "code": "73.10.05",
+          "name": "Balocci",
+          "postalCodes": ["90661"]
+        },
+        {
+          "code": "73.10.06",
+          "name": "Bungoro",
+          "postalCodes": ["90651"]
+        },
+        {
+          "code": "73.10.07",
+          "name": "Labakkang",
+          "postalCodes": ["90653"]
+        },
+        {
+          "code": "73.10.08",
+          "name": "Marang",
+          "postalCodes": ["90654"]
+        },
+        {
+          "code": "73.10.09",
+          "name": "Segeri",
+          "postalCodes": ["90656"]
+        },
+        {
+          "code": "73.10.11",
+          "name": "Mandalle",
+          "postalCodes": ["90655"]
+        },
+        {
+          "code": "73.10.12",
+          "name": "Tondong Tallasa",
+          "postalCodes": ["90566"]
+        },
+        {
+          "code": "73.10.13",
+          "name": "Liukang Tupabbiring Utara",
+          "postalCodes": ["90670"]
+        }
+      ]
+    },
+    {
+      "code": "73.11",
+      "name": "Kabupaten Barru",
+      "slug": "kabupaten-barru",
+      "type": "kabupaten",
+      "capital": "Barru",
+      "districts": [
+        {
+          "code": "73.11.01",
+          "name": "Tanete Riaja",
+          "postalCodes": ["90763"]
+        },
+        {
+          "code": "73.11.02",
+          "name": "Tanete Rilau",
+          "postalCodes": ["90711", "90761"]
+        },
+        {
+          "code": "73.11.03",
+          "name": "Barru",
+          "postalCodes": ["90711", "90712"]
+        },
+        {
+          "code": "73.11.04",
+          "name": "Soppeng Riaja",
+          "postalCodes": ["90752"]
+        },
+        {
+          "code": "73.11.05",
+          "name": "Mallusetasi",
+          "postalCodes": ["90711", "90753"]
+        },
+        {
+          "code": "73.11.06",
+          "name": "Pujananting",
+          "postalCodes": ["90760"]
+        },
+        {
+          "code": "73.11.07",
+          "name": "Balusu",
+          "postalCodes": ["90762"]
+        }
+      ]
+    },
+    {
+      "code": "73.12",
+      "name": "Kabupaten Soppeng",
+      "slug": "kabupaten-soppeng",
+      "type": "kabupaten",
+      "capital": "Watansoppeng",
+      "districts": [
+        {
+          "code": "73.12.01",
+          "name": "Marioriwawo",
+          "postalCodes": ["90862"]
+        },
+        {
+          "code": "73.12.02",
+          "name": "Liliriaja",
+          "postalCodes": []
+        },
+        {
+          "code": "73.12.03",
+          "name": "Lilirilau",
+          "postalCodes": ["90871"]
+        },
+        {
+          "code": "73.12.04",
+          "name": "Lalabata",
+          "postalCodes": ["90811", "90812", "90813", "90814"]
+        },
+        {
+          "code": "73.12.05",
+          "name": "Marioriawa",
+          "postalCodes": ["90852"]
+        },
+        {
+          "code": "73.12.06",
+          "name": "Donri-Donri",
+          "postalCodes": ["90853"]
+        },
+        {
+          "code": "73.12.07",
+          "name": "Ganra",
+          "postalCodes": ["90860"]
+        },
+        {
+          "code": "73.12.08",
+          "name": "Citta",
+          "postalCodes": ["90861"]
+        }
+      ]
+    },
+    {
+      "code": "73.13",
+      "name": "Kabupaten Wajo",
+      "slug": "kabupaten-wajo",
+      "type": "kabupaten",
+      "capital": "Sengkang",
+      "districts": [
+        {
+          "code": "73.13.01",
+          "name": "Sabangparu",
+          "postalCodes": ["90961"]
+        },
+        {
+          "code": "73.13.02",
+          "name": "Pammana",
+          "postalCodes": ["90971"]
+        },
+        {
+          "code": "73.13.03",
+          "name": "Takkalalla",
+          "postalCodes": ["90981"]
+        },
+        {
+          "code": "73.13.04",
+          "name": "Sajoanging",
+          "postalCodes": ["90982"]
+        },
+        {
+          "code": "73.13.05",
+          "name": "Majauleng",
+          "postalCodes": ["90991"]
+        },
+        {
+          "code": "73.13.06",
+          "name": "Tempe",
+          "postalCodes": ["90911", "90912", "90913", "90914", "90915", "90916", "90917", "90918"]
+        },
+        {
+          "code": "73.13.07",
+          "name": "Belawa",
+          "postalCodes": ["90913", "90953"]
+        },
+        {
+          "code": "73.13.08",
+          "name": "Tanasitolo",
+          "postalCodes": ["90951"]
+        },
+        {
+          "code": "73.13.09",
+          "name": "Maniangpajo",
+          "postalCodes": ["90952"]
+        },
+        {
+          "code": "73.13.10",
+          "name": "Pitumpanua",
+          "postalCodes": ["90992"]
+        },
+        {
+          "code": "73.13.11",
+          "name": "Bola",
+          "postalCodes": ["90984"]
+        },
+        {
+          "code": "73.13.12",
+          "name": "Penrang",
+          "postalCodes": ["90983"]
+        },
+        {
+          "code": "73.13.13",
+          "name": "Gilireng",
+          "postalCodes": ["90954"]
+        },
+        {
+          "code": "73.13.14",
+          "name": "Keera",
+          "postalCodes": ["90993"]
+        }
+      ]
+    },
+    {
+      "code": "73.14",
+      "name": "Kabupaten Sidenreng Rappang",
+      "slug": "kabupaten-sidenreng-rappang",
+      "type": "kabupaten",
+      "capital": "Pangkajene Sidenreng",
+      "districts": [
+        {
+          "code": "73.14.01",
+          "name": "Panca Lautang",
+          "postalCodes": ["91672"]
+        },
+        {
+          "code": "73.14.02",
+          "name": "Tellu Limpoe",
+          "postalCodes": ["91662"]
+        },
+        {
+          "code": "73.14.03",
+          "name": "Watang Pulu",
+          "postalCodes": ["91661"]
+        },
+        {
+          "code": "73.14.04",
+          "name": "Baranti",
+          "postalCodes": ["91652", "91653"]
+        },
+        {
+          "code": "73.14.05",
+          "name": "Panca Rijang",
+          "postalCodes": ["91651"]
+        },
+        {
+          "code": "73.14.06",
+          "name": "Kulo",
+          "postalCodes": ["91653"]
+        },
+        {
+          "code": "73.14.07",
+          "name": "Maritengngae",
+          "postalCodes": ["91611", "91615"]
+        },
+        {
+          "code": "73.14.08",
+          "name": "Watang Sidenreng",
+          "postalCodes": ["91613", "91614", "91616", "91682"]
+        },
+        {
+          "code": "73.14.09",
+          "name": "Dua Pitue",
+          "postalCodes": ["91681"]
+        },
+        {
+          "code": "73.14.10",
+          "name": "Pitu Riawa",
+          "postalCodes": ["91683"]
+        },
+        {
+          "code": "73.14.11",
+          "name": "Pitu Riase",
+          "postalCodes": ["91691"]
+        }
+      ]
+    },
+    {
+      "code": "73.15",
+      "name": "Kabupaten Pinrang",
+      "slug": "kabupaten-pinrang",
+      "type": "kabupaten",
+      "capital": "Pinrang",
+      "districts": [
+        {
+          "code": "73.15.01",
+          "name": "Mattiro Sompe",
+          "postalCodes": []
+        },
+        {
+          "code": "73.15.02",
+          "name": "Suppa",
+          "postalCodes": ["91273"]
+        },
+        {
+          "code": "73.15.03",
+          "name": "Mattiro Bulu",
+          "postalCodes": ["91271"]
+        },
+        {
+          "code": "73.15.04",
+          "name": "Watang Sawitto",
+          "postalCodes": []
+        },
+        {
+          "code": "73.15.05",
+          "name": "Patampanua",
+          "postalCodes": ["91252"]
+        },
+        {
+          "code": "73.15.06",
+          "name": "Duampanua",
+          "postalCodes": ["91251"]
+        },
+        {
+          "code": "73.15.07",
+          "name": "Lembang",
+          "postalCodes": ["91254"]
+        },
+        {
+          "code": "73.15.08",
+          "name": "Cempa",
+          "postalCodes": ["91262"]
+        },
+        {
+          "code": "73.15.09",
+          "name": "Tiroang",
+          "postalCodes": ["91256"]
+        },
+        {
+          "code": "73.15.10",
+          "name": "Lanrisang",
+          "postalCodes": ["91272"]
+        },
+        {
+          "code": "73.15.11",
+          "name": "Paleteang",
+          "postalCodes": ["91213", "91214", "91215"]
+        },
+        {
+          "code": "73.15.12",
+          "name": "Batulappa",
+          "postalCodes": ["91253"]
+        }
+      ]
+    },
+    {
+      "code": "73.16",
+      "name": "Kabupaten Enrekang",
+      "slug": "kabupaten-enrekang",
+      "type": "kabupaten",
+      "capital": "Enrekang",
+      "districts": [
+        {
+          "code": "73.16.01",
+          "name": "Maiwa",
+          "postalCodes": ["91760"]
+        },
+        {
+          "code": "73.16.02",
+          "name": "Enrekang",
+          "postalCodes": ["91711", "91712"]
+        },
+        {
+          "code": "73.16.03",
+          "name": "Baraka",
+          "postalCodes": ["91753"]
+        },
+        {
+          "code": "73.16.04",
+          "name": "Anggeraja",
+          "postalCodes": ["91752"]
+        },
+        {
+          "code": "73.16.05",
+          "name": "Alla",
+          "postalCodes": ["91754"]
+        },
+        {
+          "code": "73.16.06",
+          "name": "Bungin",
+          "postalCodes": ["91761"]
+        },
+        {
+          "code": "73.16.07",
+          "name": "Cendana",
+          "postalCodes": ["91711"]
+        },
+        {
+          "code": "73.16.08",
+          "name": "Curio",
+          "postalCodes": ["91756"]
+        },
+        {
+          "code": "73.16.09",
+          "name": "Malua",
+          "postalCodes": ["91751"]
+        },
+        {
+          "code": "73.16.10",
+          "name": "Buntu Batu",
+          "postalCodes": ["91750"]
+        },
+        {
+          "code": "73.16.11",
+          "name": "Masalle",
+          "postalCodes": ["91757"]
+        },
+        {
+          "code": "73.16.12",
+          "name": "Baroko",
+          "postalCodes": ["91755"]
+        }
+      ]
+    },
+    {
+      "code": "73.17",
+      "name": "Kabupaten Luwu",
+      "slug": "kabupaten-luwu",
+      "type": "kabupaten",
+      "capital": "Belopa",
+      "districts": [
+        {
+          "code": "73.17.01",
+          "name": "Basse Sangtempe",
+          "postalCodes": ["91990"]
+        },
+        {
+          "code": "73.17.02",
+          "name": "Larompong",
+          "postalCodes": ["91997"]
+        },
+        {
+          "code": "73.17.03",
+          "name": "Suli",
+          "postalCodes": ["91985"]
+        },
+        {
+          "code": "73.17.04",
+          "name": "Bajo",
+          "postalCodes": ["91995"]
+        },
+        {
+          "code": "73.17.05",
+          "name": "Bua Ponrang",
+          "postalCodes": ["91993"]
+        },
+        {
+          "code": "73.17.06",
+          "name": "Walenrang",
+          "postalCodes": ["91950"]
+        },
+        {
+          "code": "73.17.07",
+          "name": "Belopa",
+          "postalCodes": ["91983"]
+        },
+        {
+          "code": "73.17.08",
+          "name": "Bua",
+          "postalCodes": ["91991"]
+        },
+        {
+          "code": "73.17.09",
+          "name": "Lamasi",
+          "postalCodes": ["91952"]
+        },
+        {
+          "code": "73.17.10",
+          "name": "Larompong Selatan",
+          "postalCodes": ["91998"]
+        },
+        {
+          "code": "73.17.11",
+          "name": "Ponrang",
+          "postalCodes": ["91999"]
+        },
+        {
+          "code": "73.17.12",
+          "name": "Latimojong",
+          "postalCodes": ["91921"]
+        },
+        {
+          "code": "73.17.13",
+          "name": "Kamanre",
+          "postalCodes": ["91994"]
+        },
+        {
+          "code": "73.17.14",
+          "name": "Belopa Utara",
+          "postalCodes": ["91984"]
+        },
+        {
+          "code": "73.17.15",
+          "name": "Walenrang Barat",
+          "postalCodes": ["91951", "91952"]
+        },
+        {
+          "code": "73.17.16",
+          "name": "Walenrang Utara",
+          "postalCodes": ["91953"]
+        },
+        {
+          "code": "73.17.17",
+          "name": "Walenrang Timur",
+          "postalCodes": ["91951"]
+        },
+        {
+          "code": "73.17.18",
+          "name": "Lamasi Timur",
+          "postalCodes": ["91951", "91952"]
+        },
+        {
+          "code": "73.17.19",
+          "name": "Suli Barat",
+          "postalCodes": ["91986"]
+        },
+        {
+          "code": "73.17.20",
+          "name": "Bajo Barat",
+          "postalCodes": ["91996"]
+        },
+        {
+          "code": "73.17.21",
+          "name": "Ponrang Selatan",
+          "postalCodes": ["91989"]
+        },
+        {
+          "code": "73.17.22",
+          "name": "Basse Sangtempe Utara",
+          "postalCodes": ["91992"]
+        }
+      ]
+    },
+    {
+      "code": "73.18",
+      "name": "Kabupaten Tana Toraja",
+      "slug": "kabupaten-tana-toraja",
+      "type": "kabupaten",
+      "capital": "Makale",
+      "districts": [
+        {
+          "code": "73.18.01",
+          "name": "Salupputti",
+          "postalCodes": []
+        },
+        {
+          "code": "73.18.02",
+          "name": "Bittuang",
+          "postalCodes": ["91896"]
+        },
+        {
+          "code": "73.18.03",
+          "name": "Bonggakaradeng",
+          "postalCodes": ["91872"]
+        },
+        {
+          "code": "73.18.05",
+          "name": "Makale",
+          "postalCodes": ["91811", "91813", "91814", "91817"]
+        },
+        {
+          "code": "73.18.09",
+          "name": "Simbuang",
+          "postalCodes": ["91874"]
+        },
+        {
+          "code": "73.18.11",
+          "name": "Rantetayo",
+          "postalCodes": ["91863"]
+        },
+        {
+          "code": "73.18.12",
+          "name": "Mengkendek",
+          "postalCodes": ["91870"]
+        },
+        {
+          "code": "73.18.19",
+          "name": "Gandangbatu Sillanan",
+          "postalCodes": ["91871"]
+        },
+        {
+          "code": "73.18.20",
+          "name": "Rembon",
+          "postalCodes": ["91860"]
+        },
+        {
+          "code": "73.18.27",
+          "name": "Makale Utara",
+          "postalCodes": ["91812", "91817"]
+        },
+        {
+          "code": "73.18.28",
+          "name": "Mappak",
+          "postalCodes": ["91873"]
+        },
+        {
+          "code": "73.18.29",
+          "name": "Makale Selatan",
+          "postalCodes": ["91815"]
+        },
+        {
+          "code": "73.18.31",
+          "name": "Masanda",
+          "postalCodes": ["91894"]
+        },
+        {
+          "code": "73.18.37",
+          "name": "Rano",
+          "postalCodes": ["91875"]
+        },
+        {
+          "code": "73.18.38",
+          "name": "Kurra",
+          "postalCodes": ["91862"]
+        }
+      ]
+    },
+    {
+      "code": "73.22",
+      "name": "Kabupaten Luwu Utara",
+      "slug": "kabupaten-luwu-utara",
+      "type": "kabupaten",
+      "capital": "Masamba",
+      "districts": [
+        {
+          "code": "73.22.01",
+          "name": "Malangke",
+          "postalCodes": ["92953"]
+        },
+        {
+          "code": "73.22.02",
+          "name": "Bone Bone",
+          "postalCodes": ["92966"]
+        },
+        {
+          "code": "73.22.03",
+          "name": "Masamba",
+          "postalCodes": ["92912", "92913", "92914", "92915", "92916", "92961"]
+        },
+        {
+          "code": "73.22.04",
+          "name": "Sabbang",
+          "postalCodes": ["92955"]
+        },
+        {
+          "code": "73.22.05",
+          "name": "Rongkong",
+          "postalCodes": []
+        },
+        {
+          "code": "73.22.06",
+          "name": "Sukamaju",
+          "postalCodes": ["92963"]
+        },
+        {
+          "code": "73.22.07",
+          "name": "Seko",
+          "postalCodes": ["92956"]
+        },
+        {
+          "code": "73.22.08",
+          "name": "Malangke Barat",
+          "postalCodes": ["92957"]
+        },
+        {
+          "code": "73.22.09",
+          "name": "Rampi",
+          "postalCodes": ["92964"]
+        },
+        {
+          "code": "73.22.10",
+          "name": "Mappedeceng",
+          "postalCodes": ["92917"]
+        },
+        {
+          "code": "73.22.11",
+          "name": "Baebunta",
+          "postalCodes": ["92965"]
+        },
+        {
+          "code": "73.22.12",
+          "name": "Tana Lili",
+          "postalCodes": ["92967"]
+        },
+        {
+          "code": "73.22.13",
+          "name": "Sukamaju Selatan",
+          "postalCodes": ["92963"]
+        },
+        {
+          "code": "73.22.14",
+          "name": "Baebunta Selatan",
+          "postalCodes": ["92965"]
+        },
+        {
+          "code": "73.22.15",
+          "name": "Sabbang Selatan",
+          "postalCodes": ["92955"]
+        }
+      ]
+    },
+    {
+      "code": "73.24",
+      "name": "Kabupaten Luwu Timur",
+      "slug": "kabupaten-luwu-timur",
+      "type": "kabupaten",
+      "capital": "Malili",
+      "districts": [
+        {
+          "code": "73.24.01",
+          "name": "Mangkutana",
+          "postalCodes": ["92974"]
+        },
+        {
+          "code": "73.24.02",
+          "name": "Nuha",
+          "postalCodes": ["92983"]
+        },
+        {
+          "code": "73.24.03",
+          "name": "Towuti",
+          "postalCodes": ["92982"]
+        },
+        {
+          "code": "73.24.04",
+          "name": "Malili",
+          "postalCodes": ["92981"]
+        },
+        {
+          "code": "73.24.05",
+          "name": "Angkona",
+          "postalCodes": ["92985"]
+        },
+        {
+          "code": "73.24.06",
+          "name": "Wotu",
+          "postalCodes": ["92971"]
+        },
+        {
+          "code": "73.24.07",
+          "name": "Burau",
+          "postalCodes": ["92975"]
+        },
+        {
+          "code": "73.24.08",
+          "name": "Tomoni",
+          "postalCodes": ["92972"]
+        },
+        {
+          "code": "73.24.09",
+          "name": "Tomoni Timur",
+          "postalCodes": ["92970"]
+        },
+        {
+          "code": "73.24.10",
+          "name": "Kalaena",
+          "postalCodes": ["92973"]
+        },
+        {
+          "code": "73.24.11",
+          "name": "Wasuponda",
+          "postalCodes": ["92984"]
+        }
+      ]
+    },
+    {
+      "code": "73.26",
+      "name": "Kabupaten Toraja Utara",
+      "slug": "kabupaten-toraja-utara",
+      "type": "kabupaten",
+      "capital": "Rantepao",
+      "districts": [
+        {
+          "code": "73.26.01",
+          "name": "Rantepao",
+          "postalCodes": ["91831", "91834", "91835"]
+        },
+        {
+          "code": "73.26.02",
+          "name": "Sesean",
+          "postalCodes": ["91844"]
+        },
+        {
+          "code": "73.26.03",
+          "name": "Nanggala",
+          "postalCodes": ["91856"]
+        },
+        {
+          "code": "73.26.04",
+          "name": "Rindingallo",
+          "postalCodes": ["91849"]
+        },
+        {
+          "code": "73.26.05",
+          "name": "Buntao",
+          "postalCodes": ["91841"]
+        },
+        {
+          "code": "73.26.07",
+          "name": "Sanggalangi",
+          "postalCodes": ["91851"]
+        },
+        {
+          "code": "73.26.08",
+          "name": "Sopai",
+          "postalCodes": ["91850"]
+        },
+        {
+          "code": "73.26.09",
+          "name": "Tikala",
+          "postalCodes": ["91833"]
+        },
+        {
+          "code": "73.26.10",
+          "name": "Balusu",
+          "postalCodes": ["91855"]
+        },
+        {
+          "code": "73.26.11",
+          "name": "Tallunglipu",
+          "postalCodes": ["91832"]
+        },
+        {
+          "code": "73.26.13",
+          "name": "Buntu Pepasan",
+          "postalCodes": ["91847"]
+        },
+        {
+          "code": "73.26.14",
+          "name": "Baruppu",
+          "postalCodes": ["91846"]
+        },
+        {
+          "code": "73.26.15",
+          "name": "Kesu",
+          "postalCodes": ["91852"]
+        },
+        {
+          "code": "73.26.16",
+          "name": "Tondon",
+          "postalCodes": ["91857"]
+        },
+        {
+          "code": "73.26.17",
+          "name": "Bangkelekila",
+          "postalCodes": ["91853"]
+        },
+        {
+          "code": "73.26.18",
+          "name": "Rantebua",
+          "postalCodes": ["91842"]
+        },
+        {
+          "code": "73.26.19",
+          "name": "Sesean Suloara",
+          "postalCodes": ["91845"]
+        },
+        {
+          "code": "73.26.20",
+          "name": "Kapala Pitu",
+          "postalCodes": ["91848"]
+        },
+        {
+          "code": "73.26.21",
+          "name": "Awan Rante Karua",
+          "postalCodes": ["91854"]
+        }
+      ]
+    },
+    {
+      "code": "73.71",
+      "name": "Kota Makassar",
+      "slug": "kota-makassar",
+      "type": "kota",
+      "capital": "Makassar",
+      "districts": [
+        {
+          "code": "73.71.01",
+          "name": "Mariso",
+          "postalCodes": ["90121", "90122", "90123", "90125", "90126"]
+        },
+        {
+          "code": "73.71.02",
+          "name": "Mamajang",
+          "postalCodes": ["90131", "90132", "90133", "90134", "90135"]
+        },
+        {
+          "code": "73.71.03",
+          "name": "Makassar",
+          "postalCodes": ["90141", "90142", "90143", "90144", "90145"]
+        },
+        {
+          "code": "73.71.04",
+          "name": "Ujung Pandang",
+          "postalCodes": ["90111", "90112", "90113", "90114", "90115"]
+        },
+        {
+          "code": "73.71.05",
+          "name": "Wajo",
+          "postalCodes": ["90171", "90172", "90173", "90174"]
+        },
+        {
+          "code": "73.71.06",
+          "name": "Bontoala",
+          "postalCodes": ["90151", "90152", "90153", "90154", "90155", "90156", "90157"]
+        },
+        {
+          "code": "73.71.07",
+          "name": "Tallo",
+          "postalCodes": ["90211", "90212", "90213", "90214", "90215", "90216", "90217"]
+        },
+        {
+          "code": "73.71.08",
+          "name": "Ujung Tanah",
+          "postalCodes": ["90161", "90162", "90163", "90164", "90165"]
+        },
+        {
+          "code": "73.71.09",
+          "name": "Panakkukang",
+          "postalCodes": ["90231", "90232", "90233"]
+        },
+        {
+          "code": "73.71.10",
+          "name": "Tamalate",
+          "postalCodes": ["90221", "90223", "90224", "90225"]
+        },
+        {
+          "code": "73.71.11",
+          "name": "Biringkanaya",
+          "postalCodes": ["90241", "90242", "90243"]
+        },
+        {
+          "code": "73.71.12",
+          "name": "Manggala",
+          "postalCodes": ["90233", "90234", "90235"]
+        },
+        {
+          "code": "73.71.13",
+          "name": "Rappocini",
+          "postalCodes": ["90221", "90222"]
+        },
+        {
+          "code": "73.71.14",
+          "name": "Tamalanrea",
+          "postalCodes": ["90241", "90244", "90245"]
+        },
+        {
+          "code": "73.71.15",
+          "name": "Kepulauan Sangkarrang",
+          "postalCodes": ["90166", "90167", "90168"]
+        }
+      ]
+    },
+    {
+      "code": "73.72",
+      "name": "Kota Parepare",
+      "slug": "kota-parepare",
+      "type": "kota",
+      "capital": "Parepare",
+      "districts": [
+        {
+          "code": "73.72.01",
+          "name": "Bacukiki",
+          "postalCodes": ["91121", "91125"]
+        },
+        {
+          "code": "73.72.02",
+          "name": "Ujung",
+          "postalCodes": ["91111", "91112", "91113", "91114"]
+        },
+        {
+          "code": "73.72.03",
+          "name": "Soreang",
+          "postalCodes": ["91131", "91132", "91133"]
+        },
+        {
+          "code": "73.72.04",
+          "name": "Bacukiki Barat",
+          "postalCodes": ["91121", "91122", "91123", "91125"]
+        }
+      ]
+    },
+    {
+      "code": "73.73",
+      "name": "Kota Palopo",
+      "slug": "kota-palopo",
+      "type": "kota",
+      "capital": "Palopo",
+      "districts": [
+        {
+          "code": "73.73.01",
+          "name": "Wara",
+          "postalCodes": ["91921", "91922", "91923"]
+        },
+        {
+          "code": "73.73.02",
+          "name": "Wara Utara",
+          "postalCodes": ["91911", "91912", "91913", "91914"]
+        },
+        {
+          "code": "73.73.03",
+          "name": "Wara Selatan",
+          "postalCodes": ["91926", "91959"]
+        },
+        {
+          "code": "73.73.04",
+          "name": "Telluwanua",
+          "postalCodes": ["91958"]
+        },
+        {
+          "code": "73.73.05",
+          "name": "Wara Timur",
+          "postalCodes": ["91921"]
+        },
+        {
+          "code": "73.73.06",
+          "name": "Wara Barat",
+          "postalCodes": ["91921", "91958"]
+        },
+        {
+          "code": "73.73.07",
+          "name": "Sendana",
+          "postalCodes": ["91925", "91959"]
+        },
+        {
+          "code": "73.73.08",
+          "name": "Mungkajang",
+          "postalCodes": ["91921", "91924", "91925"]
+        },
+        {
+          "code": "73.73.09",
+          "name": "Bara",
+          "postalCodes": ["91914"]
+        }
+      ]
+    }
+  ]
+}

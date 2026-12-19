@@ -1,0 +1,993 @@
+{
+  "code": "71",
+  "name": "Sulawesi Utara",
+  "slug": "sulawesi-utara",
+  "capital": "Manado",
+  "regencies": [
+    {
+      "code": "71.01",
+      "name": "Kabupaten Bolaang Mongondow",
+      "slug": "kabupaten-bolaang-mongondow",
+      "type": "kabupaten",
+      "capital": "Lolak",
+      "districts": [
+        {
+          "code": "71.01.05",
+          "name": "Sang Tombolang",
+          "postalCodes": ["95742"]
+        },
+        {
+          "code": "71.01.09",
+          "name": "Dumoga Barat",
+          "postalCodes": ["95731"]
+        },
+        {
+          "code": "71.01.10",
+          "name": "Dumoga Timur",
+          "postalCodes": ["95736"]
+        },
+        {
+          "code": "71.01.11",
+          "name": "Dumoga Utara",
+          "postalCodes": ["95734"]
+        },
+        {
+          "code": "71.01.12",
+          "name": "Lolak",
+          "postalCodes": ["95741"]
+        },
+        {
+          "code": "71.01.13",
+          "name": "Bolaang",
+          "postalCodes": ["95752"]
+        },
+        {
+          "code": "71.01.14",
+          "name": "Lolayan",
+          "postalCodes": ["95737"]
+        },
+        {
+          "code": "71.01.19",
+          "name": "Passi Barat",
+          "postalCodes": ["95751"]
+        },
+        {
+          "code": "71.01.20",
+          "name": "Poigar",
+          "postalCodes": ["95753"]
+        },
+        {
+          "code": "71.01.22",
+          "name": "Passi Timur",
+          "postalCodes": ["95750"]
+        },
+        {
+          "code": "71.01.31",
+          "name": "Bolaang Timur",
+          "postalCodes": ["95754"]
+        },
+        {
+          "code": "71.01.32",
+          "name": "Bilalang",
+          "postalCodes": ["95755"]
+        },
+        {
+          "code": "71.01.33",
+          "name": "Dumoga",
+          "postalCodes": ["95733"]
+        },
+        {
+          "code": "71.01.34",
+          "name": "Dumoga Tenggara",
+          "postalCodes": ["95735"]
+        },
+        {
+          "code": "71.01.35",
+          "name": "Dumoga Tengah",
+          "postalCodes": ["95732"]
+        }
+      ]
+    },
+    {
+      "code": "71.02",
+      "name": "Kabupaten Minahasa",
+      "slug": "kabupaten-minahasa",
+      "type": "kabupaten",
+      "capital": "Tondano",
+      "districts": [
+        {
+          "code": "71.02.01",
+          "name": "Tondano Barat",
+          "postalCodes": ["95615", "95616", "95617"]
+        },
+        {
+          "code": "71.02.02",
+          "name": "Tondano Timur",
+          "postalCodes": ["95611", "95612", "95613", "95614"]
+        },
+        {
+          "code": "71.02.03",
+          "name": "Eris",
+          "postalCodes": ["95683"]
+        },
+        {
+          "code": "71.02.04",
+          "name": "Kombi",
+          "postalCodes": ["95684"]
+        },
+        {
+          "code": "71.02.05",
+          "name": "Lembean Timur",
+          "postalCodes": ["95685"]
+        },
+        {
+          "code": "71.02.06",
+          "name": "Kakas",
+          "postalCodes": ["95680"]
+        },
+        {
+          "code": "71.02.07",
+          "name": "Tompaso",
+          "postalCodes": ["95693"]
+        },
+        {
+          "code": "71.02.08",
+          "name": "Remboken",
+          "postalCodes": ["95681"]
+        },
+        {
+          "code": "71.02.09",
+          "name": "Langowan Timur",
+          "postalCodes": ["95696"]
+        },
+        {
+          "code": "71.02.10",
+          "name": "Langowan Barat",
+          "postalCodes": ["95694"]
+        },
+        {
+          "code": "71.02.11",
+          "name": "Sonder",
+          "postalCodes": ["95691"]
+        },
+        {
+          "code": "71.02.12",
+          "name": "Kawangkoan",
+          "postalCodes": ["95690"]
+        },
+        {
+          "code": "71.02.13",
+          "name": "Pineleng",
+          "postalCodes": ["95662"]
+        },
+        {
+          "code": "71.02.14",
+          "name": "Tombulu",
+          "postalCodes": ["95663"]
+        },
+        {
+          "code": "71.02.15",
+          "name": "Tombariri",
+          "postalCodes": ["95651"]
+        },
+        {
+          "code": "71.02.16",
+          "name": "Tondano Utara",
+          "postalCodes": ["95610", "95614", "95615"]
+        },
+        {
+          "code": "71.02.17",
+          "name": "Langowan Selatan",
+          "postalCodes": ["95695"]
+        },
+        {
+          "code": "71.02.18",
+          "name": "Tondano Selatan",
+          "postalCodes": ["95618", "95619"]
+        },
+        {
+          "code": "71.02.19",
+          "name": "Langowan Utara",
+          "postalCodes": ["95697"]
+        },
+        {
+          "code": "71.02.20",
+          "name": "Kakas Barat",
+          "postalCodes": ["95682"]
+        },
+        {
+          "code": "71.02.21",
+          "name": "Kawangkoan Utara",
+          "postalCodes": ["95699"]
+        },
+        {
+          "code": "71.02.22",
+          "name": "Kawangkoan Barat",
+          "postalCodes": ["95692"]
+        },
+        {
+          "code": "71.02.23",
+          "name": "Mandolang",
+          "postalCodes": ["95661"]
+        },
+        {
+          "code": "71.02.24",
+          "name": "Tombariri Timur",
+          "postalCodes": ["95652"]
+        },
+        {
+          "code": "71.02.25",
+          "name": "Tompaso Barat",
+          "postalCodes": ["95698"]
+        }
+      ]
+    },
+    {
+      "code": "71.03",
+      "name": "Kabupaten Kepulauan Sangihe",
+      "slug": "kabupaten-kepulauan-sangihe",
+      "type": "kabupaten",
+      "capital": "Tahuna",
+      "districts": [
+        {
+          "code": "71.03.08",
+          "name": "Tabukan Utara",
+          "postalCodes": ["95856"]
+        },
+        {
+          "code": "71.03.09",
+          "name": "Nusa Tabukan",
+          "postalCodes": ["95842"]
+        },
+        {
+          "code": "71.03.10",
+          "name": "Manganitu Selatan",
+          "postalCodes": ["95854"]
+        },
+        {
+          "code": "71.03.11",
+          "name": "Tatoareng",
+          "postalCodes": ["95851"]
+        },
+        {
+          "code": "71.03.12",
+          "name": "Tamako",
+          "postalCodes": ["95855"]
+        },
+        {
+          "code": "71.03.13",
+          "name": "Manganitu",
+          "postalCodes": ["95853"]
+        },
+        {
+          "code": "71.03.14",
+          "name": "Tabukan Tengah",
+          "postalCodes": ["95857"]
+        },
+        {
+          "code": "71.03.15",
+          "name": "Tabukan Selatan",
+          "postalCodes": ["95858"]
+        },
+        {
+          "code": "71.03.16",
+          "name": "Kendahe",
+          "postalCodes": ["95852"]
+        },
+        {
+          "code": "71.03.17",
+          "name": "Tahuna",
+          "postalCodes": ["95811", "95812", "95813"]
+        },
+        {
+          "code": "71.03.19",
+          "name": "Tabukan Selatan Tengah",
+          "postalCodes": ["95859"]
+        },
+        {
+          "code": "71.03.20",
+          "name": "Tabukan Selatan Tenggara",
+          "postalCodes": ["95850"]
+        },
+        {
+          "code": "71.03.23",
+          "name": "Tahuna Barat",
+          "postalCodes": ["95811", "95815", "95817", "95818"]
+        },
+        {
+          "code": "71.03.24",
+          "name": "Tahuna Timur",
+          "postalCodes": ["95812", "95814", "95815", "95816"]
+        },
+        {
+          "code": "71.03.25",
+          "name": "Kepulauan Marore",
+          "postalCodes": ["95841"]
+        }
+      ]
+    },
+    {
+      "code": "71.04",
+      "name": "Kabupaten Kepulauan Talaud",
+      "slug": "kabupaten-kepulauan-talaud",
+      "type": "kabupaten",
+      "capital": "Melonguane",
+      "districts": [
+        {
+          "code": "71.04.01",
+          "name": "Lirung",
+          "postalCodes": ["95875"]
+        },
+        {
+          "code": "71.04.02",
+          "name": "Beo",
+          "postalCodes": ["95876"]
+        },
+        {
+          "code": "71.04.03",
+          "name": "Rainis",
+          "postalCodes": ["95880"]
+        },
+        {
+          "code": "71.04.04",
+          "name": "Essang",
+          "postalCodes": ["95883"]
+        },
+        {
+          "code": "71.04.05",
+          "name": "Nanusa",
+          "postalCodes": ["95884"]
+        },
+        {
+          "code": "71.04.06",
+          "name": "Kabaruan",
+          "postalCodes": ["95873"]
+        },
+        {
+          "code": "71.04.07",
+          "name": "Melonguane",
+          "postalCodes": ["95885"]
+        },
+        {
+          "code": "71.04.08",
+          "name": "Gemeh",
+          "postalCodes": ["95888"]
+        },
+        {
+          "code": "71.04.09",
+          "name": "Damau",
+          "postalCodes": ["95872"]
+        },
+        {
+          "code": "71.04.11",
+          "name": "Salibabu",
+          "postalCodes": ["95871"]
+        },
+        {
+          "code": "71.04.12",
+          "name": "Kalongan",
+          "postalCodes": ["95874"]
+        },
+        {
+          "code": "71.04.13",
+          "name": "Miangas",
+          "postalCodes": ["95889"]
+        },
+        {
+          "code": "71.04.14",
+          "name": "Beo Utara",
+          "postalCodes": ["95881"]
+        },
+        {
+          "code": "71.04.15",
+          "name": "Pulutan",
+          "postalCodes": ["95878"]
+        },
+        {
+          "code": "71.04.16",
+          "name": "Melonguane Timur",
+          "postalCodes": ["95886"]
+        },
+        {
+          "code": "71.04.17",
+          "name": "Moronge",
+          "postalCodes": ["95870"]
+        },
+        {
+          "code": "71.04.18",
+          "name": "Beo Selatan",
+          "postalCodes": ["95877"]
+        },
+        {
+          "code": "71.04.19",
+          "name": "Essang Selatan",
+          "postalCodes": ["95887"]
+        }
+      ]
+    },
+    {
+      "code": "71.05",
+      "name": "Kabupaten Minahasa Selatan",
+      "slug": "kabupaten-minahasa-selatan",
+      "type": "kabupaten",
+      "capital": "Amurang",
+      "districts": [
+        {
+          "code": "71.05.01",
+          "name": "Modoinding",
+          "postalCodes": ["95958"]
+        },
+        {
+          "code": "71.05.02",
+          "name": "Tompaso Baru",
+          "postalCodes": ["95358"]
+        },
+        {
+          "code": "71.05.03",
+          "name": "Ranoyapo",
+          "postalCodes": ["95944"]
+        },
+        {
+          "code": "71.05.07",
+          "name": "Motoling",
+          "postalCodes": ["95941"]
+        },
+        {
+          "code": "71.05.08",
+          "name": "Sinonsayang",
+          "postalCodes": ["95959"]
+        },
+        {
+          "code": "71.05.09",
+          "name": "Tenga",
+          "postalCodes": ["95355"]
+        },
+        {
+          "code": "71.05.10",
+          "name": "Amurang",
+          "postalCodes": ["95957"]
+        },
+        {
+          "code": "71.05.12",
+          "name": "Tumpaan",
+          "postalCodes": ["95352"]
+        },
+        {
+          "code": "71.05.13",
+          "name": "Tareran",
+          "postalCodes": ["95953"]
+        },
+        {
+          "code": "71.05.15",
+          "name": "Kumelembuai",
+          "postalCodes": ["95956"]
+        },
+        {
+          "code": "71.05.16",
+          "name": "Maesaan",
+          "postalCodes": ["95357"]
+        },
+        {
+          "code": "71.05.17",
+          "name": "Amurang Barat",
+          "postalCodes": ["95955"]
+        },
+        {
+          "code": "71.05.18",
+          "name": "Amurang Timur",
+          "postalCodes": ["95954"]
+        },
+        {
+          "code": "71.05.19",
+          "name": "Tatapaan",
+          "postalCodes": ["95351"]
+        },
+        {
+          "code": "71.05.21",
+          "name": "Motoling Barat",
+          "postalCodes": ["95942"]
+        },
+        {
+          "code": "71.05.22",
+          "name": "Motoling Timur",
+          "postalCodes": ["95943"]
+        },
+        {
+          "code": "71.05.23",
+          "name": "Suluun Tareran",
+          "postalCodes": ["95952"]
+        }
+      ]
+    },
+    {
+      "code": "71.06",
+      "name": "Kabupaten Minahasa Utara",
+      "slug": "kabupaten-minahasa-utara",
+      "type": "kabupaten",
+      "capital": "Airmadidi",
+      "districts": [
+        {
+          "code": "71.06.01",
+          "name": "Kema",
+          "postalCodes": ["95379"]
+        },
+        {
+          "code": "71.06.02",
+          "name": "Kauditan",
+          "postalCodes": ["95372"]
+        },
+        {
+          "code": "71.06.03",
+          "name": "Airmadidi",
+          "postalCodes": ["95371"]
+        },
+        {
+          "code": "71.06.04",
+          "name": "Wori",
+          "postalCodes": ["95376"]
+        },
+        {
+          "code": "71.06.05",
+          "name": "Dimembe",
+          "postalCodes": ["95373"]
+        },
+        {
+          "code": "71.06.06",
+          "name": "Likupang Barat",
+          "postalCodes": ["95377"]
+        },
+        {
+          "code": "71.06.07",
+          "name": "Likupang Timur",
+          "postalCodes": ["95375"]
+        },
+        {
+          "code": "71.06.08",
+          "name": "Kalawat",
+          "postalCodes": ["95378"]
+        },
+        {
+          "code": "71.06.09",
+          "name": "Talawaan",
+          "postalCodes": ["95370"]
+        },
+        {
+          "code": "71.06.10",
+          "name": "Likupang Selatan",
+          "postalCodes": ["95374"]
+        }
+      ]
+    },
+    {
+      "code": "71.07",
+      "name": "Kabupaten Minahasa Tenggara",
+      "slug": "kabupaten-minahasa-tenggara",
+      "type": "kabupaten",
+      "capital": "Ratahan",
+      "districts": [
+        {
+          "code": "71.07.01",
+          "name": "Ratahan",
+          "postalCodes": ["95994"]
+        },
+        {
+          "code": "71.07.02",
+          "name": "Pusomaen",
+          "postalCodes": ["95997"]
+        },
+        {
+          "code": "71.07.03",
+          "name": "Belang",
+          "postalCodes": ["95992"]
+        },
+        {
+          "code": "71.07.04",
+          "name": "Ratatotok",
+          "postalCodes": ["95999"]
+        },
+        {
+          "code": "71.07.05",
+          "name": "Tombatu",
+          "postalCodes": ["95996"]
+        },
+        {
+          "code": "71.07.06",
+          "name": "Touluaan",
+          "postalCodes": ["95981"]
+        },
+        {
+          "code": "71.07.07",
+          "name": "Touluaan Selatan",
+          "postalCodes": ["95982"]
+        },
+        {
+          "code": "71.07.08",
+          "name": "Silian Raya",
+          "postalCodes": ["95998"]
+        },
+        {
+          "code": "71.07.09",
+          "name": "Tombatu Timur",
+          "postalCodes": ["95990"]
+        },
+        {
+          "code": "71.07.10",
+          "name": "Tombatu Utara",
+          "postalCodes": ["95991"]
+        },
+        {
+          "code": "71.07.11",
+          "name": "Pasan",
+          "postalCodes": ["95993"]
+        },
+        {
+          "code": "71.07.12",
+          "name": "Ratahan Timur",
+          "postalCodes": ["95995"]
+        }
+      ]
+    },
+    {
+      "code": "71.08",
+      "name": "Kabupaten Bolaang Mongondow Utara",
+      "slug": "kabupaten-bolaang-mongondow-utara",
+      "type": "kabupaten",
+      "capital": "\tBoroko",
+      "districts": [
+        {
+          "code": "71.08.01",
+          "name": "Sangkub",
+          "postalCodes": ["95762"]
+        },
+        {
+          "code": "71.08.02",
+          "name": "Bintauna",
+          "postalCodes": ["95763"]
+        },
+        {
+          "code": "71.08.03",
+          "name": "Bolangitang Timur",
+          "postalCodes": ["95767"]
+        },
+        {
+          "code": "71.08.04",
+          "name": "Bolangitang Barat",
+          "postalCodes": ["95764"]
+        },
+        {
+          "code": "71.08.05",
+          "name": "Kaidipang",
+          "postalCodes": ["95765"]
+        },
+        {
+          "code": "71.08.06",
+          "name": "Pinogaluman",
+          "postalCodes": ["95766"]
+        }
+      ]
+    },
+    {
+      "code": "71.09",
+      "name": "Kabupaten Kep. Siau Tagulandang Biaro",
+      "slug": "kabupaten-kep-siau-tagulandang-biaro",
+      "type": "kabupaten",
+      "capital": "Ondong Siau",
+      "districts": [
+        {
+          "code": "71.09.01",
+          "name": "Siau Timur",
+          "postalCodes": ["95861"]
+        },
+        {
+          "code": "71.09.02",
+          "name": "Siau Barat",
+          "postalCodes": ["95862"]
+        },
+        {
+          "code": "71.09.03",
+          "name": "Tagulandang",
+          "postalCodes": ["95863"]
+        },
+        {
+          "code": "71.09.04",
+          "name": "Siau Timur Selatan",
+          "postalCodes": ["95867"]
+        },
+        {
+          "code": "71.09.05",
+          "name": "Siau Barat Selatan",
+          "postalCodes": ["95868"]
+        },
+        {
+          "code": "71.09.06",
+          "name": "Tagulandang Utara",
+          "postalCodes": ["95865"]
+        },
+        {
+          "code": "71.09.07",
+          "name": "Biaro",
+          "postalCodes": ["95864"]
+        },
+        {
+          "code": "71.09.08",
+          "name": "Siau Barat Utara",
+          "postalCodes": ["95869"]
+        },
+        {
+          "code": "71.09.09",
+          "name": "Siau Tengah",
+          "postalCodes": ["95860"]
+        },
+        {
+          "code": "71.09.10",
+          "name": "Tagulandang Selatan",
+          "postalCodes": ["95866"]
+        }
+      ]
+    },
+    {
+      "code": "71.10",
+      "name": "Kabupaten Bolaang Mongondow Timur",
+      "slug": "kabupaten-bolaang-mongondow-timur",
+      "type": "kabupaten",
+      "capital": "Tutuyan",
+      "districts": [
+        {
+          "code": "71.10.01",
+          "name": "Tutuyan",
+          "postalCodes": ["95783"]
+        },
+        {
+          "code": "71.10.02",
+          "name": "Kotabunan",
+          "postalCodes": ["95782"]
+        },
+        {
+          "code": "71.10.03",
+          "name": "Nuangan",
+          "postalCodes": ["95786"]
+        },
+        {
+          "code": "71.10.04",
+          "name": "Modayag",
+          "postalCodes": ["95780"]
+        },
+        {
+          "code": "71.10.05",
+          "name": "Modayag Barat",
+          "postalCodes": ["95781"]
+        },
+        {
+          "code": "71.10.06",
+          "name": "Motongkad",
+          "postalCodes": ["95785"]
+        },
+        {
+          "code": "71.10.07",
+          "name": "Mooat",
+          "postalCodes": ["95784"]
+        }
+      ]
+    },
+    {
+      "code": "71.11",
+      "name": "Kabupaten Bolaang Mongondow Selatan",
+      "slug": "kabupaten-bolaang-mongondow-selatan",
+      "type": "kabupaten",
+      "capital": "Molibagu",
+      "districts": [
+        {
+          "code": "71.11.01",
+          "name": "Bolaang Uki",
+          "postalCodes": ["95770"]
+        },
+        {
+          "code": "71.11.02",
+          "name": "Posigadan",
+          "postalCodes": ["95774"]
+        },
+        {
+          "code": "71.11.03",
+          "name": "Pinolosian",
+          "postalCodes": ["95775"]
+        },
+        {
+          "code": "71.11.04",
+          "name": "Pinolosian Tengah",
+          "postalCodes": ["95776"]
+        },
+        {
+          "code": "71.11.05",
+          "name": "Pinolosian Timur",
+          "postalCodes": ["95777"]
+        },
+        {
+          "code": "71.11.06",
+          "name": "Helumo",
+          "postalCodes": ["95779"]
+        },
+        {
+          "code": "71.11.07",
+          "name": "Tomini",
+          "postalCodes": ["95778"]
+        }
+      ]
+    },
+    {
+      "code": "71.71",
+      "name": "Kota Manado",
+      "slug": "kota-manado",
+      "type": "kota",
+      "capital": "Manado",
+      "districts": [
+        {
+          "code": "71.71.01",
+          "name": "Bunaken",
+          "postalCodes": ["95231", "95249"]
+        },
+        {
+          "code": "71.71.02",
+          "name": "Tuminting",
+          "postalCodes": []
+        },
+        {
+          "code": "71.71.03",
+          "name": "Singkil",
+          "postalCodes": ["95231", "95232", "95234"]
+        },
+        {
+          "code": "71.71.04",
+          "name": "Wenang",
+          "postalCodes": ["95111", "95112", "95113", "95119", "95121", "95122", "95123", "95124"]
+        },
+        {
+          "code": "71.71.05",
+          "name": "Tikala",
+          "postalCodes": ["95124", "95125", "95126", "95129"]
+        },
+        {
+          "code": "71.71.06",
+          "name": "Sario",
+          "postalCodes": ["95113", "95114", "95116"]
+        },
+        {
+          "code": "71.71.07",
+          "name": "Wanea",
+          "postalCodes": ["95117", "95118", "95119"]
+        },
+        {
+          "code": "71.71.08",
+          "name": "Mapanget",
+          "postalCodes": ["95251", "95252", "95253", "95254", "95256", "95257", "95258", "95259"]
+        },
+        {
+          "code": "71.71.09",
+          "name": "Malalayang",
+          "postalCodes": ["95115", "95161", "95162", "95163"]
+        },
+        {
+          "code": "71.71.10",
+          "name": "Bunaken Kepulauan",
+          "postalCodes": ["95231", "95246"]
+        },
+        {
+          "code": "71.71.11",
+          "name": "Paal Dua",
+          "postalCodes": ["95127", "95128", "95129"]
+        }
+      ]
+    },
+    {
+      "code": "71.72",
+      "name": "Kota Bitung",
+      "slug": "kota-bitung",
+      "type": "kota",
+      "capital": "Bitung",
+      "districts": [
+        {
+          "code": "71.72.01",
+          "name": "Lembeh Selatan",
+          "postalCodes": ["95551", "95552", "95553", "95554", "95556", "95558"]
+        },
+        {
+          "code": "71.72.02",
+          "name": "Madidir",
+          "postalCodes": ["95513", "95514", "95515", "95516", "95541"]
+        },
+        {
+          "code": "71.72.03",
+          "name": "Ranowulu",
+          "postalCodes": ["95531", "95532", "95533", "95535", "95536", "95537", "95538"]
+        },
+        {
+          "code": "71.72.04",
+          "name": "Aertembaga",
+          "postalCodes": ["95521", "95524", "95525", "95526", "95527", "95528", "95529"]
+        },
+        {
+          "code": "71.72.05",
+          "name": "Matuari",
+          "postalCodes": ["95539", "95545", "95546", "95547"]
+        },
+        {
+          "code": "71.72.06",
+          "name": "Girian",
+          "postalCodes": ["95511", "95542", "95543", "95544"]
+        },
+        {
+          "code": "71.72.07",
+          "name": "Maesa",
+          "postalCodes": ["95511", "95512", "95521", "95522", "95523"]
+        },
+        {
+          "code": "71.72.08",
+          "name": "Lembeh Utara",
+          "postalCodes": ["95551", "95555", "95557", "95558", "95559"]
+        }
+      ]
+    },
+    {
+      "code": "71.73",
+      "name": "Kota Tomohon",
+      "slug": "kota-tomohon",
+      "type": "kota",
+      "capital": "Tomohon",
+      "districts": [
+        {
+          "code": "71.73.01",
+          "name": "Tomohon Selatan",
+          "postalCodes": ["95431", "95432", "95433", "95434", "95435", "95436", "95437", "95438", "95439"]
+        },
+        {
+          "code": "71.73.02",
+          "name": "Tomohon Tengah",
+          "postalCodes": ["95441", "95442", "95443", "95444", "95445"]
+        },
+        {
+          "code": "71.73.03",
+          "name": "Tomohon Utara",
+          "postalCodes": ["95411", "95412", "95413", "95414", "95415", "95416", "95417", "95418", "95419"]
+        },
+        {
+          "code": "71.73.04",
+          "name": "Tomohon Barat",
+          "postalCodes": ["95421", "95422", "95423", "95424", "95425"]
+        },
+        {
+          "code": "71.73.05",
+          "name": "Tomohon Timur",
+          "postalCodes": ["95446", "95447", "95449"]
+        }
+      ]
+    },
+    {
+      "code": "71.74",
+      "name": "Kota Kotamobagu",
+      "slug": "kota-kotamobagu",
+      "type": "kota",
+      "capital": "Kotamobagu",
+      "districts": [
+        {
+          "code": "71.74.01",
+          "name": "Kotamobagu Utara",
+          "postalCodes": ["95713", "95714"]
+        },
+        {
+          "code": "71.74.02",
+          "name": "Kotamobagu Timur",
+          "postalCodes": ["95712", "95716", "95718", "95719"]
+        },
+        {
+          "code": "71.74.03",
+          "name": "Kotamobagu Selatan",
+          "postalCodes": ["95717"]
+        },
+        {
+          "code": "71.74.04",
+          "name": "Kotamobagu Barat",
+          "postalCodes": ["95711", "95715", "95716"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "provinces": [
+    {
+      "code": "11",
+      "name": "Aceh",
+      "slug": "aceh",
+      "capital": "Banda Aceh",
+      "regencyCount": 23,
+      "kabupatenCount": 18,
+      "kotaCount": 5,
+      "districtCount": 290
+    },
+    {
+      "code": "12",
+      "name": "Sumatera Utara",
+      "slug": "sumatera-utara",
+      "capital": "Medan",
+      "regencyCount": 33,
+      "kabupatenCount": 25,
+      "kotaCount": 8,
+      "districtCount": 447
+    },
+    {
+      "code": "13",
+      "name": "Sumatera Barat",
+      "slug": "sumatera-barat",
+      "capital": "Padang",
+      "regencyCount": 19,
+      "kabupatenCount": 12,
+      "kotaCount": 7,
+      "districtCount": 179
+    },
+    {
+      "code": "14",
+      "name": "Riau",
+      "slug": "riau",
+      "capital": "Pekanbaru",
+      "regencyCount": 12,
+      "kabupatenCount": 10,
+      "kotaCount": 2,
+      "districtCount": 172
+    },
+    {
+      "code": "15",
+      "name": "Jambi",
+      "slug": "jambi",
+      "capital": "Jambi",
+      "regencyCount": 11,
+      "kabupatenCount": 9,
+      "kotaCount": 2,
+      "districtCount": 144
+    },
+    {
+      "code": "16",
+      "name": "Sumatera Selatan",
+      "slug": "sumatera-selatan",
+      "capital": "Palembang",
+      "regencyCount": 17,
+      "kabupatenCount": 13,
+      "kotaCount": 4,
+      "districtCount": 241
+    },
+    {
+      "code": "17",
+      "name": "Bengkulu",
+      "slug": "bengkulu",
+      "capital": "Bengkulu",
+      "regencyCount": 10,
+      "kabupatenCount": 9,
+      "kotaCount": 1,
+      "districtCount": 129
+    },
+    {
+      "code": "18",
+      "name": "Lampung",
+      "slug": "lampung",
+      "capital": "Bandar Lampung",
+      "regencyCount": 15,
+      "kabupatenCount": 13,
+      "kotaCount": 2,
+      "districtCount": 229
+    },
+    {
+      "code": "19",
+      "name": "Kepulauan Bangka Belitung",
+      "slug": "kepulauan-bangka-belitung",
+      "capital": "Pangkalpinang",
+      "regencyCount": 7,
+      "kabupatenCount": 6,
+      "kotaCount": 1,
+      "districtCount": 47
+    },
+    {
+      "code": "21",
+      "name": "Kepulauan Riau",
+      "slug": "kepulauan-riau",
+      "capital": "Tanjungpinang",
+      "regencyCount": 7,
+      "kabupatenCount": 5,
+      "kotaCount": 2,
+      "districtCount": 80
+    },
+    {
+      "code": "31",
+      "name": "Daerah Khusus Ibukota Jakarta",
+      "slug": "daerah-khusus-ibukota-jakarta",
+      "capital": "Jakarta",
+      "regencyCount": 6,
+      "kabupatenCount": 1,
+      "kotaCount": 5,
+      "districtCount": 44
+    },
+    {
+      "code": "32",
+      "name": "Jawa Barat",
+      "slug": "jawa-barat",
+      "capital": "Bandung",
+      "regencyCount": 27,
+      "kabupatenCount": 18,
+      "kotaCount": 9,
+      "districtCount": 627
+    },
+    {
+      "code": "33",
+      "name": "Jawa Tengah",
+      "slug": "jawa-tengah",
+      "capital": "Semarang",
+      "regencyCount": 35,
+      "kabupatenCount": 29,
+      "kotaCount": 6,
+      "districtCount": 576
+    },
+    {
+      "code": "34",
+      "name": "Daerah Istimewa Yogyakarta",
+      "slug": "daerah-istimewa-yogyakarta",
+      "capital": "Yogyakarta",
+      "regencyCount": 5,
+      "kabupatenCount": 4,
+      "kotaCount": 1,
+      "districtCount": 78
+    },
+    {
+      "code": "35",
+      "name": "Jawa Timur",
+      "slug": "jawa-timur",
+      "capital": "Surabaya",
+      "regencyCount": 38,
+      "kabupatenCount": 29,
+      "kotaCount": 9,
+      "districtCount": 665
+    },
+    {
+      "code": "36",
+      "name": "Banten",
+      "slug": "banten",
+      "capital": "Serang",
+      "regencyCount": 8,
+      "kabupatenCount": 4,
+      "kotaCount": 4,
+      "districtCount": 155
+    },
+    {
+      "code": "51",
+      "name": "Bali",
+      "slug": "bali",
+      "capital": "Denpasar",
+      "regencyCount": 9,
+      "kabupatenCount": 8,
+      "kotaCount": 1,
+      "districtCount": 57
+    },
+    {
+      "code": "52",
+      "name": "Nusa Tenggara Barat",
+      "slug": "nusa-tenggara-barat",
+      "capital": "Mataram",
+      "regencyCount": 10,
+      "kabupatenCount": 8,
+      "kotaCount": 2,
+      "districtCount": 116
+    },
+    {
+      "code": "53",
+      "name": "Nusa Tenggara Timur",
+      "slug": "nusa-tenggara-timur",
+      "capital": "Kupang",
+      "regencyCount": 22,
+      "kabupatenCount": 21,
+      "kotaCount": 1,
+      "districtCount": 314
+    },
+    {
+      "code": "61",
+      "name": "Kalimantan Barat",
+      "slug": "kalimantan-barat",
+      "capital": "Pontianak",
+      "regencyCount": 14,
+      "kabupatenCount": 12,
+      "kotaCount": 2,
+      "districtCount": 174
+    },
+    {
+      "code": "62",
+      "name": "Kalimantan Tengah",
+      "slug": "kalimantan-tengah",
+      "capital": "Palangkaraya",
+      "regencyCount": 14,
+      "kabupatenCount": 13,
+      "kotaCount": 1,
+      "districtCount": 136
+    },
+    {
+      "code": "63",
+      "name": "Kalimantan Selatan",
+      "slug": "kalimantan-selatan",
+      "capital": "Banjarmasin",
+      "regencyCount": 13,
+      "kabupatenCount": 11,
+      "kotaCount": 2,
+      "districtCount": 156
+    },
+    {
+      "code": "64",
+      "name": "Kalimantan Timur",
+      "slug": "kalimantan-timur",
+      "capital": "Samarinda",
+      "regencyCount": 10,
+      "kabupatenCount": 7,
+      "kotaCount": 3,
+      "districtCount": 105
+    },
+    {
+      "code": "65",
+      "name": "Kalimantan Utara",
+      "slug": "kalimantan-utara",
+      "capital": "Tanjung Selor",
+      "regencyCount": 5,
+      "kabupatenCount": 4,
+      "kotaCount": 1,
+      "districtCount": 55
+    },
+    {
+      "code": "71",
+      "name": "Sulawesi Utara",
+      "slug": "sulawesi-utara",
+      "capital": "Manado",
+      "regencyCount": 15,
+      "kabupatenCount": 11,
+      "kotaCount": 4,
+      "districtCount": 170
+    },
+    {
+      "code": "72",
+      "name": "Sulawesi Tengah",
+      "slug": "sulawesi-tengah",
+      "capital": "Palu",
+      "regencyCount": 13,
+      "kabupatenCount": 12,
+      "kotaCount": 1,
+      "districtCount": 177
+    },
+    {
+      "code": "73",
+      "name": "Sulawesi Selatan",
+      "slug": "sulawesi-selatan",
+      "capital": "Makassar",
+      "regencyCount": 24,
+      "kabupatenCount": 21,
+      "kotaCount": 3,
+      "districtCount": 306
+    },
+    {
+      "code": "74",
+      "name": "Sulawesi Tenggara",
+      "slug": "sulawesi-tenggara",
+      "capital": "Kendari",
+      "regencyCount": 17,
+      "kabupatenCount": 15,
+      "kotaCount": 2,
+      "districtCount": 221
+    },
+    {
+      "code": "75",
+      "name": "Gorontalo",
+      "slug": "gorontalo",
+      "capital": "Gorontalo",
+      "regencyCount": 6,
+      "kabupatenCount": 5,
+      "kotaCount": 1,
+      "districtCount": 77
+    },
+    {
+      "code": "76",
+      "name": "Sulawesi Barat",
+      "slug": "sulawesi-barat",
+      "capital": "Mamuju",
+      "regencyCount": 6,
+      "kabupatenCount": 6,
+      "kotaCount": 0,
+      "districtCount": 69
+    },
+    {
+      "code": "81",
+      "name": "Maluku",
+      "slug": "maluku",
+      "capital": "Ambon",
+      "regencyCount": 11,
+      "kabupatenCount": 9,
+      "kotaCount": 2,
+      "districtCount": 119
+    },
+    {
+      "code": "82",
+      "name": "Maluku Utara",
+      "slug": "maluku-utara",
+      "capital": "Sofifi",
+      "regencyCount": 10,
+      "kabupatenCount": 8,
+      "kotaCount": 2,
+      "districtCount": 118
+    },
+    {
+      "code": "91",
+      "name": "Papua",
+      "slug": "papua",
+      "capital": "Jayapura",
+      "regencyCount": 9,
+      "kabupatenCount": 8,
+      "kotaCount": 1,
+      "districtCount": 105
+    },
+    {
+      "code": "92",
+      "name": "Papua Barat",
+      "slug": "papua-barat",
+      "capital": "Manokwari",
+      "regencyCount": 7,
+      "kabupatenCount": 7,
+      "kotaCount": 0,
+      "districtCount": 91
+    },
+    {
+      "code": "93",
+      "name": "Papua Selatan",
+      "slug": "papua-selatan",
+      "capital": "Merauke",
+      "regencyCount": 4,
+      "kabupatenCount": 4,
+      "kotaCount": 0,
+      "districtCount": 82
+    },
+    {
+      "code": "94",
+      "name": "Papua Tengah",
+      "slug": "papua-tengah",
+      "capital": "Nabira",
+      "regencyCount": 8,
+      "kabupatenCount": 8,
+      "kotaCount": 0,
+      "districtCount": 130
+    },
+    {
+      "code": "95",
+      "name": "Papua Pegunungan",
+      "slug": "papua-pegunungan",
+      "capital": "Jayawijaya",
+      "regencyCount": 8,
+      "kabupatenCount": 8,
+      "kotaCount": 0,
+      "districtCount": 252
+    },
+    {
+      "code": "96",
+      "name": "Papua Barat Daya",
+      "slug": "papua-barat-daya",
+      "capital": "Sorong",
+      "regencyCount": 6,
+      "kabupatenCount": 5,
+      "kotaCount": 1,
+      "districtCount": 132
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "code": "92",
+  "name": "Papua Barat",
+  "slug": "papua-barat",
+  "capital": "Manokwari",
+  "regencies": [
+    {
+      "code": "92.02",
+      "name": "Kabupaten Manokwari",
+      "slug": "kabupaten-manokwari",
+      "type": "kabupaten",
+      "capital": "Manokwari",
+      "districts": [
+        {
+          "code": "92.02.03",
+          "name": "Warmare",
+          "postalCodes": ["98317"]
+        },
+        {
+          "code": "92.02.04",
+          "name": "Prafi",
+          "postalCodes": ["98316"]
+        },
+        {
+          "code": "92.02.05",
+          "name": "Masni",
+          "postalCodes": ["98318"]
+        },
+        {
+          "code": "92.02.12",
+          "name": "Manokwari Barat",
+          "postalCodes": ["98312"]
+        },
+        {
+          "code": "92.02.13",
+          "name": "Manokwari Timur",
+          "postalCodes": ["98311"]
+        },
+        {
+          "code": "92.02.14",
+          "name": "Manokwari Utara",
+          "postalCodes": ["98314"]
+        },
+        {
+          "code": "92.02.15",
+          "name": "Manokwari Selatan",
+          "postalCodes": ["98313"]
+        },
+        {
+          "code": "92.02.17",
+          "name": "Tanah Rubuh",
+          "postalCodes": ["98315"]
+        },
+        {
+          "code": "92.02.21",
+          "name": "Sidey",
+          "postalCodes": ["98319"]
+        },
+        {
+          "code": "92.02.31",
+          "name": "Aimasi",
+          "postalCodes": []
+        },
+        {
+          "code": "92.02.32",
+          "name": "Mokwam",
+          "postalCodes": []
+        },
+        {
+          "code": "92.02.33",
+          "name": "Masni Utara",
+          "postalCodes": []
+        },
+        {
+          "code": "92.02.34",
+          "name": "Wasirawi",
+          "postalCodes": []
+        },
+        {
+          "code": "92.02.35",
+          "name": "Moruj Mega",
+          "postalCodes": []
+        }
+      ]
+    },
+    {
+      "code": "92.03",
+      "name": "Kabupaten Fak Fak",
+      "slug": "kabupaten-fak-fak",
+      "type": "kabupaten",
+      "capital": "Fakfak",
+      "districts": [
+        {
+          "code": "92.03.01",
+          "name": "Fak-Fak",
+          "postalCodes": ["98011"]
+        },
+        {
+          "code": "92.03.02",
+          "name": "Fak-Fak Barat",
+          "postalCodes": ["98022"]
+        },
+        {
+          "code": "92.03.03",
+          "name": "Fak-Fak Timur",
+          "postalCodes": ["98027"]
+        },
+        {
+          "code": "92.03.04",
+          "name": "Kokas",
+          "postalCodes": ["98016"]
+        },
+        {
+          "code": "92.03.05",
+          "name": "Fak-Fak Tengah",
+          "postalCodes": ["98012"]
+        },
+        {
+          "code": "92.03.06",
+          "name": "Karas",
+          "postalCodes": ["98032"]
+        },
+        {
+          "code": "92.03.07",
+          "name": "Bomberay",
+          "postalCodes": ["98026"]
+        },
+        {
+          "code": "92.03.08",
+          "name": "Kramongmongga",
+          "postalCodes": ["98017"]
+        },
+        {
+          "code": "92.03.09",
+          "name": "Teluk Patipi",
+          "postalCodes": ["98024"]
+        },
+        {
+          "code": "92.03.10",
+          "name": "Pariwari",
+          "postalCodes": ["98013"]
+        },
+        {
+          "code": "92.03.11",
+          "name": "Wartutin",
+          "postalCodes": ["98025"]
+        },
+        {
+          "code": "92.03.12",
+          "name": "Fakfak Timur Tengah",
+          "postalCodes": ["98031"]
+        },
+        {
+          "code": "92.03.13",
+          "name": "Arguni",
+          "postalCodes": ["98014"]
+        },
+        {
+          "code": "92.03.14",
+          "name": "Mbahamdandara",
+          "postalCodes": ["98021"]
+        },
+        {
+          "code": "92.03.15",
+          "name": "Kayauni",
+          "postalCodes": ["98015"]
+        },
+        {
+          "code": "92.03.16",
+          "name": "Furwagi",
+          "postalCodes": ["98023"]
+        },
+        {
+          "code": "92.03.17",
+          "name": "Tomage",
+          "postalCodes": ["98033"]
+        }
+      ]
+    },
+    {
+      "code": "92.06",
+      "name": "Kabupaten Teluk Bintuni",
+      "slug": "kabupaten-teluk-bintuni",
+      "type": "kabupaten",
+      "capital": "Bintuni",
+      "districts": [
+        {
+          "code": "92.06.01",
+          "name": "Bintuni",
+          "postalCodes": ["98141"]
+        },
+        {
+          "code": "92.06.02",
+          "name": "Merdey",
+          "postalCodes": ["98163"]
+        },
+        {
+          "code": "92.06.03",
+          "name": "Babo",
+          "postalCodes": ["98132"]
+        },
+        {
+          "code": "92.06.04",
+          "name": "Aranday",
+          "postalCodes": ["98151"]
+        },
+        {
+          "code": "92.06.05",
+          "name": "Moskona Selatan",
+          "postalCodes": ["98155"]
+        },
+        {
+          "code": "92.06.06",
+          "name": "Moskona Utara",
+          "postalCodes": ["98165"]
+        },
+        {
+          "code": "92.06.07",
+          "name": "Wamesa",
+          "postalCodes": ["98146"]
+        },
+        {
+          "code": "92.06.08",
+          "name": "Fafurwar",
+          "postalCodes": ["98133"]
+        },
+        {
+          "code": "92.06.09",
+          "name": "Tembuni",
+          "postalCodes": ["98144"]
+        },
+        {
+          "code": "92.06.10",
+          "name": "Kuri",
+          "postalCodes": ["98135"]
+        },
+        {
+          "code": "92.06.11",
+          "name": "Manimeri",
+          "postalCodes": ["98143"]
+        },
+        {
+          "code": "92.06.12",
+          "name": "Tuhiba",
+          "postalCodes": ["98145"]
+        },
+        {
+          "code": "92.06.13",
+          "name": "Dataran Beimes",
+          "postalCodes": ["98142"]
+        },
+        {
+          "code": "92.06.14",
+          "name": "Sumuri",
+          "postalCodes": ["98136"]
+        },
+        {
+          "code": "92.06.15",
+          "name": "Kaitaro",
+          "postalCodes": ["98134"]
+        },
+        {
+          "code": "92.06.16",
+          "name": "Aroba",
+          "postalCodes": ["98131"]
+        },
+        {
+          "code": "92.06.17",
+          "name": "Masyeta",
+          "postalCodes": ["98162"]
+        },
+        {
+          "code": "92.06.18",
+          "name": "Biscoop",
+          "postalCodes": ["98161"]
+        },
+        {
+          "code": "92.06.19",
+          "name": "Tomu",
+          "postalCodes": ["98156"]
+        },
+        {
+          "code": "92.06.20",
+          "name": "Kamundan",
+          "postalCodes": ["98152"]
+        },
+        {
+          "code": "92.06.21",
+          "name": "Weriagar",
+          "postalCodes": ["98157"]
+        },
+        {
+          "code": "92.06.22",
+          "name": "Moskona Barat",
+          "postalCodes": ["98154"]
+        },
+        {
+          "code": "92.06.23",
+          "name": "Meyado",
+          "postalCodes": ["98153"]
+        },
+        {
+          "code": "92.06.24",
+          "name": "Moskona Timur",
+          "postalCodes": ["98164"]
+        }
+      ]
+    },
+    {
+      "code": "92.07",
+      "name": "Kabupaten Teluk Wondama",
+      "slug": "kabupaten-teluk-wondama",
+      "type": "kabupaten",
+      "capital": "Rasiei",
+      "districts": [
+        {
+          "code": "92.07.01",
+          "name": "Wasior",
+          "postalCodes": ["98346"]
+        },
+        {
+          "code": "92.07.02",
+          "name": "Windesi",
+          "postalCodes": ["98336"]
+        },
+        {
+          "code": "92.07.03",
+          "name": "Teluk Duairi",
+          "postalCodes": ["98345"]
+        },
+        {
+          "code": "92.07.04",
+          "name": "Wondiboy",
+          "postalCodes": ["98347"]
+        },
+        {
+          "code": "92.07.05",
+          "name": "Wamesa",
+          "postalCodes": ["98335"]
+        },
+        {
+          "code": "92.07.06",
+          "name": "Rumberpon",
+          "postalCodes": ["98333"]
+        },
+        {
+          "code": "92.07.07",
+          "name": "Naikere",
+          "postalCodes": ["98342"]
+        },
+        {
+          "code": "92.07.08",
+          "name": "Rasiei",
+          "postalCodes": ["98343"]
+        },
+        {
+          "code": "92.07.09",
+          "name": "Kuri Wamesa",
+          "postalCodes": ["98341"]
+        },
+        {
+          "code": "92.07.10",
+          "name": "Roon",
+          "postalCodes": ["98344"]
+        },
+        {
+          "code": "92.07.11",
+          "name": "Roswar",
+          "postalCodes": ["98332"]
+        },
+        {
+          "code": "92.07.12",
+          "name": "Nikiwar",
+          "postalCodes": ["98331"]
+        },
+        {
+          "code": "92.07.13",
+          "name": "Soug Jaya",
+          "postalCodes": ["98334"]
+        }
+      ]
+    },
+    {
+      "code": "92.08",
+      "name": "Kabupaten Kaimana",
+      "slug": "kabupaten-kaimana",
+      "type": "kabupaten",
+      "capital": "Kaimana",
+      "districts": [
+        {
+          "code": "92.08.01",
+          "name": "Kaimana",
+          "postalCodes": ["98113"]
+        },
+        {
+          "code": "92.08.02",
+          "name": "Buruway",
+          "postalCodes": ["98123"]
+        },
+        {
+          "code": "92.08.03",
+          "name": "Teluk Arguni Atas",
+          "postalCodes": ["98111"]
+        },
+        {
+          "code": "92.08.04",
+          "name": "Teluk Etna",
+          "postalCodes": ["98121"]
+        },
+        {
+          "code": "92.08.05",
+          "name": "Kambrau",
+          "postalCodes": ["98114"]
+        },
+        {
+          "code": "92.08.06",
+          "name": "Teluk Arguni Bawah",
+          "postalCodes": ["98112"]
+        },
+        {
+          "code": "92.08.07",
+          "name": "Yamor",
+          "postalCodes": ["98122"]
+        }
+      ]
+    },
+    {
+      "code": "92.11",
+      "name": "Kabupaten Manokwari Selatan",
+      "slug": "kabupaten-manokwari-selatan",
+      "type": "kabupaten",
+      "capital": "Ransiki",
+      "districts": [
+        {
+          "code": "92.11.01",
+          "name": "Ransiki",
+          "postalCodes": ["98324"]
+        },
+        {
+          "code": "92.11.02",
+          "name": "Oransbari",
+          "postalCodes": ["98321"]
+        },
+        {
+          "code": "92.11.03",
+          "name": "Neney",
+          "postalCodes": ["98323"]
+        },
+        {
+          "code": "92.11.04",
+          "name": "Dataran Isim",
+          "postalCodes": ["98326"]
+        },
+        {
+          "code": "92.11.05",
+          "name": "Momi Waren",
+          "postalCodes": ["98322"]
+        },
+        {
+          "code": "92.11.06",
+          "name": "Tahota",
+          "postalCodes": ["98325"]
+        }
+      ]
+    },
+    {
+      "code": "92.12",
+      "name": "Kabupaten Pegunungan Arfak",
+      "slug": "kabupaten-pegunungan-arfak",
+      "type": "kabupaten",
+      "capital": "Anggi",
+      "districts": [
+        {
+          "code": "92.12.01",
+          "name": "Anggi",
+          "postalCodes": ["98355"]
+        },
+        {
+          "code": "92.12.02",
+          "name": "Anggi Gida",
+          "postalCodes": ["98356"]
+        },
+        {
+          "code": "92.12.03",
+          "name": "Membey",
+          "postalCodes": ["98354"]
+        },
+        {
+          "code": "92.12.04",
+          "name": "Sururey",
+          "postalCodes": ["98358"]
+        },
+        {
+          "code": "92.12.05",
+          "name": "Didohu",
+          "postalCodes": ["98359"]
+        },
+        {
+          "code": "92.12.06",
+          "name": "Taige",
+          "postalCodes": ["98357"]
+        },
+        {
+          "code": "92.12.07",
+          "name": "Catubouw",
+          "postalCodes": ["98352"]
+        },
+        {
+          "code": "92.12.08",
+          "name": "Testega",
+          "postalCodes": ["98350"]
+        },
+        {
+          "code": "92.12.09",
+          "name": "Minyambaouw",
+          "postalCodes": ["98351"]
+        },
+        {
+          "code": "92.12.10",
+          "name": "Hingk",
+          "postalCodes": ["98353"]
+        }
+      ]
+    }
+  ]
+}

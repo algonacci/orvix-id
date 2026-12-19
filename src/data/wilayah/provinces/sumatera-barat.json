@@ -1,0 +1,1074 @@
+{
+  "code": "13",
+  "name": "Sumatera Barat",
+  "slug": "sumatera-barat",
+  "capital": "Padang",
+  "regencies": [
+    {
+      "code": "13.01",
+      "name": "Kabupaten Pesisir Selatan",
+      "slug": "kabupaten-pesisir-selatan",
+      "type": "kabupaten",
+      "capital": "Painan",
+      "districts": [
+        {
+          "code": "13.01.01",
+          "name": "Pancung Soal",
+          "postalCodes": ["25671"]
+        },
+        {
+          "code": "13.01.02",
+          "name": "Ranah Pesisir",
+          "postalCodes": ["25666"]
+        },
+        {
+          "code": "13.01.03",
+          "name": "Lengayang",
+          "postalCodes": ["25663"]
+        },
+        {
+          "code": "13.01.04",
+          "name": "Batang Kapas",
+          "postalCodes": ["25661"]
+        },
+        {
+          "code": "13.01.05",
+          "name": "IV Jurai",
+          "postalCodes": ["25651"]
+        },
+        {
+          "code": "13.01.06",
+          "name": "Bayang",
+          "postalCodes": ["25652"]
+        },
+        {
+          "code": "13.01.07",
+          "name": "Koto XI Tarusan",
+          "postalCodes": ["25654"]
+        },
+        {
+          "code": "13.01.08",
+          "name": "Sutera",
+          "postalCodes": ["25662"]
+        },
+        {
+          "code": "13.01.09",
+          "name": "Linggo Sari Baganti",
+          "postalCodes": ["25668"]
+        },
+        {
+          "code": "13.01.10",
+          "name": "Lunang",
+          "postalCodes": ["25674"]
+        },
+        {
+          "code": "13.01.11",
+          "name": "Basa Ampek Balai Tapan",
+          "postalCodes": ["25672"]
+        },
+        {
+          "code": "13.01.12",
+          "name": "IV Nagari Bayang Utara",
+          "postalCodes": ["25653"]
+        },
+        {
+          "code": "13.01.13",
+          "name": "Airpura",
+          "postalCodes": ["25673"]
+        },
+        {
+          "code": "13.01.14",
+          "name": "Ranah Ampek Hulu Tapan",
+          "postalCodes": ["25670"]
+        },
+        {
+          "code": "13.01.15",
+          "name": "Silaut",
+          "postalCodes": ["25675"]
+        }
+      ]
+    },
+    {
+      "code": "13.02",
+      "name": "Kabupaten Solok",
+      "slug": "kabupaten-solok",
+      "type": "kabupaten",
+      "capital": "Arosuka",
+      "districts": [
+        {
+          "code": "13.02.03",
+          "name": "Pantai Cermin",
+          "postalCodes": ["27373"]
+        },
+        {
+          "code": "13.02.04",
+          "name": "Lembah Gumanti",
+          "postalCodes": ["27371"]
+        },
+        {
+          "code": "13.02.05",
+          "name": "Payung Sekaki",
+          "postalCodes": ["27387"]
+        },
+        {
+          "code": "13.02.06",
+          "name": "Lembang Jaya",
+          "postalCodes": ["27384"]
+        },
+        {
+          "code": "13.02.07",
+          "name": "Gunung Talang",
+          "postalCodes": ["27365"]
+        },
+        {
+          "code": "13.02.08",
+          "name": "Bukit Sundi",
+          "postalCodes": ["27381"]
+        },
+        {
+          "code": "13.02.09",
+          "name": "IX Koto Sungai Lasi",
+          "postalCodes": ["27388"]
+        },
+        {
+          "code": "13.02.10",
+          "name": "Kubung",
+          "postalCodes": ["27361"]
+        },
+        {
+          "code": "13.02.11",
+          "name": "X Koto Singkarak",
+          "postalCodes": ["27356"]
+        },
+        {
+          "code": "13.02.12",
+          "name": "X Koto Diatas",
+          "postalCodes": ["27355"]
+        },
+        {
+          "code": "13.02.13",
+          "name": "Junjung Sirih",
+          "postalCodes": ["27389"]
+        },
+        {
+          "code": "13.02.17",
+          "name": "Hiliran Gumanti",
+          "postalCodes": ["27372"]
+        },
+        {
+          "code": "13.02.18",
+          "name": "Tigo Lurah",
+          "postalCodes": ["27374"]
+        },
+        {
+          "code": "13.02.19",
+          "name": "Danau Kembar",
+          "postalCodes": ["27383"]
+        }
+      ]
+    },
+    {
+      "code": "13.03",
+      "name": "Kabupaten Sijunjung",
+      "slug": "kabupaten-sijunjung",
+      "type": "kabupaten",
+      "capital": "Muaro Sijunjung",
+      "districts": [
+        {
+          "code": "13.03.03",
+          "name": "Tanjung Gadang",
+          "postalCodes": ["27571"]
+        },
+        {
+          "code": "13.03.04",
+          "name": "Sijunjung",
+          "postalCodes": ["27554"]
+        },
+        {
+          "code": "13.03.05",
+          "name": "IV Nagari",
+          "postalCodes": ["27561"]
+        },
+        {
+          "code": "13.03.06",
+          "name": "Kamang Baru",
+          "postalCodes": ["27572"]
+        },
+        {
+          "code": "13.03.07",
+          "name": "Lubuk Tarok",
+          "postalCodes": []
+        },
+        {
+          "code": "13.03.08",
+          "name": "Koto VII",
+          "postalCodes": ["27562"]
+        },
+        {
+          "code": "13.03.09",
+          "name": "Sumpur Kudus",
+          "postalCodes": ["27563"]
+        },
+        {
+          "code": "13.03.10",
+          "name": "Kupitan",
+          "postalCodes": ["27564"]
+        }
+      ]
+    },
+    {
+      "code": "13.04",
+      "name": "Kabupaten Tanah Datar",
+      "slug": "kabupaten-tanah-datar",
+      "type": "kabupaten",
+      "capital": "Batusangkar",
+      "districts": [
+        {
+          "code": "13.04.01",
+          "name": "X Koto",
+          "postalCodes": ["27151"]
+        },
+        {
+          "code": "13.04.02",
+          "name": "Batipuh",
+          "postalCodes": ["27265"]
+        },
+        {
+          "code": "13.04.03",
+          "name": "Rambatan",
+          "postalCodes": ["27271"]
+        },
+        {
+          "code": "13.04.04",
+          "name": "Lima Kaum",
+          "postalCodes": ["27211", "27213", "27216"]
+        },
+        {
+          "code": "13.04.05",
+          "name": "Tanjung Emas",
+          "postalCodes": ["27280"]
+        },
+        {
+          "code": "13.04.06",
+          "name": "Lintau Buo",
+          "postalCodes": ["27292"]
+        },
+        {
+          "code": "13.04.07",
+          "name": "Sungayang",
+          "postalCodes": ["27294"]
+        },
+        {
+          "code": "13.04.08",
+          "name": "Sungai Tarab",
+          "postalCodes": ["27261"]
+        },
+        {
+          "code": "13.04.09",
+          "name": "Pariangan",
+          "postalCodes": ["27264"]
+        },
+        {
+          "code": "13.04.10",
+          "name": "Salimpaung",
+          "postalCodes": ["27262", "27263"]
+        },
+        {
+          "code": "13.04.11",
+          "name": "Padang Ganting",
+          "postalCodes": ["27282"]
+        },
+        {
+          "code": "13.04.12",
+          "name": "Tanjuang Baru",
+          "postalCodes": ["27281"]
+        },
+        {
+          "code": "13.04.13",
+          "name": "Lintau Buo Utara",
+          "postalCodes": ["27293"]
+        },
+        {
+          "code": "13.04.14",
+          "name": "Batipuah Selatan",
+          "postalCodes": ["27266"]
+        }
+      ]
+    },
+    {
+      "code": "13.05",
+      "name": "Kabupaten Padang Pariaman",
+      "slug": "kabupaten-padang-pariaman",
+      "type": "kabupaten",
+      "capital": "Parit Malintang",
+      "districts": [
+        {
+          "code": "13.05.01",
+          "name": "Lubuak Aluang",
+          "postalCodes": []
+        },
+        {
+          "code": "13.05.02",
+          "name": "Batang Anai",
+          "postalCodes": ["25586"]
+        },
+        {
+          "code": "13.05.03",
+          "name": "Nan Sabaris",
+          "postalCodes": ["25571"]
+        },
+        {
+          "code": "13.05.04",
+          "name": "2 x 11 Anam Lingkuang",
+          "postalCodes": []
+        },
+        {
+          "code": "13.05.05",
+          "name": "VII Koto",
+          "postalCodes": []
+        },
+        {
+          "code": "13.05.06",
+          "name": "V Koto",
+          "postalCodes": []
+        },
+        {
+          "code": "13.05.07",
+          "name": "Sungai Garinggiang",
+          "postalCodes": []
+        },
+        {
+          "code": "13.05.08",
+          "name": "Sungai Limau",
+          "postalCodes": ["25561"]
+        },
+        {
+          "code": "13.05.09",
+          "name": "IV Koto Aua Malintang",
+          "postalCodes": []
+        },
+        {
+          "code": "13.05.10",
+          "name": "Ulakan Tapakih",
+          "postalCodes": ["25572"]
+        },
+        {
+          "code": "13.05.11",
+          "name": "Sintuak Toboh Gadang",
+          "postalCodes": ["25582"]
+        },
+        {
+          "code": "13.05.12",
+          "name": "VII Koto Padang Sago",
+          "postalCodes": []
+        },
+        {
+          "code": "13.05.13",
+          "name": "Batang Gasan",
+          "postalCodes": ["25563"]
+        },
+        {
+          "code": "13.05.14",
+          "name": "V Koto Timur",
+          "postalCodes": ["25575"]
+        },
+        {
+          "code": "13.05.15",
+          "name": "2 x 11 Kayu Tanam",
+          "postalCodes": ["25585"]
+        },
+        {
+          "code": "13.05.16",
+          "name": "Koto Patamuan",
+          "postalCodes": []
+        },
+        {
+          "code": "13.05.17",
+          "name": "Anam Lingkuang",
+          "postalCodes": []
+        }
+      ]
+    },
+    {
+      "code": "13.06",
+      "name": "Kabupaten Agam",
+      "slug": "kabupaten-agam",
+      "type": "kabupaten",
+      "capital": "Lubuk Basung",
+      "districts": [
+        {
+          "code": "13.06.01",
+          "name": "Tanjung Mutiara",
+          "postalCodes": ["26473"]
+        },
+        {
+          "code": "13.06.02",
+          "name": "Lubuk Basung",
+          "postalCodes": ["26451"]
+        },
+        {
+          "code": "13.06.03",
+          "name": "Tanjung Raya",
+          "postalCodes": ["26471"]
+        },
+        {
+          "code": "13.06.04",
+          "name": "Matur",
+          "postalCodes": ["26162"]
+        },
+        {
+          "code": "13.06.05",
+          "name": "IV Koto",
+          "postalCodes": ["26160"]
+        },
+        {
+          "code": "13.06.06",
+          "name": "Banuhampu",
+          "postalCodes": ["26181"]
+        },
+        {
+          "code": "13.06.07",
+          "name": "Ampek Angkek",
+          "postalCodes": ["26190"]
+        },
+        {
+          "code": "13.06.08",
+          "name": "Baso",
+          "postalCodes": ["26192"]
+        },
+        {
+          "code": "13.06.09",
+          "name": "Tilatang Kamang",
+          "postalCodes": ["26153"]
+        },
+        {
+          "code": "13.06.10",
+          "name": "Palupuh",
+          "postalCodes": ["26151"]
+        },
+        {
+          "code": "13.06.11",
+          "name": "Palembayan",
+          "postalCodes": []
+        },
+        {
+          "code": "13.06.12",
+          "name": "Sungai Pua",
+          "postalCodes": ["26182"]
+        },
+        {
+          "code": "13.06.13",
+          "name": "Ampek Nagari",
+          "postalCodes": ["26161"]
+        },
+        {
+          "code": "13.06.14",
+          "name": "Candung",
+          "postalCodes": ["26191"]
+        },
+        {
+          "code": "13.06.15",
+          "name": "Kamang Magek",
+          "postalCodes": ["26152"]
+        },
+        {
+          "code": "13.06.16",
+          "name": "Malalak",
+          "postalCodes": ["26163"]
+        }
+      ]
+    },
+    {
+      "code": "13.07",
+      "name": "Kabupaten Lima Puluh Kota",
+      "slug": "kabupaten-lima-puluh-kota",
+      "type": "kabupaten",
+      "capital": "Sarilamak",
+      "districts": [
+        {
+          "code": "13.07.01",
+          "name": "Suliki",
+          "postalCodes": ["26255"]
+        },
+        {
+          "code": "13.07.02",
+          "name": "Guguak",
+          "postalCodes": ["26253"]
+        },
+        {
+          "code": "13.07.03",
+          "name": "Payakumbuh",
+          "postalCodes": ["26251"]
+        },
+        {
+          "code": "13.07.04",
+          "name": "Luak",
+          "postalCodes": ["26261"]
+        },
+        {
+          "code": "13.07.05",
+          "name": "Harau",
+          "postalCodes": ["26271"]
+        },
+        {
+          "code": "13.07.06",
+          "name": "Pangkalan Koto Baru",
+          "postalCodes": ["26272"]
+        },
+        {
+          "code": "13.07.07",
+          "name": "Kapur IX",
+          "postalCodes": ["26273"]
+        },
+        {
+          "code": "13.07.08",
+          "name": "Gunuang Omeh",
+          "postalCodes": ["26256"]
+        },
+        {
+          "code": "13.07.09",
+          "name": "Lareh Sago Halaban",
+          "postalCodes": ["26262"]
+        },
+        {
+          "code": "13.07.10",
+          "name": "Situjuah Limo Nagari",
+          "postalCodes": ["26250"]
+        },
+        {
+          "code": "13.07.11",
+          "name": "Mungka",
+          "postalCodes": ["26254"]
+        },
+        {
+          "code": "13.07.12",
+          "name": "Bukik Barisan",
+          "postalCodes": ["26257"]
+        },
+        {
+          "code": "13.07.13",
+          "name": "Akabiluru",
+          "postalCodes": ["26252"]
+        }
+      ]
+    },
+    {
+      "code": "13.08",
+      "name": "Kabupaten Pasaman",
+      "slug": "kabupaten-pasaman",
+      "type": "kabupaten",
+      "capital": "Lubuk Sikaping",
+      "districts": [
+        {
+          "code": "13.08.04",
+          "name": "Bonjol",
+          "postalCodes": ["26381"]
+        },
+        {
+          "code": "13.08.05",
+          "name": "Lubuk Sikaping",
+          "postalCodes": ["26318"]
+        },
+        {
+          "code": "13.08.07",
+          "name": "Panti",
+          "postalCodes": ["26351"]
+        },
+        {
+          "code": "13.08.08",
+          "name": "Mapat Tunggul",
+          "postalCodes": ["26353"]
+        },
+        {
+          "code": "13.08.12",
+          "name": "Duo Koto",
+          "postalCodes": ["26311"]
+        },
+        {
+          "code": "13.08.13",
+          "name": "Tigo Nagari",
+          "postalCodes": ["26358"]
+        },
+        {
+          "code": "13.08.14",
+          "name": "Rao",
+          "postalCodes": ["26355"]
+        },
+        {
+          "code": "13.08.15",
+          "name": "Mapat Tunggul Selatan",
+          "postalCodes": ["26354"]
+        },
+        {
+          "code": "13.08.16",
+          "name": "Simpang Alahan Mati",
+          "postalCodes": ["26382"]
+        },
+        {
+          "code": "13.08.17",
+          "name": "Padang Gelugur",
+          "postalCodes": ["26352"]
+        },
+        {
+          "code": "13.08.18",
+          "name": "Rao Utara",
+          "postalCodes": ["26357"]
+        },
+        {
+          "code": "13.08.19",
+          "name": "Rao Selatan",
+          "postalCodes": ["26356"]
+        }
+      ]
+    },
+    {
+      "code": "13.09",
+      "name": "Kabupaten Kepulauan Mentawai",
+      "slug": "kabupaten-kepulauan-mentawai",
+      "type": "kabupaten",
+      "capital": "Tuapejat",
+      "districts": [
+        {
+          "code": "13.09.01",
+          "name": "Pagai Utara",
+          "postalCodes": ["25390"]
+        },
+        {
+          "code": "13.09.02",
+          "name": "Sipora Selatan",
+          "postalCodes": ["25392"]
+        },
+        {
+          "code": "13.09.03",
+          "name": "Siberut Selatan",
+          "postalCodes": ["25397"]
+        },
+        {
+          "code": "13.09.04",
+          "name": "Siberut Utara",
+          "postalCodes": ["25395"]
+        },
+        {
+          "code": "13.09.05",
+          "name": "Siberut Barat",
+          "postalCodes": ["25394"]
+        },
+        {
+          "code": "13.09.06",
+          "name": "Siberut Barat Daya",
+          "postalCodes": ["25393"]
+        },
+        {
+          "code": "13.09.07",
+          "name": "Siberut Tengah",
+          "postalCodes": ["25396"]
+        },
+        {
+          "code": "13.09.08",
+          "name": "Sipora Utara",
+          "postalCodes": ["25398"]
+        },
+        {
+          "code": "13.09.09",
+          "name": "Sikakap",
+          "postalCodes": ["25399"]
+        },
+        {
+          "code": "13.09.10",
+          "name": "Pagai Selatan",
+          "postalCodes": ["25391"]
+        }
+      ]
+    },
+    {
+      "code": "13.10",
+      "name": "Kabupaten Dharmasraya",
+      "slug": "kabupaten-dharmasraya",
+      "type": "kabupaten",
+      "capital": "Pulau Punjung",
+      "districts": [
+        {
+          "code": "13.10.01",
+          "name": "Koto Baru",
+          "postalCodes": ["27681"]
+        },
+        {
+          "code": "13.10.02",
+          "name": "Pulau Punjung",
+          "postalCodes": ["27573"]
+        },
+        {
+          "code": "13.10.03",
+          "name": "Sungai Rumbai",
+          "postalCodes": ["27686"]
+        },
+        {
+          "code": "13.10.04",
+          "name": "Sitiung",
+          "postalCodes": ["27678"]
+        },
+        {
+          "code": "13.10.05",
+          "name": "Sembilan Koto",
+          "postalCodes": ["27683"]
+        },
+        {
+          "code": "13.10.06",
+          "name": "Timpeh",
+          "postalCodes": ["27679"]
+        },
+        {
+          "code": "13.10.07",
+          "name": "Koto Salak",
+          "postalCodes": ["27680"]
+        },
+        {
+          "code": "13.10.08",
+          "name": "Tiumang",
+          "postalCodes": ["27687"]
+        },
+        {
+          "code": "13.10.09",
+          "name": "Padang Laweh",
+          "postalCodes": ["27682"]
+        },
+        {
+          "code": "13.10.10",
+          "name": "Asam Jujuhan",
+          "postalCodes": ["27684"]
+        },
+        {
+          "code": "13.10.11",
+          "name": "Koto Besar",
+          "postalCodes": ["27685"]
+        }
+      ]
+    },
+    {
+      "code": "13.11",
+      "name": "Kabupaten Solok Selatan",
+      "slug": "kabupaten-solok-selatan",
+      "type": "kabupaten",
+      "capital": "Padang Aro",
+      "districts": [
+        {
+          "code": "13.11.01",
+          "name": "Sangir",
+          "postalCodes": ["27778"]
+        },
+        {
+          "code": "13.11.02",
+          "name": "Sungai Pagu",
+          "postalCodes": ["27774"]
+        },
+        {
+          "code": "13.11.03",
+          "name": "Koto Parik Gadang Diateh",
+          "postalCodes": ["27775"]
+        },
+        {
+          "code": "13.11.04",
+          "name": "Sangir Jujuan",
+          "postalCodes": ["27773"]
+        },
+        {
+          "code": "13.11.05",
+          "name": "Sangir Batang Hari",
+          "postalCodes": ["27779"]
+        },
+        {
+          "code": "13.11.06",
+          "name": "Pauh Duo",
+          "postalCodes": ["27776"]
+        },
+        {
+          "code": "13.11.07",
+          "name": "Sangir Balai Janggo",
+          "postalCodes": ["27777"]
+        }
+      ]
+    },
+    {
+      "code": "13.12",
+      "name": "Kabupaten Pasaman Barat",
+      "slug": "kabupaten-pasaman-barat",
+      "type": "kabupaten",
+      "capital": "Simpang Ampek",
+      "districts": [
+        {
+          "code": "13.12.01",
+          "name": "Sungai Beremas",
+          "postalCodes": ["26573"]
+        },
+        {
+          "code": "13.12.02",
+          "name": "Lembah Melintang",
+          "postalCodes": ["26570"]
+        },
+        {
+          "code": "13.12.03",
+          "name": "Pasaman",
+          "postalCodes": ["26566"]
+        },
+        {
+          "code": "13.12.04",
+          "name": "Talamau",
+          "postalCodes": ["26561"]
+        },
+        {
+          "code": "13.12.05",
+          "name": "Kinali",
+          "postalCodes": ["26567"]
+        },
+        {
+          "code": "13.12.06",
+          "name": "Gunung Tuleh",
+          "postalCodes": ["26571"]
+        },
+        {
+          "code": "13.12.07",
+          "name": "Ranah Batahan",
+          "postalCodes": ["26366"]
+        },
+        {
+          "code": "13.12.08",
+          "name": "Koto Balingka",
+          "postalCodes": ["26572"]
+        },
+        {
+          "code": "13.12.09",
+          "name": "Sungai Aur",
+          "postalCodes": ["26574"]
+        },
+        {
+          "code": "13.12.10",
+          "name": "Luhak Nan Duo",
+          "postalCodes": ["26568"]
+        },
+        {
+          "code": "13.12.11",
+          "name": "Sasak Ranah Pasisie",
+          "postalCodes": []
+        }
+      ]
+    },
+    {
+      "code": "13.71",
+      "name": "Kota Padang",
+      "slug": "kota-padang",
+      "type": "kota",
+      "capital": "Padang",
+      "districts": [
+        {
+          "code": "13.71.01",
+          "name": "Padang Selatan",
+          "postalCodes": ["25211", "25212", "25213", "25214", "25215", "25216", "25217"]
+        },
+        {
+          "code": "13.71.02",
+          "name": "Padang Timur",
+          "postalCodes": ["25121", "25122", "25123", "25125", "25126", "25129"]
+        },
+        {
+          "code": "13.71.03",
+          "name": "Padang Barat",
+          "postalCodes": ["25111", "25112", "25114", "25115", "25117", "25118", "25119"]
+        },
+        {
+          "code": "13.71.04",
+          "name": "Padang Utara",
+          "postalCodes": ["25132", "25133", "25134", "25136", "25137", "25139"]
+        },
+        {
+          "code": "13.71.05",
+          "name": "Bungus Teluk Kabung",
+          "postalCodes": ["25237"]
+        },
+        {
+          "code": "13.71.06",
+          "name": "Lubuk Begalung",
+          "postalCodes": ["25221", "25222", "25223", "25224", "25225", "25226", "25227"]
+        },
+        {
+          "code": "13.71.07",
+          "name": "Lubuk Kilangan",
+          "postalCodes": ["25231", "25232", "25233", "25234", "25235", "25236", "25237"]
+        },
+        {
+          "code": "13.71.08",
+          "name": "Pauh",
+          "postalCodes": ["25161", "25162", "25163", "25164", "25166", "25168"]
+        },
+        {
+          "code": "13.71.09",
+          "name": "Kuranji",
+          "postalCodes": ["25151", "25152", "25153", "25154", "25155", "25156", "25157", "25158", "25159"]
+        },
+        {
+          "code": "13.71.10",
+          "name": "Nanggalo",
+          "postalCodes": ["25142", "25143", "25144", "25145", "25146", "25147"]
+        },
+        {
+          "code": "13.71.11",
+          "name": "Koto Tangah",
+          "postalCodes": ["25171", "25172", "25173", "25175", "25176"]
+        }
+      ]
+    },
+    {
+      "code": "13.72",
+      "name": "Kota Solok",
+      "slug": "kota-solok",
+      "type": "kota",
+      "capital": "Solok",
+      "districts": [
+        {
+          "code": "13.72.01",
+          "name": "Lubuk Sikarah",
+          "postalCodes": ["27311", "27312", "27313", "27314", "27315", "27316", "27317"]
+        },
+        {
+          "code": "13.72.02",
+          "name": "Tanjung Harapan",
+          "postalCodes": ["27321", "27322", "27323", "27324", "27325", "27326"]
+        }
+      ]
+    },
+    {
+      "code": "13.73",
+      "name": "Kota Sawahlunto",
+      "slug": "kota-sawahlunto",
+      "type": "kota",
+      "capital": "Sawahlunto",
+      "districts": [
+        {
+          "code": "13.73.01",
+          "name": "Lembah Segar",
+          "postalCodes": ["27411", "27412", "27413", "27415", "27416", "27418", "27419"]
+        },
+        {
+          "code": "13.73.02",
+          "name": "Barangin",
+          "postalCodes": ["27421", "27422", "27423", "27424", "27425", "27427"]
+        },
+        {
+          "code": "13.73.03",
+          "name": "Silungkang",
+          "postalCodes": ["27431", "27432", "27433", "27434", "27435"]
+        },
+        {
+          "code": "13.73.04",
+          "name": "Talawi",
+          "postalCodes": ["27441", "27442", "27443", "27444", "27445", "27446", "27447", "27448", "27449"]
+        }
+      ]
+    },
+    {
+      "code": "13.74",
+      "name": "Kota Padang Panjang",
+      "slug": "kota-padang-panjang",
+      "type": "kota",
+      "capital": "Padangpanjang",
+      "districts": [
+        {
+          "code": "13.74.01",
+          "name": "Padang Panjang Timur",
+          "postalCodes": ["27121", "27122", "27123", "27124", "27125", "27126", "27127", "27128"]
+        },
+        {
+          "code": "13.74.02",
+          "name": "Padang Panjang Barat",
+          "postalCodes": ["27111", "27112", "27113", "27114", "27115", "27116", "27117", "27118"]
+        }
+      ]
+    },
+    {
+      "code": "13.75",
+      "name": "Kota Bukittinggi",
+      "slug": "kota-bukittinggi",
+      "type": "kota",
+      "capital": "Bukittinggi",
+      "districts": [
+        {
+          "code": "13.75.01",
+          "name": "Guguak Panjang",
+          "postalCodes": ["26111", "26112", "26113", "26114", "26115", "26116", "26117"]
+        },
+        {
+          "code": "13.75.02",
+          "name": "Mandiangin Koto Selayan",
+          "postalCodes": []
+        },
+        {
+          "code": "13.75.03",
+          "name": "Aur Birugo Tigo Baleh",
+          "postalCodes": ["26131", "26132", "26133", "26134", "26135", "26136", "26137", "26138"]
+        }
+      ]
+    },
+    {
+      "code": "13.76",
+      "name": "Kota Payakumbuh",
+      "slug": "kota-payakumbuh",
+      "type": "kota",
+      "capital": "Payakumbuh",
+      "districts": [
+        {
+          "code": "13.76.01",
+          "name": "Payakumbuh Barat",
+          "postalCodes": ["26221", "26222", "26223", "26224", "26225", "26226", "26229"]
+        },
+        {
+          "code": "13.76.02",
+          "name": "Payakumbuh Utara",
+          "postalCodes": ["26211", "26212", "26213", "26214", "26215", "26216", "26217", "26218"]
+        },
+        {
+          "code": "13.76.03",
+          "name": "Payakumbuh Timur",
+          "postalCodes": ["26231", "26232", "26233", "26235", "26236", "26237"]
+        },
+        {
+          "code": "13.76.04",
+          "name": "Lamposi Tigo Nagori",
+          "postalCodes": ["26219"]
+        },
+        {
+          "code": "13.76.05",
+          "name": "Payakumbuh Selatan",
+          "postalCodes": ["26226", "26227", "26228"]
+        }
+      ]
+    },
+    {
+      "code": "13.77",
+      "name": "Kota Pariaman",
+      "slug": "kota-pariaman",
+      "type": "kota",
+      "capital": "Pariaman",
+      "districts": [
+        {
+          "code": "13.77.01",
+          "name": "Pariaman Tengah",
+          "postalCodes": ["25511", "25512", "25513", "25514", "25515", "25516", "25517", "25518", "25519"]
+        },
+        {
+          "code": "13.77.02",
+          "name": "Pariaman Utara",
+          "postalCodes": ["25521", "25522", "25523", "25524", "25526", "25529"]
+        },
+        {
+          "code": "13.77.03",
+          "name": "Pariaman Selatan",
+          "postalCodes": ["25531", "25532", "25533", "25536", "25537", "25538", "25539"]
+        },
+        {
+          "code": "13.77.04",
+          "name": "Pariaman Timur",
+          "postalCodes": ["25516", "25519", "25523", "25524", "25531", "25534", "25535", "25536"]
+        }
+      ]
+    }
+  ]
+}

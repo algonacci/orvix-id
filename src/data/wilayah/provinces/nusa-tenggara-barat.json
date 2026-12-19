@@ -1,0 +1,678 @@
+{
+  "code": "52",
+  "name": "Nusa Tenggara Barat",
+  "slug": "nusa-tenggara-barat",
+  "capital": "Mataram",
+  "regencies": [
+    {
+      "code": "52.01",
+      "name": "Kabupaten Lombok Barat",
+      "slug": "kabupaten-lombok-barat",
+      "type": "kabupaten",
+      "capital": "Gerung",
+      "districts": [
+        {
+          "code": "52.01.01",
+          "name": "Gerung",
+          "postalCodes": ["83363"]
+        },
+        {
+          "code": "52.01.02",
+          "name": "Kediri",
+          "postalCodes": ["83362"]
+        },
+        {
+          "code": "52.01.03",
+          "name": "Narmada",
+          "postalCodes": ["83370"]
+        },
+        {
+          "code": "52.01.07",
+          "name": "Sekotong",
+          "postalCodes": ["83365"]
+        },
+        {
+          "code": "52.01.08",
+          "name": "Labuapi",
+          "postalCodes": ["83361"]
+        },
+        {
+          "code": "52.01.09",
+          "name": "Gunungsari",
+          "postalCodes": ["83351"]
+        },
+        {
+          "code": "52.01.12",
+          "name": "Lingsar",
+          "postalCodes": ["83371"]
+        },
+        {
+          "code": "52.01.13",
+          "name": "Lembar",
+          "postalCodes": ["83364"]
+        },
+        {
+          "code": "52.01.14",
+          "name": "Batu Layar",
+          "postalCodes": ["83355"]
+        },
+        {
+          "code": "52.01.15",
+          "name": "Kuripan",
+          "postalCodes": ["83360"]
+        }
+      ]
+    },
+    {
+      "code": "52.02",
+      "name": "Kabupaten Lombok Tengah",
+      "slug": "kabupaten-lombok-tengah",
+      "type": "kabupaten",
+      "capital": "Praya",
+      "districts": [
+        {
+          "code": "52.02.01",
+          "name": "Praya",
+          "postalCodes": ["83511", "83512", "83514", "83515", "83516", "83518", "83519", "83521", "83522"]
+        },
+        {
+          "code": "52.02.02",
+          "name": "Jonggat",
+          "postalCodes": ["83561"]
+        },
+        {
+          "code": "52.02.03",
+          "name": "Batukliang",
+          "postalCodes": ["83552"]
+        },
+        {
+          "code": "52.02.04",
+          "name": "Pujut",
+          "postalCodes": ["83573"]
+        },
+        {
+          "code": "52.02.05",
+          "name": "Praya Barat",
+          "postalCodes": ["83572"]
+        },
+        {
+          "code": "52.02.06",
+          "name": "Praya Timur",
+          "postalCodes": ["83581"]
+        },
+        {
+          "code": "52.02.07",
+          "name": "Janapria",
+          "postalCodes": ["83554"]
+        },
+        {
+          "code": "52.02.08",
+          "name": "Pringgarata",
+          "postalCodes": ["83562"]
+        },
+        {
+          "code": "52.02.09",
+          "name": "Kopang",
+          "postalCodes": ["83553"]
+        },
+        {
+          "code": "52.02.10",
+          "name": "Praya Tengah",
+          "postalCodes": ["83513", "83523", "83582"]
+        },
+        {
+          "code": "52.02.11",
+          "name": "Praya Barat Daya",
+          "postalCodes": ["83571", "83582"]
+        },
+        {
+          "code": "52.02.12",
+          "name": "Batukliang Utara",
+          "postalCodes": ["83550"]
+        }
+      ]
+    },
+    {
+      "code": "52.03",
+      "name": "Kabupaten Lombok Timur",
+      "slug": "kabupaten-lombok-timur",
+      "type": "kabupaten",
+      "capital": "Selong",
+      "districts": [
+        {
+          "code": "52.03.01",
+          "name": "Keruak",
+          "postalCodes": ["83673"]
+        },
+        {
+          "code": "52.03.02",
+          "name": "Sakra",
+          "postalCodes": ["83671"]
+        },
+        {
+          "code": "52.03.03",
+          "name": "Terara",
+          "postalCodes": ["83664"]
+        },
+        {
+          "code": "52.03.04",
+          "name": "Sikur",
+          "postalCodes": ["83662"]
+        },
+        {
+          "code": "52.03.05",
+          "name": "Masbagik",
+          "postalCodes": ["83661"]
+        },
+        {
+          "code": "52.03.06",
+          "name": "Sukamulia",
+          "postalCodes": ["83652"]
+        },
+        {
+          "code": "52.03.07",
+          "name": "Selong",
+          "postalCodes": ["83611", "83612", "83613", "83617", "83618", "83619"]
+        },
+        {
+          "code": "52.03.08",
+          "name": "Pringgabaya",
+          "postalCodes": ["83654"]
+        },
+        {
+          "code": "52.03.09",
+          "name": "Aikmel",
+          "postalCodes": ["83653"]
+        },
+        {
+          "code": "52.03.10",
+          "name": "Sambelia",
+          "postalCodes": ["83656"]
+        },
+        {
+          "code": "52.03.11",
+          "name": "Montong Gading",
+          "postalCodes": ["83663"]
+        },
+        {
+          "code": "52.03.12",
+          "name": "Pringgasela",
+          "postalCodes": ["83660"]
+        },
+        {
+          "code": "52.03.13",
+          "name": "Suralaga",
+          "postalCodes": ["83651"]
+        },
+        {
+          "code": "52.03.14",
+          "name": "Wanasaba",
+          "postalCodes": ["83650"]
+        },
+        {
+          "code": "52.03.15",
+          "name": "Sembalun",
+          "postalCodes": ["83657"]
+        },
+        {
+          "code": "52.03.16",
+          "name": "Suwela",
+          "postalCodes": ["83655"]
+        },
+        {
+          "code": "52.03.17",
+          "name": "Labuhan Haji",
+          "postalCodes": ["83614", "83615", "83616", "83617"]
+        },
+        {
+          "code": "52.03.18",
+          "name": "Sakra Timur",
+          "postalCodes": ["83674"]
+        },
+        {
+          "code": "52.03.19",
+          "name": "Sakra Barat",
+          "postalCodes": ["83670"]
+        },
+        {
+          "code": "52.03.20",
+          "name": "Jerowaru",
+          "postalCodes": ["83672"]
+        },
+        {
+          "code": "52.03.21",
+          "name": "Lenek",
+          "postalCodes": ["83653"]
+        }
+      ]
+    },
+    {
+      "code": "52.04",
+      "name": "Kabupaten Sumbawa",
+      "slug": "kabupaten-sumbawa",
+      "type": "kabupaten",
+      "capital": "Sumbawa Besar",
+      "districts": [
+        {
+          "code": "52.04.02",
+          "name": "Lunyuk",
+          "postalCodes": ["84373"]
+        },
+        {
+          "code": "52.04.05",
+          "name": "Alas",
+          "postalCodes": ["84353"]
+        },
+        {
+          "code": "52.04.06",
+          "name": "Utan",
+          "postalCodes": ["84351"]
+        },
+        {
+          "code": "52.04.07",
+          "name": "Batu Lanteh",
+          "postalCodes": ["84361"]
+        },
+        {
+          "code": "52.04.08",
+          "name": "Sumbawa",
+          "postalCodes": ["84311", "84312", "84313", "84314", "84315", "84316", "84317", "84318"]
+        },
+        {
+          "code": "52.04.09",
+          "name": "Moyo Hilir",
+          "postalCodes": ["84381"]
+        },
+        {
+          "code": "52.04.10",
+          "name": "Moyo Hulu",
+          "postalCodes": ["84371"]
+        },
+        {
+          "code": "52.04.11",
+          "name": "Ropang",
+          "postalCodes": ["84375"]
+        },
+        {
+          "code": "52.04.12",
+          "name": "Lape",
+          "postalCodes": ["84382"]
+        },
+        {
+          "code": "52.04.13",
+          "name": "Plampang",
+          "postalCodes": ["84386"]
+        },
+        {
+          "code": "52.04.14",
+          "name": "Empang",
+          "postalCodes": ["84384"]
+        },
+        {
+          "code": "52.04.17",
+          "name": "Alas Barat",
+          "postalCodes": ["84354"]
+        },
+        {
+          "code": "52.04.18",
+          "name": "Labuhan Badas",
+          "postalCodes": ["84316"]
+        },
+        {
+          "code": "52.04.19",
+          "name": "Labangka",
+          "postalCodes": ["84383"]
+        },
+        {
+          "code": "52.04.20",
+          "name": "Buer",
+          "postalCodes": ["84355"]
+        },
+        {
+          "code": "52.04.21",
+          "name": "Rhee",
+          "postalCodes": ["84352"]
+        },
+        {
+          "code": "52.04.22",
+          "name": "Unter Iwes",
+          "postalCodes": ["84310"]
+        },
+        {
+          "code": "52.04.23",
+          "name": "Moyo Utara",
+          "postalCodes": ["84380"]
+        },
+        {
+          "code": "52.04.24",
+          "name": "Maronge",
+          "postalCodes": ["84387"]
+        },
+        {
+          "code": "52.04.25",
+          "name": "Tarano",
+          "postalCodes": ["84385"]
+        },
+        {
+          "code": "52.04.26",
+          "name": "Lopok",
+          "postalCodes": ["84388"]
+        },
+        {
+          "code": "52.04.27",
+          "name": "Lenangguar",
+          "postalCodes": ["84370"]
+        },
+        {
+          "code": "52.04.28",
+          "name": "Orong Telu",
+          "postalCodes": ["84374"]
+        },
+        {
+          "code": "52.04.29",
+          "name": "Lantung",
+          "postalCodes": ["84372"]
+        }
+      ]
+    },
+    {
+      "code": "52.05",
+      "name": "Kabupaten Dompu",
+      "slug": "kabupaten-dompu",
+      "type": "kabupaten",
+      "capital": "Dompu",
+      "districts": [
+        {
+          "code": "52.05.01",
+          "name": "Dompu",
+          "postalCodes": ["84211", "84212", "84213", "84214", "84217", "84219"]
+        },
+        {
+          "code": "52.05.02",
+          "name": "Kempo",
+          "postalCodes": ["84261"]
+        },
+        {
+          "code": "52.05.04",
+          "name": "Kilo",
+          "postalCodes": ["84252"]
+        },
+        {
+          "code": "52.05.05",
+          "name": "Woja",
+          "postalCodes": ["84216", "84218", "84219", "84251"]
+        },
+        {
+          "code": "52.05.06",
+          "name": "Pekat",
+          "postalCodes": ["84260"]
+        },
+        {
+          "code": "52.05.07",
+          "name": "Manggalewa",
+          "postalCodes": ["84253"]
+        },
+        {
+          "code": "52.05.08",
+          "name": "Pajo",
+          "postalCodes": ["84272"]
+        }
+      ]
+    },
+    {
+      "code": "52.06",
+      "name": "Kabupaten Bima",
+      "slug": "kabupaten-bima",
+      "type": "kabupaten",
+      "capital": "Woha",
+      "districts": [
+        {
+          "code": "52.06.01",
+          "name": "Monta",
+          "postalCodes": ["84172"]
+        },
+        {
+          "code": "52.06.02",
+          "name": "Bolo",
+          "postalCodes": ["84161"]
+        },
+        {
+          "code": "52.06.03",
+          "name": "Woha",
+          "postalCodes": ["84171"]
+        },
+        {
+          "code": "52.06.04",
+          "name": "Belo",
+          "postalCodes": ["84173"]
+        },
+        {
+          "code": "52.06.05",
+          "name": "Wawo",
+          "postalCodes": ["84184"]
+        },
+        {
+          "code": "52.06.06",
+          "name": "Sape",
+          "postalCodes": ["84183"]
+        },
+        {
+          "code": "52.06.07",
+          "name": "Wera",
+          "postalCodes": ["84152"]
+        },
+        {
+          "code": "52.06.08",
+          "name": "Donggo",
+          "postalCodes": ["84162"]
+        },
+        {
+          "code": "52.06.09",
+          "name": "Sanggar",
+          "postalCodes": ["84191"]
+        },
+        {
+          "code": "52.06.10",
+          "name": "Ambalawi",
+          "postalCodes": ["84153"]
+        },
+        {
+          "code": "52.06.11",
+          "name": "Langgudu",
+          "postalCodes": ["84180"]
+        },
+        {
+          "code": "52.06.12",
+          "name": "Lambu",
+          "postalCodes": ["84182"]
+        },
+        {
+          "code": "52.06.13",
+          "name": "Madapangga",
+          "postalCodes": ["84111"]
+        },
+        {
+          "code": "52.06.14",
+          "name": "Tambora",
+          "postalCodes": ["84190"]
+        },
+        {
+          "code": "52.06.15",
+          "name": "Soromandi",
+          "postalCodes": ["84163"]
+        },
+        {
+          "code": "52.06.16",
+          "name": "Parado",
+          "postalCodes": ["84170"]
+        },
+        {
+          "code": "52.06.17",
+          "name": "Lambitu",
+          "postalCodes": ["84181"]
+        },
+        {
+          "code": "52.06.18",
+          "name": "Palibelo",
+          "postalCodes": ["84174"]
+        }
+      ]
+    },
+    {
+      "code": "52.07",
+      "name": "Kabupaten Sumbawa Barat",
+      "slug": "kabupaten-sumbawa-barat",
+      "type": "kabupaten",
+      "capital": "Taliwang",
+      "districts": [
+        {
+          "code": "52.07.01",
+          "name": "Jereweh",
+          "postalCodes": ["84456"]
+        },
+        {
+          "code": "52.07.02",
+          "name": "Taliwang",
+          "postalCodes": ["84452"]
+        },
+        {
+          "code": "52.07.03",
+          "name": "Seteluk",
+          "postalCodes": ["84453"]
+        },
+        {
+          "code": "52.07.04",
+          "name": "Sekongkang",
+          "postalCodes": ["84457"]
+        },
+        {
+          "code": "52.07.05",
+          "name": "Brang Rea",
+          "postalCodes": ["84455", "84458"]
+        },
+        {
+          "code": "52.07.06",
+          "name": "Poto Tano",
+          "postalCodes": ["84454"]
+        },
+        {
+          "code": "52.07.07",
+          "name": "Brang Ene",
+          "postalCodes": ["84455"]
+        },
+        {
+          "code": "52.07.08",
+          "name": "Maluk",
+          "postalCodes": ["84459"]
+        }
+      ]
+    },
+    {
+      "code": "52.08",
+      "name": "Kabupaten Lombok Utara",
+      "slug": "kabupaten-lombok-utara",
+      "type": "kabupaten",
+      "capital": "Tanjung",
+      "districts": [
+        {
+          "code": "52.08.01",
+          "name": "Tanjung",
+          "postalCodes": ["83350"]
+        },
+        {
+          "code": "52.08.02",
+          "name": "Gangga",
+          "postalCodes": ["83353"]
+        },
+        {
+          "code": "52.08.03",
+          "name": "Kayangan",
+          "postalCodes": ["83356"]
+        },
+        {
+          "code": "52.08.04",
+          "name": "Bayan",
+          "postalCodes": ["83354"]
+        },
+        {
+          "code": "52.08.05",
+          "name": "Pemenang",
+          "postalCodes": ["83352"]
+        }
+      ]
+    },
+    {
+      "code": "52.71",
+      "name": "Kota Mataram",
+      "slug": "kota-mataram",
+      "type": "kota",
+      "capital": "Mataram",
+      "districts": [
+        {
+          "code": "52.71.01",
+          "name": "Ampenan",
+          "postalCodes": ["83112", "83113", "83114", "83118", "83511"]
+        },
+        {
+          "code": "52.71.02",
+          "name": "Mataram",
+          "postalCodes": ["83117", "83121", "83127"]
+        },
+        {
+          "code": "52.71.03",
+          "name": "Cakranegara",
+          "postalCodes": ["83238", "83239"]
+        },
+        {
+          "code": "52.71.04",
+          "name": "Sekarbela",
+          "postalCodes": ["83115", "83116"]
+        },
+        {
+          "code": "52.71.05",
+          "name": "Selaparang",
+          "postalCodes": []
+        },
+        {
+          "code": "52.71.06",
+          "name": "Sandubaya",
+          "postalCodes": ["83232", "83233", "83236", "83237"]
+        }
+      ]
+    },
+    {
+      "code": "52.72",
+      "name": "Kota Bima",
+      "slug": "kota-bima",
+      "type": "kota",
+      "capital": "Bima",
+      "districts": [
+        {
+          "code": "52.72.01",
+          "name": "Rasanae Barat",
+          "postalCodes": ["84111", "84116", "84117", "84118", "84119"]
+        },
+        {
+          "code": "52.72.02",
+          "name": "Rasanae Timur",
+          "postalCodes": ["84114", "84119"]
+        },
+        {
+          "code": "52.72.03",
+          "name": "Asakota",
+          "postalCodes": ["84119"]
+        },
+        {
+          "code": "52.72.04",
+          "name": "Raba",
+          "postalCodes": ["84113", "84115", "84119"]
+        },
+        {
+          "code": "52.72.05",
+          "name": "Mpunda",
+          "postalCodes": ["84111", "84112", "84115", "84119"]
+        }
+      ]
+    }
+  ]
+}

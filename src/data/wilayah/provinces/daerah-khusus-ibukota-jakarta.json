@@ -1,0 +1,282 @@
+{
+  "code": "31",
+  "name": "Daerah Khusus Ibukota Jakarta",
+  "slug": "daerah-khusus-ibukota-jakarta",
+  "capital": "Jakarta",
+  "regencies": [
+    {
+      "code": "31.01",
+      "name": "Kabupaten Administrasi Kepulauan Seribu",
+      "slug": "kabupaten-administrasi-kepulauan-seribu",
+      "type": "kabupaten",
+      "capital": "Pulau Pramuka",
+      "districts": [
+        {
+          "code": "31.01.01",
+          "name": "Kepulauan Seribu Utara",
+          "postalCodes": ["14530", "14540"]
+        },
+        {
+          "code": "31.01.02",
+          "name": "Kepulauan Seribu Selatan",
+          "postalCodes": ["14510", "14520"]
+        }
+      ]
+    },
+    {
+      "code": "31.71",
+      "name": "Kota Administrasi Jakarta Pusat",
+      "slug": "kota-administrasi-jakarta-pusat",
+      "type": "kota",
+      "capital": "Menteng",
+      "districts": [
+        {
+          "code": "31.71.01",
+          "name": "Gambir",
+          "postalCodes": ["10110", "10120", "10130", "10140", "10150", "10160"]
+        },
+        {
+          "code": "31.71.02",
+          "name": "Sawah Besar",
+          "postalCodes": ["10710", "10720", "10730", "10740", "10750"]
+        },
+        {
+          "code": "31.71.03",
+          "name": "Kemayoran",
+          "postalCodes": ["10610", "10620", "10630", "10640", "10650"]
+        },
+        {
+          "code": "31.71.04",
+          "name": "Senen",
+          "postalCodes": ["10410", "10420", "10430", "10440", "10450", "10460"]
+        },
+        {
+          "code": "31.71.05",
+          "name": "Cempaka Putih",
+          "postalCodes": ["10510", "10520", "10570"]
+        },
+        {
+          "code": "31.71.06",
+          "name": "Menteng",
+          "postalCodes": ["10310", "10320", "10330", "10340", "10350"]
+        },
+        {
+          "code": "31.71.07",
+          "name": "Tanah Abang",
+          "postalCodes": ["10210", "10220", "10230", "10240", "10250", "10260", "10270"]
+        },
+        {
+          "code": "31.71.08",
+          "name": "Johar Baru",
+          "postalCodes": ["10530", "10540", "10550", "10560"]
+        }
+      ]
+    },
+    {
+      "code": "31.72",
+      "name": "Kota Administrasi Jakarta Utara",
+      "slug": "kota-administrasi-jakarta-utara",
+      "type": "kota",
+      "capital": "Koja",
+      "districts": [
+        {
+          "code": "31.72.01",
+          "name": "Penjaringan",
+          "postalCodes": ["14440", "14450", "14460", "14470"]
+        },
+        {
+          "code": "31.72.02",
+          "name": "Tanjung Priok",
+          "postalCodes": ["14310", "14320", "14330", "14340", "14350", "14360", "14370"]
+        },
+        {
+          "code": "31.72.03",
+          "name": "Koja",
+          "postalCodes": ["14210", "14230", "14260", "14270"]
+        },
+        {
+          "code": "31.72.04",
+          "name": "Cilincing",
+          "postalCodes": ["14110", "14120", "14130", "14140", "14150"]
+        },
+        {
+          "code": "31.72.05",
+          "name": "Pademangan",
+          "postalCodes": ["14410", "14420", "14430"]
+        },
+        {
+          "code": "31.72.06",
+          "name": "Kelapa Gading",
+          "postalCodes": ["14240", "14250"]
+        }
+      ]
+    },
+    {
+      "code": "31.73",
+      "name": "Kota Administrasi Jakarta Barat",
+      "slug": "kota-administrasi-jakarta-barat",
+      "type": "kota",
+      "capital": "Kembangan",
+      "districts": [
+        {
+          "code": "31.73.01",
+          "name": "Cengkareng",
+          "postalCodes": ["11710", "11720", "11730", "11740", "11750"]
+        },
+        {
+          "code": "31.73.02",
+          "name": "Grogol Petamburan",
+          "postalCodes": ["11440", "11450", "11460", "11470"]
+        },
+        {
+          "code": "31.73.03",
+          "name": "Taman Sari",
+          "postalCodes": ["11110", "11120", "11130", "11140", "11150", "11160", "11170", "11180"]
+        },
+        {
+          "code": "31.73.04",
+          "name": "Tambora",
+          "postalCodes": ["11210", "11220", "11230", "11240", "11250", "11260", "11270", "11310", "11320", "11330"]
+        },
+        {
+          "code": "31.73.05",
+          "name": "Kebon Jeruk",
+          "postalCodes": ["11510", "11520", "11530", "11540", "11550", "11560"]
+        },
+        {
+          "code": "31.73.06",
+          "name": "Kalideres",
+          "postalCodes": ["11810", "11820", "11830", "11840", "11850"]
+        },
+        {
+          "code": "31.73.07",
+          "name": "Pal Merah",
+          "postalCodes": ["11410", "11420", "11430", "11480"]
+        },
+        {
+          "code": "31.73.08",
+          "name": "Kembangan",
+          "postalCodes": ["11610", "11620", "11630", "11640", "11650"]
+        }
+      ]
+    },
+    {
+      "code": "31.74",
+      "name": "Kota Administrasi Jakarta Selatan",
+      "slug": "kota-administrasi-jakarta-selatan",
+      "type": "kota",
+      "capital": "Kebayoran Baru",
+      "districts": [
+        {
+          "code": "31.74.01",
+          "name": "Tebet",
+          "postalCodes": ["12810", "12820", "12830", "12840", "12850", "12860", "12870"]
+        },
+        {
+          "code": "31.74.02",
+          "name": "Setiabudi",
+          "postalCodes": ["12910", "12920", "12930", "12940", "12950", "12960", "12970", "12980"]
+        },
+        {
+          "code": "31.74.03",
+          "name": "Mampang Prapatan",
+          "postalCodes": ["12710", "12720", "12730", "12790"]
+        },
+        {
+          "code": "31.74.04",
+          "name": "Pasar Minggu",
+          "postalCodes": ["12510", "12520", "12540", "12550", "12560"]
+        },
+        {
+          "code": "31.74.05",
+          "name": "Kebayoran Lama",
+          "postalCodes": ["12210", "12220", "12230", "12240", "12310"]
+        },
+        {
+          "code": "31.74.06",
+          "name": "Cilandak",
+          "postalCodes": ["12410", "12420", "12430", "12440", "12450"]
+        },
+        {
+          "code": "31.74.07",
+          "name": "Kebayoran Baru",
+          "postalCodes": ["12110", "12120", "12130", "12140", "12150", "12160", "12170", "12180", "12190"]
+        },
+        {
+          "code": "31.74.08",
+          "name": "Pancoran",
+          "postalCodes": ["12740", "12750", "12760", "12770", "12780"]
+        },
+        {
+          "code": "31.74.09",
+          "name": "Jagakarsa",
+          "postalCodes": ["12530", "12620", "12630", "12640"]
+        },
+        {
+          "code": "31.74.10",
+          "name": "Pesanggrahan",
+          "postalCodes": ["12250", "12260", "12270", "12320", "12330"]
+        }
+      ]
+    },
+    {
+      "code": "31.75",
+      "name": "Kota Administrasi Jakarta Timur",
+      "slug": "kota-administrasi-jakarta-timur",
+      "type": "kota",
+      "capital": "Cakung",
+      "districts": [
+        {
+          "code": "31.75.01",
+          "name": "Matraman",
+          "postalCodes": ["13110", "13120", "13130", "13140", "13150"]
+        },
+        {
+          "code": "31.75.02",
+          "name": "Pulogadung",
+          "postalCodes": ["13210", "13220", "13230", "13240", "13250", "13260"]
+        },
+        {
+          "code": "31.75.03",
+          "name": "Jatinegara",
+          "postalCodes": ["13310", "13320", "13330", "13340", "13350", "13410", "13420"]
+        },
+        {
+          "code": "31.75.04",
+          "name": "Kramatjati",
+          "postalCodes": ["13510", "13520", "13530", "13540", "13550", "13630", "13640"]
+        },
+        {
+          "code": "31.75.05",
+          "name": "Pasar Rebo",
+          "postalCodes": ["13710", "13760", "13770", "13780", "13790"]
+        },
+        {
+          "code": "31.75.06",
+          "name": "Cakung",
+          "postalCodes": ["13910", "13920", "13930", "13940", "13950", "13960"]
+        },
+        {
+          "code": "31.75.07",
+          "name": "Duren Sawit",
+          "postalCodes": ["13430", "13440", "13450", "13460", "13470"]
+        },
+        {
+          "code": "31.75.08",
+          "name": "Makasar",
+          "postalCodes": ["13560", "13570", "13610", "13620", "13650"]
+        },
+        {
+          "code": "31.75.09",
+          "name": "Ciracas",
+          "postalCodes": ["13720", "13730", "13740", "13750", "13830"]
+        },
+        {
+          "code": "31.75.10",
+          "name": "Cipayung",
+          "postalCodes": ["13810", "13820", "13840", "13850", "13860", "13870", "13880", "13890"]
+        }
+      ]
+    }
+  ]
+}

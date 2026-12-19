@@ -1,0 +1,614 @@
+{
+  "code": "91",
+  "name": "Papua",
+  "slug": "papua",
+  "capital": "Jayapura",
+  "regencies": [
+    {
+      "code": "91.03",
+      "name": "Kabupaten Jayapura",
+      "slug": "kabupaten-jayapura",
+      "type": "kabupaten",
+      "capital": "Sentani",
+      "districts": [
+        {
+          "code": "91.03.01",
+          "name": "Sentani",
+          "postalCodes": ["99352"]
+        },
+        {
+          "code": "91.03.02",
+          "name": "Sentani Timur",
+          "postalCodes": ["99359"]
+        },
+        {
+          "code": "91.03.03",
+          "name": "Depapre",
+          "postalCodes": ["99353"]
+        },
+        {
+          "code": "91.03.04",
+          "name": "Sentani Barat",
+          "postalCodes": ["99358"]
+        },
+        {
+          "code": "91.03.05",
+          "name": "Kemtuk",
+          "postalCodes": ["99366"]
+        },
+        {
+          "code": "91.03.06",
+          "name": "Kemtuk Gresi",
+          "postalCodes": ["99367"]
+        },
+        {
+          "code": "91.03.07",
+          "name": "Nimboran",
+          "postalCodes": ["99361"]
+        },
+        {
+          "code": "91.03.08",
+          "name": "Nimbokrang",
+          "postalCodes": ["99362"]
+        },
+        {
+          "code": "91.03.09",
+          "name": "Unurum Guay",
+          "postalCodes": ["99356"]
+        },
+        {
+          "code": "91.03.10",
+          "name": "Demta",
+          "postalCodes": ["99354"]
+        },
+        {
+          "code": "91.03.11",
+          "name": "Kaureh",
+          "postalCodes": ["99364"]
+        },
+        {
+          "code": "91.03.12",
+          "name": "Ebungfao",
+          "postalCodes": ["99351"]
+        },
+        {
+          "code": "91.03.13",
+          "name": "Waibu",
+          "postalCodes": ["99368"]
+        },
+        {
+          "code": "91.03.14",
+          "name": "Nambluong",
+          "postalCodes": ["99360"]
+        },
+        {
+          "code": "91.03.15",
+          "name": "Yapsi",
+          "postalCodes": ["99365"]
+        },
+        {
+          "code": "91.03.16",
+          "name": "Airu",
+          "postalCodes": ["99363"]
+        },
+        {
+          "code": "91.03.17",
+          "name": "Raveni Rara",
+          "postalCodes": ["99350"]
+        },
+        {
+          "code": "91.03.18",
+          "name": "Gresi Selatan",
+          "postalCodes": ["99357"]
+        },
+        {
+          "code": "91.03.19",
+          "name": "Yokari",
+          "postalCodes": ["99355"]
+        }
+      ]
+    },
+    {
+      "code": "91.05",
+      "name": "Kabupaten Kepulauan Yapen",
+      "slug": "kabupaten-kepulauan-yapen",
+      "type": "kabupaten",
+      "capital": "Serui",
+      "districts": [
+        {
+          "code": "91.05.01",
+          "name": "Yapen Selatan",
+          "postalCodes": ["98612", "98613", "98614", "98615", "98616", "98617", "98621", "98622", "98623", "98624", "98625", "98626", "98627"]
+        },
+        {
+          "code": "91.05.02",
+          "name": "Yapen Barat",
+          "postalCodes": ["98648"]
+        },
+        {
+          "code": "91.05.03",
+          "name": "Yapen Timur",
+          "postalCodes": ["98644"]
+        },
+        {
+          "code": "91.05.04",
+          "name": "Angkaisera",
+          "postalCodes": ["98655"]
+        },
+        {
+          "code": "91.05.05",
+          "name": "Poom",
+          "postalCodes": ["98652"]
+        },
+        {
+          "code": "91.05.06",
+          "name": "Kosiwo",
+          "postalCodes": ["98632"]
+        },
+        {
+          "code": "91.05.07",
+          "name": "Yapen Utara",
+          "postalCodes": ["98645"]
+        },
+        {
+          "code": "91.05.08",
+          "name": "Raimbawi",
+          "postalCodes": ["98641"]
+        },
+        {
+          "code": "91.05.09",
+          "name": "Teluk Ampimoi",
+          "postalCodes": ["98642"]
+        },
+        {
+          "code": "91.05.10",
+          "name": "Kepulauan Ambai",
+          "postalCodes": ["98653"]
+        },
+        {
+          "code": "91.05.11",
+          "name": "Wonawa",
+          "postalCodes": ["98647"]
+        },
+        {
+          "code": "91.05.12",
+          "name": "Windesi",
+          "postalCodes": ["98651"]
+        },
+        {
+          "code": "91.05.13",
+          "name": "Pulau Kurudu",
+          "postalCodes": ["98643"]
+        },
+        {
+          "code": "91.05.14",
+          "name": "Pulau Yerui",
+          "postalCodes": ["98646"]
+        },
+        {
+          "code": "91.05.15",
+          "name": "Anotaurei",
+          "postalCodes": ["98631"]
+        },
+        {
+          "code": "91.05.16",
+          "name": "Yawakukat",
+          "postalCodes": ["98654"]
+        },
+        {
+          "code": "91.05.17",
+          "name": "Nusawani",
+          "postalCodes": ["98653"]
+        }
+      ]
+    },
+    {
+      "code": "91.06",
+      "name": "Kabupaten Biak Numfor",
+      "slug": "kabupaten-biak-numfor",
+      "type": "kabupaten",
+      "capital": "Biak",
+      "districts": [
+        {
+          "code": "91.06.01",
+          "name": "Biak Kota",
+          "postalCodes": ["98511", "98512", "98513", "98514", "98515", "98516", "98517", "98518", "98519", "98521", "98522", "98523", "98524", "98525", "98526", "98527", "98528", "98529", "98531", "98532", "98533", "98534"]
+        },
+        {
+          "code": "91.06.02",
+          "name": "Biak Utara",
+          "postalCodes": ["98544"]
+        },
+        {
+          "code": "91.06.03",
+          "name": "Biak Timur",
+          "postalCodes": ["98541"]
+        },
+        {
+          "code": "91.06.04",
+          "name": "Numfor Barat",
+          "postalCodes": ["98564"]
+        },
+        {
+          "code": "91.06.05",
+          "name": "Numfor Timur",
+          "postalCodes": ["98562"]
+        },
+        {
+          "code": "91.06.08",
+          "name": "Biak Barat",
+          "postalCodes": ["98545"]
+        },
+        {
+          "code": "91.06.09",
+          "name": "Warsa",
+          "postalCodes": ["98553"]
+        },
+        {
+          "code": "91.06.10",
+          "name": "Padaido",
+          "postalCodes": ["98556"]
+        },
+        {
+          "code": "91.06.11",
+          "name": "Yendidori",
+          "postalCodes": ["98547"]
+        },
+        {
+          "code": "91.06.12",
+          "name": "Samofa",
+          "postalCodes": ["98551"]
+        },
+        {
+          "code": "91.06.13",
+          "name": "Yawosi",
+          "postalCodes": ["98552"]
+        },
+        {
+          "code": "91.06.14",
+          "name": "Andey",
+          "postalCodes": ["98543"]
+        },
+        {
+          "code": "91.06.15",
+          "name": "Swandiwe",
+          "postalCodes": ["98546"]
+        },
+        {
+          "code": "91.06.16",
+          "name": "Bruyadori",
+          "postalCodes": ["98561"]
+        },
+        {
+          "code": "91.06.17",
+          "name": "Orkeri",
+          "postalCodes": ["98565"]
+        },
+        {
+          "code": "91.06.18",
+          "name": "Poiru",
+          "postalCodes": ["98563"]
+        },
+        {
+          "code": "91.06.19",
+          "name": "Aimando Padaido",
+          "postalCodes": ["98555"]
+        },
+        {
+          "code": "91.06.20",
+          "name": "Oridek",
+          "postalCodes": ["98542"]
+        },
+        {
+          "code": "91.06.21",
+          "name": "Bondifuar",
+          "postalCodes": ["98554"]
+        }
+      ]
+    },
+    {
+      "code": "91.10",
+      "name": "Kabupaten Sarmi",
+      "slug": "kabupaten-sarmi",
+      "type": "kabupaten",
+      "capital": "Sarmi",
+      "districts": [
+        {
+          "code": "91.10.01",
+          "name": "Sarmi",
+          "postalCodes": ["99373"]
+        },
+        {
+          "code": "91.10.02",
+          "name": "Tor Atas",
+          "postalCodes": ["99372"]
+        },
+        {
+          "code": "91.10.03",
+          "name": "Pantai Barat",
+          "postalCodes": ["99375"]
+        },
+        {
+          "code": "91.10.04",
+          "name": "Pantai Timur",
+          "postalCodes": ["99370"]
+        },
+        {
+          "code": "91.10.05",
+          "name": "Bonggo",
+          "postalCodes": ["99381"]
+        },
+        {
+          "code": "91.10.09",
+          "name": "Apawer Hulu",
+          "postalCodes": ["99374"]
+        },
+        {
+          "code": "91.10.12",
+          "name": "Sarmi Selatan",
+          "postalCodes": ["99376"]
+        },
+        {
+          "code": "91.10.13",
+          "name": "Sarmi Timur",
+          "postalCodes": ["99377"]
+        },
+        {
+          "code": "91.10.14",
+          "name": "Pantai Timur Bagian Barat",
+          "postalCodes": ["99371"]
+        },
+        {
+          "code": "91.10.15",
+          "name": "Bonggo Timur",
+          "postalCodes": ["99382"]
+        }
+      ]
+    },
+    {
+      "code": "91.11",
+      "name": "Kabupaten Keerom",
+      "slug": "kabupaten-keerom",
+      "type": "kabupaten",
+      "capital": "Waris",
+      "districts": [
+        {
+          "code": "91.11.01",
+          "name": "Waris",
+          "postalCodes": ["99467"]
+        },
+        {
+          "code": "91.11.02",
+          "name": "Arso",
+          "postalCodes": ["99471"]
+        },
+        {
+          "code": "91.11.03",
+          "name": "Senggi",
+          "postalCodes": ["99464"]
+        },
+        {
+          "code": "91.11.04",
+          "name": "Web",
+          "postalCodes": ["99462"]
+        },
+        {
+          "code": "91.11.05",
+          "name": "Skanto",
+          "postalCodes": ["99469"]
+        },
+        {
+          "code": "91.11.06",
+          "name": "Arso Timur",
+          "postalCodes": ["99472"]
+        },
+        {
+          "code": "91.11.07",
+          "name": "Towe",
+          "postalCodes": ["99466"]
+        },
+        {
+          "code": "91.11.08",
+          "name": "Arso Barat",
+          "postalCodes": ["99473"]
+        },
+        {
+          "code": "91.11.09",
+          "name": "Mannem",
+          "postalCodes": ["99468"]
+        },
+        {
+          "code": "91.11.10",
+          "name": "Yaffi",
+          "postalCodes": ["99463"]
+        },
+        {
+          "code": "91.11.11",
+          "name": "Kaisenar",
+          "postalCodes": ["99465"]
+        }
+      ]
+    },
+    {
+      "code": "91.15",
+      "name": "Kabupaten Waropen",
+      "slug": "kabupaten-waropen",
+      "type": "kabupaten",
+      "capital": "Botawa",
+      "districts": [
+        {
+          "code": "91.15.01",
+          "name": "Waropen Bawah",
+          "postalCodes": ["98662"]
+        },
+        {
+          "code": "91.15.03",
+          "name": "Masirei",
+          "postalCodes": ["98671"]
+        },
+        {
+          "code": "91.15.07",
+          "name": "Risei Sayati",
+          "postalCodes": ["98674"]
+        },
+        {
+          "code": "91.15.08",
+          "name": "Urei Faisei",
+          "postalCodes": ["98663"]
+        },
+        {
+          "code": "91.15.09",
+          "name": "Inggerus",
+          "postalCodes": ["98661"]
+        },
+        {
+          "code": "91.15.10",
+          "name": "Kirihi",
+          "postalCodes": ["98673"]
+        },
+        {
+          "code": "91.15.11",
+          "name": "Oudate",
+          "postalCodes": ["98665"]
+        },
+        {
+          "code": "91.15.12",
+          "name": "Wapoga",
+          "postalCodes": ["98664"]
+        },
+        {
+          "code": "91.15.13",
+          "name": "Demba",
+          "postalCodes": ["98672"]
+        },
+        {
+          "code": "91.15.14",
+          "name": "Wonti",
+          "postalCodes": ["98676"]
+        },
+        {
+          "code": "91.15.15",
+          "name": "Soyoi Mambai",
+          "postalCodes": ["98675"]
+        }
+      ]
+    },
+    {
+      "code": "91.19",
+      "name": "Kabupaten Supiori",
+      "slug": "kabupaten-supiori",
+      "type": "kabupaten",
+      "capital": "Sorendiweri",
+      "districts": [
+        {
+          "code": "91.19.01",
+          "name": "Supiori Selatan",
+          "postalCodes": ["98572"]
+        },
+        {
+          "code": "91.19.02",
+          "name": "Supiori Utara",
+          "postalCodes": ["98582"]
+        },
+        {
+          "code": "91.19.03",
+          "name": "Supiori Timur",
+          "postalCodes": ["98573"]
+        },
+        {
+          "code": "91.19.04",
+          "name": "Kepulauan Aruri",
+          "postalCodes": ["98571"]
+        },
+        {
+          "code": "91.19.05",
+          "name": "Supiori Barat",
+          "postalCodes": ["98581"]
+        }
+      ]
+    },
+    {
+      "code": "91.20",
+      "name": "Kabupaten Mamberamo Raya",
+      "slug": "kabupaten-mamberamo-raya",
+      "type": "kabupaten",
+      "capital": "Burmeso",
+      "districts": [
+        {
+          "code": "91.20.01",
+          "name": "Mamberamo Tengah",
+          "postalCodes": ["98692"]
+        },
+        {
+          "code": "91.20.02",
+          "name": "Mamberamo Hulu",
+          "postalCodes": ["98694"]
+        },
+        {
+          "code": "91.20.03",
+          "name": "Rufaer",
+          "postalCodes": ["98695"]
+        },
+        {
+          "code": "91.20.04",
+          "name": "Mamberamo Tengah Timur",
+          "postalCodes": ["98693"]
+        },
+        {
+          "code": "91.20.05",
+          "name": "Mamberamo Hilir",
+          "postalCodes": ["98691"]
+        },
+        {
+          "code": "91.20.06",
+          "name": "Waropen Atas",
+          "postalCodes": ["98681"]
+        },
+        {
+          "code": "91.20.07",
+          "name": "Benuki",
+          "postalCodes": ["98683"]
+        },
+        {
+          "code": "91.20.08",
+          "name": "Sawai",
+          "postalCodes": ["98682"]
+        }
+      ]
+    },
+    {
+      "code": "91.71",
+      "name": "Kota Jayapura",
+      "slug": "kota-jayapura",
+      "type": "kota",
+      "capital": "Jayapura",
+      "districts": [
+        {
+          "code": "91.71.01",
+          "name": "Jayapura Utara",
+          "postalCodes": ["99111", "99112", "99113", "99114", "99115", "99116", "99117", "99118"]
+        },
+        {
+          "code": "91.71.02",
+          "name": "Jayapura Selatan",
+          "postalCodes": ["99220", "99221", "99222", "99223", "99224", "99227", "99228"]
+        },
+        {
+          "code": "91.71.03",
+          "name": "Abepura",
+          "postalCodes": ["99225", "99226", "99229", "99321", "99322", "99323", "99324", "99325", "99326", "99327", "99329"]
+        },
+        {
+          "code": "91.71.04",
+          "name": "Muara Tami",
+          "postalCodes": ["99311", "99312", "99313", "99314", "99315", "99316", "99317", "99318"]
+        },
+        {
+          "code": "91.71.05",
+          "name": "Heram",
+          "postalCodes": ["99328", "99331", "99332", "99333", "99334"]
+        }
+      ]
+    }
+  ]
+}

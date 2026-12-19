@@ -1,0 +1,702 @@
+{
+  "code": "81",
+  "name": "Maluku",
+  "slug": "maluku",
+  "capital": "Ambon",
+  "regencies": [
+    {
+      "code": "81.01",
+      "name": "Kabupaten Maluku Tengah",
+      "slug": "kabupaten-maluku-tengah",
+      "type": "kabupaten",
+      "capital": "Masohi",
+      "districts": [
+        {
+          "code": "81.01.01",
+          "name": "Amahai",
+          "postalCodes": ["97516"]
+        },
+        {
+          "code": "81.01.02",
+          "name": "Teon Nila Serua",
+          "postalCodes": ["97535"]
+        },
+        {
+          "code": "81.01.06",
+          "name": "Seram Utara",
+          "postalCodes": ["97531"]
+        },
+        {
+          "code": "81.01.09",
+          "name": "Banda",
+          "postalCodes": ["97586"]
+        },
+        {
+          "code": "81.01.11",
+          "name": "Tehoru",
+          "postalCodes": ["97519"]
+        },
+        {
+          "code": "81.01.12",
+          "name": "Saparua",
+          "postalCodes": ["97584"]
+        },
+        {
+          "code": "81.01.13",
+          "name": "Pulau Haruku",
+          "postalCodes": ["97583"]
+        },
+        {
+          "code": "81.01.14",
+          "name": "Salahutu",
+          "postalCodes": ["97582"]
+        },
+        {
+          "code": "81.01.15",
+          "name": "Leihitu",
+          "postalCodes": ["97580"]
+        },
+        {
+          "code": "81.01.16",
+          "name": "Nusa Laut",
+          "postalCodes": ["97518"]
+        },
+        {
+          "code": "81.01.17",
+          "name": "Kota Masohi",
+          "postalCodes": ["97511", "97512", "97513", "97514", "97515"]
+        },
+        {
+          "code": "81.01.20",
+          "name": "Seram Utara Barat",
+          "postalCodes": ["97532"]
+        },
+        {
+          "code": "81.01.21",
+          "name": "Teluk Elpaputih",
+          "postalCodes": ["97517"]
+        },
+        {
+          "code": "81.01.22",
+          "name": "Leihitu Barat",
+          "postalCodes": ["97581"]
+        },
+        {
+          "code": "81.01.23",
+          "name": "Telutih",
+          "postalCodes": ["97510"]
+        },
+        {
+          "code": "81.01.24",
+          "name": "Seram Utara Timur Seti",
+          "postalCodes": ["97534"]
+        },
+        {
+          "code": "81.01.25",
+          "name": "Seram Utara Timur Kobi",
+          "postalCodes": ["97533"]
+        },
+        {
+          "code": "81.01.26",
+          "name": "Saparua Timur",
+          "postalCodes": ["97585"]
+        }
+      ]
+    },
+    {
+      "code": "81.02",
+      "name": "Kabupaten Maluku Tenggara",
+      "slug": "kabupaten-maluku-tenggara",
+      "type": "kabupaten",
+      "capital": "Langgur",
+      "districts": [
+        {
+          "code": "81.02.01",
+          "name": "Kei Kecil",
+          "postalCodes": ["97622"]
+        },
+        {
+          "code": "81.02.03",
+          "name": "Kei Besar",
+          "postalCodes": ["97631"]
+        },
+        {
+          "code": "81.02.04",
+          "name": "Kei Besar Selatan",
+          "postalCodes": ["97632"]
+        },
+        {
+          "code": "81.02.05",
+          "name": "Kei Besar Utara Timur",
+          "postalCodes": ["97635"]
+        },
+        {
+          "code": "81.02.13",
+          "name": "Kei Kecil Timur",
+          "postalCodes": ["97625"]
+        },
+        {
+          "code": "81.02.14",
+          "name": "Kei Kecil Barat",
+          "postalCodes": ["97624"]
+        },
+        {
+          "code": "81.02.15",
+          "name": "Manyeuw",
+          "postalCodes": ["97623"]
+        },
+        {
+          "code": "81.02.16",
+          "name": "Hoat Sorbay",
+          "postalCodes": ["97621"]
+        },
+        {
+          "code": "81.02.17",
+          "name": "Kei Besar Utara Barat",
+          "postalCodes": ["97634"]
+        },
+        {
+          "code": "81.02.18",
+          "name": "Kei Besar Selatan Barat",
+          "postalCodes": ["97633"]
+        },
+        {
+          "code": "81.02.19",
+          "name": "Kei Kecil Timur Selatan",
+          "postalCodes": ["97626"]
+        }
+      ]
+    },
+    {
+      "code": "81.03",
+      "name": "Kabupaten Kepulauan Tanimbar",
+      "slug": "kabupaten-kepulauan-tanimbar",
+      "type": "kabupaten",
+      "capital": "",
+      "districts": [
+        {
+          "code": "81.03.01",
+          "name": "Tanimbar Selatan",
+          "postalCodes": ["97471"]
+        },
+        {
+          "code": "81.03.02",
+          "name": "Selaru",
+          "postalCodes": ["97481"]
+        },
+        {
+          "code": "81.03.03",
+          "name": "Wertamrian",
+          "postalCodes": ["97473"]
+        },
+        {
+          "code": "81.03.04",
+          "name": "Wermaktian",
+          "postalCodes": ["97472"]
+        },
+        {
+          "code": "81.03.05",
+          "name": "Tanimbar Utara",
+          "postalCodes": ["97464"]
+        },
+        {
+          "code": "81.03.06",
+          "name": "Fordata",
+          "postalCodes": []
+        },
+        {
+          "code": "81.03.07",
+          "name": "Wuar Labobar",
+          "postalCodes": ["97465"]
+        },
+        {
+          "code": "81.03.08",
+          "name": "Kormomolin",
+          "postalCodes": ["97461"]
+        },
+        {
+          "code": "81.03.09",
+          "name": "Nirunmas",
+          "postalCodes": ["97463"]
+        },
+        {
+          "code": "81.03.18",
+          "name": "Molu Maru",
+          "postalCodes": ["97462"]
+        }
+      ]
+    },
+    {
+      "code": "81.04",
+      "name": "Kabupaten Buru",
+      "slug": "kabupaten-buru",
+      "type": "kabupaten",
+      "capital": "Namlea",
+      "districts": [
+        {
+          "code": "81.04.01",
+          "name": "Namlea",
+          "postalCodes": ["97571"]
+        },
+        {
+          "code": "81.04.02",
+          "name": "Air Buaya",
+          "postalCodes": ["97572"]
+        },
+        {
+          "code": "81.04.03",
+          "name": "Waeapo",
+          "postalCodes": ["97578"]
+        },
+        {
+          "code": "81.04.06",
+          "name": "Waplau",
+          "postalCodes": ["97573"]
+        },
+        {
+          "code": "81.04.10",
+          "name": "Batabual",
+          "postalCodes": ["97574"]
+        },
+        {
+          "code": "81.04.11",
+          "name": "Lolong Guba",
+          "postalCodes": ["97576"]
+        },
+        {
+          "code": "81.04.12",
+          "name": "Waelata",
+          "postalCodes": ["97579"]
+        },
+        {
+          "code": "81.04.13",
+          "name": "Fena Leisela",
+          "postalCodes": ["97575"]
+        },
+        {
+          "code": "81.04.14",
+          "name": "Teluk Kaiely",
+          "postalCodes": ["97577"]
+        },
+        {
+          "code": "81.04.15",
+          "name": "Lilialy",
+          "postalCodes": ["97570"]
+        }
+      ]
+    },
+    {
+      "code": "81.05",
+      "name": "Kabupaten Seram Bagian Timur",
+      "slug": "kabupaten-seram-bagian-timur",
+      "type": "kabupaten",
+      "capital": "Bula",
+      "districts": [
+        {
+          "code": "81.05.01",
+          "name": "Bula",
+          "postalCodes": ["97521"]
+        },
+        {
+          "code": "81.05.02",
+          "name": "Seram Timur",
+          "postalCodes": ["97592"]
+        },
+        {
+          "code": "81.05.03",
+          "name": "Werinama",
+          "postalCodes": ["97525"]
+        },
+        {
+          "code": "81.05.04",
+          "name": "Pulau Gorom",
+          "postalCodes": ["97593"]
+        },
+        {
+          "code": "81.05.05",
+          "name": "Wakate",
+          "postalCodes": ["97595"]
+        },
+        {
+          "code": "81.05.06",
+          "name": "Tutuk Tolu",
+          "postalCodes": ["97594"]
+        },
+        {
+          "code": "81.05.07",
+          "name": "Siwalalat",
+          "postalCodes": ["97523"]
+        },
+        {
+          "code": "81.05.08",
+          "name": "Kilmury",
+          "postalCodes": ["97591"]
+        },
+        {
+          "code": "81.05.09",
+          "name": "Pulau Panjang",
+          "postalCodes": ["97599"]
+        },
+        {
+          "code": "81.05.10",
+          "name": "Teor",
+          "postalCodes": ["97597"]
+        },
+        {
+          "code": "81.05.11",
+          "name": "Gorom Timur",
+          "postalCodes": ["97596"]
+        },
+        {
+          "code": "81.05.12",
+          "name": "Bula Barat",
+          "postalCodes": ["97522"]
+        },
+        {
+          "code": "81.05.13",
+          "name": "Kian Darat",
+          "postalCodes": ["97590"]
+        },
+        {
+          "code": "81.05.14",
+          "name": "Siritaun Wida Timur",
+          "postalCodes": ["97598"]
+        },
+        {
+          "code": "81.05.15",
+          "name": "Teluk Waru",
+          "postalCodes": ["97524"]
+        },
+        {
+          "code": "81.05.16",
+          "name": "Ukar Sengan",
+          "postalCodes": []
+        }
+      ]
+    },
+    {
+      "code": "81.06",
+      "name": "Kabupaten Seram Bagian Barat",
+      "slug": "kabupaten-seram-bagian-barat",
+      "type": "kabupaten",
+      "capital": "Piru",
+      "districts": [
+        {
+          "code": "81.06.01",
+          "name": "Kairatu",
+          "postalCodes": ["97566"]
+        },
+        {
+          "code": "81.06.02",
+          "name": "Seram Barat",
+          "postalCodes": ["97562"]
+        },
+        {
+          "code": "81.06.03",
+          "name": "Taniwel",
+          "postalCodes": ["97559"]
+        },
+        {
+          "code": "81.06.04",
+          "name": "Huamual Belakang",
+          "postalCodes": ["97567"]
+        },
+        {
+          "code": "81.06.05",
+          "name": "Amalatu",
+          "postalCodes": ["97563"]
+        },
+        {
+          "code": "81.06.06",
+          "name": "Inamosol",
+          "postalCodes": ["97565"]
+        },
+        {
+          "code": "81.06.07",
+          "name": "Kairatu Barat",
+          "postalCodes": ["97568"]
+        },
+        {
+          "code": "81.06.08",
+          "name": "Huamual",
+          "postalCodes": ["97560"]
+        },
+        {
+          "code": "81.06.09",
+          "name": "Kepulauan Manipa",
+          "postalCodes": ["97569"]
+        },
+        {
+          "code": "81.06.10",
+          "name": "Taniwel Timur",
+          "postalCodes": ["97561"]
+        },
+        {
+          "code": "81.06.11",
+          "name": "Elpaputih",
+          "postalCodes": ["97564"]
+        }
+      ]
+    },
+    {
+      "code": "81.07",
+      "name": "Kabupaten Kepulauan Aru",
+      "slug": "kabupaten-kepulauan-aru",
+      "type": "kabupaten",
+      "capital": "Dobo",
+      "districts": [
+        {
+          "code": "81.07.01",
+          "name": "Pulau-Pulau Aru",
+          "postalCodes": ["97662"]
+        },
+        {
+          "code": "81.07.02",
+          "name": "Aru Selatan",
+          "postalCodes": ["97667"]
+        },
+        {
+          "code": "81.07.03",
+          "name": "Aru Tengah",
+          "postalCodes": ["97661"]
+        },
+        {
+          "code": "81.07.04",
+          "name": "Aru Utara",
+          "postalCodes": ["97660"]
+        },
+        {
+          "code": "81.07.05",
+          "name": "Aru Utara Timur Batuley",
+          "postalCodes": ["97663"]
+        },
+        {
+          "code": "81.07.06",
+          "name": "Sir-Sir",
+          "postalCodes": ["97664"]
+        },
+        {
+          "code": "81.07.07",
+          "name": "Aru Tengah Timur",
+          "postalCodes": ["97665"]
+        },
+        {
+          "code": "81.07.08",
+          "name": "Aru Tengah Selatan",
+          "postalCodes": ["97669"]
+        },
+        {
+          "code": "81.07.09",
+          "name": "Aru Selatan Timur",
+          "postalCodes": ["97666"]
+        },
+        {
+          "code": "81.07.10",
+          "name": "Aru Selatan Utara",
+          "postalCodes": ["97668"]
+        }
+      ]
+    },
+    {
+      "code": "81.08",
+      "name": "Kabupaten Maluku Barat Daya",
+      "slug": "kabupaten-maluku-barat-daya",
+      "type": "kabupaten",
+      "capital": "Tiakur",
+      "districts": [
+        {
+          "code": "81.08.01",
+          "name": "Moa",
+          "postalCodes": []
+        },
+        {
+          "code": "81.08.02",
+          "name": "Damer",
+          "postalCodes": ["97128", "97652"]
+        },
+        {
+          "code": "81.08.03",
+          "name": "Kepulauan Luang Sermata",
+          "postalCodes": []
+        },
+        {
+          "code": "81.08.04",
+          "name": "Babar Barat",
+          "postalCodes": []
+        },
+        {
+          "code": "81.08.05",
+          "name": "Pulau-pulau Babar Timur",
+          "postalCodes": ["97654"]
+        },
+        {
+          "code": "81.08.06",
+          "name": "Wetar Selatan",
+          "postalCodes": []
+        },
+        {
+          "code": "81.08.07",
+          "name": "Kisar Selatan",
+          "postalCodes": []
+        },
+        {
+          "code": "81.08.08",
+          "name": "Pulau Leti",
+          "postalCodes": ["97444"]
+        },
+        {
+          "code": "81.08.09",
+          "name": "Pulau Masela",
+          "postalCodes": ["97653"]
+        },
+        {
+          "code": "81.08.10",
+          "name": "Dawelor Dawera",
+          "postalCodes": ["97651"]
+        },
+        {
+          "code": "81.08.11",
+          "name": "Pulau Wetang",
+          "postalCodes": ["97452"]
+        },
+        {
+          "code": "81.08.12",
+          "name": "Pulau Lakor",
+          "postalCodes": ["97443"]
+        },
+        {
+          "code": "81.08.13",
+          "name": "Wetar Utara",
+          "postalCodes": ["97449"]
+        },
+        {
+          "code": "81.08.14",
+          "name": "Wetar Barat",
+          "postalCodes": ["97447"]
+        },
+        {
+          "code": "81.08.15",
+          "name": "Wetar Timur",
+          "postalCodes": ["97448"]
+        },
+        {
+          "code": "81.08.16",
+          "name": "Kepulauan Roma",
+          "postalCodes": []
+        },
+        {
+          "code": "81.08.17",
+          "name": "Kisar Utara",
+          "postalCodes": ["97441"]
+        }
+      ]
+    },
+    {
+      "code": "81.09",
+      "name": "Kabupaten Buru Selatan",
+      "slug": "kabupaten-buru-selatan",
+      "type": "kabupaten",
+      "capital": "Namrole",
+      "districts": [
+        {
+          "code": "81.09.01",
+          "name": "Namrole",
+          "postalCodes": ["97544"]
+        },
+        {
+          "code": "81.09.02",
+          "name": "Waesama",
+          "postalCodes": ["97545"]
+        },
+        {
+          "code": "81.09.03",
+          "name": "Ambalau",
+          "postalCodes": ["97546"]
+        },
+        {
+          "code": "81.09.04",
+          "name": "Kepala Madan",
+          "postalCodes": ["97541"]
+        },
+        {
+          "code": "81.09.05",
+          "name": "Leksula",
+          "postalCodes": ["97543"]
+        },
+        {
+          "code": "81.09.06",
+          "name": "Fena Fafan",
+          "postalCodes": ["97542"]
+        }
+      ]
+    },
+    {
+      "code": "81.71",
+      "name": "Kota Ambon",
+      "slug": "kota-ambon",
+      "type": "kota",
+      "capital": "Ambon",
+      "districts": [
+        {
+          "code": "81.71.01",
+          "name": "Nusaniwe",
+          "postalCodes": ["97111", "97112", "97113", "97114", "97115", "97116", "97117", "97118"]
+        },
+        {
+          "code": "81.71.02",
+          "name": "Sirimau",
+          "postalCodes": ["97121", "97122", "97123", "97124", "97125", "97126", "97127", "97128", "97129"]
+        },
+        {
+          "code": "81.71.03",
+          "name": "Baguala",
+          "postalCodes": ["97231", "97232", "97233"]
+        },
+        {
+          "code": "81.71.04",
+          "name": "Teluk Ambon",
+          "postalCodes": ["97233", "97234", "97235", "97236", "97237"]
+        },
+        {
+          "code": "81.71.05",
+          "name": "Leitimur Selatan",
+          "postalCodes": ["97129", "97237"]
+        }
+      ]
+    },
+    {
+      "code": "81.72",
+      "name": "Kota Tual",
+      "slug": "kota-tual",
+      "type": "kota",
+      "capital": "Tual",
+      "districts": [
+        {
+          "code": "81.72.01",
+          "name": "Pulau Dullah Utara",
+          "postalCodes": ["97612"]
+        },
+        {
+          "code": "81.72.02",
+          "name": "Pulau Dullah Selatan",
+          "postalCodes": ["97611"]
+        },
+        {
+          "code": "81.72.03",
+          "name": "Tayando Tam",
+          "postalCodes": ["97613"]
+        },
+        {
+          "code": "81.72.04",
+          "name": "Pulau-Pulau Kur",
+          "postalCodes": ["97615"]
+        },
+        {
+          "code": "81.72.05",
+          "name": "Kur Selatan",
+          "postalCodes": ["97614"]
+        }
+      ]
+    }
+  ]
+}

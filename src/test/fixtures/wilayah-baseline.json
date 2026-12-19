@@ -1,0 +1,498 @@
+{
+  "routes": [
+    "/ai-plan",
+    "/token-plan",
+    "/",
+    "/harga",
+    "/ai-gateway",
+    "/coding",
+    "/api-store",
+    "/api-store/ktp-ocr",
+    "/api-store/npwp-ocr",
+    "/api-store/cv-extractor",
+    "/api-store/regional-indonesia",
+    "/api-store/schools-indonesia",
+    "/api-store/national-holidays",
+    "/api-store/bmkg-indonesia",
+    "/api-store/kbli-indonesia",
+    "/api-store/nik-parser-indonesia",
+    "/api-store/hospitals-indonesia",
+    "/api-store/universities-indonesia",
+    "/domain",
+    "/layanan",
+    "/tentang",
+    "/kontak",
+    "/services/managed-cloud",
+    "/services/cloud-migration",
+    "/services/managed-hosting",
+    "/services/devops-cicd",
+    "/services/backup-disaster-recovery",
+    "/services/monitoring-security",
+    "/services/private-hybrid-cloud",
+    "/services/ai-saas-infrastructure",
+    "/blog",
+    "/blog/evaluasi-ringkasan-rapat-ai",
+    "/blog/mengukur-waktu-respons-api-ai",
+    "/blog/validasi-hasil-ekstraksi-cv",
+    "/blog/ai-gateway-indonesia-atau-provider-langsung",
+    "/blog/api-hari-libur-nasional",
+    "/blog/bayar-api-ai-pakai-qris",
+    "/blog/opencode-api-orvix",
+    "/blog/token-ai-murah",
+    "/blog/apa-itu-ai-gateway",
+    "/services",
+    "/about",
+    "/contact",
+    "/404"
+  ],
+  "metadata": {
+    "/ai-plan": {
+      "title": "AI Plan — Langganan AI dengan Kuota Harian | Orvix",
+      "description": "Mencari langganan AI murah atau paket AI bulanan? Cek kuota harian untuk agent pribadi, OpenCode, dan Orvix One. Bayar dengan QRIS tanpa login.",
+      "image": "/og/banner_ai-gateway.webp",
+      "keyword": "langganan ai murah, paket ai bulanan"
+    },
+    "/token-plan": {
+      "title": "Paket Token AI — Beli Token dalam Rupiah | Orvix",
+      "description": "Bayar sekali untuk model pilihan Anda. Bandingkan kuota dan masa berlaku Ember, Flame, Blaze, dan Inferno, lalu beli Token Plan di platform.",
+      "image": "/og/banner_harga.webp",
+      "keyword": "paket token ai, beli token ai rupiah"
+    },
+    "/": {
+      "title": "Orvix Cloud Platform — AI API Indonesia",
+      "description": "Orvix Cloud Platform untuk developer Indonesia: AI Gateway, paket AI dan coding, API data Indonesia, serta domain dengan billing rupiah.",
+      "image": "/og.jpg",
+      "keyword": "cloud platform indonesia"
+    },
+    "/harga": {
+      "title": "Harga Token AI dan Paket Coding dalam Rupiah | Orvix",
+      "description": "Bandingkan harga token AI, pilihan kuota, dan masa berlaku paket Orvix. Lihat juga AI Plan dan Coding Plan. Isi saldo rupiah lewat QRIS.",
+      "image": "/og/banner_harga.webp",
+      "keyword": "harga token ai"
+    },
+    "/ai-gateway": {
+      "title": "AI Gateway Indonesia, Kompatibel OpenAI | Orvix",
+      "description": "Gunakan satu API key untuk berbagai model AI dengan format kompatibel OpenAI. Coba di playground, pantau pemakaian tiap proyek, dan bayar dalam rupiah.",
+      "image": "/og/banner_ai-gateway.webp",
+      "keyword": "ai gateway indonesia"
+    },
+    "/coding": {
+      "title": "Coding Plan untuk Developer Indonesia | Orvix",
+      "description": "Paket token coding untuk OpenCode, Pi, dan omp melalui plugin serta endpoint khusus. Lihat kuota, masa berlaku, dan panduan setup di platform.",
+      "image": "/og/banner_coding.webp",
+      "keyword": "coding ai indonesia"
+    },
+    "/api-store": {
+      "title": "API Store — Ekstraksi Dokumen dan Data Indonesia | Orvix",
+      "description": "Bandingkan API OCR KTP, OCR NPWP, dan CV Parser. Temukan juga API data Indonesia gratis, contoh integrasi, batas pemakaian, dan harga ekstraksi.",
+      "image": "/og/banner_api-store.webp",
+      "keyword": "api data indonesia"
+    },
+    "/api-store/ktp-ocr": {
+      "title": "API OCR KTP dari Foto ke JSON | Orvix",
+      "description": "Ambil NIK, nama, tanggal lahir, dan alamat dari foto e-KTP. Periksa peringatan format dan koreksi wilayah sebelum mengisi formulir.",
+      "image": "/og/banner_api-store.webp",
+      "keyword": "api ocr ktp"
+    },
+    "/api-store/npwp-ocr": {
+      "title": "API OCR NPWP untuk mengubah foto kartu menjadi JSON | Orvix",
+      "description": "Baca nomor NPWP, nama, NIK, alamat, dan KPP dari kartu wajib pajak. Lihat juga alamat asli dan kode KPP dari nomor NPWP.",
+      "image": "/og/banner_api-store.webp",
+      "keyword": "api ocr npwp"
+    },
+    "/api-store/cv-extractor": {
+      "title": "API CV Parser untuk mengubah CV PDF menjadi JSON | Orvix",
+      "description": "Ubah CV PDF dengan lapisan teks menjadi data kandidat. Ambil kontak, keahlian, riwayat kerja, pendidikan, serta teks asli CV.",
+      "image": "/og/banner_api-store.webp",
+      "keyword": "api cv parser"
+    },
+    "/api-store/regional-indonesia": {
+      "title": "API Data Wilayah Indonesia dan Kode Pos | Orvix",
+      "description": "Susun pilihan alamat dari provinsi sampai desa atau kelurahan. Cari kode pos dari alamat lengkap atau temukan lokasi dari kode pos.",
+      "image": "/og/banner_api-store.webp",
+      "keyword": "api data wilayah indonesia"
+    },
+    "/api-store/schools-indonesia": {
+      "title": "API Data Sekolah Indonesia lewat Nama atau NPSN | Orvix",
+      "description": "Cari sekolah berdasarkan nama atau ambil detail sekolah dengan Nomor Pokok Sekolah Nasional (NPSN).",
+      "image": "/og/banner_api-store.webp",
+      "keyword": "api data sekolah indonesia"
+    },
+    "/api-store/national-holidays": {
+      "title": "API Hari Libur Nasional dan Cuti Bersama | Orvix",
+      "description": "Buat kalender libur Indonesia, periksa tanggal tertentu, atau cari hari libur berikutnya. Pisahkan libur nasional dari cuti bersama.",
+      "image": "/og/banner_api-store.webp",
+      "keyword": "api hari libur nasional"
+    },
+    "/api-store/bmkg-indonesia": {
+      "title": "API BMKG Indonesia untuk Cuaca dan Gempa | Orvix",
+      "description": "Ambil data gempa terbaru, daftar gempa yang dirasakan, atau cuaca di desa dan kelurahan berdasarkan kode wilayah Kemendagri.",
+      "image": "/og/banner_api-store.webp",
+      "keyword": "api bmkg indonesia"
+    },
+    "/api-store/kbli-indonesia": {
+      "title": "API KBLI 2025 untuk Pencarian Kode Usaha | Orvix",
+      "description": "Cari kode Klasifikasi Baku Lapangan Usaha Indonesia dari judul kegiatan usaha, lalu telusuri kategori dan rincian kodenya.",
+      "image": "/og/banner_api-store.webp",
+      "keyword": "api kbli 2025"
+    },
+    "/api-store/nik-parser-indonesia": {
+      "title": "API NIK Parser Indonesia untuk Cek Struktur NIK | Orvix",
+      "description": "Periksa struktur NIK 16 digit dan baca wilayah serta perkiraan tanggal lahir. Gunakan daftar masalah untuk menandai isian yang perlu diperbaiki.",
+      "image": "/og/banner_api-store.webp",
+      "keyword": "api nik parser indonesia"
+    },
+    "/api-store/hospitals-indonesia": {
+      "title": "API Data Rumah Sakit Indonesia per Wilayah | Orvix",
+      "description": "Cari rumah sakit berdasarkan nama, kelas, kepemilikan, atau wilayah. Gunakan kode Kemenkes untuk mengambil detail satu rumah sakit.",
+      "image": "/og/banner_api-store.webp",
+      "keyword": "api data rumah sakit indonesia"
+    },
+    "/api-store/universities-indonesia": {
+      "title": "API Data Perguruan Tinggi Indonesia | Orvix",
+      "description": "Temukan universitas dan perguruan tinggi lain berdasarkan nama, kelompok, provinsi, atau kabupaten dan kota.",
+      "image": "/og/banner_api-store.webp",
+      "keyword": "api data perguruan tinggi indonesia"
+    },
+    "/domain": {
+      "title": "Daftar Domain .id & Domain Indonesia | Orvix",
+      "description": "Daftarkan domain .id dan ekstensi lainnya dengan saldo Orvix. Kelola dalam akun yang sama; cek ketersediaan serta harga terbaru di platform.",
+      "image": "/og/banner_domain.webp",
+      "keyword": "daftar domain .id"
+    },
+    "/layanan": {
+      "title": "Jasa Kelola Cloud & Server Indonesia | Orvix",
+      "description": "Diskusikan managed cloud, migrasi server, DevOps, backup, dan private cloud untuk bisnis. Ruang lingkup layanan enterprise disepakati per proyek.",
+      "image": "/og/banner_services.webp",
+      "keyword": "managed cloud indonesia"
+    },
+    "/tentang": {
+      "title": "Tentang Orvix | Cloud dan API AI untuk Developer Indonesia",
+      "description": "Kenali Orvix dan pilih layanan untuk proyek Anda. Akses model AI, API data Indonesia, dan domain dalam satu akun dengan pembayaran rupiah lewat QRIS.",
+      "image": "/og/banner_about.webp",
+      "keyword": "orvix cloud platform indonesia"
+    },
+    "/kontak": {
+      "title": "Kontak Orvix — Platform & Konsultasi Enterprise",
+      "description": "Hubungi Orvix untuk pertanyaan produk, billing rupiah, atau kebutuhan enterprise. Diskusikan aplikasi dan ruang lingkup proyek melalui WhatsApp atau email.",
+      "image": "/og/banner_contact.webp",
+      "keyword": "kontak orvix"
+    },
+    "/services/managed-cloud": {
+      "title": "Jasa Kelola Server & Managed Cloud | Orvix",
+      "description": "Diskusikan pengelolaan server dan cloud perusahaan, dari konfigurasi hingga operasional. Ruang lingkup dan dukungan disepakati sesuai kebutuhan proyek.",
+      "image": "/og/banner_service-managed-cloud.webp",
+      "keyword": "jasa kelola server perusahaan"
+    },
+    "/services/cloud-migration": {
+      "title": "Jasa Migrasi Server ke Cloud | Orvix",
+      "description": "Rencanakan migrasi server ke cloud dengan assessment, pemindahan workload, dan validasi. Tahapan serta target migrasi dibahas sesuai kebutuhan bisnis.",
+      "image": "/og/banner_service-cloud-migration.webp",
+      "keyword": "jasa migrasi server ke cloud"
+    },
+    "/services/managed-hosting": {
+      "title": "Managed Hosting untuk Website Bisnis | Orvix",
+      "description": "Diskusikan hosting terkelola untuk website bisnis, panel, email, DNS, dan SSL. Konfigurasi serta dukungan mengikuti ruang lingkup proyek yang disepakati.",
+      "image": "/og/banner_service-managed-hosting.webp",
+      "keyword": "managed hosting bisnis"
+    },
+    "/services/devops-cicd": {
+      "title": "Jasa Setup DevOps & CI/CD Perusahaan | Orvix",
+      "description": "Diskusikan pipeline CI/CD, container, dan alur deployment aplikasi perusahaan. Implementasi serta dokumentasi mengikuti kebutuhan dan lingkup proyek.",
+      "image": "/og/banner_service-devops-cicd.webp",
+      "keyword": "setup ci/cd perusahaan"
+    },
+    "/services/backup-disaster-recovery": {
+      "title": "Backup & Disaster Recovery Bisnis | Orvix",
+      "description": "Rencanakan backup dan disaster recovery untuk data bisnis. Diskusikan retensi, prosedur restore, dan target pemulihan sesuai kebutuhan proyek.",
+      "image": "/og/banner_service-backup-disaster-recovery.webp",
+      "keyword": "backup dan disaster recovery bisnis"
+    },
+    "/services/monitoring-security": {
+      "title": "Jasa Monitoring & Security Server | Orvix",
+      "description": "Diskusikan monitoring, alert, akses administratif, dan baseline keamanan server. Cakupan pemantauan serta dukungan disepakati sesuai kebutuhan bisnis.",
+      "image": "/og/banner_service-monitoring-security.webp",
+      "keyword": "jasa monitoring dan security server"
+    },
+    "/services/private-hybrid-cloud": {
+      "title": "Private & Hybrid Cloud Indonesia | Orvix",
+      "description": "Diskusikan arsitektur private dan hybrid cloud untuk server internal serta workload bisnis. Desain dan implementasi mengikuti ruang lingkup proyek.",
+      "image": "/og/banner_service-private-hybrid-cloud.webp",
+      "keyword": "private cloud indonesia"
+    },
+    "/services/ai-saas-infrastructure": {
+      "title": "Infrastruktur Aplikasi AI & SaaS | Orvix",
+      "description": "Diskusikan fondasi infrastruktur untuk aplikasi AI dan SaaS, dari deployment hingga operasional. Arsitektur dan dukungan mengikuti kebutuhan proyek.",
+      "image": "/og/banner_service-ai-saas-infrastructure.webp",
+      "keyword": "infrastruktur aplikasi ai dan saas"
+    },
+    "/blog": {
+      "title": "Blog Orvix — AI API, Cloud & Developer Indonesia",
+      "description": "Artikel dan panduan seputar AI gateway, API kompatibel OpenAI, cloud, dan pengembangan aplikasi untuk developer serta bisnis di Indonesia.",
+      "image": "/og/banner_blog.webp",
+      "keyword": "blog ai developer indonesia"
+    },
+    "/blog/evaluasi-ringkasan-rapat-ai": {
+      "title": "Cara Menguji Akurasi Ringkasan Rapat AI | Orvix",
+      "description": "Gunakan satu rapat fiktif untuk melihat apakah model menangkap revisi keputusan, tenggat yang batal, dan tugas tanpa penanggung jawab.",
+      "image": "/og/banner_blog-evaluasi-ringkasan-rapat-ai.webp",
+      "keyword": "evaluasi ringkasan rapat AI"
+    },
+    "/blog/mengukur-waktu-respons-api-ai": {
+      "title": "Cara Mengukur Waktu Respons API AI | Orvix",
+      "description": "Pisahkan waktu tunggu hingga teks pertama muncul dari waktu hingga jawaban selesai. Coba contoh pengukuran streaming di sisi aplikasi.",
+      "image": "/og/banner_blog-mengukur-waktu-respons-api-ai.webp",
+      "keyword": "waktu respons API AI"
+    },
+    "/blog/validasi-hasil-ekstraksi-cv": {
+      "title": "Cara Memeriksa Hasil Ekstraksi CV ke JSON | Orvix",
+      "description": "Uji CV dua kolom, gelar yang tidak tercantum, dan PDF hasil pindai sebelum data masuk ke formulir rekrutmen.",
+      "image": "/og/banner_blog-validasi-hasil-ekstraksi-cv.webp",
+      "keyword": "ekstraksi CV ke JSON"
+    },
+    "/blog/ai-gateway-indonesia-atau-provider-langsung": {
+      "title": "AI Gateway Indonesia atau Provider Langsung? | Orvix",
+      "description": "Bandingkan biaya integrasi, pemakaian model, dan waktu perawatan saat memilih AI gateway atau koneksi langsung ke penyedia model.",
+      "image": "/og/banner_blog-ai-gateway-indonesia-atau-provider-langsung.webp",
+      "keyword": "ai gateway indonesia"
+    },
+    "/blog/api-hari-libur-nasional": {
+      "title": "API Hari Libur Nasional untuk Kalender Aplikasi | Orvix",
+      "description": "Rancang kalender kerja dengan API hari libur nasional. Pelajari cara meminta data per tahun dan membedakannya dari jadwal operasional.",
+      "image": "/og/banner_blog-api-hari-libur-nasional.webp",
+      "keyword": "api hari libur nasional"
+    },
+    "/blog/bayar-api-ai-pakai-qris": {
+      "title": "Cara Bayar API AI Pakai QRIS Tanpa Kartu Kredit | Orvix",
+      "description": "Pelajari cara mengisi saldo rupiah, memilih paket, dan menguji akses API AI setelah membayar lewat QRIS di Orvix.",
+      "image": "/og/banner_blog-bayar-api-ai-pakai-qris.webp",
+      "keyword": "bayar api ai pakai qris"
+    },
+    "/blog/opencode-api-orvix": {
+      "title": "OpenCode API Orvix dan Cara Memilih Model Coding | Orvix",
+      "description": "Atur plugin OpenCode, periksa endpoint Coding Plan, dan pilih model Orvix yang tepat saat kuota tersedia tetapi permintaan gagal.",
+      "image": "/og/banner_blog-opencode-api-orvix.webp",
+      "keyword": "opencode api"
+    },
+    "/blog/token-ai-murah": {
+      "title": "Token AI Murah untuk Developer dengan Proyek Kecil | Orvix",
+      "description": "Bandingkan kuota token, masa berlaku, dan biaya per tugas yang berhasil sebelum memilih paket AI untuk proyek Anda.",
+      "image": "/og/banner_blog-token-ai-murah.webp",
+      "keyword": "token ai murah"
+    },
+    "/blog/apa-itu-ai-gateway": {
+      "title": "Apa Itu AI Gateway? Fungsi dan Cara Pakainya | Orvix",
+      "description": "AI gateway adalah satu pintu untuk mengakses banyak model AI lewat satu API key. Pelajari fungsinya, kapan dibutuhkan, dan contoh integrasinya.",
+      "image": "/og/banner_blog-apa-itu-ai-gateway.webp",
+      "keyword": "ai gateway indonesia"
+    },
+    "/404": {
+      "title": "Halaman Tidak Ditemukan | Orvix",
+      "description": "Halaman yang Anda cari tidak ditemukan. Kembali ke beranda Orvix Cloud Platform untuk melihat produk, harga, dan layanan enterprise.",
+      "image": "/og.jpg",
+      "keyword": ""
+    }
+  },
+  "sitemap": [
+    {
+      "path": "/ai-plan",
+      "changefreq": "weekly",
+      "priority": "0.9"
+    },
+    {
+      "path": "/token-plan",
+      "changefreq": "weekly",
+      "priority": "0.9"
+    },
+    {
+      "path": "/",
+      "changefreq": "weekly",
+      "priority": "1.0"
+    },
+    {
+      "path": "/harga",
+      "changefreq": "weekly",
+      "priority": "0.9"
+    },
+    {
+      "path": "/ai-gateway",
+      "changefreq": "weekly",
+      "priority": "0.9"
+    },
+    {
+      "path": "/coding",
+      "changefreq": "weekly",
+      "priority": "0.9"
+    },
+    {
+      "path": "/api-store",
+      "changefreq": "weekly",
+      "priority": "0.9"
+    },
+    {
+      "path": "/api-store/ktp-ocr",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/api-store/npwp-ocr",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/api-store/cv-extractor",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/api-store/regional-indonesia",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/api-store/schools-indonesia",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/api-store/national-holidays",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/api-store/bmkg-indonesia",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/api-store/kbli-indonesia",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/api-store/nik-parser-indonesia",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/api-store/hospitals-indonesia",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/api-store/universities-indonesia",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/domain",
+      "changefreq": "monthly",
+      "priority": "0.9"
+    },
+    {
+      "path": "/layanan",
+      "changefreq": "monthly",
+      "priority": "0.9"
+    },
+    {
+      "path": "/tentang",
+      "changefreq": "monthly",
+      "priority": "0.9"
+    },
+    {
+      "path": "/kontak",
+      "changefreq": "monthly",
+      "priority": "0.9"
+    },
+    {
+      "path": "/services/managed-cloud",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/services/cloud-migration",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/services/managed-hosting",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/services/devops-cicd",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/services/backup-disaster-recovery",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/services/monitoring-security",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/services/private-hybrid-cloud",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/services/ai-saas-infrastructure",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/blog",
+      "changefreq": "weekly",
+      "priority": "0.9"
+    },
+    {
+      "path": "/blog/evaluasi-ringkasan-rapat-ai",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/blog/mengukur-waktu-respons-api-ai",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/blog/validasi-hasil-ekstraksi-cv",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/blog/ai-gateway-indonesia-atau-provider-langsung",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/blog/api-hari-libur-nasional",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/blog/bayar-api-ai-pakai-qris",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/blog/opencode-api-orvix",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/blog/token-ai-murah",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/blog/apa-itu-ai-gateway",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    }
+  ]
+}

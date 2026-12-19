@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { posts } from "../../scripts/seo-metadata.mjs";
+import { posts } from "../../scripts/seo-base.mjs";
 
 const coreGuides = new Set([
   "apa-itu-ai-gateway",

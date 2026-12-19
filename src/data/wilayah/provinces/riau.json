@@ -1,0 +1,976 @@
+{
+  "code": "14",
+  "name": "Riau",
+  "slug": "riau",
+  "capital": "Pekanbaru",
+  "regencies": [
+    {
+      "code": "14.01",
+      "name": "Kabupaten Kampar",
+      "slug": "kabupaten-kampar",
+      "type": "kabupaten",
+      "capital": "Bangkinang",
+      "districts": [
+        {
+          "code": "14.01.01",
+          "name": "Bangkinang Kota",
+          "postalCodes": ["28411", "28412", "28463"]
+        },
+        {
+          "code": "14.01.02",
+          "name": "Kampar",
+          "postalCodes": ["28461"]
+        },
+        {
+          "code": "14.01.03",
+          "name": "Tambang",
+          "postalCodes": ["28468"]
+        },
+        {
+          "code": "14.01.04",
+          "name": "XIII Koto Kampar",
+          "postalCodes": ["28454"]
+        },
+        {
+          "code": "14.01.05",
+          "name": "Kuok",
+          "postalCodes": ["28467"]
+        },
+        {
+          "code": "14.01.06",
+          "name": "Siak Hulu",
+          "postalCodes": ["28452"]
+        },
+        {
+          "code": "14.01.07",
+          "name": "Kampar Kiri",
+          "postalCodes": ["28472"]
+        },
+        {
+          "code": "14.01.08",
+          "name": "Kampar Kiri Hilir",
+          "postalCodes": ["28473"]
+        },
+        {
+          "code": "14.01.09",
+          "name": "Kampar Kiri Hulu",
+          "postalCodes": ["28474"]
+        },
+        {
+          "code": "14.01.10",
+          "name": "Tapung",
+          "postalCodes": ["28464"]
+        },
+        {
+          "code": "14.01.11",
+          "name": "Tapung Hilir",
+          "postalCodes": ["28465"]
+        },
+        {
+          "code": "14.01.12",
+          "name": "Tapung Hulu",
+          "postalCodes": ["28466"]
+        },
+        {
+          "code": "14.01.13",
+          "name": "Salo",
+          "postalCodes": ["28451"]
+        },
+        {
+          "code": "14.01.14",
+          "name": "Rumbio Jaya",
+          "postalCodes": ["28458"]
+        },
+        {
+          "code": "14.01.15",
+          "name": "Bangkinang",
+          "postalCodes": []
+        },
+        {
+          "code": "14.01.16",
+          "name": "Perhentian Raja",
+          "postalCodes": ["28462"]
+        },
+        {
+          "code": "14.01.17",
+          "name": "Kampa",
+          "postalCodes": ["28460"]
+        },
+        {
+          "code": "14.01.18",
+          "name": "Kampar Utara",
+          "postalCodes": ["28469"]
+        },
+        {
+          "code": "14.01.19",
+          "name": "Kampar Kiri Tengah",
+          "postalCodes": ["28475"]
+        },
+        {
+          "code": "14.01.20",
+          "name": "Gunung Sahilan",
+          "postalCodes": ["28471"]
+        },
+        {
+          "code": "14.01.21",
+          "name": "Koto Kampar Hulu",
+          "postalCodes": ["28453"]
+        }
+      ]
+    },
+    {
+      "code": "14.02",
+      "name": "Kabupaten Indragiri Hulu",
+      "slug": "kabupaten-indragiri-hulu",
+      "type": "kabupaten",
+      "capital": "Rengat",
+      "districts": [
+        {
+          "code": "14.02.01",
+          "name": "Rengat",
+          "postalCodes": ["29311", "29312", "29313", "29314", "29316", "29317", "29318", "29319"]
+        },
+        {
+          "code": "14.02.02",
+          "name": "Rengat Barat",
+          "postalCodes": ["29344", "29345", "29351"]
+        },
+        {
+          "code": "14.02.03",
+          "name": "Kelayang",
+          "postalCodes": ["29352"]
+        },
+        {
+          "code": "14.02.04",
+          "name": "Pasir Penyu",
+          "postalCodes": ["29358"]
+        },
+        {
+          "code": "14.02.05",
+          "name": "Peranap",
+          "postalCodes": ["29357"]
+        },
+        {
+          "code": "14.02.06",
+          "name": "Seberida",
+          "postalCodes": []
+        },
+        {
+          "code": "14.02.07",
+          "name": "Batang Cenaku",
+          "postalCodes": ["29355"]
+        },
+        {
+          "code": "14.02.08",
+          "name": "Batang Gansal",
+          "postalCodes": []
+        },
+        {
+          "code": "14.02.09",
+          "name": "Lirik",
+          "postalCodes": ["29353"]
+        },
+        {
+          "code": "14.02.10",
+          "name": "Kuala Cenaku",
+          "postalCodes": ["29335"]
+        },
+        {
+          "code": "14.02.11",
+          "name": "Sungai Lala",
+          "postalCodes": ["29363"]
+        },
+        {
+          "code": "14.02.12",
+          "name": "Lubuk Batu Jaya",
+          "postalCodes": ["29350"]
+        },
+        {
+          "code": "14.02.13",
+          "name": "Rakit Kulim",
+          "postalCodes": ["29359"]
+        },
+        {
+          "code": "14.02.14",
+          "name": "Batang Peranap",
+          "postalCodes": ["29354"]
+        }
+      ]
+    },
+    {
+      "code": "14.03",
+      "name": "Kabupaten Bengkalis",
+      "slug": "kabupaten-bengkalis",
+      "type": "kabupaten",
+      "capital": "Bengkalis",
+      "districts": [
+        {
+          "code": "14.03.01",
+          "name": "Bengkalis",
+          "postalCodes": ["28711", "28712", "28713", "28714", "28715", "28716", "28717", "28718", "28719", "28720", "28721", "28722", "28723", "28724", "28725", "28726", "28727", "28728", "28729", "28730", "28731", "28732", "28733", "28734", "28735", "28736", "28737", "28738", "28739", "28740", "28741"]
+        },
+        {
+          "code": "14.03.02",
+          "name": "Bantan",
+          "postalCodes": ["28763"]
+        },
+        {
+          "code": "14.03.03",
+          "name": "Bukit Batu",
+          "postalCodes": ["28761"]
+        },
+        {
+          "code": "14.03.09",
+          "name": "Mandau",
+          "postalCodes": ["28783"]
+        },
+        {
+          "code": "14.03.10",
+          "name": "Rupat",
+          "postalCodes": ["28781"]
+        },
+        {
+          "code": "14.03.11",
+          "name": "Rupat Utara",
+          "postalCodes": ["28782"]
+        },
+        {
+          "code": "14.03.12",
+          "name": "Siak Kecil",
+          "postalCodes": ["28771"]
+        },
+        {
+          "code": "14.03.13",
+          "name": "Pinggir",
+          "postalCodes": ["28784"]
+        },
+        {
+          "code": "14.03.14",
+          "name": "Bandar Laksamana",
+          "postalCodes": ["28762"]
+        },
+        {
+          "code": "14.03.15",
+          "name": "Talang Muandau",
+          "postalCodes": ["28786"]
+        },
+        {
+          "code": "14.03.16",
+          "name": "Bathin Solapan",
+          "postalCodes": ["28785"]
+        }
+      ]
+    },
+    {
+      "code": "14.04",
+      "name": "Kabupaten Indragiri Hilir",
+      "slug": "kabupaten-indragiri-hilir",
+      "type": "kabupaten",
+      "capital": "Tembilahan",
+      "districts": [
+        {
+          "code": "14.04.01",
+          "name": "Reteh",
+          "postalCodes": ["29273"]
+        },
+        {
+          "code": "14.04.02",
+          "name": "Enok",
+          "postalCodes": ["29272"]
+        },
+        {
+          "code": "14.04.03",
+          "name": "Kuala Indragiri",
+          "postalCodes": ["29280"]
+        },
+        {
+          "code": "14.04.04",
+          "name": "Tembilahan",
+          "postalCodes": ["29211", "29212", "29214"]
+        },
+        {
+          "code": "14.04.05",
+          "name": "Tempuling",
+          "postalCodes": ["29262"]
+        },
+        {
+          "code": "14.04.06",
+          "name": "Gaung Anak Serka",
+          "postalCodes": ["29253"]
+        },
+        {
+          "code": "14.04.07",
+          "name": "Mandah",
+          "postalCodes": ["29254"]
+        },
+        {
+          "code": "14.04.08",
+          "name": "Kateman",
+          "postalCodes": ["29255"]
+        },
+        {
+          "code": "14.04.09",
+          "name": "Keritang",
+          "postalCodes": ["29275"]
+        },
+        {
+          "code": "14.04.10",
+          "name": "Tanah Merah",
+          "postalCodes": ["29271"]
+        },
+        {
+          "code": "14.04.11",
+          "name": "Batang Tuaka",
+          "postalCodes": ["29252"]
+        },
+        {
+          "code": "14.04.12",
+          "name": "Gaung",
+          "postalCodes": ["29282"]
+        },
+        {
+          "code": "14.04.13",
+          "name": "Tembilahan Hulu",
+          "postalCodes": ["29213"]
+        },
+        {
+          "code": "14.04.14",
+          "name": "Kemuning",
+          "postalCodes": ["29274"]
+        },
+        {
+          "code": "14.04.15",
+          "name": "Pelangiran",
+          "postalCodes": ["29257"]
+        },
+        {
+          "code": "14.04.16",
+          "name": "Teluk Belengkong",
+          "postalCodes": ["29258"]
+        },
+        {
+          "code": "14.04.17",
+          "name": "Pulau Burung",
+          "postalCodes": ["29256"]
+        },
+        {
+          "code": "14.04.18",
+          "name": "Concong",
+          "postalCodes": ["29281"]
+        },
+        {
+          "code": "14.04.19",
+          "name": "Kempas",
+          "postalCodes": ["29261"]
+        },
+        {
+          "code": "14.04.20",
+          "name": "Sungai Batang",
+          "postalCodes": ["29270"]
+        }
+      ]
+    },
+    {
+      "code": "14.05",
+      "name": "Kabupaten Pelalawan",
+      "slug": "kabupaten-pelalawan",
+      "type": "kabupaten",
+      "capital": "Pangkalan Kerinci",
+      "districts": [
+        {
+          "code": "14.05.01",
+          "name": "Ukui",
+          "postalCodes": ["28388"]
+        },
+        {
+          "code": "14.05.02",
+          "name": "Pangkalan Kerinci",
+          "postalCodes": ["28381"]
+        },
+        {
+          "code": "14.05.03",
+          "name": "Pangkalan Kuras",
+          "postalCodes": ["28382"]
+        },
+        {
+          "code": "14.05.04",
+          "name": "Pangkalan Lesung",
+          "postalCodes": ["28387"]
+        },
+        {
+          "code": "14.05.05",
+          "name": "Langgam",
+          "postalCodes": ["28380"]
+        },
+        {
+          "code": "14.05.06",
+          "name": "Pelalawan",
+          "postalCodes": ["28353"]
+        },
+        {
+          "code": "14.05.07",
+          "name": "Kerumutan",
+          "postalCodes": ["28352"]
+        },
+        {
+          "code": "14.05.08",
+          "name": "Bunut",
+          "postalCodes": ["28386"]
+        },
+        {
+          "code": "14.05.09",
+          "name": "Teluk Meranti",
+          "postalCodes": ["28354"]
+        },
+        {
+          "code": "14.05.10",
+          "name": "Kuala Kampar",
+          "postalCodes": ["28385"]
+        },
+        {
+          "code": "14.05.11",
+          "name": "Bandar Sei Kijang",
+          "postalCodes": ["28383"]
+        },
+        {
+          "code": "14.05.12",
+          "name": "Bandar Petalangan",
+          "postalCodes": ["28384"]
+        }
+      ]
+    },
+    {
+      "code": "14.06",
+      "name": "Kabupaten Rokan Hulu",
+      "slug": "kabupaten-rokan-hulu",
+      "type": "kabupaten",
+      "capital": "Pasir Pengaraian",
+      "districts": [
+        {
+          "code": "14.06.01",
+          "name": "Ujung Batu",
+          "postalCodes": ["28553"]
+        },
+        {
+          "code": "14.06.02",
+          "name": "Rokan IV Koto",
+          "postalCodes": ["28551"]
+        },
+        {
+          "code": "14.06.03",
+          "name": "Rambah",
+          "postalCodes": ["28560"]
+        },
+        {
+          "code": "14.06.04",
+          "name": "Tambusai",
+          "postalCodes": ["28558"]
+        },
+        {
+          "code": "14.06.05",
+          "name": "Kepenuhan",
+          "postalCodes": ["28563"]
+        },
+        {
+          "code": "14.06.06",
+          "name": "Kunto Darussalam",
+          "postalCodes": ["28556"]
+        },
+        {
+          "code": "14.06.07",
+          "name": "Rambah Samo",
+          "postalCodes": ["28565"]
+        },
+        {
+          "code": "14.06.08",
+          "name": "Rambah Hilir",
+          "postalCodes": ["28561"]
+        },
+        {
+          "code": "14.06.09",
+          "name": "Tambusai Utara",
+          "postalCodes": ["28562"]
+        },
+        {
+          "code": "14.06.10",
+          "name": "Bangun Purba",
+          "postalCodes": ["28557"]
+        },
+        {
+          "code": "14.06.11",
+          "name": "Tandun",
+          "postalCodes": ["28552"]
+        },
+        {
+          "code": "14.06.12",
+          "name": "Kabun",
+          "postalCodes": ["28554"]
+        },
+        {
+          "code": "14.06.13",
+          "name": "Bonai Darussalam",
+          "postalCodes": ["28559"]
+        },
+        {
+          "code": "14.06.14",
+          "name": "Pagaran Tapah Darussalam",
+          "postalCodes": ["28550"]
+        },
+        {
+          "code": "14.06.15",
+          "name": "Kepenuhan Hulu",
+          "postalCodes": ["28564"]
+        },
+        {
+          "code": "14.06.16",
+          "name": "Pendalian IV Koto",
+          "postalCodes": ["28555"]
+        }
+      ]
+    },
+    {
+      "code": "14.07",
+      "name": "Kabupaten Rokan Hilir",
+      "slug": "kabupaten-rokan-hilir",
+      "type": "kabupaten",
+      "capital": "Bagansiapiapi",
+      "districts": [
+        {
+          "code": "14.07.01",
+          "name": "Kubu",
+          "postalCodes": ["28991"]
+        },
+        {
+          "code": "14.07.02",
+          "name": "Bangko",
+          "postalCodes": ["28911", "28912", "28913", "28914"]
+        },
+        {
+          "code": "14.07.03",
+          "name": "Tanah Putih",
+          "postalCodes": ["28985"]
+        },
+        {
+          "code": "14.07.04",
+          "name": "Rimba Melintang",
+          "postalCodes": ["28953"]
+        },
+        {
+          "code": "14.07.05",
+          "name": "Bagansinembah",
+          "postalCodes": ["28992"]
+        },
+        {
+          "code": "14.07.06",
+          "name": "Pasir Limau Kapas",
+          "postalCodes": ["28995"]
+        },
+        {
+          "code": "14.07.07",
+          "name": "Sinaboi",
+          "postalCodes": ["28914"]
+        },
+        {
+          "code": "14.07.08",
+          "name": "Pujud",
+          "postalCodes": ["28983"]
+        },
+        {
+          "code": "14.07.09",
+          "name": "Tanah Putih Tanjung Melawan",
+          "postalCodes": ["28986"]
+        },
+        {
+          "code": "14.07.10",
+          "name": "Bangko Pusako",
+          "postalCodes": ["28993"]
+        },
+        {
+          "code": "14.07.11",
+          "name": "Simpang Kanan",
+          "postalCodes": ["28994"]
+        },
+        {
+          "code": "14.07.12",
+          "name": "Batu Hampar",
+          "postalCodes": ["28912"]
+        },
+        {
+          "code": "14.07.13",
+          "name": "Rantau Kopar",
+          "postalCodes": ["28984"]
+        },
+        {
+          "code": "14.07.14",
+          "name": "Pekaitan",
+          "postalCodes": ["28913"]
+        },
+        {
+          "code": "14.07.15",
+          "name": "Kubu Babussalam",
+          "postalCodes": ["28990"]
+        },
+        {
+          "code": "14.07.16",
+          "name": "Tanjung Medan",
+          "postalCodes": ["28983"]
+        },
+        {
+          "code": "14.07.17",
+          "name": "Bagan Sinembah Raya",
+          "postalCodes": ["28992"]
+        },
+        {
+          "code": "14.07.18",
+          "name": "Balai Jaya",
+          "postalCodes": ["28992"]
+        }
+      ]
+    },
+    {
+      "code": "14.08",
+      "name": "Kabupaten Siak",
+      "slug": "kabupaten-siak",
+      "type": "kabupaten",
+      "capital": "Siak Sri Indrapura",
+      "districts": [
+        {
+          "code": "14.08.01",
+          "name": "Siak",
+          "postalCodes": ["28673"]
+        },
+        {
+          "code": "14.08.02",
+          "name": "Sungai Apit",
+          "postalCodes": ["28662"]
+        },
+        {
+          "code": "14.08.03",
+          "name": "Minas",
+          "postalCodes": ["28685"]
+        },
+        {
+          "code": "14.08.04",
+          "name": "Tualang",
+          "postalCodes": ["28772"]
+        },
+        {
+          "code": "14.08.05",
+          "name": "Sungai Mandau",
+          "postalCodes": ["28674"]
+        },
+        {
+          "code": "14.08.06",
+          "name": "Dayun",
+          "postalCodes": ["28671"]
+        },
+        {
+          "code": "14.08.07",
+          "name": "Kerinci Kanan",
+          "postalCodes": ["28654"]
+        },
+        {
+          "code": "14.08.08",
+          "name": "Bunga Raya",
+          "postalCodes": ["28764"]
+        },
+        {
+          "code": "14.08.09",
+          "name": "Koto Gasib",
+          "postalCodes": ["28672"]
+        },
+        {
+          "code": "14.08.10",
+          "name": "Kandis",
+          "postalCodes": ["28686"]
+        },
+        {
+          "code": "14.08.11",
+          "name": "Lubuk Dalam",
+          "postalCodes": ["28655"]
+        },
+        {
+          "code": "14.08.12",
+          "name": "Sabak Auh",
+          "postalCodes": ["28684"]
+        },
+        {
+          "code": "14.08.13",
+          "name": "Mempura",
+          "postalCodes": ["28773"]
+        },
+        {
+          "code": "14.08.14",
+          "name": "Pusako",
+          "postalCodes": ["28765"]
+        }
+      ]
+    },
+    {
+      "code": "14.09",
+      "name": "Kabupaten Kuantan Singingi",
+      "slug": "kabupaten-kuantan-singingi",
+      "type": "kabupaten",
+      "capital": "Taluk Kuantan",
+      "districts": [
+        {
+          "code": "14.09.01",
+          "name": "Kuantan Mudik",
+          "postalCodes": ["29564"]
+        },
+        {
+          "code": "14.09.02",
+          "name": "Kuantan Tengah",
+          "postalCodes": ["29511", "29512", "29513", "29514", "29515"]
+        },
+        {
+          "code": "14.09.03",
+          "name": "Singingi",
+          "postalCodes": ["29563"]
+        },
+        {
+          "code": "14.09.04",
+          "name": "Kuantan Hilir",
+          "postalCodes": ["29561"]
+        },
+        {
+          "code": "14.09.05",
+          "name": "Cerenti",
+          "postalCodes": ["29555"]
+        },
+        {
+          "code": "14.09.06",
+          "name": "Benai",
+          "postalCodes": ["29566"]
+        },
+        {
+          "code": "14.09.07",
+          "name": "Gunungtoar",
+          "postalCodes": ["29565"]
+        },
+        {
+          "code": "14.09.08",
+          "name": "Singingi Hilir",
+          "postalCodes": ["29560"]
+        },
+        {
+          "code": "14.09.09",
+          "name": "Pangean",
+          "postalCodes": ["29553"]
+        },
+        {
+          "code": "14.09.10",
+          "name": "Logas Tanah Darat",
+          "postalCodes": ["29556"]
+        },
+        {
+          "code": "14.09.11",
+          "name": "Inuman",
+          "postalCodes": ["29569"]
+        },
+        {
+          "code": "14.09.12",
+          "name": "Hulu Kuantan",
+          "postalCodes": ["29568"]
+        },
+        {
+          "code": "14.09.13",
+          "name": "Kuantan Hilir Seberang",
+          "postalCodes": ["29562"]
+        },
+        {
+          "code": "14.09.14",
+          "name": "Sentajo Raya",
+          "postalCodes": ["29567"]
+        },
+        {
+          "code": "14.09.15",
+          "name": "Pucuk Rantau",
+          "postalCodes": ["29557"]
+        }
+      ]
+    },
+    {
+      "code": "14.10",
+      "name": "Kabupaten Kepulauan Meranti",
+      "slug": "kabupaten-kepulauan-meranti",
+      "type": "kabupaten",
+      "capital": "Selatpanjang",
+      "districts": [
+        {
+          "code": "14.10.01",
+          "name": "Tebing Tinggi",
+          "postalCodes": ["28753"]
+        },
+        {
+          "code": "14.10.02",
+          "name": "Rangsang Barat",
+          "postalCodes": ["28756"]
+        },
+        {
+          "code": "14.10.03",
+          "name": "Rangsang",
+          "postalCodes": ["28755"]
+        },
+        {
+          "code": "14.10.04",
+          "name": "Tebing Tinggi Barat",
+          "postalCodes": ["28758"]
+        },
+        {
+          "code": "14.10.05",
+          "name": "Merbau",
+          "postalCodes": ["28752"]
+        },
+        {
+          "code": "14.10.06",
+          "name": "Pulaumerbau",
+          "postalCodes": ["28750"]
+        },
+        {
+          "code": "14.10.07",
+          "name": "Tebing Tinggi Timur",
+          "postalCodes": ["28754"]
+        },
+        {
+          "code": "14.10.08",
+          "name": "Tasik Putri Puyu",
+          "postalCodes": ["28751"]
+        },
+        {
+          "code": "14.10.09",
+          "name": "Rangsang Pesisir",
+          "postalCodes": ["28757"]
+        }
+      ]
+    },
+    {
+      "code": "14.71",
+      "name": "Kota Pekanbaru",
+      "slug": "kota-pekanbaru",
+      "type": "kota",
+      "capital": "Pekanbaru",
+      "districts": [
+        {
+          "code": "14.71.01",
+          "name": "Sukajadi",
+          "postalCodes": ["28121", "28122", "28123", "28124", "28126", "28127", "28128"]
+        },
+        {
+          "code": "14.71.02",
+          "name": "Pekanbaru Kota",
+          "postalCodes": ["28111", "28112", "28113", "28114", "28115", "28116"]
+        },
+        {
+          "code": "14.71.03",
+          "name": "Sail",
+          "postalCodes": ["28131", "28132", "28133"]
+        },
+        {
+          "code": "14.71.04",
+          "name": "Limapuluh",
+          "postalCodes": []
+        },
+        {
+          "code": "14.71.05",
+          "name": "Senapelan",
+          "postalCodes": ["28151", "28152", "28153", "28154", "28155", "28156"]
+        },
+        {
+          "code": "14.71.06",
+          "name": "Rumbai Barat",
+          "postalCodes": ["28261", "28264", "28265", "28267"]
+        },
+        {
+          "code": "14.71.07",
+          "name": "Bukit Raya",
+          "postalCodes": ["28281", "28284", "28288", "28289"]
+        },
+        {
+          "code": "14.71.08",
+          "name": "Binawidya",
+          "postalCodes": ["28290", "28293", "28295", "28297"]
+        },
+        {
+          "code": "14.71.09",
+          "name": "Marpoyan Damai",
+          "postalCodes": ["28125", "28282"]
+        },
+        {
+          "code": "14.71.10",
+          "name": "Tenayan Raya",
+          "postalCodes": ["28281", "28285", "28289"]
+        },
+        {
+          "code": "14.71.11",
+          "name": "Payung Sekaki",
+          "postalCodes": ["28292"]
+        },
+        {
+          "code": "14.71.12",
+          "name": "Rumbai",
+          "postalCodes": ["28261", "28263", "28266"]
+        },
+        {
+          "code": "14.71.13",
+          "name": "Tuahmadani",
+          "postalCodes": ["28291", "28294", "28296", "28298", "28299"]
+        },
+        {
+          "code": "14.71.14",
+          "name": "Kulim",
+          "postalCodes": ["28286"]
+        },
+        {
+          "code": "14.71.15",
+          "name": "Rumbai Timur",
+          "postalCodes": ["28261", "28262", "28287"]
+        }
+      ]
+    },
+    {
+      "code": "14.72",
+      "name": "Kota Dumai",
+      "slug": "kota-dumai",
+      "type": "kota",
+      "capital": "Dumai",
+      "districts": [
+        {
+          "code": "14.72.01",
+          "name": "Dumai Barat",
+          "postalCodes": ["28821", "28823", "28824"]
+        },
+        {
+          "code": "14.72.02",
+          "name": "Dumai Timur",
+          "postalCodes": ["28811", "28813", "28814", "28815", "28816"]
+        },
+        {
+          "code": "14.72.03",
+          "name": "Bukit Kapur",
+          "postalCodes": ["28882"]
+        },
+        {
+          "code": "14.72.04",
+          "name": "Sungai Sembilan",
+          "postalCodes": ["28826", "28882"]
+        },
+        {
+          "code": "14.72.05",
+          "name": "Medang Kampai",
+          "postalCodes": ["28825"]
+        },
+        {
+          "code": "14.72.06",
+          "name": "Dumai Kota",
+          "postalCodes": ["28811", "28812", "28821", "28822"]
+        },
+        {
+          "code": "14.72.07",
+          "name": "Dumai Selatan",
+          "postalCodes": ["28813", "28821", "28825", "28826"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "code": "93",
+  "name": "Papua Selatan",
+  "slug": "papua-selatan",
+  "capital": "Merauke",
+  "regencies": [
+    {
+      "code": "93.01",
+      "name": "Kabupaten Merauke",
+      "slug": "kabupaten-merauke",
+      "type": "kabupaten",
+      "capital": "Merauke",
+      "districts": [
+        {
+          "code": "93.01.01",
+          "name": "Merauke",
+          "postalCodes": ["99604", "99605", "99606", "99607", "99608", "99609", "99610", "99611", "99612", "99613", "99614", "99615", "99616", "99617", "99618", "99619"]
+        },
+        {
+          "code": "93.01.02",
+          "name": "Muting",
+          "postalCodes": ["99634"]
+        },
+        {
+          "code": "93.01.03",
+          "name": "Okaba",
+          "postalCodes": ["99638"]
+        },
+        {
+          "code": "93.01.04",
+          "name": "Kimaam",
+          "postalCodes": ["99641"]
+        },
+        {
+          "code": "93.01.05",
+          "name": "Semangga",
+          "postalCodes": ["99631"]
+        },
+        {
+          "code": "93.01.06",
+          "name": "Tanah Miring",
+          "postalCodes": ["99632"]
+        },
+        {
+          "code": "93.01.07",
+          "name": "Jagebob",
+          "postalCodes": ["99645"]
+        },
+        {
+          "code": "93.01.08",
+          "name": "Sota",
+          "postalCodes": ["99648"]
+        },
+        {
+          "code": "93.01.09",
+          "name": "Ulilin",
+          "postalCodes": ["99635"]
+        },
+        {
+          "code": "93.01.10",
+          "name": "Elikobal",
+          "postalCodes": ["99633"]
+        },
+        {
+          "code": "93.01.11",
+          "name": "Kurik",
+          "postalCodes": ["99646"]
+        },
+        {
+          "code": "93.01.12",
+          "name": "Naukenjerai",
+          "postalCodes": ["99621"]
+        },
+        {
+          "code": "93.01.13",
+          "name": "Animha",
+          "postalCodes": ["99644"]
+        },
+        {
+          "code": "93.01.14",
+          "name": "Malind",
+          "postalCodes": ["99647"]
+        },
+        {
+          "code": "93.01.15",
+          "name": "Tubang",
+          "postalCodes": ["99639"]
+        },
+        {
+          "code": "93.01.16",
+          "name": "Ngguti",
+          "postalCodes": ["99637"]
+        },
+        {
+          "code": "93.01.17",
+          "name": "Kaptel",
+          "postalCodes": ["99636"]
+        },
+        {
+          "code": "93.01.18",
+          "name": "Tabonji",
+          "postalCodes": ["99642"]
+        },
+        {
+          "code": "93.01.19",
+          "name": "Waan",
+          "postalCodes": ["99643"]
+        },
+        {
+          "code": "93.01.20",
+          "name": "Ilwayab",
+          "postalCodes": ["99640"]
+        },
+        {
+          "code": "93.01.21",
+          "name": "Padua",
+          "postalCodes": ["99640", "99641", "99642"]
+        },
+        {
+          "code": "93.01.22",
+          "name": "Kontuar",
+          "postalCodes": ["99643"]
+        }
+      ]
+    },
+    {
+      "code": "93.02",
+      "name": "Kabupaten Boven Digoel",
+      "slug": "kabupaten-boven-digoel",
+      "type": "kabupaten",
+      "capital": "Tanah Merah",
+      "districts": [
+        {
+          "code": "93.02.01",
+          "name": "Mandobo",
+          "postalCodes": ["99674"]
+        },
+        {
+          "code": "93.02.02",
+          "name": "Mindiptana",
+          "postalCodes": ["99663"]
+        },
+        {
+          "code": "93.02.03",
+          "name": "Waropko",
+          "postalCodes": ["99684"]
+        },
+        {
+          "code": "93.02.04",
+          "name": "Kouh",
+          "postalCodes": ["99655"]
+        },
+        {
+          "code": "93.02.05",
+          "name": "Jair",
+          "postalCodes": ["99651"]
+        },
+        {
+          "code": "93.02.06",
+          "name": "Bomakia",
+          "postalCodes": ["99672"]
+        },
+        {
+          "code": "93.02.07",
+          "name": "Kombut",
+          "postalCodes": ["99662"]
+        },
+        {
+          "code": "93.02.08",
+          "name": "Iniyandit",
+          "postalCodes": ["99661"]
+        },
+        {
+          "code": "93.02.09",
+          "name": "Arimop",
+          "postalCodes": ["99671"]
+        },
+        {
+          "code": "93.02.10",
+          "name": "Fofi",
+          "postalCodes": ["99673"]
+        },
+        {
+          "code": "93.02.11",
+          "name": "Ambatkwi",
+          "postalCodes": ["99681"]
+        },
+        {
+          "code": "93.02.12",
+          "name": "Manggelum",
+          "postalCodes": ["99692"]
+        },
+        {
+          "code": "93.02.13",
+          "name": "Firiwage",
+          "postalCodes": ["99691"]
+        },
+        {
+          "code": "93.02.14",
+          "name": "Yaniruma",
+          "postalCodes": ["99685"]
+        },
+        {
+          "code": "93.02.15",
+          "name": "Subur",
+          "postalCodes": ["99653"]
+        },
+        {
+          "code": "93.02.16",
+          "name": "Kombay",
+          "postalCodes": ["99682"]
+        },
+        {
+          "code": "93.02.17",
+          "name": "Ninati",
+          "postalCodes": ["99683"]
+        },
+        {
+          "code": "93.02.18",
+          "name": "Sesnuk",
+          "postalCodes": ["99664"]
+        },
+        {
+          "code": "93.02.19",
+          "name": "Ki",
+          "postalCodes": ["99652"]
+        },
+        {
+          "code": "93.02.20",
+          "name": "Kawagit",
+          "postalCodes": ["99654"]
+        }
+      ]
+    },
+    {
+      "code": "93.03",
+      "name": "Kabupaten Mappi",
+      "slug": "kabupaten-mappi",
+      "type": "kabupaten",
+      "capital": "Kepi",
+      "districts": [
+        {
+          "code": "93.03.01",
+          "name": "Obaa",
+          "postalCodes": ["99870"]
+        },
+        {
+          "code": "93.03.02",
+          "name": "Mambioman Bapai",
+          "postalCodes": ["99873"]
+        },
+        {
+          "code": "93.03.03",
+          "name": "Citak-Mitak",
+          "postalCodes": ["99875"]
+        },
+        {
+          "code": "93.03.04",
+          "name": "Edera",
+          "postalCodes": ["99852"]
+        },
+        {
+          "code": "93.03.05",
+          "name": "Haju",
+          "postalCodes": ["99881"]
+        },
+        {
+          "code": "93.03.06",
+          "name": "Assue",
+          "postalCodes": ["99874"]
+        },
+        {
+          "code": "93.03.07",
+          "name": "Kaibar",
+          "postalCodes": ["99876"]
+        },
+        {
+          "code": "93.03.08",
+          "name": "Passue",
+          "postalCodes": ["99871"]
+        },
+        {
+          "code": "93.03.09",
+          "name": "Minyamur",
+          "postalCodes": ["99872"]
+        },
+        {
+          "code": "93.03.10",
+          "name": "Venaha",
+          "postalCodes": ["99854"]
+        },
+        {
+          "code": "93.03.11",
+          "name": "Syahcame",
+          "postalCodes": ["99853"]
+        },
+        {
+          "code": "93.03.12",
+          "name": "Yakomi",
+          "postalCodes": ["99855"]
+        },
+        {
+          "code": "93.03.13",
+          "name": "Bamgi",
+          "postalCodes": ["99851"]
+        },
+        {
+          "code": "93.03.14",
+          "name": "Passue Bawah",
+          "postalCodes": ["99877"]
+        },
+        {
+          "code": "93.03.15",
+          "name": "Ti Zain",
+          "postalCodes": ["99878"]
+        }
+      ]
+    },
+    {
+      "code": "93.04",
+      "name": "Kabupaten Asmat",
+      "slug": "kabupaten-asmat",
+      "type": "kabupaten",
+      "capital": "Agats",
+      "districts": [
+        {
+          "code": "93.04.01",
+          "name": "Agats",
+          "postalCodes": ["99777"]
+        },
+        {
+          "code": "93.04.02",
+          "name": "Atsj",
+          "postalCodes": ["99775"]
+        },
+        {
+          "code": "93.04.03",
+          "name": "Sawa Erma",
+          "postalCodes": ["99783"]
+        },
+        {
+          "code": "93.04.04",
+          "name": "Akat",
+          "postalCodes": ["99779"]
+        },
+        {
+          "code": "93.04.05",
+          "name": "Fayit",
+          "postalCodes": ["99782"]
+        },
+        {
+          "code": "93.04.06",
+          "name": "Pantai Kasuari",
+          "postalCodes": ["99773"]
+        },
+        {
+          "code": "93.04.07",
+          "name": "Suator",
+          "postalCodes": ["99792"]
+        },
+        {
+          "code": "93.04.08",
+          "name": "Suru-suru",
+          "postalCodes": ["99781"]
+        },
+        {
+          "code": "93.04.09",
+          "name": "Kolf Braza",
+          "postalCodes": ["99791"]
+        },
+        {
+          "code": "93.04.10",
+          "name": "Unir Sirau",
+          "postalCodes": ["99780"]
+        },
+        {
+          "code": "93.04.11",
+          "name": "Joerat",
+          "postalCodes": ["99784"]
+        },
+        {
+          "code": "93.04.12",
+          "name": "Pulau Tiga",
+          "postalCodes": ["99778"]
+        },
+        {
+          "code": "93.04.13",
+          "name": "Jetsy",
+          "postalCodes": ["99785"]
+        },
+        {
+          "code": "93.04.14",
+          "name": "Der Koumur",
+          "postalCodes": ["99771"]
+        },
+        {
+          "code": "93.04.15",
+          "name": "Kopay",
+          "postalCodes": ["99772"]
+        },
+        {
+          "code": "93.04.16",
+          "name": "Safan",
+          "postalCodes": ["99774"]
+        },
+        {
+          "code": "93.04.17",
+          "name": "Sirets",
+          "postalCodes": ["99787"]
+        },
+        {
+          "code": "93.04.18",
+          "name": "Ayib",
+          "postalCodes": []
+        },
+        {
+          "code": "93.04.19",
+          "name": "Betcbamu",
+          "postalCodes": ["99786"]
+        },
+        {
+          "code": "93.04.20",
+          "name": "Joutu",
+          "postalCodes": ["99792"]
+        },
+        {
+          "code": "93.04.21",
+          "name": "Aswi",
+          "postalCodes": ["99782"]
+        },
+        {
+          "code": "93.04.22",
+          "name": "Awyu",
+          "postalCodes": ["99771", "99776"]
+        },
+        {
+          "code": "93.04.23",
+          "name": "Koroway Buluanop",
+          "postalCodes": ["99791", "99792"]
+        },
+        {
+          "code": "93.04.24",
+          "name": "Tomor Birip",
+          "postalCodes": ["99780", "99781"]
+        },
+        {
+          "code": "93.04.25",
+          "name": "Sor Ep",
+          "postalCodes": ["99779"]
+        }
+      ]
+    }
+  ]
+}

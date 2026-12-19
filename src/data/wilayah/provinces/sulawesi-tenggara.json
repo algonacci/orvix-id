@@ -1,0 +1,1266 @@
+{
+  "code": "74",
+  "name": "Sulawesi Tenggara",
+  "slug": "sulawesi-tenggara",
+  "capital": "Kendari",
+  "regencies": [
+    {
+      "code": "74.01",
+      "name": "Kabupaten Kolaka",
+      "slug": "kabupaten-kolaka",
+      "type": "kabupaten",
+      "capital": "Kolaka",
+      "districts": [
+        {
+          "code": "74.01.01",
+          "name": "Wundulako",
+          "postalCodes": ["93560"]
+        },
+        {
+          "code": "74.01.04",
+          "name": "Kolaka",
+          "postalCodes": ["93511", "93515", "93517", "93518", "93519"]
+        },
+        {
+          "code": "74.01.07",
+          "name": "Pomalaa",
+          "postalCodes": ["93562"]
+        },
+        {
+          "code": "74.01.08",
+          "name": "Watubangga",
+          "postalCodes": ["93566"]
+        },
+        {
+          "code": "74.01.10",
+          "name": "Wolo",
+          "postalCodes": ["93553"]
+        },
+        {
+          "code": "74.01.12",
+          "name": "Baula",
+          "postalCodes": ["93561"]
+        },
+        {
+          "code": "74.01.14",
+          "name": "Latambaga",
+          "postalCodes": ["93512", "93514"]
+        },
+        {
+          "code": "74.01.18",
+          "name": "Tanggetada",
+          "postalCodes": ["93564"]
+        },
+        {
+          "code": "74.01.20",
+          "name": "Samaturu",
+          "postalCodes": ["93521"]
+        },
+        {
+          "code": "74.01.24",
+          "name": "Toari",
+          "postalCodes": ["93565"]
+        },
+        {
+          "code": "74.01.25",
+          "name": "Polinggona",
+          "postalCodes": ["93563"]
+        },
+        {
+          "code": "74.01.27",
+          "name": "Iwoimendaa",
+          "postalCodes": ["93552"]
+        }
+      ]
+    },
+    {
+      "code": "74.02",
+      "name": "Kabupaten Konawe",
+      "slug": "kabupaten-konawe",
+      "type": "kabupaten",
+      "capital": "Unaaha",
+      "districts": [
+        {
+          "code": "74.02.01",
+          "name": "Lambuya",
+          "postalCodes": ["93464"]
+        },
+        {
+          "code": "74.02.02",
+          "name": "Unaaha",
+          "postalCodes": ["93411", "93412", "93413", "93414", "93415", "93416", "93418"]
+        },
+        {
+          "code": "74.02.03",
+          "name": "Wawotobi",
+          "postalCodes": ["93462"]
+        },
+        {
+          "code": "74.02.04",
+          "name": "Pondidaha",
+          "postalCodes": ["93467"]
+        },
+        {
+          "code": "74.02.05",
+          "name": "Sampara",
+          "postalCodes": ["93458"]
+        },
+        {
+          "code": "74.02.10",
+          "name": "Abuki",
+          "postalCodes": ["93452"]
+        },
+        {
+          "code": "74.02.11",
+          "name": "Soropia",
+          "postalCodes": ["93451"]
+        },
+        {
+          "code": "74.02.15",
+          "name": "Tongauna",
+          "postalCodes": ["93460"]
+        },
+        {
+          "code": "74.02.16",
+          "name": "Latoma",
+          "postalCodes": ["93471"]
+        },
+        {
+          "code": "74.02.17",
+          "name": "Puriala",
+          "postalCodes": ["93411", "93464"]
+        },
+        {
+          "code": "74.02.18",
+          "name": "Uepai",
+          "postalCodes": ["93466"]
+        },
+        {
+          "code": "74.02.19",
+          "name": "Wonggeduku",
+          "postalCodes": ["93468"]
+        },
+        {
+          "code": "74.02.20",
+          "name": "Besulutu",
+          "postalCodes": ["93459"]
+        },
+        {
+          "code": "74.02.21",
+          "name": "Bondoala",
+          "postalCodes": ["93457"]
+        },
+        {
+          "code": "74.02.23",
+          "name": "Routa",
+          "postalCodes": ["93453"]
+        },
+        {
+          "code": "74.02.24",
+          "name": "Anggaberi",
+          "postalCodes": ["93417", "93418", "93419"]
+        },
+        {
+          "code": "74.02.25",
+          "name": "Meluhu",
+          "postalCodes": ["93472"]
+        },
+        {
+          "code": "74.02.28",
+          "name": "Amonggedo",
+          "postalCodes": ["93463"]
+        },
+        {
+          "code": "74.02.31",
+          "name": "Asinua",
+          "postalCodes": ["93441"]
+        },
+        {
+          "code": "74.02.32",
+          "name": "Konawe",
+          "postalCodes": ["93461"]
+        },
+        {
+          "code": "74.02.33",
+          "name": "Kapoiala",
+          "postalCodes": ["93454"]
+        },
+        {
+          "code": "74.02.36",
+          "name": "Lalonggasumeeto",
+          "postalCodes": ["93450"]
+        },
+        {
+          "code": "74.02.37",
+          "name": "Onembute",
+          "postalCodes": ["93465"]
+        },
+        {
+          "code": "74.02.38",
+          "name": "Padangguni",
+          "postalCodes": ["93442"]
+        },
+        {
+          "code": "74.02.39",
+          "name": "Morosi",
+          "postalCodes": ["93456"]
+        },
+        {
+          "code": "74.02.40",
+          "name": "Anggalomoare",
+          "postalCodes": ["93455"]
+        },
+        {
+          "code": "74.02.41",
+          "name": "Wonggeduku Barat",
+          "postalCodes": ["93469"]
+        },
+        {
+          "code": "74.02.42",
+          "name": "Tongauna Utara",
+          "postalCodes": ["93460"]
+        }
+      ]
+    },
+    {
+      "code": "74.03",
+      "name": "Kabupaten Muna",
+      "slug": "kabupaten-muna",
+      "type": "kabupaten",
+      "capital": "Raha",
+      "districts": [
+        {
+          "code": "74.03.06",
+          "name": "Napabalano",
+          "postalCodes": ["93622"]
+        },
+        {
+          "code": "74.03.07",
+          "name": "Maligano",
+          "postalCodes": ["93683"]
+        },
+        {
+          "code": "74.03.13",
+          "name": "Wakorumba Selatan",
+          "postalCodes": ["93681"]
+        },
+        {
+          "code": "74.03.14",
+          "name": "Lasalepa",
+          "postalCodes": ["93621"]
+        },
+        {
+          "code": "74.03.15",
+          "name": "Batalaiworu",
+          "postalCodes": []
+        },
+        {
+          "code": "74.03.16",
+          "name": "Katobu",
+          "postalCodes": ["93611", "93612", "93613", "93615", "93616"]
+        },
+        {
+          "code": "74.03.17",
+          "name": "Duruka",
+          "postalCodes": ["93618"]
+        },
+        {
+          "code": "74.03.18",
+          "name": "Lohia",
+          "postalCodes": ["93626"]
+        },
+        {
+          "code": "74.03.19",
+          "name": "Watopute",
+          "postalCodes": ["93624"]
+        },
+        {
+          "code": "74.03.20",
+          "name": "Kontunaga",
+          "postalCodes": ["93625"]
+        },
+        {
+          "code": "74.03.23",
+          "name": "Kabangka",
+          "postalCodes": ["93664"]
+        },
+        {
+          "code": "74.03.24",
+          "name": "Kabawo",
+          "postalCodes": ["93661"]
+        },
+        {
+          "code": "74.03.25",
+          "name": "Parigi",
+          "postalCodes": ["93667"]
+        },
+        {
+          "code": "74.03.26",
+          "name": "Bone",
+          "postalCodes": ["93663"]
+        },
+        {
+          "code": "74.03.27",
+          "name": "Tongkuno",
+          "postalCodes": ["93662"]
+        },
+        {
+          "code": "74.03.28",
+          "name": "Pasir Putih",
+          "postalCodes": ["93685"]
+        },
+        {
+          "code": "74.03.30",
+          "name": "Kontu Kowuna",
+          "postalCodes": ["93660"]
+        },
+        {
+          "code": "74.03.31",
+          "name": "Marobo",
+          "postalCodes": ["93666"]
+        },
+        {
+          "code": "74.03.32",
+          "name": "Tongkuno Selatan",
+          "postalCodes": ["93665"]
+        },
+        {
+          "code": "74.03.33",
+          "name": "Pasi Kolaga",
+          "postalCodes": ["93684"]
+        },
+        {
+          "code": "74.03.34",
+          "name": "Batukara",
+          "postalCodes": ["93682"]
+        },
+        {
+          "code": "74.03.37",
+          "name": "Towea",
+          "postalCodes": ["93623"]
+        }
+      ]
+    },
+    {
+      "code": "74.04",
+      "name": "Kabupaten Buton",
+      "slug": "kabupaten-buton",
+      "type": "kabupaten",
+      "capital": "Pasarwajo",
+      "districts": [
+        {
+          "code": "74.04.11",
+          "name": "Pasarwajo",
+          "postalCodes": ["93752"]
+        },
+        {
+          "code": "74.04.22",
+          "name": "Kapontori",
+          "postalCodes": ["93755"]
+        },
+        {
+          "code": "74.04.23",
+          "name": "Lasalimu",
+          "postalCodes": ["93756"]
+        },
+        {
+          "code": "74.04.24",
+          "name": "Lasalimu Selatan",
+          "postalCodes": ["93757"]
+        },
+        {
+          "code": "74.04.27",
+          "name": "Siotapina",
+          "postalCodes": ["93758"]
+        },
+        {
+          "code": "74.04.28",
+          "name": "Wolowa",
+          "postalCodes": ["93754"]
+        },
+        {
+          "code": "74.04.29",
+          "name": "Wabula",
+          "postalCodes": ["93753"]
+        }
+      ]
+    },
+    {
+      "code": "74.05",
+      "name": "Kabupaten Konawe Selatan",
+      "slug": "kabupaten-konawe-selatan",
+      "type": "kabupaten",
+      "capital": "Andolo",
+      "districts": [
+        {
+          "code": "74.05.01",
+          "name": "Tinanggea",
+          "postalCodes": ["93886"]
+        },
+        {
+          "code": "74.05.02",
+          "name": "Angata",
+          "postalCodes": ["93875"]
+        },
+        {
+          "code": "74.05.03",
+          "name": "Andoolo",
+          "postalCodes": ["93810", "93811", "93813", "93819"]
+        },
+        {
+          "code": "74.05.04",
+          "name": "Palangga",
+          "postalCodes": ["93882"]
+        },
+        {
+          "code": "74.05.05",
+          "name": "Landono",
+          "postalCodes": ["93873"]
+        },
+        {
+          "code": "74.05.06",
+          "name": "Lainea",
+          "postalCodes": ["93881"]
+        },
+        {
+          "code": "74.05.07",
+          "name": "Konda",
+          "postalCodes": ["93874"]
+        },
+        {
+          "code": "74.05.08",
+          "name": "Ranomeeto",
+          "postalCodes": ["93870"]
+        },
+        {
+          "code": "74.05.09",
+          "name": "Kolono",
+          "postalCodes": ["93895"]
+        },
+        {
+          "code": "74.05.10",
+          "name": "Moramo",
+          "postalCodes": ["93891"]
+        },
+        {
+          "code": "74.05.11",
+          "name": "Laonti",
+          "postalCodes": ["93892"]
+        },
+        {
+          "code": "74.05.12",
+          "name": "Lalembuu",
+          "postalCodes": ["93885"]
+        },
+        {
+          "code": "74.05.13",
+          "name": "Benua",
+          "postalCodes": ["93877"]
+        },
+        {
+          "code": "74.05.14",
+          "name": "Palangga Selatan",
+          "postalCodes": ["93884"]
+        },
+        {
+          "code": "74.05.15",
+          "name": "Mowila",
+          "postalCodes": ["93879"]
+        },
+        {
+          "code": "74.05.16",
+          "name": "Moramo Utara",
+          "postalCodes": ["93890"]
+        },
+        {
+          "code": "74.05.17",
+          "name": "Buke",
+          "postalCodes": ["93812", "93813", "93814", "93815", "93816", "93819"]
+        },
+        {
+          "code": "74.05.18",
+          "name": "Wolasi",
+          "postalCodes": ["93878"]
+        },
+        {
+          "code": "74.05.19",
+          "name": "Laeya",
+          "postalCodes": ["93880"]
+        },
+        {
+          "code": "74.05.20",
+          "name": "Baito",
+          "postalCodes": ["93883"]
+        },
+        {
+          "code": "74.05.21",
+          "name": "Basala",
+          "postalCodes": ["93876"]
+        },
+        {
+          "code": "74.05.22",
+          "name": "Ranomeeto Barat",
+          "postalCodes": ["93871"]
+        },
+        {
+          "code": "74.05.23",
+          "name": "Kolono Timur",
+          "postalCodes": ["93894"]
+        },
+        {
+          "code": "74.05.24",
+          "name": "Sabulakoa",
+          "postalCodes": ["93872"]
+        },
+        {
+          "code": "74.05.25",
+          "name": "Andoolo Barat",
+          "postalCodes": ["93813", "93818", "93819"]
+        }
+      ]
+    },
+    {
+      "code": "74.06",
+      "name": "Kabupaten Bombana",
+      "slug": "kabupaten-bombana",
+      "type": "kabupaten",
+      "capital": "Rumbia",
+      "districts": [
+        {
+          "code": "74.06.01",
+          "name": "Poleang",
+          "postalCodes": ["93772"]
+        },
+        {
+          "code": "74.06.02",
+          "name": "Poleang Timur",
+          "postalCodes": ["93776"]
+        },
+        {
+          "code": "74.06.03",
+          "name": "Rarowatu",
+          "postalCodes": ["93787"]
+        },
+        {
+          "code": "74.06.04",
+          "name": "Rumbia",
+          "postalCodes": ["93771"]
+        },
+        {
+          "code": "74.06.05",
+          "name": "Kabaena",
+          "postalCodes": ["93781"]
+        },
+        {
+          "code": "74.06.06",
+          "name": "Kabaena Timur",
+          "postalCodes": ["93784"]
+        },
+        {
+          "code": "74.06.07",
+          "name": "Poleang Barat",
+          "postalCodes": ["93772"]
+        },
+        {
+          "code": "74.06.08",
+          "name": "Mata Oleo",
+          "postalCodes": ["93770"]
+        },
+        {
+          "code": "74.06.09",
+          "name": "Rarowatu Utara",
+          "postalCodes": ["93788"]
+        },
+        {
+          "code": "74.06.10",
+          "name": "Poleang Utara",
+          "postalCodes": ["93777"]
+        },
+        {
+          "code": "74.06.11",
+          "name": "Poleang Selatan",
+          "postalCodes": ["93773"]
+        },
+        {
+          "code": "74.06.12",
+          "name": "Poleang Tenggara",
+          "postalCodes": ["93775"]
+        },
+        {
+          "code": "74.06.13",
+          "name": "Kabaena Selatan",
+          "postalCodes": ["93782"]
+        },
+        {
+          "code": "74.06.14",
+          "name": "Kabaena Barat",
+          "postalCodes": ["93780"]
+        },
+        {
+          "code": "74.06.15",
+          "name": "Kabaena Utara",
+          "postalCodes": ["93785"]
+        },
+        {
+          "code": "74.06.16",
+          "name": "Kabaena Tengah",
+          "postalCodes": ["93783"]
+        },
+        {
+          "code": "74.06.17",
+          "name": "Kep. Masaloka Raya",
+          "postalCodes": ["93778"]
+        },
+        {
+          "code": "74.06.18",
+          "name": "Rumbia Tengah",
+          "postalCodes": ["93771"]
+        },
+        {
+          "code": "74.06.19",
+          "name": "Poleang Tengah",
+          "postalCodes": ["93779"]
+        },
+        {
+          "code": "74.06.20",
+          "name": "Tontonunu",
+          "postalCodes": ["93789"]
+        },
+        {
+          "code": "74.06.21",
+          "name": "Lantari Jaya",
+          "postalCodes": ["93774"]
+        },
+        {
+          "code": "74.06.22",
+          "name": "Mata Usu",
+          "postalCodes": ["93786"]
+        }
+      ]
+    },
+    {
+      "code": "74.07",
+      "name": "Kabupaten Wakatobi",
+      "slug": "kabupaten-wakatobi",
+      "type": "kabupaten",
+      "capital": "Wangi-Wangi",
+      "districts": [
+        {
+          "code": "74.07.01",
+          "name": "Wangi-Wangi",
+          "postalCodes": ["93791"]
+        },
+        {
+          "code": "74.07.02",
+          "name": "Kaledupa",
+          "postalCodes": ["93792"]
+        },
+        {
+          "code": "74.07.03",
+          "name": "Tomia",
+          "postalCodes": ["93793"]
+        },
+        {
+          "code": "74.07.04",
+          "name": "Binongko",
+          "postalCodes": ["93794"]
+        },
+        {
+          "code": "74.07.05",
+          "name": "Wangi Wangi Selatan",
+          "postalCodes": ["93795"]
+        },
+        {
+          "code": "74.07.06",
+          "name": "Kaledupa Selatan",
+          "postalCodes": ["93790"]
+        },
+        {
+          "code": "74.07.07",
+          "name": "Tomia Timur",
+          "postalCodes": ["93797"]
+        },
+        {
+          "code": "74.07.08",
+          "name": "Togo Binongko",
+          "postalCodes": ["93796"]
+        }
+      ]
+    },
+    {
+      "code": "74.08",
+      "name": "Kabupaten Kolaka Utara",
+      "slug": "kabupaten-kolaka-utara",
+      "type": "kabupaten",
+      "capital": "Lasusua",
+      "districts": [
+        {
+          "code": "74.08.01",
+          "name": "Lasusua",
+          "postalCodes": ["93911", "93912", "93915", "93916"]
+        },
+        {
+          "code": "74.08.02",
+          "name": "Pakue",
+          "postalCodes": ["93954"]
+        },
+        {
+          "code": "74.08.03",
+          "name": "Batu Putih",
+          "postalCodes": ["93955"]
+        },
+        {
+          "code": "74.08.04",
+          "name": "Rante Angin",
+          "postalCodes": ["93961"]
+        },
+        {
+          "code": "74.08.05",
+          "name": "Kodeoha",
+          "postalCodes": ["93957"]
+        },
+        {
+          "code": "74.08.06",
+          "name": "Ngapa",
+          "postalCodes": ["93958"]
+        },
+        {
+          "code": "74.08.07",
+          "name": "Wawo",
+          "postalCodes": ["93962"]
+        },
+        {
+          "code": "74.08.08",
+          "name": "Lambai",
+          "postalCodes": ["93956"]
+        },
+        {
+          "code": "74.08.09",
+          "name": "Watunohu",
+          "postalCodes": ["93959"]
+        },
+        {
+          "code": "74.08.10",
+          "name": "Pakue Tengah",
+          "postalCodes": ["93953"]
+        },
+        {
+          "code": "74.08.11",
+          "name": "Pakue Utara",
+          "postalCodes": ["93952"]
+        },
+        {
+          "code": "74.08.12",
+          "name": "Porehu",
+          "postalCodes": ["93950"]
+        },
+        {
+          "code": "74.08.13",
+          "name": "Katoi",
+          "postalCodes": ["93913", "93914", "93916"]
+        },
+        {
+          "code": "74.08.14",
+          "name": "Tiwu",
+          "postalCodes": ["93963"]
+        },
+        {
+          "code": "74.08.15",
+          "name": "Tolala",
+          "postalCodes": ["93951"]
+        }
+      ]
+    },
+    {
+      "code": "74.09",
+      "name": "Kabupaten Konawe Utara",
+      "slug": "kabupaten-konawe-utara",
+      "type": "kabupaten",
+      "capital": "Wanggudu",
+      "districts": [
+        {
+          "code": "74.09.01",
+          "name": "Asera",
+          "postalCodes": ["93355"]
+        },
+        {
+          "code": "74.09.02",
+          "name": "Wiwirano",
+          "postalCodes": ["93343"]
+        },
+        {
+          "code": "74.09.03",
+          "name": "Langgikima",
+          "postalCodes": ["93351"]
+        },
+        {
+          "code": "74.09.04",
+          "name": "Molawe",
+          "postalCodes": ["93359"]
+        },
+        {
+          "code": "74.09.05",
+          "name": "Lasolo",
+          "postalCodes": ["93352"]
+        },
+        {
+          "code": "74.09.06",
+          "name": "Lembo",
+          "postalCodes": ["93350"]
+        },
+        {
+          "code": "74.09.07",
+          "name": "Sawa",
+          "postalCodes": ["93357"]
+        },
+        {
+          "code": "74.09.08",
+          "name": "Oheo",
+          "postalCodes": ["93354"]
+        },
+        {
+          "code": "74.09.09",
+          "name": "Andowia",
+          "postalCodes": ["93356"]
+        },
+        {
+          "code": "74.09.10",
+          "name": "Motui",
+          "postalCodes": ["93358"]
+        },
+        {
+          "code": "74.09.11",
+          "name": "Wawolesea",
+          "postalCodes": ["93342"]
+        },
+        {
+          "code": "74.09.12",
+          "name": "Lasolo Kepulauan",
+          "postalCodes": ["93341"]
+        },
+        {
+          "code": "74.09.13",
+          "name": "Landawe",
+          "postalCodes": ["93353"]
+        }
+      ]
+    },
+    {
+      "code": "74.10",
+      "name": "Kabupaten Buton Utara",
+      "slug": "kabupaten-buton-utara",
+      "type": "kabupaten",
+      "capital": "Buranga",
+      "districts": [
+        {
+          "code": "74.10.01",
+          "name": "Kulisusu",
+          "postalCodes": ["93672"]
+        },
+        {
+          "code": "74.10.02",
+          "name": "Kambowa",
+          "postalCodes": ["93674"]
+        },
+        {
+          "code": "74.10.03",
+          "name": "Bonegunu",
+          "postalCodes": ["93673"]
+        },
+        {
+          "code": "74.10.04",
+          "name": "Kulisusu Barat",
+          "postalCodes": ["93670"]
+        },
+        {
+          "code": "74.10.05",
+          "name": "Kulisusu Utara",
+          "postalCodes": ["93675"]
+        },
+        {
+          "code": "74.10.06",
+          "name": "Wakorumba Utara",
+          "postalCodes": ["93671"]
+        }
+      ]
+    },
+    {
+      "code": "74.11",
+      "name": "Kabupaten Kolaka Timur",
+      "slug": "kabupaten-kolaka-timur",
+      "type": "kabupaten",
+      "capital": "Tirawuta",
+      "districts": [
+        {
+          "code": "74.11.01",
+          "name": "Tirawuta",
+          "postalCodes": ["93582"]
+        },
+        {
+          "code": "74.11.02",
+          "name": "Loea",
+          "postalCodes": ["93581"]
+        },
+        {
+          "code": "74.11.03",
+          "name": "Ladongi",
+          "postalCodes": ["93577"]
+        },
+        {
+          "code": "74.11.04",
+          "name": "Poli Polia",
+          "postalCodes": ["93579"]
+        },
+        {
+          "code": "74.11.05",
+          "name": "Lambandia",
+          "postalCodes": ["93578"]
+        },
+        {
+          "code": "74.11.06",
+          "name": "Lalolae",
+          "postalCodes": ["93572"]
+        },
+        {
+          "code": "74.11.07",
+          "name": "Mowewe",
+          "postalCodes": ["93571"]
+        },
+        {
+          "code": "74.11.08",
+          "name": "Uluiwoi",
+          "postalCodes": ["93574"]
+        },
+        {
+          "code": "74.11.09",
+          "name": "Tinondo",
+          "postalCodes": ["93570"]
+        },
+        {
+          "code": "74.11.10",
+          "name": "Aere",
+          "postalCodes": ["93573"]
+        },
+        {
+          "code": "74.11.11",
+          "name": "Ueesi",
+          "postalCodes": ["93575"]
+        },
+        {
+          "code": "74.11.12",
+          "name": "Dangia",
+          "postalCodes": ["93576"]
+        }
+      ]
+    },
+    {
+      "code": "74.12",
+      "name": "Kabupaten Konawe Kepulauan",
+      "slug": "kabupaten-konawe-kepulauan",
+      "type": "kabupaten",
+      "capital": "Langara",
+      "districts": [
+        {
+          "code": "74.12.01",
+          "name": "Wawonii Barat",
+          "postalCodes": ["93391"]
+        },
+        {
+          "code": "74.12.02",
+          "name": "Wawonii Utara",
+          "postalCodes": ["93398"]
+        },
+        {
+          "code": "74.12.03",
+          "name": "Wawonii Timur Laut",
+          "postalCodes": ["93397"]
+        },
+        {
+          "code": "74.12.04",
+          "name": "Wawonii Timur",
+          "postalCodes": ["93396"]
+        },
+        {
+          "code": "74.12.05",
+          "name": "Wawonii Tenggara",
+          "postalCodes": ["93394"]
+        },
+        {
+          "code": "74.12.06",
+          "name": "Wawonii Selatan",
+          "postalCodes": ["93392"]
+        },
+        {
+          "code": "74.12.07",
+          "name": "Wawonii Tengah",
+          "postalCodes": ["93393"]
+        }
+      ]
+    },
+    {
+      "code": "74.13",
+      "name": "Kabupaten Muna Barat",
+      "slug": "kabupaten-muna-barat",
+      "type": "kabupaten",
+      "capital": "Sawerigadi",
+      "districts": [
+        {
+          "code": "74.13.01",
+          "name": "Sawerigadi",
+          "postalCodes": ["93657"]
+        },
+        {
+          "code": "74.13.02",
+          "name": "Barangka",
+          "postalCodes": ["93650"]
+        },
+        {
+          "code": "74.13.03",
+          "name": "Lawa",
+          "postalCodes": ["93651"]
+        },
+        {
+          "code": "74.13.04",
+          "name": "Wadaga",
+          "postalCodes": ["93652"]
+        },
+        {
+          "code": "74.13.05",
+          "name": "Tiworo Selatan",
+          "postalCodes": ["93644"]
+        },
+        {
+          "code": "74.13.06",
+          "name": "Maginti",
+          "postalCodes": ["93643"]
+        },
+        {
+          "code": "74.13.07",
+          "name": "Tiworo Tengah",
+          "postalCodes": ["93654"]
+        },
+        {
+          "code": "74.13.08",
+          "name": "Tiworo Utara",
+          "postalCodes": ["93656"]
+        },
+        {
+          "code": "74.13.09",
+          "name": "Tiworo Kepulauan",
+          "postalCodes": ["93653"]
+        },
+        {
+          "code": "74.13.10",
+          "name": "Kusambi",
+          "postalCodes": ["93655"]
+        },
+        {
+          "code": "74.13.11",
+          "name": "Napano Kusambi",
+          "postalCodes": ["93658"]
+        }
+      ]
+    },
+    {
+      "code": "74.14",
+      "name": "Kabupaten Buton Tengah",
+      "slug": "kabupaten-buton-tengah",
+      "type": "kabupaten",
+      "capital": "Labungkari",
+      "districts": [
+        {
+          "code": "74.14.01",
+          "name": "Lakudo",
+          "postalCodes": ["93763"]
+        },
+        {
+          "code": "74.14.02",
+          "name": "Mawasangka Timur",
+          "postalCodes": ["93765"]
+        },
+        {
+          "code": "74.14.03",
+          "name": "Mawasangka Tengah",
+          "postalCodes": ["93764"]
+        },
+        {
+          "code": "74.14.04",
+          "name": "Mawasangka",
+          "postalCodes": ["93762"]
+        },
+        {
+          "code": "74.14.05",
+          "name": "Talaga Raya",
+          "postalCodes": ["93766"]
+        },
+        {
+          "code": "74.14.06",
+          "name": "Gu",
+          "postalCodes": ["93761"]
+        },
+        {
+          "code": "74.14.07",
+          "name": "Sangia Wambulu",
+          "postalCodes": ["93760"]
+        }
+      ]
+    },
+    {
+      "code": "74.15",
+      "name": "Kabupaten Buton Selatan",
+      "slug": "kabupaten-buton-selatan",
+      "type": "kabupaten",
+      "capital": "Batauga",
+      "districts": [
+        {
+          "code": "74.15.01",
+          "name": "Batauga",
+          "postalCodes": ["93741"]
+        },
+        {
+          "code": "74.15.02",
+          "name": "Sampolawa",
+          "postalCodes": ["93747"]
+        },
+        {
+          "code": "74.15.03",
+          "name": "Lapandewa",
+          "postalCodes": ["93746"]
+        },
+        {
+          "code": "74.15.04",
+          "name": "Batu Atas",
+          "postalCodes": ["93745"]
+        },
+        {
+          "code": "74.15.05",
+          "name": "Siompu Barat",
+          "postalCodes": ["93744"]
+        },
+        {
+          "code": "74.15.06",
+          "name": "Siompu",
+          "postalCodes": ["93743"]
+        },
+        {
+          "code": "74.15.07",
+          "name": "Kadatua",
+          "postalCodes": ["93742"]
+        }
+      ]
+    },
+    {
+      "code": "74.71",
+      "name": "Kota Kendari",
+      "slug": "kota-kendari",
+      "type": "kota",
+      "capital": "Kendari",
+      "districts": [
+        {
+          "code": "74.71.01",
+          "name": "Mandonga",
+          "postalCodes": ["93111", "93112", "93113"]
+        },
+        {
+          "code": "74.71.02",
+          "name": "Kendari",
+          "postalCodes": ["93121", "93125", "93126", "93127", "93128", "93129"]
+        },
+        {
+          "code": "74.71.03",
+          "name": "Baruga",
+          "postalCodes": ["93116"]
+        },
+        {
+          "code": "74.71.04",
+          "name": "Poasia",
+          "postalCodes": ["93231", "93232", "93233"]
+        },
+        {
+          "code": "74.71.05",
+          "name": "Kendari Barat",
+          "postalCodes": ["93121", "93122", "93123", "93124", "93127"]
+        },
+        {
+          "code": "74.71.06",
+          "name": "Abeli",
+          "postalCodes": ["93234", "93235"]
+        },
+        {
+          "code": "74.71.07",
+          "name": "Wua-Wua",
+          "postalCodes": ["93117", "93118"]
+        },
+        {
+          "code": "74.71.08",
+          "name": "Kadia",
+          "postalCodes": ["93117", "93118"]
+        },
+        {
+          "code": "74.71.09",
+          "name": "Puuwatu",
+          "postalCodes": ["93114", "93115"]
+        },
+        {
+          "code": "74.71.10",
+          "name": "Kambu",
+          "postalCodes": ["93231"]
+        },
+        {
+          "code": "74.71.11",
+          "name": "Nambo",
+          "postalCodes": ["93234", "93236", "93237", "93238"]
+        }
+      ]
+    },
+    {
+      "code": "74.72",
+      "name": "Kota Bau Bau",
+      "slug": "kota-bau-bau",
+      "type": "kota",
+      "capital": "Bau-Bau",
+      "districts": [
+        {
+          "code": "74.72.01",
+          "name": "Betoambari",
+          "postalCodes": ["93721", "93724", "93725"]
+        },
+        {
+          "code": "74.72.02",
+          "name": "Wolio",
+          "postalCodes": ["93711", "93712", "93713", "93714", "93715", "93717"]
+        },
+        {
+          "code": "74.72.03",
+          "name": "Sorawolio",
+          "postalCodes": ["93731"]
+        },
+        {
+          "code": "74.72.04",
+          "name": "Bungi",
+          "postalCodes": ["93732"]
+        },
+        {
+          "code": "74.72.05",
+          "name": "Kokalukuna",
+          "postalCodes": ["93711", "93716", "93719"]
+        },
+        {
+          "code": "74.72.06",
+          "name": "Murhum",
+          "postalCodes": ["93721", "93725", "93726", "93727"]
+        },
+        {
+          "code": "74.72.07",
+          "name": "Lea-Lea",
+          "postalCodes": ["93733"]
+        },
+        {
+          "code": "74.72.08",
+          "name": "Batupoaro",
+          "postalCodes": ["93721", "93722"]
+        }
+      ]
+    }
+  ]
+}

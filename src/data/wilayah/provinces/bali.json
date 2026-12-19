@@ -1,0 +1,374 @@
+{
+  "code": "51",
+  "name": "Bali",
+  "slug": "bali",
+  "capital": "Denpasar",
+  "regencies": [
+    {
+      "code": "51.01",
+      "name": "Kabupaten Jembrana",
+      "slug": "kabupaten-jembrana",
+      "type": "kabupaten",
+      "capital": "Negara",
+      "districts": [
+        {
+          "code": "51.01.01",
+          "name": "Negara",
+          "postalCodes": ["82212", "82213", "82214", "82215", "82218"]
+        },
+        {
+          "code": "51.01.02",
+          "name": "Mendoyo",
+          "postalCodes": ["82261"]
+        },
+        {
+          "code": "51.01.03",
+          "name": "Pekutatan",
+          "postalCodes": ["82262"]
+        },
+        {
+          "code": "51.01.04",
+          "name": "Melaya",
+          "postalCodes": ["82252"]
+        },
+        {
+          "code": "51.01.05",
+          "name": "Jembrana",
+          "postalCodes": ["82211", "82216", "82218"]
+        }
+      ]
+    },
+    {
+      "code": "51.02",
+      "name": "Kabupaten Tabanan",
+      "slug": "kabupaten-tabanan",
+      "type": "kabupaten",
+      "capital": "Tabanan",
+      "districts": [
+        {
+          "code": "51.02.01",
+          "name": "Selemadeg",
+          "postalCodes": ["82164"]
+        },
+        {
+          "code": "51.02.02",
+          "name": "Selemadeg Timur",
+          "postalCodes": []
+        },
+        {
+          "code": "51.02.03",
+          "name": "Selemadeg Barat",
+          "postalCodes": []
+        },
+        {
+          "code": "51.02.04",
+          "name": "Kerambitan",
+          "postalCodes": ["82161"]
+        },
+        {
+          "code": "51.02.05",
+          "name": "Tabanan",
+          "postalCodes": ["82111", "82112", "82113", "82114", "82115"]
+        },
+        {
+          "code": "51.02.06",
+          "name": "Kediri",
+          "postalCodes": ["82121", "82123"]
+        },
+        {
+          "code": "51.02.07",
+          "name": "Marga",
+          "postalCodes": ["82181"]
+        },
+        {
+          "code": "51.02.08",
+          "name": "Penebel",
+          "postalCodes": ["82152"]
+        },
+        {
+          "code": "51.02.09",
+          "name": "Baturiti",
+          "postalCodes": ["82191"]
+        },
+        {
+          "code": "51.02.10",
+          "name": "Pupuan",
+          "postalCodes": ["82163"]
+        }
+      ]
+    },
+    {
+      "code": "51.03",
+      "name": "Kabupaten Badung",
+      "slug": "kabupaten-badung",
+      "type": "kabupaten",
+      "capital": "Mangupura",
+      "districts": [
+        {
+          "code": "51.03.01",
+          "name": "Kuta",
+          "postalCodes": ["80361"]
+        },
+        {
+          "code": "51.03.02",
+          "name": "Mengwi",
+          "postalCodes": ["80351"]
+        },
+        {
+          "code": "51.03.03",
+          "name": "Abiansemal",
+          "postalCodes": ["80352"]
+        },
+        {
+          "code": "51.03.04",
+          "name": "Petang",
+          "postalCodes": ["80353"]
+        },
+        {
+          "code": "51.03.05",
+          "name": "Kuta Selatan",
+          "postalCodes": ["80362"]
+        },
+        {
+          "code": "51.03.06",
+          "name": "Kuta Utara",
+          "postalCodes": ["80363"]
+        }
+      ]
+    },
+    {
+      "code": "51.04",
+      "name": "Kabupaten Gianyar",
+      "slug": "kabupaten-gianyar",
+      "type": "kabupaten",
+      "capital": "Gianyar",
+      "districts": [
+        {
+          "code": "51.04.01",
+          "name": "Sukawati",
+          "postalCodes": ["80582"]
+        },
+        {
+          "code": "51.04.02",
+          "name": "Blahbatuh",
+          "postalCodes": ["80581"]
+        },
+        {
+          "code": "51.04.03",
+          "name": "Gianyar",
+          "postalCodes": ["80511", "80512", "80513", "80515"]
+        },
+        {
+          "code": "51.04.04",
+          "name": "Tampaksiring",
+          "postalCodes": ["80552"]
+        },
+        {
+          "code": "51.04.05",
+          "name": "Ubud",
+          "postalCodes": ["80571"]
+        },
+        {
+          "code": "51.04.06",
+          "name": "Tegallalang",
+          "postalCodes": ["80561"]
+        },
+        {
+          "code": "51.04.07",
+          "name": "Payangan",
+          "postalCodes": ["80572"]
+        }
+      ]
+    },
+    {
+      "code": "51.05",
+      "name": "Kabupaten Klungkung",
+      "slug": "kabupaten-klungkung",
+      "type": "kabupaten",
+      "capital": "Semarapura",
+      "districts": [
+        {
+          "code": "51.05.01",
+          "name": "Nusa Penida",
+          "postalCodes": ["80771"]
+        },
+        {
+          "code": "51.05.02",
+          "name": "Banjarangkan",
+          "postalCodes": ["80752"]
+        },
+        {
+          "code": "51.05.03",
+          "name": "Klungkung",
+          "postalCodes": ["80711", "80712", "80713", "80716"]
+        },
+        {
+          "code": "51.05.04",
+          "name": "Dawan",
+          "postalCodes": ["80761"]
+        }
+      ]
+    },
+    {
+      "code": "51.06",
+      "name": "Kabupaten Bangli",
+      "slug": "kabupaten-bangli",
+      "type": "kabupaten",
+      "capital": "Bangli",
+      "districts": [
+        {
+          "code": "51.06.01",
+          "name": "Susut",
+          "postalCodes": ["80661"]
+        },
+        {
+          "code": "51.06.02",
+          "name": "Bangli",
+          "postalCodes": ["80611", "80612", "80613", "80614"]
+        },
+        {
+          "code": "51.06.03",
+          "name": "Tembuku",
+          "postalCodes": ["80671"]
+        },
+        {
+          "code": "51.06.04",
+          "name": "Kintamani",
+          "postalCodes": ["80652"]
+        }
+      ]
+    },
+    {
+      "code": "51.07",
+      "name": "Kabupaten Karangasem",
+      "slug": "kabupaten-karangasem",
+      "type": "kabupaten",
+      "capital": "Amlapura",
+      "districts": [
+        {
+          "code": "51.07.01",
+          "name": "Rendang",
+          "postalCodes": ["80863"]
+        },
+        {
+          "code": "51.07.02",
+          "name": "Sidemen",
+          "postalCodes": ["80864"]
+        },
+        {
+          "code": "51.07.03",
+          "name": "Manggis",
+          "postalCodes": ["80871"]
+        },
+        {
+          "code": "51.07.04",
+          "name": "Karangasem",
+          "postalCodes": ["80811", "80813"]
+        },
+        {
+          "code": "51.07.05",
+          "name": "Abang",
+          "postalCodes": ["80852"]
+        },
+        {
+          "code": "51.07.06",
+          "name": "Bebandem",
+          "postalCodes": ["80861"]
+        },
+        {
+          "code": "51.07.07",
+          "name": "Selat",
+          "postalCodes": ["80862"]
+        },
+        {
+          "code": "51.07.08",
+          "name": "Kubu",
+          "postalCodes": ["80853"]
+        }
+      ]
+    },
+    {
+      "code": "51.08",
+      "name": "Kabupaten Buleleng",
+      "slug": "kabupaten-buleleng",
+      "type": "kabupaten",
+      "capital": "Singaraja",
+      "districts": [
+        {
+          "code": "51.08.01",
+          "name": "Gerokgak",
+          "postalCodes": ["81155"]
+        },
+        {
+          "code": "51.08.02",
+          "name": "Seririt",
+          "postalCodes": ["81153"]
+        },
+        {
+          "code": "51.08.03",
+          "name": "Busungbiu",
+          "postalCodes": ["81154"]
+        },
+        {
+          "code": "51.08.04",
+          "name": "Banjar",
+          "postalCodes": ["81152"]
+        },
+        {
+          "code": "51.08.05",
+          "name": "Sukasada",
+          "postalCodes": ["81161"]
+        },
+        {
+          "code": "51.08.06",
+          "name": "Buleleng",
+          "postalCodes": ["81111", "81112", "81113", "81114", "81115", "81116", "81117", "81118", "81119"]
+        },
+        {
+          "code": "51.08.07",
+          "name": "Sawan",
+          "postalCodes": ["81171"]
+        },
+        {
+          "code": "51.08.08",
+          "name": "Kubutambahan",
+          "postalCodes": ["81172"]
+        },
+        {
+          "code": "51.08.09",
+          "name": "Tejakula",
+          "postalCodes": ["81173"]
+        }
+      ]
+    },
+    {
+      "code": "51.71",
+      "name": "Kota Denpasar",
+      "slug": "kota-denpasar",
+      "type": "kota",
+      "capital": "Denpasar",
+      "districts": [
+        {
+          "code": "51.71.01",
+          "name": "Denpasar Selatan",
+          "postalCodes": ["80221", "80222", "80223", "80224", "80225", "80226", "80227", "80228", "80229"]
+        },
+        {
+          "code": "51.71.02",
+          "name": "Denpasar Timur",
+          "postalCodes": ["80232", "80234", "80235", "80236", "80237", "80238", "80239"]
+        },
+        {
+          "code": "51.71.03",
+          "name": "Denpasar Barat",
+          "postalCodes": ["80112", "80113", "80114", "80117", "80119"]
+        },
+        {
+          "code": "51.71.04",
+          "name": "Denpasar Utara",
+          "postalCodes": ["80111", "80115", "80116", "80118", "80231", "80233", "80239"]
+        }
+      ]
+    }
+  ]
+}
