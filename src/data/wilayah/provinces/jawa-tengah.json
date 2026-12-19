@@ -1,0 +1,3203 @@
+{
+  "code": "33",
+  "name": "Jawa Tengah",
+  "slug": "jawa-tengah",
+  "capital": "Semarang",
+  "regencies": [
+    {
+      "code": "33.01",
+      "name": "Kabupaten Cilacap",
+      "slug": "kabupaten-cilacap",
+      "type": "kabupaten",
+      "capital": "Cilacap",
+      "districts": [
+        {
+          "code": "33.01.01",
+          "name": "Kedungreja",
+          "postalCodes": ["53263"]
+        },
+        {
+          "code": "33.01.02",
+          "name": "Kesugihan",
+          "postalCodes": ["53274"]
+        },
+        {
+          "code": "33.01.03",
+          "name": "Adipala",
+          "postalCodes": ["53271"]
+        },
+        {
+          "code": "33.01.04",
+          "name": "Binangun",
+          "postalCodes": ["53280"]
+        },
+        {
+          "code": "33.01.05",
+          "name": "Nusawungu",
+          "postalCodes": ["53283"]
+        },
+        {
+          "code": "33.01.06",
+          "name": "Kroya",
+          "postalCodes": ["53282"]
+        },
+        {
+          "code": "33.01.07",
+          "name": "Maos",
+          "postalCodes": ["53272"]
+        },
+        {
+          "code": "33.01.08",
+          "name": "Jeruklegi",
+          "postalCodes": ["53252"]
+        },
+        {
+          "code": "33.01.09",
+          "name": "Kawunganten",
+          "postalCodes": ["53251"]
+        },
+        {
+          "code": "33.01.10",
+          "name": "Gandrungmangu",
+          "postalCodes": ["53254"]
+        },
+        {
+          "code": "33.01.11",
+          "name": "Sidareja",
+          "postalCodes": ["53261"]
+        },
+        {
+          "code": "33.01.12",
+          "name": "Karangpucung",
+          "postalCodes": ["53255"]
+        },
+        {
+          "code": "33.01.13",
+          "name": "Cimanggu",
+          "postalCodes": ["53256"]
+        },
+        {
+          "code": "33.01.14",
+          "name": "Majenang",
+          "postalCodes": ["53257"]
+        },
+        {
+          "code": "33.01.15",
+          "name": "Wanareja",
+          "postalCodes": ["53222", "53232", "53265"]
+        },
+        {
+          "code": "33.01.16",
+          "name": "Dayeuhluhur",
+          "postalCodes": ["53266"]
+        },
+        {
+          "code": "33.01.17",
+          "name": "Sampang",
+          "postalCodes": ["53273"]
+        },
+        {
+          "code": "33.01.18",
+          "name": "Cipari",
+          "postalCodes": ["53262"]
+        },
+        {
+          "code": "33.01.19",
+          "name": "Patimuan",
+          "postalCodes": ["53264"]
+        },
+        {
+          "code": "33.01.20",
+          "name": "Bantarsari",
+          "postalCodes": ["53281"]
+        },
+        {
+          "code": "33.01.21",
+          "name": "Cilacap Selatan",
+          "postalCodes": ["53211", "53212", "53213", "53215"]
+        },
+        {
+          "code": "33.01.22",
+          "name": "Cilacap Tengah",
+          "postalCodes": ["53221", "53222", "53223", "53224", "53225"]
+        },
+        {
+          "code": "33.01.23",
+          "name": "Cilacap Utara",
+          "postalCodes": ["53231", "53232", "53233", "53234", "53235"]
+        },
+        {
+          "code": "33.01.24",
+          "name": "Kampung Laut",
+          "postalCodes": ["53253"]
+        }
+      ]
+    },
+    {
+      "code": "33.02",
+      "name": "Kabupaten Banyumas",
+      "slug": "kabupaten-banyumas",
+      "type": "kabupaten",
+      "capital": "Purwokerto",
+      "districts": [
+        {
+          "code": "33.02.01",
+          "name": "Lumbir",
+          "postalCodes": ["53177"]
+        },
+        {
+          "code": "33.02.02",
+          "name": "Wangon",
+          "postalCodes": ["53176"]
+        },
+        {
+          "code": "33.02.03",
+          "name": "Jatilawang",
+          "postalCodes": ["53174"]
+        },
+        {
+          "code": "33.02.04",
+          "name": "Rawalo",
+          "postalCodes": ["53173"]
+        },
+        {
+          "code": "33.02.05",
+          "name": "Kebasen",
+          "postalCodes": ["53172"]
+        },
+        {
+          "code": "33.02.06",
+          "name": "Kemranjen",
+          "postalCodes": ["53194"]
+        },
+        {
+          "code": "33.02.07",
+          "name": "Sumpiuh",
+          "postalCodes": ["53195"]
+        },
+        {
+          "code": "33.02.08",
+          "name": "Tambak",
+          "postalCodes": ["53196"]
+        },
+        {
+          "code": "33.02.09",
+          "name": "Somagede",
+          "postalCodes": ["53193"]
+        },
+        {
+          "code": "33.02.10",
+          "name": "Kalibagor",
+          "postalCodes": ["53191"]
+        },
+        {
+          "code": "33.02.11",
+          "name": "Banyumas",
+          "postalCodes": ["53192"]
+        },
+        {
+          "code": "33.02.12",
+          "name": "Patikraja",
+          "postalCodes": ["53171"]
+        },
+        {
+          "code": "33.02.13",
+          "name": "Purwojati",
+          "postalCodes": ["53175"]
+        },
+        {
+          "code": "33.02.14",
+          "name": "Ajibarang",
+          "postalCodes": ["53163"]
+        },
+        {
+          "code": "33.02.15",
+          "name": "Gumelar",
+          "postalCodes": ["53165"]
+        },
+        {
+          "code": "33.02.16",
+          "name": "Pekuncen",
+          "postalCodes": ["53164"]
+        },
+        {
+          "code": "33.02.17",
+          "name": "Cilongok",
+          "postalCodes": ["53162"]
+        },
+        {
+          "code": "33.02.18",
+          "name": "Karanglewas",
+          "postalCodes": ["53161"]
+        },
+        {
+          "code": "33.02.19",
+          "name": "Sokaraja",
+          "postalCodes": ["53181"]
+        },
+        {
+          "code": "33.02.20",
+          "name": "Kembaran",
+          "postalCodes": ["53182"]
+        },
+        {
+          "code": "33.02.21",
+          "name": "Sumbang",
+          "postalCodes": ["53183"]
+        },
+        {
+          "code": "33.02.22",
+          "name": "Baturraden",
+          "postalCodes": ["53126", "53151"]
+        },
+        {
+          "code": "33.02.23",
+          "name": "Kedungbanteng",
+          "postalCodes": ["53152"]
+        },
+        {
+          "code": "33.02.24",
+          "name": "Purwokerto Selatan",
+          "postalCodes": ["53141", "53142", "53144", "53145", "53146", "53147"]
+        },
+        {
+          "code": "33.02.25",
+          "name": "Purwokerto Barat",
+          "postalCodes": ["53131", "53132", "53133", "53134", "53135", "53136", "53137"]
+        },
+        {
+          "code": "33.02.26",
+          "name": "Purwokerto Timur",
+          "postalCodes": ["53111", "53112", "53113", "53114", "53115", "53116"]
+        },
+        {
+          "code": "33.02.27",
+          "name": "Purwokerto Utara",
+          "postalCodes": ["53121", "53122", "53123", "53124", "53125", "53127"]
+        }
+      ]
+    },
+    {
+      "code": "33.03",
+      "name": "Kabupaten Purbalingga",
+      "slug": "kabupaten-purbalingga",
+      "type": "kabupaten",
+      "capital": "Purbalingga",
+      "districts": [
+        {
+          "code": "33.03.01",
+          "name": "Kemangkon",
+          "postalCodes": ["53381"]
+        },
+        {
+          "code": "33.03.02",
+          "name": "Bukateja",
+          "postalCodes": ["53382"]
+        },
+        {
+          "code": "33.03.03",
+          "name": "Kejobong",
+          "postalCodes": ["53314", "53392"]
+        },
+        {
+          "code": "33.03.04",
+          "name": "Kaligondang",
+          "postalCodes": ["53331", "53391"]
+        },
+        {
+          "code": "33.03.05",
+          "name": "Purbalingga",
+          "postalCodes": ["53311", "53312", "53313", "53314", "53315", "53316", "53317", "53318", "53319"]
+        },
+        {
+          "code": "33.03.06",
+          "name": "Kalimanah",
+          "postalCodes": ["53321", "53371"]
+        },
+        {
+          "code": "33.03.07",
+          "name": "Kutasari",
+          "postalCodes": ["53361"]
+        },
+        {
+          "code": "33.03.08",
+          "name": "Mrebet",
+          "postalCodes": ["53352"]
+        },
+        {
+          "code": "33.03.09",
+          "name": "Bobotsari",
+          "postalCodes": ["53353"]
+        },
+        {
+          "code": "33.03.10",
+          "name": "Karangreja",
+          "postalCodes": ["53358"]
+        },
+        {
+          "code": "33.03.11",
+          "name": "Karanganyar",
+          "postalCodes": ["53354"]
+        },
+        {
+          "code": "33.03.12",
+          "name": "Karangmoncol",
+          "postalCodes": ["53355"]
+        },
+        {
+          "code": "33.03.13",
+          "name": "Rembang",
+          "postalCodes": ["53356"]
+        },
+        {
+          "code": "33.03.14",
+          "name": "Bojongsari",
+          "postalCodes": ["53362"]
+        },
+        {
+          "code": "33.03.15",
+          "name": "Padamara",
+          "postalCodes": ["53372"]
+        },
+        {
+          "code": "33.03.16",
+          "name": "Pengadegan",
+          "postalCodes": ["53393"]
+        },
+        {
+          "code": "33.03.17",
+          "name": "Karangjambu",
+          "postalCodes": ["53357"]
+        },
+        {
+          "code": "33.03.18",
+          "name": "Kertanegara",
+          "postalCodes": ["53351"]
+        }
+      ]
+    },
+    {
+      "code": "33.04",
+      "name": "Kabupaten Banjarnegara",
+      "slug": "kabupaten-banjarnegara",
+      "type": "kabupaten",
+      "capital": "Banjarnegara",
+      "districts": [
+        {
+          "code": "33.04.01",
+          "name": "Susukan",
+          "postalCodes": ["53475"]
+        },
+        {
+          "code": "33.04.02",
+          "name": "Purworeja Klampok",
+          "postalCodes": ["53474"]
+        },
+        {
+          "code": "33.04.03",
+          "name": "Mandiraja",
+          "postalCodes": ["53473"]
+        },
+        {
+          "code": "33.04.04",
+          "name": "Purwanegara",
+          "postalCodes": ["53472"]
+        },
+        {
+          "code": "33.04.05",
+          "name": "Bawang",
+          "postalCodes": ["53471"]
+        },
+        {
+          "code": "33.04.06",
+          "name": "Banjarnegara",
+          "postalCodes": ["53411", "53412", "53413", "53414", "53416", "53417", "53418"]
+        },
+        {
+          "code": "33.04.07",
+          "name": "Sigaluh",
+          "postalCodes": ["53481"]
+        },
+        {
+          "code": "33.04.08",
+          "name": "Madukara",
+          "postalCodes": ["53482"]
+        },
+        {
+          "code": "33.04.09",
+          "name": "Banjarmangu",
+          "postalCodes": ["53452"]
+        },
+        {
+          "code": "33.04.10",
+          "name": "Wanadadi",
+          "postalCodes": ["53461"]
+        },
+        {
+          "code": "33.04.11",
+          "name": "Rakit",
+          "postalCodes": ["53463"]
+        },
+        {
+          "code": "33.04.12",
+          "name": "Punggelan",
+          "postalCodes": ["53462"]
+        },
+        {
+          "code": "33.04.13",
+          "name": "Karangkobar",
+          "postalCodes": ["53453"]
+        },
+        {
+          "code": "33.04.14",
+          "name": "Pagentan",
+          "postalCodes": ["53455"]
+        },
+        {
+          "code": "33.04.15",
+          "name": "Pejawaran",
+          "postalCodes": ["53454"]
+        },
+        {
+          "code": "33.04.16",
+          "name": "Batur",
+          "postalCodes": ["53456"]
+        },
+        {
+          "code": "33.04.17",
+          "name": "Wanayasa",
+          "postalCodes": ["53457"]
+        },
+        {
+          "code": "33.04.18",
+          "name": "Kalibening",
+          "postalCodes": ["53458"]
+        },
+        {
+          "code": "33.04.19",
+          "name": "Pandanarum",
+          "postalCodes": ["53459"]
+        },
+        {
+          "code": "33.04.20",
+          "name": "Pagedongan",
+          "postalCodes": ["53418"]
+        }
+      ]
+    },
+    {
+      "code": "33.05",
+      "name": "Kabupaten Kebumen",
+      "slug": "kabupaten-kebumen",
+      "type": "kabupaten",
+      "capital": "Kebumen",
+      "districts": [
+        {
+          "code": "33.05.01",
+          "name": "Ayah",
+          "postalCodes": ["54473"]
+        },
+        {
+          "code": "33.05.02",
+          "name": "Buayan",
+          "postalCodes": ["54474"]
+        },
+        {
+          "code": "33.05.03",
+          "name": "Puring",
+          "postalCodes": ["54383"]
+        },
+        {
+          "code": "33.05.04",
+          "name": "Petanahan",
+          "postalCodes": ["54382"]
+        },
+        {
+          "code": "33.05.05",
+          "name": "Klirong",
+          "postalCodes": ["54381"]
+        },
+        {
+          "code": "33.05.06",
+          "name": "Buluspesantren",
+          "postalCodes": ["54391"]
+        },
+        {
+          "code": "33.05.07",
+          "name": "Ambal",
+          "postalCodes": ["54392"]
+        },
+        {
+          "code": "33.05.08",
+          "name": "Mirit",
+          "postalCodes": ["54396"]
+        },
+        {
+          "code": "33.05.09",
+          "name": "Prembun",
+          "postalCodes": ["54397"]
+        },
+        {
+          "code": "33.05.10",
+          "name": "Kutowinangun",
+          "postalCodes": ["54393"]
+        },
+        {
+          "code": "33.05.11",
+          "name": "Alian",
+          "postalCodes": ["54352"]
+        },
+        {
+          "code": "33.05.12",
+          "name": "Kebumen",
+          "postalCodes": ["54311", "54312", "54313", "54314", "54315", "54316", "54317"]
+        },
+        {
+          "code": "33.05.13",
+          "name": "Pejagoan",
+          "postalCodes": ["54361"]
+        },
+        {
+          "code": "33.05.14",
+          "name": "Sruweng",
+          "postalCodes": ["54362"]
+        },
+        {
+          "code": "33.05.15",
+          "name": "Adimulyo",
+          "postalCodes": ["54363"]
+        },
+        {
+          "code": "33.05.16",
+          "name": "Kuwarasan",
+          "postalCodes": ["54366"]
+        },
+        {
+          "code": "33.05.17",
+          "name": "Rowokele",
+          "postalCodes": ["54472"]
+        },
+        {
+          "code": "33.05.18",
+          "name": "Sempor",
+          "postalCodes": ["54421"]
+        },
+        {
+          "code": "33.05.19",
+          "name": "Gombong",
+          "postalCodes": ["54411", "54412", "54413", "54414", "54416"]
+        },
+        {
+          "code": "33.05.20",
+          "name": "Karanganyar",
+          "postalCodes": ["54364"]
+        },
+        {
+          "code": "33.05.21",
+          "name": "Karanggayam",
+          "postalCodes": ["54365"]
+        },
+        {
+          "code": "33.05.22",
+          "name": "Sadang",
+          "postalCodes": ["54354"]
+        },
+        {
+          "code": "33.05.23",
+          "name": "Bonorowo",
+          "postalCodes": ["54395"]
+        },
+        {
+          "code": "33.05.24",
+          "name": "Padureso",
+          "postalCodes": ["54394"]
+        },
+        {
+          "code": "33.05.25",
+          "name": "Poncowarno",
+          "postalCodes": ["54390"]
+        },
+        {
+          "code": "33.05.26",
+          "name": "Karangsambung",
+          "postalCodes": ["54353"]
+        }
+      ]
+    },
+    {
+      "code": "33.06",
+      "name": "Kabupaten Purworejo",
+      "slug": "kabupaten-purworejo",
+      "type": "kabupaten",
+      "capital": "Purworejo",
+      "districts": [
+        {
+          "code": "33.06.01",
+          "name": "Grabag",
+          "postalCodes": ["54265"]
+        },
+        {
+          "code": "33.06.02",
+          "name": "Ngombol",
+          "postalCodes": ["54172"]
+        },
+        {
+          "code": "33.06.03",
+          "name": "Purwodadi",
+          "postalCodes": ["54173"]
+        },
+        {
+          "code": "33.06.04",
+          "name": "Bagelen",
+          "postalCodes": ["54174"]
+        },
+        {
+          "code": "33.06.05",
+          "name": "Kaligesing",
+          "postalCodes": ["54175"]
+        },
+        {
+          "code": "33.06.06",
+          "name": "Purworejo",
+          "postalCodes": ["54112", "54113", "54114", "54115", "54117", "54118", "54119", "54151"]
+        },
+        {
+          "code": "33.06.07",
+          "name": "Banyuurip",
+          "postalCodes": ["54171"]
+        },
+        {
+          "code": "33.06.08",
+          "name": "Bayan",
+          "postalCodes": ["54222", "54223", "54224"]
+        },
+        {
+          "code": "33.06.09",
+          "name": "Kutoarjo",
+          "postalCodes": ["54211", "54212", "54214", "54215", "54251"]
+        },
+        {
+          "code": "33.06.10",
+          "name": "Butuh",
+          "postalCodes": ["54116", "54264"]
+        },
+        {
+          "code": "33.06.11",
+          "name": "Pituruh",
+          "postalCodes": ["54263"]
+        },
+        {
+          "code": "33.06.12",
+          "name": "Kemiri",
+          "postalCodes": ["54262"]
+        },
+        {
+          "code": "33.06.13",
+          "name": "Bruno",
+          "postalCodes": ["54261"]
+        },
+        {
+          "code": "33.06.14",
+          "name": "Gebang",
+          "postalCodes": ["54191", "54262"]
+        },
+        {
+          "code": "33.06.15",
+          "name": "Loano",
+          "postalCodes": ["54181"]
+        },
+        {
+          "code": "33.06.16",
+          "name": "Bener",
+          "postalCodes": ["54183"]
+        }
+      ]
+    },
+    {
+      "code": "33.07",
+      "name": "Kabupaten Wonosobo",
+      "slug": "kabupaten-wonosobo",
+      "type": "kabupaten",
+      "capital": "Wonosobo",
+      "districts": [
+        {
+          "code": "33.07.01",
+          "name": "Wadaslintang",
+          "postalCodes": ["56365"]
+        },
+        {
+          "code": "33.07.02",
+          "name": "Kepil",
+          "postalCodes": ["56374"]
+        },
+        {
+          "code": "33.07.03",
+          "name": "Sapuran",
+          "postalCodes": ["56375"]
+        },
+        {
+          "code": "33.07.04",
+          "name": "Kaliwiro",
+          "postalCodes": ["56364"]
+        },
+        {
+          "code": "33.07.05",
+          "name": "Leksono",
+          "postalCodes": ["56362"]
+        },
+        {
+          "code": "33.07.06",
+          "name": "Selomerto",
+          "postalCodes": ["56361"]
+        },
+        {
+          "code": "33.07.07",
+          "name": "Kalikajar",
+          "postalCodes": ["56372"]
+        },
+        {
+          "code": "33.07.08",
+          "name": "Kertek",
+          "postalCodes": ["56371"]
+        },
+        {
+          "code": "33.07.09",
+          "name": "Wonosobo",
+          "postalCodes": ["56311", "56312", "56313", "56314", "56315", "56316", "56317", "56318", "56319"]
+        },
+        {
+          "code": "33.07.10",
+          "name": "Watumalang",
+          "postalCodes": ["56352"]
+        },
+        {
+          "code": "33.07.11",
+          "name": "Mojotengah",
+          "postalCodes": ["56351"]
+        },
+        {
+          "code": "33.07.12",
+          "name": "Garung",
+          "postalCodes": ["56353"]
+        },
+        {
+          "code": "33.07.13",
+          "name": "Kejajar",
+          "postalCodes": ["56314", "56354"]
+        },
+        {
+          "code": "33.07.14",
+          "name": "Sukoharjo",
+          "postalCodes": ["56363"]
+        },
+        {
+          "code": "33.07.15",
+          "name": "Kalibawang",
+          "postalCodes": ["56373"]
+        }
+      ]
+    },
+    {
+      "code": "33.08",
+      "name": "Kabupaten Magelang",
+      "slug": "kabupaten-magelang",
+      "type": "kabupaten",
+      "capital": "Mungkid",
+      "districts": [
+        {
+          "code": "33.08.01",
+          "name": "Salaman",
+          "postalCodes": ["56126", "56162"]
+        },
+        {
+          "code": "33.08.02",
+          "name": "Borobudur",
+          "postalCodes": ["56413", "56553"]
+        },
+        {
+          "code": "33.08.03",
+          "name": "Ngluwar",
+          "postalCodes": ["56485"]
+        },
+        {
+          "code": "33.08.04",
+          "name": "Salam",
+          "postalCodes": ["56484"]
+        },
+        {
+          "code": "33.08.05",
+          "name": "Srumbung",
+          "postalCodes": ["56483"]
+        },
+        {
+          "code": "33.08.06",
+          "name": "Dukun",
+          "postalCodes": ["56482"]
+        },
+        {
+          "code": "33.08.07",
+          "name": "Sawangan",
+          "postalCodes": ["56411", "56481"]
+        },
+        {
+          "code": "33.08.08",
+          "name": "Muntilan",
+          "postalCodes": ["56411", "56412", "56413", "56414", "56415"]
+        },
+        {
+          "code": "33.08.09",
+          "name": "Mungkid",
+          "postalCodes": ["56511", "56512"]
+        },
+        {
+          "code": "33.08.10",
+          "name": "Mertoyudan",
+          "postalCodes": ["56172"]
+        },
+        {
+          "code": "33.08.11",
+          "name": "Tempuran",
+          "postalCodes": ["56161"]
+        },
+        {
+          "code": "33.08.12",
+          "name": "Kajoran",
+          "postalCodes": ["56163", "56414"]
+        },
+        {
+          "code": "33.08.13",
+          "name": "Kaliangkrik",
+          "postalCodes": ["56153", "56411"]
+        },
+        {
+          "code": "33.08.14",
+          "name": "Bandongan",
+          "postalCodes": ["56151"]
+        },
+        {
+          "code": "33.08.15",
+          "name": "Candimulyo",
+          "postalCodes": ["56191"]
+        },
+        {
+          "code": "33.08.16",
+          "name": "Pakis",
+          "postalCodes": ["56193"]
+        },
+        {
+          "code": "33.08.17",
+          "name": "Ngablak",
+          "postalCodes": ["56194"]
+        },
+        {
+          "code": "33.08.18",
+          "name": "Grabag",
+          "postalCodes": ["56196"]
+        },
+        {
+          "code": "33.08.19",
+          "name": "Tegalrejo",
+          "postalCodes": ["56192"]
+        },
+        {
+          "code": "33.08.20",
+          "name": "Secang",
+          "postalCodes": ["56195"]
+        },
+        {
+          "code": "33.08.21",
+          "name": "Windusari",
+          "postalCodes": ["56152"]
+        }
+      ]
+    },
+    {
+      "code": "33.09",
+      "name": "Kabupaten Boyolali",
+      "slug": "kabupaten-boyolali",
+      "type": "kabupaten",
+      "capital": "Boyolali",
+      "districts": [
+        {
+          "code": "33.09.01",
+          "name": "Selo",
+          "postalCodes": ["57363"]
+        },
+        {
+          "code": "33.09.02",
+          "name": "Ampel",
+          "postalCodes": ["57316", "57352"]
+        },
+        {
+          "code": "33.09.03",
+          "name": "Cepogo",
+          "postalCodes": ["57362"]
+        },
+        {
+          "code": "33.09.04",
+          "name": "Musuk",
+          "postalCodes": ["57331"]
+        },
+        {
+          "code": "33.09.05",
+          "name": "Boyolali",
+          "postalCodes": ["57311", "57312", "57313", "57314", "57315", "57316"]
+        },
+        {
+          "code": "33.09.06",
+          "name": "Mojosongo",
+          "postalCodes": ["57321", "57322", "57323"]
+        },
+        {
+          "code": "33.09.07",
+          "name": "Teras",
+          "postalCodes": ["57372"]
+        },
+        {
+          "code": "33.09.08",
+          "name": "Sawit",
+          "postalCodes": ["57374"]
+        },
+        {
+          "code": "33.09.09",
+          "name": "Banyudono",
+          "postalCodes": ["57373"]
+        },
+        {
+          "code": "33.09.10",
+          "name": "Sambi",
+          "postalCodes": ["57376"]
+        },
+        {
+          "code": "33.09.11",
+          "name": "Ngemplak",
+          "postalCodes": ["57375"]
+        },
+        {
+          "code": "33.09.12",
+          "name": "Nogosari",
+          "postalCodes": ["57378"]
+        },
+        {
+          "code": "33.09.13",
+          "name": "Simo",
+          "postalCodes": ["57377"]
+        },
+        {
+          "code": "33.09.14",
+          "name": "Karanggede",
+          "postalCodes": ["57311", "57381"]
+        },
+        {
+          "code": "33.09.15",
+          "name": "Klego",
+          "postalCodes": ["57385"]
+        },
+        {
+          "code": "33.09.16",
+          "name": "Andong",
+          "postalCodes": ["57384"]
+        },
+        {
+          "code": "33.09.17",
+          "name": "Kemusu",
+          "postalCodes": ["57383"]
+        },
+        {
+          "code": "33.09.18",
+          "name": "Wonosegoro",
+          "postalCodes": ["57382"]
+        },
+        {
+          "code": "33.09.19",
+          "name": "Juwangi",
+          "postalCodes": ["57391"]
+        },
+        {
+          "code": "33.09.20",
+          "name": "Gladagsari",
+          "postalCodes": ["57352"]
+        },
+        {
+          "code": "33.09.21",
+          "name": "Tamansari",
+          "postalCodes": ["57331"]
+        },
+        {
+          "code": "33.09.22",
+          "name": "Wonosamodro",
+          "postalCodes": ["57382"]
+        }
+      ]
+    },
+    {
+      "code": "33.10",
+      "name": "Kabupaten Klaten",
+      "slug": "kabupaten-klaten",
+      "type": "kabupaten",
+      "capital": "Klaten",
+      "districts": [
+        {
+          "code": "33.10.01",
+          "name": "Prambanan",
+          "postalCodes": ["57454"]
+        },
+        {
+          "code": "33.10.02",
+          "name": "Gantiwarno",
+          "postalCodes": ["57455"]
+        },
+        {
+          "code": "33.10.03",
+          "name": "Wedi",
+          "postalCodes": ["57461"]
+        },
+        {
+          "code": "33.10.04",
+          "name": "Bayat",
+          "postalCodes": ["57462"]
+        },
+        {
+          "code": "33.10.05",
+          "name": "Cawas",
+          "postalCodes": ["57463"]
+        },
+        {
+          "code": "33.10.06",
+          "name": "Trucuk",
+          "postalCodes": ["57467", "57473"]
+        },
+        {
+          "code": "33.10.07",
+          "name": "Kebonarum",
+          "postalCodes": ["57486"]
+        },
+        {
+          "code": "33.10.08",
+          "name": "Jogonalan",
+          "postalCodes": ["57452"]
+        },
+        {
+          "code": "33.10.09",
+          "name": "Manisrenggo",
+          "postalCodes": ["57485"]
+        },
+        {
+          "code": "33.10.10",
+          "name": "Karangnongko",
+          "postalCodes": ["57483"]
+        },
+        {
+          "code": "33.10.11",
+          "name": "Ceper",
+          "postalCodes": ["57465"]
+        },
+        {
+          "code": "33.10.12",
+          "name": "Pedan",
+          "postalCodes": ["57468"]
+        },
+        {
+          "code": "33.10.13",
+          "name": "Karangdowo",
+          "postalCodes": ["57464"]
+        },
+        {
+          "code": "33.10.14",
+          "name": "Juwiring",
+          "postalCodes": ["57472"]
+        },
+        {
+          "code": "33.10.15",
+          "name": "Wonosari",
+          "postalCodes": ["57473"]
+        },
+        {
+          "code": "33.10.16",
+          "name": "Delanggu",
+          "postalCodes": ["57471"]
+        },
+        {
+          "code": "33.10.17",
+          "name": "Polanharjo",
+          "postalCodes": ["57474"]
+        },
+        {
+          "code": "33.10.18",
+          "name": "Karanganom",
+          "postalCodes": ["57475"]
+        },
+        {
+          "code": "33.10.19",
+          "name": "Tulung",
+          "postalCodes": ["57482"]
+        },
+        {
+          "code": "33.10.20",
+          "name": "Jatinom",
+          "postalCodes": ["57481"]
+        },
+        {
+          "code": "33.10.21",
+          "name": "Kemalang",
+          "postalCodes": ["57484"]
+        },
+        {
+          "code": "33.10.22",
+          "name": "Ngawen",
+          "postalCodes": ["57466"]
+        },
+        {
+          "code": "33.10.23",
+          "name": "Kalikotes",
+          "postalCodes": ["57451"]
+        },
+        {
+          "code": "33.10.24",
+          "name": "Klaten Utara",
+          "postalCodes": ["57432", "57433", "57434", "57435", "57437", "57438"]
+        },
+        {
+          "code": "33.10.25",
+          "name": "Klaten Tengah",
+          "postalCodes": ["57411", "57412", "57413", "57414", "57415", "57416", "57417", "57418", "57419"]
+        },
+        {
+          "code": "33.10.26",
+          "name": "Klaten Selatan",
+          "postalCodes": ["57421", "57422", "57423", "57424", "57425", "57426"]
+        }
+      ]
+    },
+    {
+      "code": "33.11",
+      "name": "Kabupaten Sukoharjo",
+      "slug": "kabupaten-sukoharjo",
+      "type": "kabupaten",
+      "capital": "Sukoharjo",
+      "districts": [
+        {
+          "code": "33.11.01",
+          "name": "Weru",
+          "postalCodes": ["57562"]
+        },
+        {
+          "code": "33.11.02",
+          "name": "Bulu",
+          "postalCodes": ["57563"]
+        },
+        {
+          "code": "33.11.03",
+          "name": "Tawangsari",
+          "postalCodes": ["57561"]
+        },
+        {
+          "code": "33.11.04",
+          "name": "Sukoharjo",
+          "postalCodes": ["57511", "57512", "57513", "57514", "57516", "57519", "57524", "57551"]
+        },
+        {
+          "code": "33.11.05",
+          "name": "Nguter",
+          "postalCodes": ["57571"]
+        },
+        {
+          "code": "33.11.06",
+          "name": "Bendosari",
+          "postalCodes": ["57521", "57527", "57528"]
+        },
+        {
+          "code": "33.11.07",
+          "name": "Polokarto",
+          "postalCodes": ["57513", "57555"]
+        },
+        {
+          "code": "33.11.08",
+          "name": "Mojolaban",
+          "postalCodes": ["57554"]
+        },
+        {
+          "code": "33.11.09",
+          "name": "Grogol",
+          "postalCodes": ["57552"]
+        },
+        {
+          "code": "33.11.10",
+          "name": "Baki",
+          "postalCodes": ["57556"]
+        },
+        {
+          "code": "33.11.11",
+          "name": "Gatak",
+          "postalCodes": ["57557"]
+        },
+        {
+          "code": "33.11.12",
+          "name": "Kartasura",
+          "postalCodes": ["57161", "57163", "57164", "57165", "57166", "57168", "57169"]
+        }
+      ]
+    },
+    {
+      "code": "33.12",
+      "name": "Kabupaten Wonogiri",
+      "slug": "kabupaten-wonogiri",
+      "type": "kabupaten",
+      "capital": "Wonogiri",
+      "districts": [
+        {
+          "code": "33.12.01",
+          "name": "Pracimantoro",
+          "postalCodes": ["57664"]
+        },
+        {
+          "code": "33.12.02",
+          "name": "Giritontro",
+          "postalCodes": ["57678"]
+        },
+        {
+          "code": "33.12.03",
+          "name": "Giriwoyo",
+          "postalCodes": ["57675"]
+        },
+        {
+          "code": "33.12.04",
+          "name": "Batuwarno",
+          "postalCodes": ["57674"]
+        },
+        {
+          "code": "33.12.05",
+          "name": "Tirtomoyo",
+          "postalCodes": ["57672"]
+        },
+        {
+          "code": "33.12.06",
+          "name": "Nguntoronadi",
+          "postalCodes": ["57671"]
+        },
+        {
+          "code": "33.12.07",
+          "name": "Baturetno",
+          "postalCodes": ["57673"]
+        },
+        {
+          "code": "33.12.08",
+          "name": "Eromoko",
+          "postalCodes": ["57663"]
+        },
+        {
+          "code": "33.12.09",
+          "name": "Wuryantoro",
+          "postalCodes": ["57661"]
+        },
+        {
+          "code": "33.12.10",
+          "name": "Manyaran",
+          "postalCodes": ["57662"]
+        },
+        {
+          "code": "33.12.11",
+          "name": "Selogiri",
+          "postalCodes": ["57652"]
+        },
+        {
+          "code": "33.12.12",
+          "name": "Wonogiri",
+          "postalCodes": ["57611", "57612", "57613", "57614", "57615"]
+        },
+        {
+          "code": "33.12.13",
+          "name": "Ngadirojo",
+          "postalCodes": ["57681"]
+        },
+        {
+          "code": "33.12.14",
+          "name": "Sidoharjo",
+          "postalCodes": ["57682"]
+        },
+        {
+          "code": "33.12.15",
+          "name": "Jatiroto",
+          "postalCodes": ["57692"]
+        },
+        {
+          "code": "33.12.16",
+          "name": "Kismantoro",
+          "postalCodes": ["57696"]
+        },
+        {
+          "code": "33.12.17",
+          "name": "Purwantoro",
+          "postalCodes": ["57695"]
+        },
+        {
+          "code": "33.12.18",
+          "name": "Bulukerto",
+          "postalCodes": ["57697"]
+        },
+        {
+          "code": "33.12.19",
+          "name": "Slogohimo",
+          "postalCodes": ["57694"]
+        },
+        {
+          "code": "33.12.20",
+          "name": "Jatisrono",
+          "postalCodes": ["57691"]
+        },
+        {
+          "code": "33.12.21",
+          "name": "Jatipurno",
+          "postalCodes": ["57693"]
+        },
+        {
+          "code": "33.12.22",
+          "name": "Girimarto",
+          "postalCodes": ["57683"]
+        },
+        {
+          "code": "33.12.23",
+          "name": "Karangtengah",
+          "postalCodes": ["57677"]
+        },
+        {
+          "code": "33.12.24",
+          "name": "Paranggupito",
+          "postalCodes": ["57679"]
+        },
+        {
+          "code": "33.12.25",
+          "name": "Puhpelem",
+          "postalCodes": ["57698"]
+        }
+      ]
+    },
+    {
+      "code": "33.13",
+      "name": "Kabupaten Karanganyar",
+      "slug": "kabupaten-karanganyar",
+      "type": "kabupaten",
+      "capital": "Karanganyar",
+      "districts": [
+        {
+          "code": "33.13.01",
+          "name": "Jatipuro",
+          "postalCodes": ["57784"]
+        },
+        {
+          "code": "33.13.02",
+          "name": "Jatiyoso",
+          "postalCodes": ["57785"]
+        },
+        {
+          "code": "33.13.03",
+          "name": "Jumapolo",
+          "postalCodes": ["57716", "57783"]
+        },
+        {
+          "code": "33.13.04",
+          "name": "Jumantono",
+          "postalCodes": ["57782"]
+        },
+        {
+          "code": "33.13.05",
+          "name": "Matesih",
+          "postalCodes": ["57781"]
+        },
+        {
+          "code": "33.13.06",
+          "name": "Tawangmangu",
+          "postalCodes": ["57792"]
+        },
+        {
+          "code": "33.13.07",
+          "name": "Ngargoyoso",
+          "postalCodes": ["57731", "57793"]
+        },
+        {
+          "code": "33.13.08",
+          "name": "Karangpandan",
+          "postalCodes": ["57715", "57791"]
+        },
+        {
+          "code": "33.13.09",
+          "name": "Karanganyar",
+          "postalCodes": ["57711", "57712", "57713", "57714", "57715", "57716"]
+        },
+        {
+          "code": "33.13.10",
+          "name": "Tasikmadu",
+          "postalCodes": ["57721", "57722"]
+        },
+        {
+          "code": "33.13.11",
+          "name": "Jaten",
+          "postalCodes": ["57731"]
+        },
+        {
+          "code": "33.13.12",
+          "name": "Colomadu",
+          "postalCodes": ["57171", "57172", "57173", "57174", "57175", "57176", "57177", "57178", "57179"]
+        },
+        {
+          "code": "33.13.13",
+          "name": "Gondangrejo",
+          "postalCodes": ["57181", "57188"]
+        },
+        {
+          "code": "33.13.14",
+          "name": "Kebakkramat",
+          "postalCodes": ["57762"]
+        },
+        {
+          "code": "33.13.15",
+          "name": "Mojogedang",
+          "postalCodes": ["57716", "57752"]
+        },
+        {
+          "code": "33.13.16",
+          "name": "Kerjo",
+          "postalCodes": ["57711", "57753"]
+        },
+        {
+          "code": "33.13.17",
+          "name": "Jenawi",
+          "postalCodes": ["57794"]
+        }
+      ]
+    },
+    {
+      "code": "33.14",
+      "name": "Kabupaten Sragen",
+      "slug": "kabupaten-sragen",
+      "type": "kabupaten",
+      "capital": "Sragen",
+      "districts": [
+        {
+          "code": "33.14.01",
+          "name": "Kalijambe",
+          "postalCodes": ["57275"]
+        },
+        {
+          "code": "33.14.02",
+          "name": "Plupuh",
+          "postalCodes": ["57283"]
+        },
+        {
+          "code": "33.14.03",
+          "name": "Masaran",
+          "postalCodes": ["57282"]
+        },
+        {
+          "code": "33.14.04",
+          "name": "Kedawung",
+          "postalCodes": ["57292"]
+        },
+        {
+          "code": "33.14.05",
+          "name": "Sambirejo",
+          "postalCodes": ["57293"]
+        },
+        {
+          "code": "33.14.06",
+          "name": "Gondang",
+          "postalCodes": ["57254"]
+        },
+        {
+          "code": "33.14.07",
+          "name": "Sambungmacan",
+          "postalCodes": ["57253"]
+        },
+        {
+          "code": "33.14.08",
+          "name": "Ngrampal",
+          "postalCodes": ["57252"]
+        },
+        {
+          "code": "33.14.09",
+          "name": "Karangmalang",
+          "postalCodes": ["57221", "57222"]
+        },
+        {
+          "code": "33.14.10",
+          "name": "Sragen",
+          "postalCodes": ["57211", "57212", "57213", "57214", "57215", "57216"]
+        },
+        {
+          "code": "33.14.11",
+          "name": "Sidoharjo",
+          "postalCodes": ["57281"]
+        },
+        {
+          "code": "33.14.12",
+          "name": "Tanon",
+          "postalCodes": ["57277"]
+        },
+        {
+          "code": "33.14.13",
+          "name": "Gemolong",
+          "postalCodes": ["57274"]
+        },
+        {
+          "code": "33.14.14",
+          "name": "Miri",
+          "postalCodes": ["57276"]
+        },
+        {
+          "code": "33.14.15",
+          "name": "Sumberlawang",
+          "postalCodes": ["57272"]
+        },
+        {
+          "code": "33.14.16",
+          "name": "Mondokan",
+          "postalCodes": ["57271"]
+        },
+        {
+          "code": "33.14.17",
+          "name": "Sukodono",
+          "postalCodes": ["57263"]
+        },
+        {
+          "code": "33.14.18",
+          "name": "Gesi",
+          "postalCodes": ["57262"]
+        },
+        {
+          "code": "33.14.19",
+          "name": "Tangen",
+          "postalCodes": ["57261"]
+        },
+        {
+          "code": "33.14.20",
+          "name": "Jenar",
+          "postalCodes": ["57256"]
+        }
+      ]
+    },
+    {
+      "code": "33.15",
+      "name": "Kabupaten Grobogan",
+      "slug": "kabupaten-grobogan",
+      "type": "kabupaten",
+      "capital": "Purwodadi",
+      "districts": [
+        {
+          "code": "33.15.01",
+          "name": "Kedungjati",
+          "postalCodes": ["58167"]
+        },
+        {
+          "code": "33.15.02",
+          "name": "Karangrayung",
+          "postalCodes": ["58163"]
+        },
+        {
+          "code": "33.15.03",
+          "name": "Penawangan",
+          "postalCodes": ["58161"]
+        },
+        {
+          "code": "33.15.04",
+          "name": "Toroh",
+          "postalCodes": ["58171"]
+        },
+        {
+          "code": "33.15.05",
+          "name": "Geyer",
+          "postalCodes": ["58172"]
+        },
+        {
+          "code": "33.15.06",
+          "name": "Pulokulon",
+          "postalCodes": ["58181"]
+        },
+        {
+          "code": "33.15.07",
+          "name": "Kradenan",
+          "postalCodes": ["58182"]
+        },
+        {
+          "code": "33.15.08",
+          "name": "Gabus",
+          "postalCodes": ["58183"]
+        },
+        {
+          "code": "33.15.09",
+          "name": "Ngaringan",
+          "postalCodes": ["58193"]
+        },
+        {
+          "code": "33.15.10",
+          "name": "Wirosari",
+          "postalCodes": ["58192"]
+        },
+        {
+          "code": "33.15.11",
+          "name": "Tawangharjo",
+          "postalCodes": ["58191"]
+        },
+        {
+          "code": "33.15.12",
+          "name": "Grobogan",
+          "postalCodes": ["58152"]
+        },
+        {
+          "code": "33.15.13",
+          "name": "Purwodadi",
+          "postalCodes": ["58111", "58112", "58113", "58114"]
+        },
+        {
+          "code": "33.15.14",
+          "name": "Brati",
+          "postalCodes": ["58153"]
+        },
+        {
+          "code": "33.15.15",
+          "name": "Klambu",
+          "postalCodes": ["58154"]
+        },
+        {
+          "code": "33.15.16",
+          "name": "Godong",
+          "postalCodes": ["58162"]
+        },
+        {
+          "code": "33.15.17",
+          "name": "Gubug",
+          "postalCodes": ["58164"]
+        },
+        {
+          "code": "33.15.18",
+          "name": "Tegowanu",
+          "postalCodes": ["58165"]
+        },
+        {
+          "code": "33.15.19",
+          "name": "Tanggungharjo",
+          "postalCodes": ["58166"]
+        }
+      ]
+    },
+    {
+      "code": "33.16",
+      "name": "Kabupaten Blora",
+      "slug": "kabupaten-blora",
+      "type": "kabupaten",
+      "capital": "Blora",
+      "districts": [
+        {
+          "code": "33.16.01",
+          "name": "Jati",
+          "postalCodes": ["58384"]
+        },
+        {
+          "code": "33.16.02",
+          "name": "Randublatung",
+          "postalCodes": ["58382"]
+        },
+        {
+          "code": "33.16.03",
+          "name": "Kradenan",
+          "postalCodes": ["58383"]
+        },
+        {
+          "code": "33.16.04",
+          "name": "Kedungtuban",
+          "postalCodes": ["58381"]
+        },
+        {
+          "code": "33.16.05",
+          "name": "Cepu",
+          "postalCodes": ["58311", "58312", "58313", "58314", "58315"]
+        },
+        {
+          "code": "33.16.06",
+          "name": "Sambong",
+          "postalCodes": ["58371"]
+        },
+        {
+          "code": "33.16.07",
+          "name": "Jiken",
+          "postalCodes": ["58372"]
+        },
+        {
+          "code": "33.16.08",
+          "name": "Jepon",
+          "postalCodes": ["58261"]
+        },
+        {
+          "code": "33.16.09",
+          "name": "Blora",
+          "postalCodes": ["58211", "58212", "58213", "58214", "58215", "58216", "58217", "58218", "58219"]
+        },
+        {
+          "code": "33.16.10",
+          "name": "Tunjungan",
+          "postalCodes": ["58252"]
+        },
+        {
+          "code": "33.16.11",
+          "name": "Banjarejo",
+          "postalCodes": ["58253"]
+        },
+        {
+          "code": "33.16.12",
+          "name": "Ngawen",
+          "postalCodes": ["58254"]
+        },
+        {
+          "code": "33.16.13",
+          "name": "Kunduran",
+          "postalCodes": ["58255"]
+        },
+        {
+          "code": "33.16.14",
+          "name": "Todanan",
+          "postalCodes": ["58256"]
+        },
+        {
+          "code": "33.16.15",
+          "name": "Bogorejo",
+          "postalCodes": ["58262"]
+        },
+        {
+          "code": "33.16.16",
+          "name": "Japah",
+          "postalCodes": ["58257"]
+        }
+      ]
+    },
+    {
+      "code": "33.17",
+      "name": "Kabupaten Rembang",
+      "slug": "kabupaten-rembang",
+      "type": "kabupaten",
+      "capital": "Rembang",
+      "districts": [
+        {
+          "code": "33.17.01",
+          "name": "Sumber",
+          "postalCodes": ["59253"]
+        },
+        {
+          "code": "33.17.02",
+          "name": "Bulu",
+          "postalCodes": ["59255"]
+        },
+        {
+          "code": "33.17.03",
+          "name": "Gunem",
+          "postalCodes": ["59263"]
+        },
+        {
+          "code": "33.17.04",
+          "name": "Sale",
+          "postalCodes": ["59265"]
+        },
+        {
+          "code": "33.17.05",
+          "name": "Sarang",
+          "postalCodes": ["59274"]
+        },
+        {
+          "code": "33.17.06",
+          "name": "Sedan",
+          "postalCodes": ["59264"]
+        },
+        {
+          "code": "33.17.07",
+          "name": "Pamotan",
+          "postalCodes": ["59261"]
+        },
+        {
+          "code": "33.17.08",
+          "name": "Sulang",
+          "postalCodes": ["59254"]
+        },
+        {
+          "code": "33.17.09",
+          "name": "Kaliori",
+          "postalCodes": ["59252"]
+        },
+        {
+          "code": "33.17.10",
+          "name": "Rembang",
+          "postalCodes": ["59211", "59212", "59213", "59214", "59215", "59217", "59218", "59219"]
+        },
+        {
+          "code": "33.17.11",
+          "name": "Pancur",
+          "postalCodes": ["59262"]
+        },
+        {
+          "code": "33.17.12",
+          "name": "Kragan",
+          "postalCodes": ["59273"]
+        },
+        {
+          "code": "33.17.13",
+          "name": "Sluke",
+          "postalCodes": ["59272"]
+        },
+        {
+          "code": "33.17.14",
+          "name": "Lasem",
+          "postalCodes": ["59271"]
+        }
+      ]
+    },
+    {
+      "code": "33.18",
+      "name": "Kabupaten Pati",
+      "slug": "kabupaten-pati",
+      "type": "kabupaten",
+      "capital": "Pati",
+      "districts": [
+        {
+          "code": "33.18.01",
+          "name": "Sukolilo",
+          "postalCodes": ["59172"]
+        },
+        {
+          "code": "33.18.02",
+          "name": "Kayen",
+          "postalCodes": ["59171"]
+        },
+        {
+          "code": "33.18.03",
+          "name": "Tambakromo",
+          "postalCodes": ["59174"]
+        },
+        {
+          "code": "33.18.04",
+          "name": "Winong",
+          "postalCodes": ["59181"]
+        },
+        {
+          "code": "33.18.05",
+          "name": "Pucakwangi",
+          "postalCodes": ["59183"]
+        },
+        {
+          "code": "33.18.06",
+          "name": "Jaken",
+          "postalCodes": ["59184"]
+        },
+        {
+          "code": "33.18.07",
+          "name": "Batangan",
+          "postalCodes": ["59186"]
+        },
+        {
+          "code": "33.18.08",
+          "name": "Juwana",
+          "postalCodes": ["59185"]
+        },
+        {
+          "code": "33.18.09",
+          "name": "Jakenan",
+          "postalCodes": ["59182"]
+        },
+        {
+          "code": "33.18.10",
+          "name": "Pati",
+          "postalCodes": ["59111", "59112", "59113", "59114", "59115", "59116", "59117", "59118", "59119"]
+        },
+        {
+          "code": "33.18.11",
+          "name": "Gabus",
+          "postalCodes": ["59173"]
+        },
+        {
+          "code": "33.18.12",
+          "name": "Margorejo",
+          "postalCodes": ["59163"]
+        },
+        {
+          "code": "33.18.13",
+          "name": "Gembong",
+          "postalCodes": ["59162"]
+        },
+        {
+          "code": "33.18.14",
+          "name": "Tlogowungu",
+          "postalCodes": ["59161"]
+        },
+        {
+          "code": "33.18.15",
+          "name": "Wedarijaksa",
+          "postalCodes": ["59152"]
+        },
+        {
+          "code": "33.18.16",
+          "name": "Margoyoso",
+          "postalCodes": ["59154"]
+        },
+        {
+          "code": "33.18.17",
+          "name": "Gunungwungkal",
+          "postalCodes": ["59156"]
+        },
+        {
+          "code": "33.18.18",
+          "name": "Cluwak",
+          "postalCodes": ["59157"]
+        },
+        {
+          "code": "33.18.19",
+          "name": "Tayu",
+          "postalCodes": ["59155"]
+        },
+        {
+          "code": "33.18.20",
+          "name": "Dukuhseti",
+          "postalCodes": ["59158"]
+        },
+        {
+          "code": "33.18.21",
+          "name": "Trangkil",
+          "postalCodes": ["59153"]
+        }
+      ]
+    },
+    {
+      "code": "33.19",
+      "name": "Kabupaten Kudus",
+      "slug": "kabupaten-kudus",
+      "type": "kabupaten",
+      "capital": "Kudus",
+      "districts": [
+        {
+          "code": "33.19.01",
+          "name": "Kaliwungu",
+          "postalCodes": ["59332"]
+        },
+        {
+          "code": "33.19.02",
+          "name": "Kota Kudus",
+          "postalCodes": ["59311", "59312", "59313", "59314", "59315", "59316", "59317", "59318", "59319"]
+        },
+        {
+          "code": "33.19.03",
+          "name": "Jati",
+          "postalCodes": ["59341", "59342", "59343", "59344", "59346", "59347", "59348", "59349"]
+        },
+        {
+          "code": "33.19.04",
+          "name": "Undaan",
+          "postalCodes": ["59372"]
+        },
+        {
+          "code": "33.19.05",
+          "name": "Mejobo",
+          "postalCodes": ["59381"]
+        },
+        {
+          "code": "33.19.06",
+          "name": "Jekulo",
+          "postalCodes": ["59382"]
+        },
+        {
+          "code": "33.19.07",
+          "name": "Bae",
+          "postalCodes": ["59321", "59322", "59323", "59324", "59325", "59326", "59327"]
+        },
+        {
+          "code": "33.19.08",
+          "name": "Gebog",
+          "postalCodes": ["59333"]
+        },
+        {
+          "code": "33.19.09",
+          "name": "Dawe",
+          "postalCodes": ["59353"]
+        }
+      ]
+    },
+    {
+      "code": "33.20",
+      "name": "Kabupaten Jepara",
+      "slug": "kabupaten-jepara",
+      "type": "kabupaten",
+      "capital": "Jepara",
+      "districts": [
+        {
+          "code": "33.20.01",
+          "name": "Kedung",
+          "postalCodes": ["59463"]
+        },
+        {
+          "code": "33.20.02",
+          "name": "Pecangaan",
+          "postalCodes": ["59460"]
+        },
+        {
+          "code": "33.20.03",
+          "name": "Welahan",
+          "postalCodes": ["59464"]
+        },
+        {
+          "code": "33.20.04",
+          "name": "Mayong",
+          "postalCodes": ["59465"]
+        },
+        {
+          "code": "33.20.05",
+          "name": "Batealit",
+          "postalCodes": ["59461"]
+        },
+        {
+          "code": "33.20.06",
+          "name": "Jepara",
+          "postalCodes": ["59411", "59412", "59413", "59414", "59415", "59416", "59417", "59418", "59419", "59431", "59432"]
+        },
+        {
+          "code": "33.20.07",
+          "name": "Mlonggo",
+          "postalCodes": ["59452"]
+        },
+        {
+          "code": "33.20.08",
+          "name": "Bangsri",
+          "postalCodes": ["59453"]
+        },
+        {
+          "code": "33.20.09",
+          "name": "Keling",
+          "postalCodes": ["59456"]
+        },
+        {
+          "code": "33.20.10",
+          "name": "Karimunjawa",
+          "postalCodes": ["59455"]
+        },
+        {
+          "code": "33.20.11",
+          "name": "Tahunan",
+          "postalCodes": ["59421", "59422", "59423", "59424", "59425", "59426", "59427", "59428", "59429", "59451"]
+        },
+        {
+          "code": "33.20.12",
+          "name": "Nalumsari",
+          "postalCodes": ["59466"]
+        },
+        {
+          "code": "33.20.13",
+          "name": "Kalinyamatan",
+          "postalCodes": ["59462"]
+        },
+        {
+          "code": "33.20.14",
+          "name": "Kembang",
+          "postalCodes": ["59457"]
+        },
+        {
+          "code": "33.20.15",
+          "name": "Pakis Aji",
+          "postalCodes": ["59450"]
+        },
+        {
+          "code": "33.20.16",
+          "name": "Donorojo",
+          "postalCodes": ["59454"]
+        }
+      ]
+    },
+    {
+      "code": "33.21",
+      "name": "Kabupaten Demak",
+      "slug": "kabupaten-demak",
+      "type": "kabupaten",
+      "capital": "Demak",
+      "districts": [
+        {
+          "code": "33.21.01",
+          "name": "Mranggen",
+          "postalCodes": ["59567"]
+        },
+        {
+          "code": "33.21.02",
+          "name": "Karangawen",
+          "postalCodes": ["59566"]
+        },
+        {
+          "code": "33.21.03",
+          "name": "Guntur",
+          "postalCodes": ["59565"]
+        },
+        {
+          "code": "33.21.04",
+          "name": "Sayung",
+          "postalCodes": ["59563"]
+        },
+        {
+          "code": "33.21.05",
+          "name": "Karangtengah",
+          "postalCodes": ["59561"]
+        },
+        {
+          "code": "33.21.06",
+          "name": "Wonosalam",
+          "postalCodes": ["59571"]
+        },
+        {
+          "code": "33.21.07",
+          "name": "Dempet",
+          "postalCodes": ["59573"]
+        },
+        {
+          "code": "33.21.08",
+          "name": "Gajah",
+          "postalCodes": ["59581"]
+        },
+        {
+          "code": "33.21.09",
+          "name": "Karanganyar",
+          "postalCodes": ["59582"]
+        },
+        {
+          "code": "33.21.10",
+          "name": "Mijen",
+          "postalCodes": ["59584"]
+        },
+        {
+          "code": "33.21.11",
+          "name": "Demak",
+          "postalCodes": ["59511", "59512", "59513", "59514", "59515", "59516", "59517"]
+        },
+        {
+          "code": "33.21.12",
+          "name": "Bonang",
+          "postalCodes": ["59511", "59552"]
+        },
+        {
+          "code": "33.21.13",
+          "name": "Wedung",
+          "postalCodes": ["59554"]
+        },
+        {
+          "code": "33.21.14",
+          "name": "Kebonagung",
+          "postalCodes": ["59583"]
+        }
+      ]
+    },
+    {
+      "code": "33.22",
+      "name": "Kabupaten Semarang",
+      "slug": "kabupaten-semarang",
+      "type": "kabupaten",
+      "capital": "\tUngaran",
+      "districts": [
+        {
+          "code": "33.22.01",
+          "name": "Getasan",
+          "postalCodes": ["50774"]
+        },
+        {
+          "code": "33.22.02",
+          "name": "Tengaran",
+          "postalCodes": ["50225", "50775"]
+        },
+        {
+          "code": "33.22.03",
+          "name": "Susukan",
+          "postalCodes": ["50777"]
+        },
+        {
+          "code": "33.22.04",
+          "name": "Suruh",
+          "postalCodes": ["50186", "50776"]
+        },
+        {
+          "code": "33.22.05",
+          "name": "Pabelan",
+          "postalCodes": ["50771"]
+        },
+        {
+          "code": "33.22.06",
+          "name": "Tuntang",
+          "postalCodes": ["50131", "50219", "50773"]
+        },
+        {
+          "code": "33.22.07",
+          "name": "Banyubiru",
+          "postalCodes": ["50664"]
+        },
+        {
+          "code": "33.22.08",
+          "name": "Jambu",
+          "postalCodes": ["50271", "50663"]
+        },
+        {
+          "code": "33.22.09",
+          "name": "Sumowono",
+          "postalCodes": ["50123", "50611", "50662"]
+        },
+        {
+          "code": "33.22.10",
+          "name": "Ambarawa",
+          "postalCodes": ["50611", "50612", "50613", "50614"]
+        },
+        {
+          "code": "33.22.11",
+          "name": "Bawen",
+          "postalCodes": ["50661"]
+        },
+        {
+          "code": "33.22.12",
+          "name": "Bringin",
+          "postalCodes": ["50218", "50772"]
+        },
+        {
+          "code": "33.22.13",
+          "name": "Bergas",
+          "postalCodes": ["50187", "50552"]
+        },
+        {
+          "code": "33.22.15",
+          "name": "Pringapus",
+          "postalCodes": ["50212", "50214", "50513", "50552"]
+        },
+        {
+          "code": "33.22.16",
+          "name": "Bancak",
+          "postalCodes": ["50125", "50182"]
+        },
+        {
+          "code": "33.22.17",
+          "name": "Kaliwungu",
+          "postalCodes": ["50221", "50229"]
+        },
+        {
+          "code": "33.22.18",
+          "name": "Ungaran Barat",
+          "postalCodes": ["50511", "50512", "50513", "50517", "50518", "50519", "50551"]
+        },
+        {
+          "code": "33.22.19",
+          "name": "Ungaran Timur",
+          "postalCodes": ["50514", "50515", "50516", "50519"]
+        },
+        {
+          "code": "33.22.20",
+          "name": "Bandungan",
+          "postalCodes": ["50614", "50661", "50663"]
+        }
+      ]
+    },
+    {
+      "code": "33.23",
+      "name": "Kabupaten Temanggung",
+      "slug": "kabupaten-temanggung",
+      "type": "kabupaten",
+      "capital": "Temanggung",
+      "districts": [
+        {
+          "code": "33.23.01",
+          "name": "Bulu",
+          "postalCodes": ["56253"]
+        },
+        {
+          "code": "33.23.02",
+          "name": "Tembarak",
+          "postalCodes": ["56261"]
+        },
+        {
+          "code": "33.23.03",
+          "name": "Temanggung",
+          "postalCodes": ["56211", "56212", "56213", "56214", "56215", "56216", "56217", "56218", "56221", "56222", "56223", "56224", "56225", "56226", "56227", "56228", "56229"]
+        },
+        {
+          "code": "33.23.04",
+          "name": "Pringsurat",
+          "postalCodes": ["56272"]
+        },
+        {
+          "code": "33.23.05",
+          "name": "Kaloran",
+          "postalCodes": ["56282"]
+        },
+        {
+          "code": "33.23.06",
+          "name": "Kandangan",
+          "postalCodes": ["56281"]
+        },
+        {
+          "code": "33.23.07",
+          "name": "Kedu",
+          "postalCodes": ["56252"]
+        },
+        {
+          "code": "33.23.08",
+          "name": "Parakan",
+          "postalCodes": ["56254"]
+        },
+        {
+          "code": "33.23.09",
+          "name": "Ngadirejo",
+          "postalCodes": ["56255"]
+        },
+        {
+          "code": "33.23.10",
+          "name": "Jumo",
+          "postalCodes": ["56256"]
+        },
+        {
+          "code": "33.23.11",
+          "name": "Tretep",
+          "postalCodes": ["56259"]
+        },
+        {
+          "code": "33.23.12",
+          "name": "Candiroto",
+          "postalCodes": ["56257"]
+        },
+        {
+          "code": "33.23.13",
+          "name": "Kranggan",
+          "postalCodes": ["56271"]
+        },
+        {
+          "code": "33.23.14",
+          "name": "Tlogomulyo",
+          "postalCodes": ["56263"]
+        },
+        {
+          "code": "33.23.15",
+          "name": "Selopampang",
+          "postalCodes": ["56262"]
+        },
+        {
+          "code": "33.23.16",
+          "name": "Bansari",
+          "postalCodes": ["56265"]
+        },
+        {
+          "code": "33.23.17",
+          "name": "Kledung",
+          "postalCodes": ["56264"]
+        },
+        {
+          "code": "33.23.18",
+          "name": "Bejen",
+          "postalCodes": ["56258"]
+        },
+        {
+          "code": "33.23.19",
+          "name": "Wonoboyo",
+          "postalCodes": ["56266"]
+        },
+        {
+          "code": "33.23.20",
+          "name": "Gemawang",
+          "postalCodes": ["56283"]
+        }
+      ]
+    },
+    {
+      "code": "33.24",
+      "name": "Kabupaten Kendal",
+      "slug": "kabupaten-kendal",
+      "type": "kabupaten",
+      "capital": "Kendal",
+      "districts": [
+        {
+          "code": "33.24.01",
+          "name": "Plantungan",
+          "postalCodes": ["51362"]
+        },
+        {
+          "code": "33.24.02",
+          "name": "Pageruyung",
+          "postalCodes": ["51361"]
+        },
+        {
+          "code": "33.24.03",
+          "name": "Sukorejo",
+          "postalCodes": ["51363"]
+        },
+        {
+          "code": "33.24.04",
+          "name": "Patean",
+          "postalCodes": ["51364"]
+        },
+        {
+          "code": "33.24.05",
+          "name": "Singorojo",
+          "postalCodes": ["51382"]
+        },
+        {
+          "code": "33.24.06",
+          "name": "Limbangan",
+          "postalCodes": ["51383"]
+        },
+        {
+          "code": "33.24.07",
+          "name": "Boja",
+          "postalCodes": ["51381"]
+        },
+        {
+          "code": "33.24.08",
+          "name": "Kaliwungu",
+          "postalCodes": ["51372"]
+        },
+        {
+          "code": "33.24.09",
+          "name": "Brangsong",
+          "postalCodes": ["51371"]
+        },
+        {
+          "code": "33.24.10",
+          "name": "Pegandon",
+          "postalCodes": ["51358"]
+        },
+        {
+          "code": "33.24.11",
+          "name": "Gemuh",
+          "postalCodes": ["51356"]
+        },
+        {
+          "code": "33.24.12",
+          "name": "Weleri",
+          "postalCodes": ["51355"]
+        },
+        {
+          "code": "33.24.13",
+          "name": "Cepiring",
+          "postalCodes": ["51352"]
+        },
+        {
+          "code": "33.24.14",
+          "name": "Patebon",
+          "postalCodes": ["51351"]
+        },
+        {
+          "code": "33.24.15",
+          "name": "Kendal",
+          "postalCodes": ["51311", "51312", "51313", "51314", "51315", "51316", "51317", "51318", "51319"]
+        },
+        {
+          "code": "33.24.16",
+          "name": "Rowosari",
+          "postalCodes": ["51319", "51354"]
+        },
+        {
+          "code": "33.24.17",
+          "name": "Kangkung",
+          "postalCodes": ["51353"]
+        },
+        {
+          "code": "33.24.18",
+          "name": "Ringinarum",
+          "postalCodes": ["51359"]
+        },
+        {
+          "code": "33.24.19",
+          "name": "Ngampel",
+          "postalCodes": ["51357"]
+        },
+        {
+          "code": "33.24.20",
+          "name": "Kaliwungu Selatan",
+          "postalCodes": ["51372", "51382"]
+        }
+      ]
+    },
+    {
+      "code": "33.25",
+      "name": "Kabupaten Batang",
+      "slug": "kabupaten-batang",
+      "type": "kabupaten",
+      "capital": "Batang",
+      "districts": [
+        {
+          "code": "33.25.01",
+          "name": "Wonotunggal",
+          "postalCodes": ["51253"]
+        },
+        {
+          "code": "33.25.02",
+          "name": "Bandar",
+          "postalCodes": ["51254"]
+        },
+        {
+          "code": "33.25.03",
+          "name": "Blado",
+          "postalCodes": ["51255"]
+        },
+        {
+          "code": "33.25.04",
+          "name": "Reban",
+          "postalCodes": ["51273"]
+        },
+        {
+          "code": "33.25.05",
+          "name": "Bawang",
+          "postalCodes": ["51274"]
+        },
+        {
+          "code": "33.25.06",
+          "name": "Tersono",
+          "postalCodes": ["51272"]
+        },
+        {
+          "code": "33.25.07",
+          "name": "Gringsing",
+          "postalCodes": ["51281"]
+        },
+        {
+          "code": "33.25.08",
+          "name": "Limpung",
+          "postalCodes": ["51271"]
+        },
+        {
+          "code": "33.25.09",
+          "name": "Subah",
+          "postalCodes": ["51263"]
+        },
+        {
+          "code": "33.25.10",
+          "name": "Tulis",
+          "postalCodes": ["51254", "51261", "51263"]
+        },
+        {
+          "code": "33.25.11",
+          "name": "Batang",
+          "postalCodes": ["51211", "51212", "51214", "51215", "51216"]
+        },
+        {
+          "code": "33.25.12",
+          "name": "Warungasem",
+          "postalCodes": ["51252"]
+        },
+        {
+          "code": "33.25.13",
+          "name": "Kandeman",
+          "postalCodes": ["51261"]
+        },
+        {
+          "code": "33.25.14",
+          "name": "Pecalungan",
+          "postalCodes": ["51262"]
+        },
+        {
+          "code": "33.25.15",
+          "name": "Banyuputih",
+          "postalCodes": ["51271", "51281"]
+        }
+      ]
+    },
+    {
+      "code": "33.26",
+      "name": "Kabupaten Pekalongan",
+      "slug": "kabupaten-pekalongan",
+      "type": "kabupaten",
+      "capital": "Kajen",
+      "districts": [
+        {
+          "code": "33.26.01",
+          "name": "Kandangserang",
+          "postalCodes": ["51163"]
+        },
+        {
+          "code": "33.26.02",
+          "name": "Paninggaran",
+          "postalCodes": ["51164"]
+        },
+        {
+          "code": "33.26.03",
+          "name": "Lebakbarang",
+          "postalCodes": ["51183"]
+        },
+        {
+          "code": "33.26.04",
+          "name": "Petungkriyono",
+          "postalCodes": ["51193"]
+        },
+        {
+          "code": "33.26.05",
+          "name": "Talun",
+          "postalCodes": ["51192"]
+        },
+        {
+          "code": "33.26.06",
+          "name": "Doro",
+          "postalCodes": ["51191"]
+        },
+        {
+          "code": "33.26.07",
+          "name": "Karanganyar",
+          "postalCodes": ["51182"]
+        },
+        {
+          "code": "33.26.08",
+          "name": "Kajen",
+          "postalCodes": ["51161"]
+        },
+        {
+          "code": "33.26.09",
+          "name": "Kesesi",
+          "postalCodes": ["51162"]
+        },
+        {
+          "code": "33.26.10",
+          "name": "Sragi",
+          "postalCodes": ["51155"]
+        },
+        {
+          "code": "33.26.11",
+          "name": "Bojong",
+          "postalCodes": ["51156"]
+        },
+        {
+          "code": "33.26.12",
+          "name": "Wonopringgo",
+          "postalCodes": ["51181"]
+        },
+        {
+          "code": "33.26.13",
+          "name": "Kedungwuni",
+          "postalCodes": ["51173"]
+        },
+        {
+          "code": "33.26.14",
+          "name": "Buaran",
+          "postalCodes": ["51171"]
+        },
+        {
+          "code": "33.26.15",
+          "name": "Tirto",
+          "postalCodes": ["51151", "51182"]
+        },
+        {
+          "code": "33.26.16",
+          "name": "Wiradesa",
+          "postalCodes": ["51127", "51152"]
+        },
+        {
+          "code": "33.26.17",
+          "name": "Siwalan",
+          "postalCodes": ["51137"]
+        },
+        {
+          "code": "33.26.18",
+          "name": "Karangdadap",
+          "postalCodes": ["51174"]
+        },
+        {
+          "code": "33.26.19",
+          "name": "Wonokerto",
+          "postalCodes": ["51153"]
+        }
+      ]
+    },
+    {
+      "code": "33.27",
+      "name": "Kabupaten Pemalang",
+      "slug": "kabupaten-pemalang",
+      "type": "kabupaten",
+      "capital": "Pemalang",
+      "districts": [
+        {
+          "code": "33.27.01",
+          "name": "Moga",
+          "postalCodes": ["52354"]
+        },
+        {
+          "code": "33.27.02",
+          "name": "Pulosari",
+          "postalCodes": ["52355"]
+        },
+        {
+          "code": "33.27.03",
+          "name": "Belik",
+          "postalCodes": ["52356"]
+        },
+        {
+          "code": "33.27.04",
+          "name": "Watukumpul",
+          "postalCodes": ["52357"]
+        },
+        {
+          "code": "33.27.05",
+          "name": "Bodeh",
+          "postalCodes": ["52365"]
+        },
+        {
+          "code": "33.27.06",
+          "name": "Bantarbolang",
+          "postalCodes": ["52352"]
+        },
+        {
+          "code": "33.27.07",
+          "name": "Randudongkal",
+          "postalCodes": ["52353"]
+        },
+        {
+          "code": "33.27.08",
+          "name": "Pemalang",
+          "postalCodes": ["52311", "52312", "52313", "52314", "52315", "52316", "52317", "52318", "52319"]
+        },
+        {
+          "code": "33.27.09",
+          "name": "Taman",
+          "postalCodes": ["52361"]
+        },
+        {
+          "code": "33.27.10",
+          "name": "Petarukan",
+          "postalCodes": ["52362"]
+        },
+        {
+          "code": "33.27.11",
+          "name": "Ampelgading",
+          "postalCodes": ["52364"]
+        },
+        {
+          "code": "33.27.12",
+          "name": "Comal",
+          "postalCodes": ["52363"]
+        },
+        {
+          "code": "33.27.13",
+          "name": "Ulujami",
+          "postalCodes": ["52371"]
+        },
+        {
+          "code": "33.27.14",
+          "name": "Warungpring",
+          "postalCodes": ["52358"]
+        }
+      ]
+    },
+    {
+      "code": "33.28",
+      "name": "Kabupaten Tegal",
+      "slug": "kabupaten-tegal",
+      "type": "kabupaten",
+      "capital": "Slawi",
+      "districts": [
+        {
+          "code": "33.28.01",
+          "name": "Margasari",
+          "postalCodes": ["52463"]
+        },
+        {
+          "code": "33.28.02",
+          "name": "Bumijawa",
+          "postalCodes": ["52466"]
+        },
+        {
+          "code": "33.28.03",
+          "name": "Bojong",
+          "postalCodes": ["52465"]
+        },
+        {
+          "code": "33.28.04",
+          "name": "Balapulang",
+          "postalCodes": ["52464"]
+        },
+        {
+          "code": "33.28.05",
+          "name": "Pagerbarang",
+          "postalCodes": ["52462"]
+        },
+        {
+          "code": "33.28.06",
+          "name": "Lebaksiu",
+          "postalCodes": ["52461"]
+        },
+        {
+          "code": "33.28.07",
+          "name": "Jatinegara",
+          "postalCodes": ["52473"]
+        },
+        {
+          "code": "33.28.08",
+          "name": "Kedungbanteng",
+          "postalCodes": ["52472"]
+        },
+        {
+          "code": "33.28.09",
+          "name": "Pangkah",
+          "postalCodes": ["52471"]
+        },
+        {
+          "code": "33.28.10",
+          "name": "Slawi",
+          "postalCodes": ["52411", "52412", "52413", "52414", "52415", "52416", "52418", "52419"]
+        },
+        {
+          "code": "33.28.11",
+          "name": "Adiwerna",
+          "postalCodes": ["52121", "52194"]
+        },
+        {
+          "code": "33.28.12",
+          "name": "Talang",
+          "postalCodes": ["52193"]
+        },
+        {
+          "code": "33.28.13",
+          "name": "Dukuhturi",
+          "postalCodes": ["52192"]
+        },
+        {
+          "code": "33.28.14",
+          "name": "Tarub",
+          "postalCodes": ["52184"]
+        },
+        {
+          "code": "33.28.15",
+          "name": "Kramat",
+          "postalCodes": ["52181"]
+        },
+        {
+          "code": "33.28.16",
+          "name": "Suradadi",
+          "postalCodes": ["52182"]
+        },
+        {
+          "code": "33.28.17",
+          "name": "Warureja",
+          "postalCodes": ["52183"]
+        },
+        {
+          "code": "33.28.18",
+          "name": "Dukuhwaru",
+          "postalCodes": ["52451"]
+        }
+      ]
+    },
+    {
+      "code": "33.29",
+      "name": "Kabupaten Brebes",
+      "slug": "kabupaten-brebes",
+      "type": "kabupaten",
+      "capital": "Brebes",
+      "districts": [
+        {
+          "code": "33.29.01",
+          "name": "Salem",
+          "postalCodes": ["52275"]
+        },
+        {
+          "code": "33.29.02",
+          "name": "Bantarkawung",
+          "postalCodes": ["52274"]
+        },
+        {
+          "code": "33.29.03",
+          "name": "Bumiayu",
+          "postalCodes": ["52273"]
+        },
+        {
+          "code": "33.29.04",
+          "name": "Paguyangan",
+          "postalCodes": ["52276"]
+        },
+        {
+          "code": "33.29.05",
+          "name": "Sirampog",
+          "postalCodes": ["52272"]
+        },
+        {
+          "code": "33.29.06",
+          "name": "Tonjong",
+          "postalCodes": ["52271"]
+        },
+        {
+          "code": "33.29.07",
+          "name": "Jatibarang",
+          "postalCodes": ["52261"]
+        },
+        {
+          "code": "33.29.08",
+          "name": "Wanasari",
+          "postalCodes": ["52221", "52222", "52252"]
+        },
+        {
+          "code": "33.29.09",
+          "name": "Brebes",
+          "postalCodes": ["52211", "52212", "52213", "52214", "52215", "52216", "52217", "52218", "52219"]
+        },
+        {
+          "code": "33.29.10",
+          "name": "Songgom",
+          "postalCodes": ["52266"]
+        },
+        {
+          "code": "33.29.11",
+          "name": "Kersana",
+          "postalCodes": ["52264"]
+        },
+        {
+          "code": "33.29.12",
+          "name": "Losari",
+          "postalCodes": ["52255"]
+        },
+        {
+          "code": "33.29.13",
+          "name": "Tanjung",
+          "postalCodes": ["52254"]
+        },
+        {
+          "code": "33.29.14",
+          "name": "Bulakamba",
+          "postalCodes": ["52253"]
+        },
+        {
+          "code": "33.29.15",
+          "name": "Larangan",
+          "postalCodes": ["52262"]
+        },
+        {
+          "code": "33.29.16",
+          "name": "Ketanggungan",
+          "postalCodes": ["52263"]
+        },
+        {
+          "code": "33.29.17",
+          "name": "Banjarharjo",
+          "postalCodes": ["52265"]
+        }
+      ]
+    },
+    {
+      "code": "33.71",
+      "name": "Kota Magelang",
+      "slug": "kota-magelang",
+      "type": "kota",
+      "capital": "Magelang",
+      "districts": [
+        {
+          "code": "33.71.01",
+          "name": "Magelang Selatan",
+          "postalCodes": ["56123", "56124", "56125", "56126"]
+        },
+        {
+          "code": "33.71.02",
+          "name": "Magelang Utara",
+          "postalCodes": ["56113", "56114", "56115", "56116"]
+        },
+        {
+          "code": "33.71.03",
+          "name": "Magelang Tengah",
+          "postalCodes": ["56111", "56112", "56117", "56121", "56122", "56127"]
+        }
+      ]
+    },
+    {
+      "code": "33.72",
+      "name": "Kota Surakarta",
+      "slug": "kota-surakarta",
+      "type": "kota",
+      "capital": "Surakarta",
+      "districts": [
+        {
+          "code": "33.72.01",
+          "name": "Laweyan",
+          "postalCodes": ["57141", "57142", "57143", "57144", "57145", "57146", "57147", "57148", "57149"]
+        },
+        {
+          "code": "33.72.02",
+          "name": "Serengan",
+          "postalCodes": ["57151", "57152", "57153", "57154", "57155", "57156", "57157"]
+        },
+        {
+          "code": "33.72.03",
+          "name": "Pasar Kliwon",
+          "postalCodes": ["57111", "57112", "57113", "57114", "57115", "57116", "57117", "57118", "57119"]
+        },
+        {
+          "code": "33.72.04",
+          "name": "Jebres",
+          "postalCodes": ["57121", "57122", "57125", "57126", "57127", "57128", "57129", "57162"]
+        },
+        {
+          "code": "33.72.05",
+          "name": "Banjarsari",
+          "postalCodes": ["57131", "57132", "57133", "57134", "57135", "57136", "57137", "57138", "57139"]
+        }
+      ]
+    },
+    {
+      "code": "33.73",
+      "name": "Kota Salatiga",
+      "slug": "kota-salatiga",
+      "type": "kota",
+      "capital": "Salatiga",
+      "districts": [
+        {
+          "code": "33.73.01",
+          "name": "Sidorejo",
+          "postalCodes": ["50711", "50712", "50713", "50714", "50715", "50716"]
+        },
+        {
+          "code": "33.73.02",
+          "name": "Tingkir",
+          "postalCodes": ["50741", "50742", "50743", "50744", "50745", "50746"]
+        },
+        {
+          "code": "33.73.03",
+          "name": "Argomulyo",
+          "postalCodes": ["50732", "50733", "50734", "50735", "50736"]
+        },
+        {
+          "code": "33.73.04",
+          "name": "Sidomukti",
+          "postalCodes": ["50721", "50722", "50723", "50724"]
+        }
+      ]
+    },
+    {
+      "code": "33.74",
+      "name": "Kota Semarang",
+      "slug": "kota-semarang",
+      "type": "kota",
+      "capital": "Semarang",
+      "districts": [
+        {
+          "code": "33.74.01",
+          "name": "Semarang Tengah",
+          "postalCodes": ["50131", "50132", "50133", "50134", "50135", "50137", "50138", "50139", "50188", "50241", "50613"]
+        },
+        {
+          "code": "33.74.02",
+          "name": "Semarang Utara",
+          "postalCodes": ["50171", "50172", "50173", "50174", "50175", "50176", "50177", "50178", "50179"]
+        },
+        {
+          "code": "33.74.03",
+          "name": "Semarang Timur",
+          "postalCodes": ["50122", "50123", "50124", "50125", "50126", "50227", "50228", "50232"]
+        },
+        {
+          "code": "33.74.04",
+          "name": "Gayamsari",
+          "postalCodes": ["50162", "50163", "50164", "50166", "50174", "50248", "50249"]
+        },
+        {
+          "code": "33.74.05",
+          "name": "Genuk",
+          "postalCodes": ["50111", "50112", "50113", "50115", "50116", "50117", "50118", "50231"]
+        },
+        {
+          "code": "33.74.06",
+          "name": "Pedurungan",
+          "postalCodes": ["50113", "50192", "50194", "50196", "50197", "50198", "50199", "50246"]
+        },
+        {
+          "code": "33.74.07",
+          "name": "Semarang Selatan",
+          "postalCodes": ["50241", "50242", "50244", "50245", "50246", "50248", "50249"]
+        },
+        {
+          "code": "33.74.08",
+          "name": "Candisari",
+          "postalCodes": ["50252", "50253", "50254", "50255", "50256", "50257", "50614"]
+        },
+        {
+          "code": "33.74.09",
+          "name": "Gajahmungkur",
+          "postalCodes": ["50231", "50232", "50233", "50235", "50237"]
+        },
+        {
+          "code": "33.74.10",
+          "name": "Tembalang",
+          "postalCodes": ["50271", "50272", "50273", "50274", "50275", "50276", "50277", "50278", "50279"]
+        },
+        {
+          "code": "33.74.11",
+          "name": "Banyumanik",
+          "postalCodes": ["50261", "50262", "50263", "50264", "50265", "50266", "50267", "50268", "50269"]
+        },
+        {
+          "code": "33.74.12",
+          "name": "Gunungpati",
+          "postalCodes": ["50221", "50222", "50223", "50224", "50225", "50226", "50227", "50228", "50229"]
+        },
+        {
+          "code": "33.74.13",
+          "name": "Semarang Barat",
+          "postalCodes": ["50141", "50144", "50145", "50146", "50147", "50148", "50149", "50183"]
+        },
+        {
+          "code": "33.74.14",
+          "name": "Mijen",
+          "postalCodes": ["50211", "50212", "50213", "50214", "50215", "50216", "50217", "50219", "50275", "50519"]
+        },
+        {
+          "code": "33.74.15",
+          "name": "Ngaliyan",
+          "postalCodes": ["50181", "50183", "50184", "50185", "50187", "50188", "50189", "50211", "50244"]
+        },
+        {
+          "code": "33.74.16",
+          "name": "Tugu",
+          "postalCodes": ["50151", "50152", "50154", "50155", "50156", "50181", "50185"]
+        }
+      ]
+    },
+    {
+      "code": "33.75",
+      "name": "Kota Pekalongan",
+      "slug": "kota-pekalongan",
+      "type": "kota",
+      "capital": "Pekalongan",
+      "districts": [
+        {
+          "code": "33.75.01",
+          "name": "Pekalongan Barat",
+          "postalCodes": ["51111", "51112", "51113", "51116", "51117", "51151"]
+        },
+        {
+          "code": "33.75.02",
+          "name": "Pekalongan Timur",
+          "postalCodes": ["51122", "51123", "51124", "51127", "51128", "51129"]
+        },
+        {
+          "code": "33.75.03",
+          "name": "Pekalongan Utara",
+          "postalCodes": ["51141", "51143", "51146", "51147", "51148", "51149"]
+        },
+        {
+          "code": "33.75.04",
+          "name": "Pekalongan Selatan",
+          "postalCodes": ["51132", "51133", "51134", "51135", "51138", "51139"]
+        }
+      ]
+    },
+    {
+      "code": "33.76",
+      "name": "Kota Tegal",
+      "slug": "kota-tegal",
+      "type": "kota",
+      "capital": "Tegal",
+      "districts": [
+        {
+          "code": "33.76.01",
+          "name": "Tegal Barat",
+          "postalCodes": ["52111", "52112", "52114", "52115", "52117", "52125"]
+        },
+        {
+          "code": "33.76.02",
+          "name": "Tegal Timur",
+          "postalCodes": ["52121", "52122", "52123", "52124", "52125"]
+        },
+        {
+          "code": "33.76.03",
+          "name": "Tegal Selatan",
+          "postalCodes": ["52131", "52132", "52133", "52134", "52135", "52136", "52137", "52138"]
+        },
+        {
+          "code": "33.76.04",
+          "name": "Margadana",
+          "postalCodes": ["52141", "52143", "52144", "52146", "52147"]
+        }
+      ]
+    }
+  ]
+}

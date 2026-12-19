@@ -1,0 +1,1340 @@
+{
+  "code": "95",
+  "name": "Papua Pegunungan",
+  "slug": "papua-pegunungan",
+  "capital": "Jayawijaya",
+  "regencies": [
+    {
+      "code": "95.01",
+      "name": "Kabupaten Jayawijaya",
+      "slug": "kabupaten-jayawijaya",
+      "type": "kabupaten",
+      "capital": "Wamena",
+      "districts": [
+        {
+          "code": "95.01.01",
+          "name": "Wamena",
+          "postalCodes": ["99511"]
+        },
+        {
+          "code": "95.01.02",
+          "name": "Kurulu",
+          "postalCodes": ["99521"]
+        },
+        {
+          "code": "95.01.03",
+          "name": "Asologaima",
+          "postalCodes": ["99531"]
+        },
+        {
+          "code": "95.01.04",
+          "name": "Hubikosi",
+          "postalCodes": ["99552"]
+        },
+        {
+          "code": "95.01.05",
+          "name": "Bolakme",
+          "postalCodes": ["99541"]
+        },
+        {
+          "code": "95.01.06",
+          "name": "Walelagama",
+          "postalCodes": ["99510"]
+        },
+        {
+          "code": "95.01.07",
+          "name": "Musatfak",
+          "postalCodes": ["99533"]
+        },
+        {
+          "code": "95.01.08",
+          "name": "Wolo",
+          "postalCodes": ["99548"]
+        },
+        {
+          "code": "95.01.09",
+          "name": "Asolokobal",
+          "postalCodes": ["99501"]
+        },
+        {
+          "code": "95.01.10",
+          "name": "Pelebaga",
+          "postalCodes": ["99554"]
+        },
+        {
+          "code": "95.01.11",
+          "name": "Yalengga",
+          "postalCodes": ["99549"]
+        },
+        {
+          "code": "95.01.12",
+          "name": "Trikora",
+          "postalCodes": ["99508"]
+        },
+        {
+          "code": "95.01.13",
+          "name": "Napua",
+          "postalCodes": ["99505"]
+        },
+        {
+          "code": "95.01.14",
+          "name": "Walaik",
+          "postalCodes": ["99509"]
+        },
+        {
+          "code": "95.01.15",
+          "name": "Wouma",
+          "postalCodes": ["99514"]
+        },
+        {
+          "code": "95.01.16",
+          "name": "Hubikiak",
+          "postalCodes": ["99551"]
+        },
+        {
+          "code": "95.01.17",
+          "name": "Ibele",
+          "postalCodes": ["99553"]
+        },
+        {
+          "code": "95.01.18",
+          "name": "Taelarek",
+          "postalCodes": ["99555"]
+        },
+        {
+          "code": "95.01.19",
+          "name": "Itlay Hisage",
+          "postalCodes": ["99503"]
+        },
+        {
+          "code": "95.01.20",
+          "name": "Siepkosi",
+          "postalCodes": ["99507"]
+        },
+        {
+          "code": "95.01.21",
+          "name": "Usilimo",
+          "postalCodes": ["99524"]
+        },
+        {
+          "code": "95.01.22",
+          "name": "Wita Waya",
+          "postalCodes": ["99526"]
+        },
+        {
+          "code": "95.01.23",
+          "name": "Libarek",
+          "postalCodes": ["99522"]
+        },
+        {
+          "code": "95.01.24",
+          "name": "Wadangku",
+          "postalCodes": ["99525"]
+        },
+        {
+          "code": "95.01.25",
+          "name": "Pisugi",
+          "postalCodes": ["99523"]
+        },
+        {
+          "code": "95.01.26",
+          "name": "Koragi",
+          "postalCodes": ["99544"]
+        },
+        {
+          "code": "95.01.27",
+          "name": "Tagime",
+          "postalCodes": ["99546"]
+        },
+        {
+          "code": "95.01.28",
+          "name": "Molagalome",
+          "postalCodes": ["99545"]
+        },
+        {
+          "code": "95.01.29",
+          "name": "Tagineri",
+          "postalCodes": ["99547"]
+        },
+        {
+          "code": "95.01.30",
+          "name": "Silo Karno Doga",
+          "postalCodes": ["99535"]
+        },
+        {
+          "code": "95.01.31",
+          "name": "Piramid",
+          "postalCodes": ["99534"]
+        },
+        {
+          "code": "95.01.32",
+          "name": "Muliama",
+          "postalCodes": ["99532"]
+        },
+        {
+          "code": "95.01.33",
+          "name": "Bugi",
+          "postalCodes": ["99543"]
+        },
+        {
+          "code": "95.01.34",
+          "name": "Bpiri",
+          "postalCodes": ["99542"]
+        },
+        {
+          "code": "95.01.35",
+          "name": "Welesi",
+          "postalCodes": ["99512"]
+        },
+        {
+          "code": "95.01.36",
+          "name": "Asotipo",
+          "postalCodes": ["99502"]
+        },
+        {
+          "code": "95.01.37",
+          "name": "Maima",
+          "postalCodes": ["99504"]
+        },
+        {
+          "code": "95.01.38",
+          "name": "Popugoba",
+          "postalCodes": ["99506"]
+        },
+        {
+          "code": "95.01.39",
+          "name": "Wame",
+          "postalCodes": ["99536"]
+        },
+        {
+          "code": "95.01.40",
+          "name": "Wesaput",
+          "postalCodes": ["99513"]
+        }
+      ]
+    },
+    {
+      "code": "95.02",
+      "name": "Kabupaten Pegunungan Bintang",
+      "slug": "kabupaten-pegunungan-bintang",
+      "type": "kabupaten",
+      "capital": "Oksibil",
+      "districts": [
+        {
+          "code": "95.02.01",
+          "name": "Oksibil",
+          "postalCodes": ["99415"]
+        },
+        {
+          "code": "95.02.02",
+          "name": "Kiwirok",
+          "postalCodes": ["99421"]
+        },
+        {
+          "code": "95.02.03",
+          "name": "Okbibab",
+          "postalCodes": ["99404"]
+        },
+        {
+          "code": "95.02.04",
+          "name": "Iwur",
+          "postalCodes": ["99432"]
+        },
+        {
+          "code": "95.02.05",
+          "name": "Batom",
+          "postalCodes": ["99442"]
+        },
+        {
+          "code": "95.02.06",
+          "name": "Borme",
+          "postalCodes": ["99452"]
+        },
+        {
+          "code": "95.02.07",
+          "name": "Kiwirok Timur",
+          "postalCodes": ["99422"]
+        },
+        {
+          "code": "95.02.08",
+          "name": "Aboy",
+          "postalCodes": ["99401"]
+        },
+        {
+          "code": "95.02.09",
+          "name": "Pepera",
+          "postalCodes": ["99417"]
+        },
+        {
+          "code": "95.02.10",
+          "name": "Bime",
+          "postalCodes": ["99451"]
+        },
+        {
+          "code": "95.02.11",
+          "name": "Alemsom",
+          "postalCodes": ["99411"]
+        },
+        {
+          "code": "95.02.12",
+          "name": "Okbape",
+          "postalCodes": ["99414"]
+        },
+        {
+          "code": "95.02.13",
+          "name": "Kalomdol",
+          "postalCodes": ["99412"]
+        },
+        {
+          "code": "95.02.14",
+          "name": "Oksop",
+          "postalCodes": ["99416"]
+        },
+        {
+          "code": "95.02.15",
+          "name": "Serambakon",
+          "postalCodes": ["99418"]
+        },
+        {
+          "code": "95.02.16",
+          "name": "Ok Aom",
+          "postalCodes": ["99413"]
+        },
+        {
+          "code": "95.02.17",
+          "name": "Kawor",
+          "postalCodes": ["99433"]
+        },
+        {
+          "code": "95.02.18",
+          "name": "Awinbon",
+          "postalCodes": ["99431"]
+        },
+        {
+          "code": "95.02.19",
+          "name": "Tarup",
+          "postalCodes": ["99434"]
+        },
+        {
+          "code": "95.02.20",
+          "name": "Okhika",
+          "postalCodes": ["99424"]
+        },
+        {
+          "code": "95.02.21",
+          "name": "Oksamol",
+          "postalCodes": ["99426"]
+        },
+        {
+          "code": "95.02.22",
+          "name": "Oklip",
+          "postalCodes": ["99425"]
+        },
+        {
+          "code": "95.02.23",
+          "name": "Okbemtau",
+          "postalCodes": ["99423"]
+        },
+        {
+          "code": "95.02.24",
+          "name": "Oksebang",
+          "postalCodes": ["99427"]
+        },
+        {
+          "code": "95.02.25",
+          "name": "Okbab",
+          "postalCodes": ["99403"]
+        },
+        {
+          "code": "95.02.26",
+          "name": "Batani",
+          "postalCodes": ["99441"]
+        },
+        {
+          "code": "95.02.27",
+          "name": "Weime",
+          "postalCodes": ["99446"]
+        },
+        {
+          "code": "95.02.28",
+          "name": "Murkim",
+          "postalCodes": ["99444"]
+        },
+        {
+          "code": "95.02.29",
+          "name": "Mofinop",
+          "postalCodes": ["99443"]
+        },
+        {
+          "code": "95.02.30",
+          "name": "Jetfa",
+          "postalCodes": ["99402"]
+        },
+        {
+          "code": "95.02.31",
+          "name": "Teiraplu",
+          "postalCodes": ["99405"]
+        },
+        {
+          "code": "95.02.32",
+          "name": "Eipumek",
+          "postalCodes": ["99453"]
+        },
+        {
+          "code": "95.02.33",
+          "name": "Pamek",
+          "postalCodes": ["99454"]
+        },
+        {
+          "code": "95.02.34",
+          "name": "Nongme",
+          "postalCodes": ["99445"]
+        }
+      ]
+    },
+    {
+      "code": "95.03",
+      "name": "Kabupaten Yahukimo",
+      "slug": "kabupaten-yahukimo",
+      "type": "kabupaten",
+      "capital": "Sumohai",
+      "districts": [
+        {
+          "code": "95.03.01",
+          "name": "Kurima",
+          "postalCodes": ["99705"]
+        },
+        {
+          "code": "95.03.02",
+          "name": "Anggruk",
+          "postalCodes": ["99751"]
+        },
+        {
+          "code": "95.03.03",
+          "name": "Ninia",
+          "postalCodes": ["99740"]
+        },
+        {
+          "code": "95.03.04",
+          "name": "Silimo",
+          "postalCodes": ["99712"]
+        },
+        {
+          "code": "95.03.05",
+          "name": "Samenage",
+          "postalCodes": ["99710"]
+        },
+        {
+          "code": "95.03.06",
+          "name": "Nalca",
+          "postalCodes": ["99757"]
+        },
+        {
+          "code": "95.03.07",
+          "name": "Dekai",
+          "postalCodes": ["99702"]
+        },
+        {
+          "code": "95.03.08",
+          "name": "Obio",
+          "postalCodes": ["99708"]
+        },
+        {
+          "code": "95.03.09",
+          "name": "Suru Suru",
+          "postalCodes": ["99715"]
+        },
+        {
+          "code": "95.03.10",
+          "name": "Wusama",
+          "postalCodes": ["99719"]
+        },
+        {
+          "code": "95.03.11",
+          "name": "Amuma",
+          "postalCodes": ["99701"]
+        },
+        {
+          "code": "95.03.12",
+          "name": "Musaik",
+          "postalCodes": ["99707"]
+        },
+        {
+          "code": "95.03.13",
+          "name": "Pasema",
+          "postalCodes": ["99709"]
+        },
+        {
+          "code": "95.03.14",
+          "name": "Hogio",
+          "postalCodes": ["99703"]
+        },
+        {
+          "code": "95.03.15",
+          "name": "Mugi",
+          "postalCodes": ["99706"]
+        },
+        {
+          "code": "95.03.16",
+          "name": "Soba",
+          "postalCodes": ["99713"]
+        },
+        {
+          "code": "95.03.17",
+          "name": "Werima",
+          "postalCodes": ["99718"]
+        },
+        {
+          "code": "95.03.18",
+          "name": "Tangma",
+          "postalCodes": ["99716"]
+        },
+        {
+          "code": "95.03.19",
+          "name": "Ukha",
+          "postalCodes": ["99717"]
+        },
+        {
+          "code": "95.03.20",
+          "name": "Panggema",
+          "postalCodes": ["99759"]
+        },
+        {
+          "code": "95.03.21",
+          "name": "Kosarek",
+          "postalCodes": ["99756"]
+        },
+        {
+          "code": "95.03.22",
+          "name": "Nipsan",
+          "postalCodes": ["99758"]
+        },
+        {
+          "code": "95.03.23",
+          "name": "Ubahak",
+          "postalCodes": ["99763"]
+        },
+        {
+          "code": "95.03.24",
+          "name": "Pronggoli",
+          "postalCodes": ["99760"]
+        },
+        {
+          "code": "95.03.25",
+          "name": "Walma",
+          "postalCodes": ["99765"]
+        },
+        {
+          "code": "95.03.26",
+          "name": "Yahuliambut",
+          "postalCodes": ["99745"]
+        },
+        {
+          "code": "95.03.27",
+          "name": "Hereapini",
+          "postalCodes": ["99755"]
+        },
+        {
+          "code": "95.03.28",
+          "name": "Ubalihi",
+          "postalCodes": ["99764"]
+        },
+        {
+          "code": "95.03.29",
+          "name": "Talambo",
+          "postalCodes": ["99762"]
+        },
+        {
+          "code": "95.03.30",
+          "name": "Puldama",
+          "postalCodes": ["99761"]
+        },
+        {
+          "code": "95.03.31",
+          "name": "Endomen",
+          "postalCodes": ["99754"]
+        },
+        {
+          "code": "95.03.32",
+          "name": "Kona",
+          "postalCodes": ["99721"]
+        },
+        {
+          "code": "95.03.33",
+          "name": "Dirwemna",
+          "postalCodes": ["99752"]
+        },
+        {
+          "code": "95.03.34",
+          "name": "Holuwon",
+          "postalCodes": []
+        },
+        {
+          "code": "95.03.35",
+          "name": "Lolat",
+          "postalCodes": ["99739"]
+        },
+        {
+          "code": "95.03.36",
+          "name": "Soloikma",
+          "postalCodes": ["99743"]
+        },
+        {
+          "code": "95.03.37",
+          "name": "Sela",
+          "postalCodes": ["99741"]
+        },
+        {
+          "code": "95.03.38",
+          "name": "Korupun",
+          "postalCodes": ["99735"]
+        },
+        {
+          "code": "95.03.39",
+          "name": "Langda",
+          "postalCodes": ["99738"]
+        },
+        {
+          "code": "95.03.40",
+          "name": "Bomela",
+          "postalCodes": ["99731"]
+        },
+        {
+          "code": "95.03.41",
+          "name": "Suntamon",
+          "postalCodes": ["99744"]
+        },
+        {
+          "code": "95.03.42",
+          "name": "Seradala",
+          "postalCodes": ["99711"]
+        },
+        {
+          "code": "95.03.43",
+          "name": "Sobaham",
+          "postalCodes": ["99742"]
+        },
+        {
+          "code": "95.03.44",
+          "name": "Kabianggama",
+          "postalCodes": ["99734"]
+        },
+        {
+          "code": "95.03.45",
+          "name": "Kwelamdua",
+          "postalCodes": ["99736"]
+        },
+        {
+          "code": "95.03.46",
+          "name": "Kwikma",
+          "postalCodes": ["99737"]
+        },
+        {
+          "code": "95.03.47",
+          "name": "Hilipuk",
+          "postalCodes": ["99732"]
+        },
+        {
+          "code": "95.03.48",
+          "name": "Duram",
+          "postalCodes": ["99753"]
+        },
+        {
+          "code": "95.03.49",
+          "name": "Yogosem",
+          "postalCodes": ["99720"]
+        },
+        {
+          "code": "95.03.50",
+          "name": "Kayo",
+          "postalCodes": ["99704"]
+        },
+        {
+          "code": "95.03.51",
+          "name": "Sumo",
+          "postalCodes": ["99714"]
+        }
+      ]
+    },
+    {
+      "code": "95.04",
+      "name": "Kabupaten Tolikara",
+      "slug": "kabupaten-tolikara",
+      "type": "kabupaten",
+      "capital": "Karubaga",
+      "districts": [
+        {
+          "code": "95.04.01",
+          "name": "Karubaga",
+          "postalCodes": ["99027"]
+        },
+        {
+          "code": "95.04.02",
+          "name": "Bokondini",
+          "postalCodes": ["99012"]
+        },
+        {
+          "code": "95.04.03",
+          "name": "Kanggime",
+          "postalCodes": ["99044"]
+        },
+        {
+          "code": "95.04.04",
+          "name": "Kembu",
+          "postalCodes": ["99056"]
+        },
+        {
+          "code": "95.04.05",
+          "name": "Goyage",
+          "postalCodes": ["99025"]
+        },
+        {
+          "code": "95.04.06",
+          "name": "Wunim",
+          "postalCodes": ["99036"]
+        },
+        {
+          "code": "95.04.07",
+          "name": "Wina",
+          "postalCodes": ["99063"]
+        },
+        {
+          "code": "95.04.08",
+          "name": "Umagi",
+          "postalCodes": ["99061"]
+        },
+        {
+          "code": "95.04.09",
+          "name": "Panaga",
+          "postalCodes": ["99057"]
+        },
+        {
+          "code": "95.04.10",
+          "name": "Woniki",
+          "postalCodes": ["99048"]
+        },
+        {
+          "code": "95.04.11",
+          "name": "Kubu",
+          "postalCodes": ["99030"]
+        },
+        {
+          "code": "95.04.12",
+          "name": "Konda/Kondaga",
+          "postalCodes": ["99028"]
+        },
+        {
+          "code": "95.04.13",
+          "name": "Nelawi",
+          "postalCodes": ["99032"]
+        },
+        {
+          "code": "95.04.14",
+          "name": "Kuari",
+          "postalCodes": ["99029"]
+        },
+        {
+          "code": "95.04.15",
+          "name": "Bokoneri",
+          "postalCodes": ["99013"]
+        },
+        {
+          "code": "95.04.16",
+          "name": "Bewani",
+          "postalCodes": ["99011"]
+        },
+        {
+          "code": "95.04.17",
+          "name": "Nabunage",
+          "postalCodes": ["99045"]
+        },
+        {
+          "code": "95.04.18",
+          "name": "Gilubandu",
+          "postalCodes": ["99043"]
+        },
+        {
+          "code": "95.04.19",
+          "name": "Nunggawi",
+          "postalCodes": ["99046"]
+        },
+        {
+          "code": "95.04.20",
+          "name": "Gundagi",
+          "postalCodes": ["99055"]
+        },
+        {
+          "code": "95.04.21",
+          "name": "Numba",
+          "postalCodes": ["99033"]
+        },
+        {
+          "code": "95.04.22",
+          "name": "Timori",
+          "postalCodes": ["99060"]
+        },
+        {
+          "code": "95.04.23",
+          "name": "Dundu",
+          "postalCodes": ["99052"]
+        },
+        {
+          "code": "95.04.24",
+          "name": "Geya",
+          "postalCodes": ["99024"]
+        },
+        {
+          "code": "95.04.25",
+          "name": "Egiam",
+          "postalCodes": ["99053"]
+        },
+        {
+          "code": "95.04.26",
+          "name": "Poganeri",
+          "postalCodes": ["99058"]
+        },
+        {
+          "code": "95.04.27",
+          "name": "Kamboneri",
+          "postalCodes": ["99015"]
+        },
+        {
+          "code": "95.04.28",
+          "name": "Airgaram",
+          "postalCodes": ["99021"]
+        },
+        {
+          "code": "95.04.29",
+          "name": "Wari/Taiyeve II",
+          "postalCodes": ["99062"]
+        },
+        {
+          "code": "95.04.30",
+          "name": "Dow",
+          "postalCodes": ["99051"]
+        },
+        {
+          "code": "95.04.31",
+          "name": "Tagineri",
+          "postalCodes": ["99017"]
+        },
+        {
+          "code": "95.04.32",
+          "name": "Yuneri",
+          "postalCodes": ["99037"]
+        },
+        {
+          "code": "95.04.33",
+          "name": "Wakuwo",
+          "postalCodes": ["99047"]
+        },
+        {
+          "code": "95.04.34",
+          "name": "Gika",
+          "postalCodes": ["99054"]
+        },
+        {
+          "code": "95.04.35",
+          "name": "Telenggeme",
+          "postalCodes": ["99059"]
+        },
+        {
+          "code": "95.04.36",
+          "name": "Anawi",
+          "postalCodes": ["99022"]
+        },
+        {
+          "code": "95.04.37",
+          "name": "Wenam",
+          "postalCodes": ["99034"]
+        },
+        {
+          "code": "95.04.38",
+          "name": "Wugi",
+          "postalCodes": ["99035"]
+        },
+        {
+          "code": "95.04.39",
+          "name": "Danime",
+          "postalCodes": ["99014"]
+        },
+        {
+          "code": "95.04.40",
+          "name": "Tagime",
+          "postalCodes": ["99016"]
+        },
+        {
+          "code": "95.04.41",
+          "name": "Kai",
+          "postalCodes": ["99026"]
+        },
+        {
+          "code": "95.04.42",
+          "name": "Aweku",
+          "postalCodes": ["99041"]
+        },
+        {
+          "code": "95.04.43",
+          "name": "Bogonuk",
+          "postalCodes": ["99042"]
+        },
+        {
+          "code": "95.04.44",
+          "name": "Li Anogomma",
+          "postalCodes": ["99031"]
+        },
+        {
+          "code": "95.04.45",
+          "name": "Biuk",
+          "postalCodes": ["99023"]
+        },
+        {
+          "code": "95.04.46",
+          "name": "Yuko",
+          "postalCodes": ["99064"]
+        }
+      ]
+    },
+    {
+      "code": "95.05",
+      "name": "Kabupaten Mamberamo Tengah",
+      "slug": "kabupaten-mamberamo-tengah",
+      "type": "kabupaten",
+      "capital": "Kobakma",
+      "districts": [
+        {
+          "code": "95.05.01",
+          "name": "Kobakma",
+          "postalCodes": ["99074"]
+        },
+        {
+          "code": "95.05.02",
+          "name": "Kelila",
+          "postalCodes": ["99072"]
+        },
+        {
+          "code": "95.05.03",
+          "name": "Eragayam",
+          "postalCodes": ["99071"]
+        },
+        {
+          "code": "95.05.04",
+          "name": "Megambilis",
+          "postalCodes": ["99075"]
+        },
+        {
+          "code": "95.05.05",
+          "name": "Ilugwa",
+          "postalCodes": ["99073"]
+        }
+      ]
+    },
+    {
+      "code": "95.06",
+      "name": "Kabupaten Yalimo",
+      "slug": "kabupaten-yalimo",
+      "type": "kabupaten",
+      "capital": "Elelim",
+      "districts": [
+        {
+          "code": "95.06.01",
+          "name": "Elelim",
+          "postalCodes": ["99082"]
+        },
+        {
+          "code": "95.06.02",
+          "name": "Apalapsili",
+          "postalCodes": ["99084"]
+        },
+        {
+          "code": "95.06.03",
+          "name": "Abenaho",
+          "postalCodes": ["99085"]
+        },
+        {
+          "code": "95.06.04",
+          "name": "Benawa",
+          "postalCodes": ["99081"]
+        },
+        {
+          "code": "95.06.05",
+          "name": "Welarek",
+          "postalCodes": ["99083"]
+        }
+      ]
+    },
+    {
+      "code": "95.07",
+      "name": "Kabupaten Lanny Jaya",
+      "slug": "kabupaten-lanny-jaya",
+      "type": "kabupaten",
+      "capital": "Tiom",
+      "districts": [
+        {
+          "code": "95.07.01",
+          "name": "Tiom",
+          "postalCodes": ["99593"]
+        },
+        {
+          "code": "95.07.02",
+          "name": "Pirime",
+          "postalCodes": ["99581"]
+        },
+        {
+          "code": "95.07.03",
+          "name": "Makki",
+          "postalCodes": ["99565"]
+        },
+        {
+          "code": "95.07.04",
+          "name": "Gamelia",
+          "postalCodes": ["99566"]
+        },
+        {
+          "code": "95.07.05",
+          "name": "Dimba",
+          "postalCodes": ["99575"]
+        },
+        {
+          "code": "95.07.06",
+          "name": "Melagineri",
+          "postalCodes": ["99589"]
+        },
+        {
+          "code": "95.07.07",
+          "name": "Balingga",
+          "postalCodes": ["99583"]
+        },
+        {
+          "code": "95.07.08",
+          "name": "Tiomneri",
+          "postalCodes": ["99595"]
+        },
+        {
+          "code": "95.07.09",
+          "name": "Kuyawage",
+          "postalCodes": ["99587"]
+        },
+        {
+          "code": "95.07.10",
+          "name": "Poga",
+          "postalCodes": ["99570"]
+        },
+        {
+          "code": "95.07.11",
+          "name": "Niname",
+          "postalCodes": ["99591"]
+        },
+        {
+          "code": "95.07.12",
+          "name": "Nogi",
+          "postalCodes": ["99592"]
+        },
+        {
+          "code": "95.07.13",
+          "name": "Yiginua",
+          "postalCodes": ["99598"]
+        },
+        {
+          "code": "95.07.14",
+          "name": "Tiom Ollo",
+          "postalCodes": ["99594"]
+        },
+        {
+          "code": "95.07.15",
+          "name": "Yugungwi",
+          "postalCodes": ["99599"]
+        },
+        {
+          "code": "95.07.16",
+          "name": "Mokoni",
+          "postalCodes": ["99590"]
+        },
+        {
+          "code": "95.07.17",
+          "name": "Wereka",
+          "postalCodes": ["99597"]
+        },
+        {
+          "code": "95.07.18",
+          "name": "Milimbo",
+          "postalCodes": ["99579"]
+        },
+        {
+          "code": "95.07.19",
+          "name": "Wiringgambut",
+          "postalCodes": ["99582"]
+        },
+        {
+          "code": "95.07.20",
+          "name": "Gollo",
+          "postalCodes": ["99576"]
+        },
+        {
+          "code": "95.07.21",
+          "name": "Awina",
+          "postalCodes": ["99572"]
+        },
+        {
+          "code": "95.07.22",
+          "name": "Ayumnati",
+          "postalCodes": ["99573"]
+        },
+        {
+          "code": "95.07.23",
+          "name": "Wano Barat",
+          "postalCodes": ["99596"]
+        },
+        {
+          "code": "95.07.24",
+          "name": "Goa Balim",
+          "postalCodes": ["99586"]
+        },
+        {
+          "code": "95.07.25",
+          "name": "Bruwa",
+          "postalCodes": ["99585"]
+        },
+        {
+          "code": "95.07.26",
+          "name": "Balingga Barat",
+          "postalCodes": ["99584"]
+        },
+        {
+          "code": "95.07.27",
+          "name": "Gupura",
+          "postalCodes": ["99562"]
+        },
+        {
+          "code": "95.07.28",
+          "name": "Kolawa",
+          "postalCodes": ["99563"]
+        },
+        {
+          "code": "95.07.29",
+          "name": "Gelok Beam",
+          "postalCodes": ["99561"]
+        },
+        {
+          "code": "95.07.30",
+          "name": "Kuly Lanny",
+          "postalCodes": ["99564"]
+        },
+        {
+          "code": "95.07.31",
+          "name": "Lannyna",
+          "postalCodes": ["99578"]
+        },
+        {
+          "code": "95.07.32",
+          "name": "Karu",
+          "postalCodes": ["99568"]
+        },
+        {
+          "code": "95.07.33",
+          "name": "Yiluk",
+          "postalCodes": ["99571"]
+        },
+        {
+          "code": "95.07.34",
+          "name": "Guna",
+          "postalCodes": ["99567"]
+        },
+        {
+          "code": "95.07.35",
+          "name": "Kelulome",
+          "postalCodes": ["99577"]
+        },
+        {
+          "code": "95.07.36",
+          "name": "Nikogwe",
+          "postalCodes": ["99580"]
+        },
+        {
+          "code": "95.07.37",
+          "name": "Muara",
+          "postalCodes": ["99569"]
+        },
+        {
+          "code": "95.07.38",
+          "name": "Buguk Gona",
+          "postalCodes": ["99574"]
+        },
+        {
+          "code": "95.07.39",
+          "name": "Melagi",
+          "postalCodes": ["99588"]
+        }
+      ]
+    },
+    {
+      "code": "95.08",
+      "name": "Kabupaten Nduga",
+      "slug": "kabupaten-nduga",
+      "type": "kabupaten",
+      "capital": "Kenyam",
+      "districts": [
+        {
+          "code": "95.08.01",
+          "name": "Kenyam",
+          "postalCodes": ["99922"]
+        },
+        {
+          "code": "95.08.02",
+          "name": "Mapenduma",
+          "postalCodes": ["99909"]
+        },
+        {
+          "code": "95.08.03",
+          "name": "Yigi",
+          "postalCodes": ["99919"]
+        },
+        {
+          "code": "95.08.04",
+          "name": "Wosak",
+          "postalCodes": ["99929"]
+        },
+        {
+          "code": "95.08.05",
+          "name": "Geselma",
+          "postalCodes": ["99903"]
+        },
+        {
+          "code": "95.08.06",
+          "name": "Mugi",
+          "postalCodes": ["99913"]
+        },
+        {
+          "code": "95.08.07",
+          "name": "Mbuwa",
+          "postalCodes": ["99910"]
+        },
+        {
+          "code": "95.08.08",
+          "name": "Gearek",
+          "postalCodes": ["99921"]
+        },
+        {
+          "code": "95.08.09",
+          "name": "Koroptak",
+          "postalCodes": ["99908"]
+        },
+        {
+          "code": "95.08.10",
+          "name": "Kegayem",
+          "postalCodes": ["99906"]
+        },
+        {
+          "code": "95.08.11",
+          "name": "Paro",
+          "postalCodes": ["99916"]
+        },
+        {
+          "code": "95.08.12",
+          "name": "Mebarok",
+          "postalCodes": ["99912"]
+        },
+        {
+          "code": "95.08.13",
+          "name": "Yenggelo",
+          "postalCodes": ["99918"]
+        },
+        {
+          "code": "95.08.14",
+          "name": "Kilmid",
+          "postalCodes": ["99907"]
+        },
+        {
+          "code": "95.08.15",
+          "name": "Alama",
+          "postalCodes": ["99901"]
+        },
+        {
+          "code": "95.08.16",
+          "name": "Yal",
+          "postalCodes": ["99942"]
+        },
+        {
+          "code": "95.08.17",
+          "name": "Mam",
+          "postalCodes": ["99941"]
+        },
+        {
+          "code": "95.08.18",
+          "name": "Dal",
+          "postalCodes": ["99902"]
+        },
+        {
+          "code": "95.08.19",
+          "name": "Nirkuri",
+          "postalCodes": ["99915"]
+        },
+        {
+          "code": "95.08.20",
+          "name": "Inikgal",
+          "postalCodes": ["99904"]
+        },
+        {
+          "code": "95.08.21",
+          "name": "Iniye",
+          "postalCodes": ["99905"]
+        },
+        {
+          "code": "95.08.22",
+          "name": "Mbulmu Yalma",
+          "postalCodes": ["99911"]
+        },
+        {
+          "code": "95.08.23",
+          "name": "Mbua Tengah",
+          "postalCodes": ["99925"]
+        },
+        {
+          "code": "95.08.24",
+          "name": "Embetpen",
+          "postalCodes": ["99920"]
+        },
+        {
+          "code": "95.08.25",
+          "name": "Kora",
+          "postalCodes": ["99923"]
+        },
+        {
+          "code": "95.08.26",
+          "name": "Wusi",
+          "postalCodes": ["99930"]
+        },
+        {
+          "code": "95.08.27",
+          "name": "Pija",
+          "postalCodes": ["99928"]
+        },
+        {
+          "code": "95.08.28",
+          "name": "Moba",
+          "postalCodes": ["99926"]
+        },
+        {
+          "code": "95.08.29",
+          "name": "Wutpaga",
+          "postalCodes": ["99917"]
+        },
+        {
+          "code": "95.08.30",
+          "name": "Nenggeagin",
+          "postalCodes": ["99914"]
+        },
+        {
+          "code": "95.08.31",
+          "name": "Krepkuri",
+          "postalCodes": ["99924"]
+        },
+        {
+          "code": "95.08.32",
+          "name": "Pasir Putih",
+          "postalCodes": ["99927"]
+        }
+      ]
+    }
+  ]
+}

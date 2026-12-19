@@ -1,0 +1,1665 @@
+{
+  "code": "11",
+  "name": "Aceh",
+  "slug": "aceh",
+  "capital": "Banda Aceh",
+  "regencies": [
+    {
+      "code": "11.01",
+      "name": "Kabupaten Aceh Selatan",
+      "slug": "kabupaten-aceh-selatan",
+      "type": "kabupaten",
+      "capital": "Tapak Tuan",
+      "districts": [
+        {
+          "code": "11.01.01",
+          "name": "Bakongan",
+          "postalCodes": ["23773"]
+        },
+        {
+          "code": "11.01.02",
+          "name": "Kluet Utara",
+          "postalCodes": ["23771"]
+        },
+        {
+          "code": "11.01.03",
+          "name": "Kluet Selatan",
+          "postalCodes": ["23772"]
+        },
+        {
+          "code": "11.01.04",
+          "name": "Labuhanhaji",
+          "postalCodes": ["23761"]
+        },
+        {
+          "code": "11.01.05",
+          "name": "Meukek",
+          "postalCodes": ["23754"]
+        },
+        {
+          "code": "11.01.06",
+          "name": "Samadua",
+          "postalCodes": ["23752"]
+        },
+        {
+          "code": "11.01.07",
+          "name": "Sawang",
+          "postalCodes": ["23753"]
+        },
+        {
+          "code": "11.01.08",
+          "name": "Tapaktuan",
+          "postalCodes": ["23711", "23712", "23713", "23714", "23715", "23716", "23717", "23718"]
+        },
+        {
+          "code": "11.01.09",
+          "name": "Trumon",
+          "postalCodes": ["23774"]
+        },
+        {
+          "code": "11.01.10",
+          "name": "Pasie Raja",
+          "postalCodes": []
+        },
+        {
+          "code": "11.01.11",
+          "name": "Labuhanhaji Timur",
+          "postalCodes": ["23758"]
+        },
+        {
+          "code": "11.01.12",
+          "name": "Labuhanhaji Barat",
+          "postalCodes": ["23757"]
+        },
+        {
+          "code": "11.01.13",
+          "name": "Kluet Tengah",
+          "postalCodes": ["23770"]
+        },
+        {
+          "code": "11.01.14",
+          "name": "Kluet Timur",
+          "postalCodes": ["23779"]
+        },
+        {
+          "code": "11.01.15",
+          "name": "Bakongan Timur",
+          "postalCodes": ["23777"]
+        },
+        {
+          "code": "11.01.16",
+          "name": "Trumon Timur",
+          "postalCodes": ["23776"]
+        },
+        {
+          "code": "11.01.17",
+          "name": "Kota Bahagia",
+          "postalCodes": ["23778"]
+        },
+        {
+          "code": "11.01.18",
+          "name": "Trumon Tengah",
+          "postalCodes": ["23775"]
+        }
+      ]
+    },
+    {
+      "code": "11.02",
+      "name": "Kabupaten Aceh Tenggara",
+      "slug": "kabupaten-aceh-tenggara",
+      "type": "kabupaten",
+      "capital": "Kutacane",
+      "districts": [
+        {
+          "code": "11.02.01",
+          "name": "Lawe Alas",
+          "postalCodes": ["24661"]
+        },
+        {
+          "code": "11.02.02",
+          "name": "Lawe Sigala-Gala",
+          "postalCodes": ["24676"]
+        },
+        {
+          "code": "11.02.03",
+          "name": "Bambel",
+          "postalCodes": ["24672"]
+        },
+        {
+          "code": "11.02.04",
+          "name": "Babussalam",
+          "postalCodes": ["24664"]
+        },
+        {
+          "code": "11.02.05",
+          "name": "Badar",
+          "postalCodes": ["24666"]
+        },
+        {
+          "code": "11.02.06",
+          "name": "Babul Makmur",
+          "postalCodes": ["24673"]
+        },
+        {
+          "code": "11.02.07",
+          "name": "Darul Hasanah",
+          "postalCodes": ["24663"]
+        },
+        {
+          "code": "11.02.08",
+          "name": "Lawe Bulan",
+          "postalCodes": ["24665"]
+        },
+        {
+          "code": "11.02.09",
+          "name": "Bukit Tusam",
+          "postalCodes": ["24671"]
+        },
+        {
+          "code": "11.02.10",
+          "name": "Semadam",
+          "postalCodes": ["24678"]
+        },
+        {
+          "code": "11.02.11",
+          "name": "Babul Rahmah",
+          "postalCodes": ["24675"]
+        },
+        {
+          "code": "11.02.12",
+          "name": "Ketambe",
+          "postalCodes": ["24662"]
+        },
+        {
+          "code": "11.02.13",
+          "name": "Deleng Pokhkisen",
+          "postalCodes": ["24660"]
+        },
+        {
+          "code": "11.02.14",
+          "name": "Lawe Sumur",
+          "postalCodes": ["24670"]
+        },
+        {
+          "code": "11.02.15",
+          "name": "Tanoh Alas",
+          "postalCodes": ["24674"]
+        },
+        {
+          "code": "11.02.16",
+          "name": "Leuser",
+          "postalCodes": ["24677"]
+        }
+      ]
+    },
+    {
+      "code": "11.03",
+      "name": "Kabupaten Aceh Timur",
+      "slug": "kabupaten-aceh-timur",
+      "type": "kabupaten",
+      "capital": "Idi Rayeuk",
+      "districts": [
+        {
+          "code": "11.03.01",
+          "name": "Darul Aman",
+          "postalCodes": ["24455"]
+        },
+        {
+          "code": "11.03.02",
+          "name": "Julok",
+          "postalCodes": ["24459"]
+        },
+        {
+          "code": "11.03.03",
+          "name": "Idi Rayeuk",
+          "postalCodes": ["24442"]
+        },
+        {
+          "code": "11.03.04",
+          "name": "Birem Bayeun",
+          "postalCodes": ["24452"]
+        },
+        {
+          "code": "11.03.05",
+          "name": "Serbajadi",
+          "postalCodes": ["24460"]
+        },
+        {
+          "code": "11.03.06",
+          "name": "Nurussalam",
+          "postalCodes": ["24467"]
+        },
+        {
+          "code": "11.03.07",
+          "name": "Peureulak",
+          "postalCodes": ["24453"]
+        },
+        {
+          "code": "11.03.08",
+          "name": "Rantau Selamat",
+          "postalCodes": ["24451"]
+        },
+        {
+          "code": "11.03.09",
+          "name": "Simpang Ulim",
+          "postalCodes": ["24465"]
+        },
+        {
+          "code": "11.03.10",
+          "name": "Ranto Peureulak",
+          "postalCodes": []
+        },
+        {
+          "code": "11.03.11",
+          "name": "Pante Bidari",
+          "postalCodes": ["24463"]
+        },
+        {
+          "code": "11.03.12",
+          "name": "Madat",
+          "postalCodes": ["24462"]
+        },
+        {
+          "code": "11.03.13",
+          "name": "Indra Makmu",
+          "postalCodes": ["24457"]
+        },
+        {
+          "code": "11.03.14",
+          "name": "Idi Tunong",
+          "postalCodes": ["24443"]
+        },
+        {
+          "code": "11.03.15",
+          "name": "Banda Alam",
+          "postalCodes": ["24458"]
+        },
+        {
+          "code": "11.03.16",
+          "name": "Peudawa",
+          "postalCodes": ["24469"]
+        },
+        {
+          "code": "11.03.17",
+          "name": "Peureulak Timur",
+          "postalCodes": ["24440"]
+        },
+        {
+          "code": "11.03.18",
+          "name": "Peureulak Barat",
+          "postalCodes": ["24450"]
+        },
+        {
+          "code": "11.03.19",
+          "name": "Sungai Raya",
+          "postalCodes": ["24466"]
+        },
+        {
+          "code": "11.03.20",
+          "name": "Simpang Jernih",
+          "postalCodes": ["24464"]
+        },
+        {
+          "code": "11.03.21",
+          "name": "Darul Ihsan",
+          "postalCodes": ["24468"]
+        },
+        {
+          "code": "11.03.22",
+          "name": "Darul Falah",
+          "postalCodes": ["24454"]
+        },
+        {
+          "code": "11.03.23",
+          "name": "Idi Timur",
+          "postalCodes": ["24456"]
+        },
+        {
+          "code": "11.03.24",
+          "name": "Peunaron",
+          "postalCodes": ["24461"]
+        }
+      ]
+    },
+    {
+      "code": "11.04",
+      "name": "Kabupaten Aceh Tengah",
+      "slug": "kabupaten-aceh-tengah",
+      "type": "kabupaten",
+      "capital": "Takengon",
+      "districts": [
+        {
+          "code": "11.04.01",
+          "name": "Linge",
+          "postalCodes": ["24565"]
+        },
+        {
+          "code": "11.04.02",
+          "name": "Silih Nara",
+          "postalCodes": ["24569"]
+        },
+        {
+          "code": "11.04.03",
+          "name": "Bebesen",
+          "postalCodes": ["24552"]
+        },
+        {
+          "code": "11.04.07",
+          "name": "Pegasing",
+          "postalCodes": ["24560"]
+        },
+        {
+          "code": "11.04.08",
+          "name": "Bintang",
+          "postalCodes": ["24571"]
+        },
+        {
+          "code": "11.04.10",
+          "name": "Ketol",
+          "postalCodes": ["24566"]
+        },
+        {
+          "code": "11.04.11",
+          "name": "Kebayakan",
+          "postalCodes": ["24517", "24518", "24519"]
+        },
+        {
+          "code": "11.04.12",
+          "name": "Kute Panang",
+          "postalCodes": ["24568"]
+        },
+        {
+          "code": "11.04.13",
+          "name": "Celala",
+          "postalCodes": ["24562"]
+        },
+        {
+          "code": "11.04.17",
+          "name": "Laut Tawar",
+          "postalCodes": ["24511", "24512", "24513", "24514", "24515", "24516"]
+        },
+        {
+          "code": "11.04.18",
+          "name": "Atu Lintang",
+          "postalCodes": ["24563"]
+        },
+        {
+          "code": "11.04.19",
+          "name": "Jagong Jeget",
+          "postalCodes": ["24564"]
+        },
+        {
+          "code": "11.04.20",
+          "name": "Bies",
+          "postalCodes": ["24561"]
+        },
+        {
+          "code": "11.04.21",
+          "name": "Rusip Antara",
+          "postalCodes": ["24567"]
+        }
+      ]
+    },
+    {
+      "code": "11.05",
+      "name": "Kabupaten Aceh Barat",
+      "slug": "kabupaten-aceh-barat",
+      "type": "kabupaten",
+      "capital": "Meulaboh",
+      "districts": [
+        {
+          "code": "11.05.01",
+          "name": "Johan Pahlawan",
+          "postalCodes": []
+        },
+        {
+          "code": "11.05.02",
+          "name": "Kaway XVI",
+          "postalCodes": ["23681"]
+        },
+        {
+          "code": "11.05.03",
+          "name": "Sungai Mas",
+          "postalCodes": ["23685"]
+        },
+        {
+          "code": "11.05.04",
+          "name": "Woyla",
+          "postalCodes": ["23654"]
+        },
+        {
+          "code": "11.05.05",
+          "name": "Samatiga",
+          "postalCodes": ["23650"]
+        },
+        {
+          "code": "11.05.06",
+          "name": "Bubon",
+          "postalCodes": ["23651"]
+        },
+        {
+          "code": "11.05.07",
+          "name": "Arongan Lambalek",
+          "postalCodes": ["23652"]
+        },
+        {
+          "code": "11.05.08",
+          "name": "Pante Ceureumen",
+          "postalCodes": ["23680"]
+        },
+        {
+          "code": "11.05.09",
+          "name": "Meureubo",
+          "postalCodes": ["23615"]
+        },
+        {
+          "code": "11.05.10",
+          "name": "Woyla Barat",
+          "postalCodes": ["23682"]
+        },
+        {
+          "code": "11.05.11",
+          "name": "Woyla Timur",
+          "postalCodes": ["23683"]
+        },
+        {
+          "code": "11.05.12",
+          "name": "Panton Reu",
+          "postalCodes": ["23684"]
+        }
+      ]
+    },
+    {
+      "code": "11.06",
+      "name": "Kabupaten Aceh Besar",
+      "slug": "kabupaten-aceh-besar",
+      "type": "kabupaten",
+      "capital": "Kota Jantho",
+      "districts": [
+        {
+          "code": "11.06.01",
+          "name": "Lhoong",
+          "postalCodes": ["23354"]
+        },
+        {
+          "code": "11.06.02",
+          "name": "Lhoknga",
+          "postalCodes": ["23355"]
+        },
+        {
+          "code": "11.06.03",
+          "name": "Indrapuri",
+          "postalCodes": ["23363"]
+        },
+        {
+          "code": "11.06.04",
+          "name": "Seulimeum",
+          "postalCodes": ["23951"]
+        },
+        {
+          "code": "11.06.05",
+          "name": "Montasik",
+          "postalCodes": ["23362"]
+        },
+        {
+          "code": "11.06.06",
+          "name": "Sukamakmur",
+          "postalCodes": ["23361"]
+        },
+        {
+          "code": "11.06.07",
+          "name": "Darul Imarah",
+          "postalCodes": ["23352"]
+        },
+        {
+          "code": "11.06.08",
+          "name": "Peukan Bada",
+          "postalCodes": ["23351"]
+        },
+        {
+          "code": "11.06.09",
+          "name": "Mesjid Raya",
+          "postalCodes": ["23381"]
+        },
+        {
+          "code": "11.06.10",
+          "name": "Ingin Jaya",
+          "postalCodes": ["23371"]
+        },
+        {
+          "code": "11.06.11",
+          "name": "Kuta Baro",
+          "postalCodes": ["23372"]
+        },
+        {
+          "code": "11.06.12",
+          "name": "Darussalam",
+          "postalCodes": ["23374"]
+        },
+        {
+          "code": "11.06.13",
+          "name": "Pulo Aceh",
+          "postalCodes": ["23391"]
+        },
+        {
+          "code": "11.06.14",
+          "name": "Lembah Seulawah",
+          "postalCodes": ["23952"]
+        },
+        {
+          "code": "11.06.15",
+          "name": "Kota Jantho",
+          "postalCodes": ["23911", "23912", "23913", "23915", "23917", "23918", "23919"]
+        },
+        {
+          "code": "11.06.16",
+          "name": "Kuta Cot Glie",
+          "postalCodes": []
+        },
+        {
+          "code": "11.06.17",
+          "name": "Kuta Malaka",
+          "postalCodes": ["23365"]
+        },
+        {
+          "code": "11.06.18",
+          "name": "Simpang Tiga",
+          "postalCodes": ["23375"]
+        },
+        {
+          "code": "11.06.19",
+          "name": "Darul Kamal",
+          "postalCodes": ["23350"]
+        },
+        {
+          "code": "11.06.20",
+          "name": "Baitussalam",
+          "postalCodes": ["23373"]
+        },
+        {
+          "code": "11.06.21",
+          "name": "Krueng Barona Jaya",
+          "postalCodes": ["23370"]
+        },
+        {
+          "code": "11.06.22",
+          "name": "Leupung",
+          "postalCodes": ["23353"]
+        },
+        {
+          "code": "11.06.23",
+          "name": "Blang Bintang",
+          "postalCodes": ["23360"]
+        }
+      ]
+    },
+    {
+      "code": "11.07",
+      "name": "Kabupaten Pidie",
+      "slug": "kabupaten-pidie",
+      "type": "kabupaten",
+      "capital": "Sigli",
+      "districts": [
+        {
+          "code": "11.07.03",
+          "name": "Batee",
+          "postalCodes": ["24152"]
+        },
+        {
+          "code": "11.07.04",
+          "name": "Delima",
+          "postalCodes": ["24162"]
+        },
+        {
+          "code": "11.07.05",
+          "name": "Geumpang",
+          "postalCodes": ["24167"]
+        },
+        {
+          "code": "11.07.06",
+          "name": "Glumpang Tiga",
+          "postalCodes": []
+        },
+        {
+          "code": "11.07.07",
+          "name": "Indrajaya",
+          "postalCodes": ["24171"]
+        },
+        {
+          "code": "11.07.08",
+          "name": "Kembang Tanjong",
+          "postalCodes": ["24182"]
+        },
+        {
+          "code": "11.07.09",
+          "name": "Kota Sigli",
+          "postalCodes": ["24111", "24112", "24113", "24114", "24115", "24116", "24118", "24119"]
+        },
+        {
+          "code": "11.07.11",
+          "name": "Mila",
+          "postalCodes": ["24163"]
+        },
+        {
+          "code": "11.07.12",
+          "name": "Muara Tiga",
+          "postalCodes": ["24153"]
+        },
+        {
+          "code": "11.07.13",
+          "name": "Mutiara",
+          "postalCodes": ["24173"]
+        },
+        {
+          "code": "11.07.14",
+          "name": "Padang Tiji",
+          "postalCodes": ["24161"]
+        },
+        {
+          "code": "11.07.15",
+          "name": "Peukan Baro",
+          "postalCodes": ["24172"]
+        },
+        {
+          "code": "11.07.16",
+          "name": "Pidie",
+          "postalCodes": ["24151"]
+        },
+        {
+          "code": "11.07.17",
+          "name": "Sakti",
+          "postalCodes": ["24164"]
+        },
+        {
+          "code": "11.07.18",
+          "name": "Simpang Tiga",
+          "postalCodes": ["24181"]
+        },
+        {
+          "code": "11.07.19",
+          "name": "Tangse",
+          "postalCodes": ["24166"]
+        },
+        {
+          "code": "11.07.21",
+          "name": "Tiro/Truseb",
+          "postalCodes": ["24174"]
+        },
+        {
+          "code": "11.07.22",
+          "name": "Keumala",
+          "postalCodes": ["24165"]
+        },
+        {
+          "code": "11.07.24",
+          "name": "Mutiara Timur",
+          "postalCodes": ["24175"]
+        },
+        {
+          "code": "11.07.25",
+          "name": "Grong-grong",
+          "postalCodes": ["24150"]
+        },
+        {
+          "code": "11.07.27",
+          "name": "Mane",
+          "postalCodes": ["24189"]
+        },
+        {
+          "code": "11.07.29",
+          "name": "Glumpang Baro",
+          "postalCodes": ["24180"]
+        },
+        {
+          "code": "11.07.31",
+          "name": "Titeue",
+          "postalCodes": ["24168"]
+        }
+      ]
+    },
+    {
+      "code": "11.08",
+      "name": "Kabupaten Aceh Utara",
+      "slug": "kabupaten-aceh-utara",
+      "type": "kabupaten",
+      "capital": "Lhoksukon",
+      "districts": [
+        {
+          "code": "11.08.01",
+          "name": "Baktiya",
+          "postalCodes": ["24392"]
+        },
+        {
+          "code": "11.08.02",
+          "name": "Dewantara",
+          "postalCodes": ["24354"]
+        },
+        {
+          "code": "11.08.03",
+          "name": "Kuta Makmur",
+          "postalCodes": ["24371"]
+        },
+        {
+          "code": "11.08.04",
+          "name": "Lhoksukon",
+          "postalCodes": ["24382"]
+        },
+        {
+          "code": "11.08.05",
+          "name": "Matangkuli",
+          "postalCodes": ["24386"]
+        },
+        {
+          "code": "11.08.06",
+          "name": "Muara Batu",
+          "postalCodes": ["24355"]
+        },
+        {
+          "code": "11.08.07",
+          "name": "Meurah Mulia",
+          "postalCodes": ["24372"]
+        },
+        {
+          "code": "11.08.08",
+          "name": "Samudera",
+          "postalCodes": ["24374"]
+        },
+        {
+          "code": "11.08.09",
+          "name": "Seunuddon",
+          "postalCodes": ["24393"]
+        },
+        {
+          "code": "11.08.10",
+          "name": "Syamtalira Aron",
+          "postalCodes": ["24381"]
+        },
+        {
+          "code": "11.08.11",
+          "name": "Syamtalira Bayu",
+          "postalCodes": ["24370"]
+        },
+        {
+          "code": "11.08.12",
+          "name": "Tanah Luas",
+          "postalCodes": ["24387"]
+        },
+        {
+          "code": "11.08.13",
+          "name": "Tanah Pasir",
+          "postalCodes": ["24390"]
+        },
+        {
+          "code": "11.08.14",
+          "name": "Tanah Jambo Aye",
+          "postalCodes": []
+        },
+        {
+          "code": "11.08.15",
+          "name": "Sawang",
+          "postalCodes": ["24377"]
+        },
+        {
+          "code": "11.08.16",
+          "name": "Nisam",
+          "postalCodes": ["24378"]
+        },
+        {
+          "code": "11.08.17",
+          "name": "Cot Girek",
+          "postalCodes": ["24352"]
+        },
+        {
+          "code": "11.08.18",
+          "name": "Langkahan",
+          "postalCodes": ["24394"]
+        },
+        {
+          "code": "11.08.19",
+          "name": "Baktiya Barat",
+          "postalCodes": ["24396"]
+        },
+        {
+          "code": "11.08.20",
+          "name": "Paya Bakong",
+          "postalCodes": ["24383"]
+        },
+        {
+          "code": "11.08.21",
+          "name": "Nibong",
+          "postalCodes": ["24385"]
+        },
+        {
+          "code": "11.08.22",
+          "name": "Simpang Keuramat",
+          "postalCodes": []
+        },
+        {
+          "code": "11.08.23",
+          "name": "Lapang",
+          "postalCodes": ["24391"]
+        },
+        {
+          "code": "11.08.24",
+          "name": "Pirak Timu",
+          "postalCodes": []
+        },
+        {
+          "code": "11.08.25",
+          "name": "Geureudong Pase",
+          "postalCodes": []
+        },
+        {
+          "code": "11.08.26",
+          "name": "Banda Baro",
+          "postalCodes": ["24376"]
+        },
+        {
+          "code": "11.08.27",
+          "name": "Nisam Antara",
+          "postalCodes": ["24379"]
+        }
+      ]
+    },
+    {
+      "code": "11.09",
+      "name": "Kabupaten Simeulue",
+      "slug": "kabupaten-simeulue",
+      "type": "kabupaten",
+      "capital": "Sinabang",
+      "districts": [
+        {
+          "code": "11.09.01",
+          "name": "Simeulue Tengah",
+          "postalCodes": ["23894"]
+        },
+        {
+          "code": "11.09.02",
+          "name": "Salang",
+          "postalCodes": ["23896"]
+        },
+        {
+          "code": "11.09.03",
+          "name": "Teupah Barat",
+          "postalCodes": ["23897"]
+        },
+        {
+          "code": "11.09.04",
+          "name": "Simeulue Timur",
+          "postalCodes": ["23891"]
+        },
+        {
+          "code": "11.09.05",
+          "name": "Teluk Dalam",
+          "postalCodes": ["23890"]
+        },
+        {
+          "code": "11.09.06",
+          "name": "Simeulue Barat",
+          "postalCodes": ["23892"]
+        },
+        {
+          "code": "11.09.07",
+          "name": "Teupah Selatan",
+          "postalCodes": ["23898"]
+        },
+        {
+          "code": "11.09.08",
+          "name": "Alafan",
+          "postalCodes": []
+        },
+        {
+          "code": "11.09.09",
+          "name": "Teupah Tengah",
+          "postalCodes": ["23899"]
+        },
+        {
+          "code": "11.09.10",
+          "name": "Simeulue Cut",
+          "postalCodes": ["23895"]
+        }
+      ]
+    },
+    {
+      "code": "11.10",
+      "name": "Kabupaten Aceh Singkil",
+      "slug": "kabupaten-aceh-singkil",
+      "type": "kabupaten",
+      "capital": "Singkil",
+      "districts": [
+        {
+          "code": "11.10.01",
+          "name": "Pulau Banyak",
+          "postalCodes": ["24791"]
+        },
+        {
+          "code": "11.10.02",
+          "name": "Simpang Kanan",
+          "postalCodes": ["24794"]
+        },
+        {
+          "code": "11.10.04",
+          "name": "Singkil",
+          "postalCodes": ["24785"]
+        },
+        {
+          "code": "11.10.06",
+          "name": "Gunung Meriah",
+          "postalCodes": ["24793"]
+        },
+        {
+          "code": "11.10.09",
+          "name": "Kota Baharu",
+          "postalCodes": ["24792"]
+        },
+        {
+          "code": "11.10.10",
+          "name": "Singkil Utara",
+          "postalCodes": ["24791"]
+        },
+        {
+          "code": "11.10.11",
+          "name": "Danau Paris",
+          "postalCodes": ["24784"]
+        },
+        {
+          "code": "11.10.12",
+          "name": "Suro Makmur",
+          "postalCodes": ["24787"]
+        },
+        {
+          "code": "11.10.13",
+          "name": "Singkohor",
+          "postalCodes": ["24788"]
+        },
+        {
+          "code": "11.10.14",
+          "name": "Kuala Baru",
+          "postalCodes": ["24789"]
+        },
+        {
+          "code": "11.10.16",
+          "name": "Pulau Banyak Barat",
+          "postalCodes": ["24790"]
+        }
+      ]
+    },
+    {
+      "code": "11.11",
+      "name": "Kabupaten Bireuen",
+      "slug": "kabupaten-bireuen",
+      "type": "kabupaten",
+      "capital": "Bireuen",
+      "districts": [
+        {
+          "code": "11.11.01",
+          "name": "Samalanga",
+          "postalCodes": ["24264"]
+        },
+        {
+          "code": "11.11.02",
+          "name": "Jeunieb",
+          "postalCodes": ["24263"]
+        },
+        {
+          "code": "11.11.03",
+          "name": "Peudada",
+          "postalCodes": ["24262"]
+        },
+        {
+          "code": "11.11.04",
+          "name": "Jeumpa",
+          "postalCodes": ["24251"]
+        },
+        {
+          "code": "11.11.05",
+          "name": "Peusangan",
+          "postalCodes": ["24267"]
+        },
+        {
+          "code": "11.11.06",
+          "name": "Makmur",
+          "postalCodes": ["24357"]
+        },
+        {
+          "code": "11.11.07",
+          "name": "Gandapura",
+          "postalCodes": ["24356"]
+        },
+        {
+          "code": "11.11.08",
+          "name": "Pandrah",
+          "postalCodes": ["24265"]
+        },
+        {
+          "code": "11.11.09",
+          "name": "Juli",
+          "postalCodes": ["24250"]
+        },
+        {
+          "code": "11.11.10",
+          "name": "Jangka",
+          "postalCodes": ["24261"]
+        },
+        {
+          "code": "11.11.11",
+          "name": "Simpang Mamplam",
+          "postalCodes": ["24253"]
+        },
+        {
+          "code": "11.11.12",
+          "name": "Peulimbang",
+          "postalCodes": ["24266"]
+        },
+        {
+          "code": "11.11.13",
+          "name": "Kota Juang",
+          "postalCodes": ["24252"]
+        },
+        {
+          "code": "11.11.14",
+          "name": "Kuala",
+          "postalCodes": ["24260"]
+        },
+        {
+          "code": "11.11.15",
+          "name": "Peusangan Siblah Krueng",
+          "postalCodes": ["24269"]
+        },
+        {
+          "code": "11.11.16",
+          "name": "Peusangan Selatan",
+          "postalCodes": ["24268"]
+        },
+        {
+          "code": "11.11.17",
+          "name": "Kuta Blang",
+          "postalCodes": ["24358"]
+        }
+      ]
+    },
+    {
+      "code": "11.12",
+      "name": "Kabupaten Aceh Barat Daya",
+      "slug": "kabupaten-aceh-barat-daya",
+      "type": "kabupaten",
+      "capital": "Blangpidie",
+      "districts": [
+        {
+          "code": "11.12.01",
+          "name": "Blangpidie",
+          "postalCodes": ["23764"]
+        },
+        {
+          "code": "11.12.02",
+          "name": "Tangan-Tangan",
+          "postalCodes": ["23768"]
+        },
+        {
+          "code": "11.12.03",
+          "name": "Manggeng",
+          "postalCodes": ["23760"]
+        },
+        {
+          "code": "11.12.04",
+          "name": "Susoh",
+          "postalCodes": ["23765"]
+        },
+        {
+          "code": "11.12.05",
+          "name": "Kuala Batee",
+          "postalCodes": ["23766"]
+        },
+        {
+          "code": "11.12.06",
+          "name": "Babah Rot",
+          "postalCodes": ["23767"]
+        },
+        {
+          "code": "11.12.07",
+          "name": "Setia",
+          "postalCodes": ["23763"]
+        },
+        {
+          "code": "11.12.08",
+          "name": "Jeumpa",
+          "postalCodes": ["23769"]
+        },
+        {
+          "code": "11.12.09",
+          "name": "Lembah Sabil",
+          "postalCodes": ["23762"]
+        }
+      ]
+    },
+    {
+      "code": "11.13",
+      "name": "Kabupaten Gayo Lues",
+      "slug": "kabupaten-gayo-lues",
+      "type": "kabupaten",
+      "capital": "Blang Kejeren",
+      "districts": [
+        {
+          "code": "11.13.01",
+          "name": "Blangkejeren",
+          "postalCodes": ["24655"]
+        },
+        {
+          "code": "11.13.02",
+          "name": "Kutapanjang",
+          "postalCodes": ["24650"]
+        },
+        {
+          "code": "11.13.03",
+          "name": "Rikit Gaib",
+          "postalCodes": ["24651"]
+        },
+        {
+          "code": "11.13.04",
+          "name": "Terangun",
+          "postalCodes": ["24656"]
+        },
+        {
+          "code": "11.13.05",
+          "name": "Pining",
+          "postalCodes": ["24659"]
+        },
+        {
+          "code": "11.13.06",
+          "name": "Blangpegayon",
+          "postalCodes": ["24653"]
+        },
+        {
+          "code": "11.13.07",
+          "name": "Puteri Betung",
+          "postalCodes": ["24658"]
+        },
+        {
+          "code": "11.13.08",
+          "name": "Dabun Gelang",
+          "postalCodes": ["24652"]
+        },
+        {
+          "code": "11.13.09",
+          "name": "Blangjerango",
+          "postalCodes": ["24655"]
+        },
+        {
+          "code": "11.13.10",
+          "name": "Teripe Jaya",
+          "postalCodes": ["24657"]
+        },
+        {
+          "code": "11.13.11",
+          "name": "Pantan Cuaca",
+          "postalCodes": ["24654"]
+        }
+      ]
+    },
+    {
+      "code": "11.14",
+      "name": "Kabupaten Aceh Jaya",
+      "slug": "kabupaten-aceh-jaya",
+      "type": "kabupaten",
+      "capital": "Calang",
+      "districts": [
+        {
+          "code": "11.14.01",
+          "name": "Teunom",
+          "postalCodes": ["23653"]
+        },
+        {
+          "code": "11.14.02",
+          "name": "Krueng Sabee",
+          "postalCodes": ["23654"]
+        },
+        {
+          "code": "11.14.03",
+          "name": "Setia Bakti",
+          "postalCodes": []
+        },
+        {
+          "code": "11.14.04",
+          "name": "Sampoi Niet",
+          "postalCodes": ["23659"]
+        },
+        {
+          "code": "11.14.05",
+          "name": "Jaya",
+          "postalCodes": ["23658"]
+        },
+        {
+          "code": "11.14.06",
+          "name": "Panga",
+          "postalCodes": ["23653"]
+        },
+        {
+          "code": "11.14.07",
+          "name": "Indra Jaya",
+          "postalCodes": ["23657"]
+        },
+        {
+          "code": "11.14.08",
+          "name": "Darul Hikmah",
+          "postalCodes": ["23656"]
+        },
+        {
+          "code": "11.14.09",
+          "name": "Pasie Raya",
+          "postalCodes": ["23653"]
+        }
+      ]
+    },
+    {
+      "code": "11.15",
+      "name": "Kabupaten Nagan Raya",
+      "slug": "kabupaten-nagan-raya",
+      "type": "kabupaten",
+      "capital": "Suka Makmue",
+      "districts": [
+        {
+          "code": "11.15.01",
+          "name": "Kuala",
+          "postalCodes": ["23661"]
+        },
+        {
+          "code": "11.15.02",
+          "name": "Seunagan",
+          "postalCodes": ["23671"]
+        },
+        {
+          "code": "11.15.03",
+          "name": "Seunagan Timur",
+          "postalCodes": ["23670"]
+        },
+        {
+          "code": "11.15.04",
+          "name": "Beutong",
+          "postalCodes": ["23672"]
+        },
+        {
+          "code": "11.15.05",
+          "name": "Darul Makmur",
+          "postalCodes": ["23662"]
+        },
+        {
+          "code": "11.15.06",
+          "name": "Suka Makmue",
+          "postalCodes": ["23674"]
+        },
+        {
+          "code": "11.15.07",
+          "name": "Kuala Pesisir",
+          "postalCodes": ["23660"]
+        },
+        {
+          "code": "11.15.08",
+          "name": "Tadu Raya",
+          "postalCodes": ["23664"]
+        },
+        {
+          "code": "11.15.09",
+          "name": "Tripa Makmur",
+          "postalCodes": ["23663"]
+        },
+        {
+          "code": "11.15.10",
+          "name": "Beutong Ateuh Banggalang",
+          "postalCodes": ["23673"]
+        }
+      ]
+    },
+    {
+      "code": "11.16",
+      "name": "Kabupaten Aceh Tamiang",
+      "slug": "kabupaten-aceh-tamiang",
+      "type": "kabupaten",
+      "capital": "Karang Baru",
+      "districts": [
+        {
+          "code": "11.16.01",
+          "name": "Manyak Payed",
+          "postalCodes": ["24471"]
+        },
+        {
+          "code": "11.16.02",
+          "name": "Bendahara",
+          "postalCodes": ["24470"]
+        },
+        {
+          "code": "11.16.03",
+          "name": "Karang Baru",
+          "postalCodes": ["24476"]
+        },
+        {
+          "code": "11.16.04",
+          "name": "Seruway",
+          "postalCodes": ["24473"]
+        },
+        {
+          "code": "11.16.05",
+          "name": "Kota Kualasinpang",
+          "postalCodes": ["24475"]
+        },
+        {
+          "code": "11.16.06",
+          "name": "Kejuruan Muda",
+          "postalCodes": ["24477"]
+        },
+        {
+          "code": "11.16.07",
+          "name": "Tamiang Hulu",
+          "postalCodes": ["24479"]
+        },
+        {
+          "code": "11.16.08",
+          "name": "Rantau",
+          "postalCodes": ["24474"]
+        },
+        {
+          "code": "11.16.09",
+          "name": "Banda Mulia",
+          "postalCodes": ["24472"]
+        },
+        {
+          "code": "11.16.10",
+          "name": "Bandar Pusaka",
+          "postalCodes": ["24478"]
+        },
+        {
+          "code": "11.16.11",
+          "name": "Tenggulun",
+          "postalCodes": ["24477"]
+        },
+        {
+          "code": "11.16.12",
+          "name": "Sekerak",
+          "postalCodes": ["24476"]
+        }
+      ]
+    },
+    {
+      "code": "11.17",
+      "name": "Kabupaten Bener Meriah",
+      "slug": "kabupaten-bener-meriah",
+      "type": "kabupaten",
+      "capital": "Simpang Tiga Redelong",
+      "districts": [
+        {
+          "code": "11.17.01",
+          "name": "Pintu Rime Gayo",
+          "postalCodes": ["24554"]
+        },
+        {
+          "code": "11.17.02",
+          "name": "Permata",
+          "postalCodes": ["24585"]
+        },
+        {
+          "code": "11.17.03",
+          "name": "Syiah Utama",
+          "postalCodes": ["24586"]
+        },
+        {
+          "code": "11.17.04",
+          "name": "Bandar",
+          "postalCodes": ["24582"]
+        },
+        {
+          "code": "11.17.05",
+          "name": "Bukit",
+          "postalCodes": ["24581"]
+        },
+        {
+          "code": "11.17.06",
+          "name": "Wih Pesam",
+          "postalCodes": ["24580"]
+        },
+        {
+          "code": "11.17.07",
+          "name": "Timang gajah",
+          "postalCodes": ["24555"]
+        },
+        {
+          "code": "11.17.08",
+          "name": "Bener Kelipah",
+          "postalCodes": ["24583"]
+        },
+        {
+          "code": "11.17.09",
+          "name": "Mesidah",
+          "postalCodes": ["24584"]
+        },
+        {
+          "code": "11.17.10",
+          "name": "Gajah Putih",
+          "postalCodes": ["24553"]
+        }
+      ]
+    },
+    {
+      "code": "11.18",
+      "name": "Kabupaten Pidie Jaya",
+      "slug": "kabupaten-pidie-jaya",
+      "type": "kabupaten",
+      "capital": "Meureudu",
+      "districts": [
+        {
+          "code": "11.18.01",
+          "name": "Meureudu",
+          "postalCodes": ["24186"]
+        },
+        {
+          "code": "11.18.02",
+          "name": "Ulim",
+          "postalCodes": ["24187"]
+        },
+        {
+          "code": "11.18.03",
+          "name": "Jangka Buya",
+          "postalCodes": []
+        },
+        {
+          "code": "11.18.04",
+          "name": "Bandar Dua",
+          "postalCodes": ["24188"]
+        },
+        {
+          "code": "11.18.05",
+          "name": "Meurah Dua",
+          "postalCodes": ["24186"]
+        },
+        {
+          "code": "11.18.06",
+          "name": "Bandar Baru",
+          "postalCodes": ["24184"]
+        },
+        {
+          "code": "11.18.07",
+          "name": "Panteraja",
+          "postalCodes": ["24185"]
+        },
+        {
+          "code": "11.18.08",
+          "name": "Trienggadeng",
+          "postalCodes": ["24185"]
+        }
+      ]
+    },
+    {
+      "code": "11.71",
+      "name": "Kota Banda Aceh",
+      "slug": "kota-banda-aceh",
+      "type": "kota",
+      "capital": "Banda Aceh",
+      "districts": [
+        {
+          "code": "11.71.01",
+          "name": "Baiturrahman",
+          "postalCodes": ["23241", "23242", "23243", "23244", "23245"]
+        },
+        {
+          "code": "11.71.02",
+          "name": "Kuta Alam",
+          "postalCodes": ["23121", "23122", "23123", "23124", "23125", "23126", "23127"]
+        },
+        {
+          "code": "11.71.03",
+          "name": "Meuraxa",
+          "postalCodes": ["23231", "23232", "23233", "23234"]
+        },
+        {
+          "code": "11.71.04",
+          "name": "Syiah Kuala",
+          "postalCodes": ["23111", "23112", "23114", "23115", "23116"]
+        },
+        {
+          "code": "11.71.05",
+          "name": "Lueng Bata",
+          "postalCodes": ["23244", "23245", "23246", "23247", "23248", "23249"]
+        },
+        {
+          "code": "11.71.06",
+          "name": "Kuta Raja",
+          "postalCodes": ["23128", "23129", "23231", "23242"]
+        },
+        {
+          "code": "11.71.07",
+          "name": "Banda Raya",
+          "postalCodes": ["23238", "23239"]
+        },
+        {
+          "code": "11.71.08",
+          "name": "Jaya Baru",
+          "postalCodes": ["23230", "23234", "23235", "23236", "23241"]
+        },
+        {
+          "code": "11.71.09",
+          "name": "Ulee Kareng",
+          "postalCodes": ["23117", "23118", "23119"]
+        }
+      ]
+    },
+    {
+      "code": "11.72",
+      "name": "Kota Sabang",
+      "slug": "kota-sabang",
+      "type": "kota",
+      "capital": "Sabang",
+      "districts": [
+        {
+          "code": "11.72.01",
+          "name": "Sukakarya",
+          "postalCodes": ["23511", "23512", "23513", "23514", "23515"]
+        },
+        {
+          "code": "11.72.02",
+          "name": "Sukajaya",
+          "postalCodes": ["23521", "23522", "23523", "23524", "23525", "23526"]
+        },
+        {
+          "code": "11.72.03",
+          "name": "Sukamakmue",
+          "postalCodes": ["23516", "23517", "23527", "23528", "23529"]
+        }
+      ]
+    },
+    {
+      "code": "11.73",
+      "name": "Kota Lhokseumawe",
+      "slug": "kota-lhokseumawe",
+      "type": "kota",
+      "capital": "Lhokseumawe",
+      "districts": [
+        {
+          "code": "11.73.01",
+          "name": "Muara Dua",
+          "postalCodes": ["24351"]
+        },
+        {
+          "code": "11.73.02",
+          "name": "Banda Sakti",
+          "postalCodes": ["24311", "24313", "24314", "24315", "24351"]
+        },
+        {
+          "code": "11.73.03",
+          "name": "Blang Mangat",
+          "postalCodes": ["24375"]
+        },
+        {
+          "code": "11.73.04",
+          "name": "Muara Satu",
+          "postalCodes": ["24353"]
+        }
+      ]
+    },
+    {
+      "code": "11.74",
+      "name": "Kota Langsa",
+      "slug": "kota-langsa",
+      "type": "kota",
+      "capital": "Langsa",
+      "districts": [
+        {
+          "code": "11.74.01",
+          "name": "Langsa Timur",
+          "postalCodes": ["24411"]
+        },
+        {
+          "code": "11.74.02",
+          "name": "Langsa Barat",
+          "postalCodes": ["24410", "24413", "24414", "24415", "24451"]
+        },
+        {
+          "code": "11.74.03",
+          "name": "Langsa Kota",
+          "postalCodes": ["24410", "24412", "24414", "24416"]
+        },
+        {
+          "code": "11.74.04",
+          "name": "Langsa Lama",
+          "postalCodes": ["24411", "24416"]
+        },
+        {
+          "code": "11.74.05",
+          "name": "Langsa Baro",
+          "postalCodes": ["24415"]
+        }
+      ]
+    },
+    {
+      "code": "11.75",
+      "name": "Kota Subulussalam",
+      "slug": "kota-subulussalam",
+      "type": "kota",
+      "capital": "Subulussalam",
+      "districts": [
+        {
+          "code": "11.75.01",
+          "name": "Simpang Kiri",
+          "postalCodes": ["24781"]
+        },
+        {
+          "code": "11.75.02",
+          "name": "Penanggalan",
+          "postalCodes": ["24780"]
+        },
+        {
+          "code": "11.75.03",
+          "name": "Rundeng",
+          "postalCodes": ["24779"]
+        },
+        {
+          "code": "11.75.04",
+          "name": "Sultan Daulat",
+          "postalCodes": ["24783"]
+        },
+        {
+          "code": "11.75.05",
+          "name": "Longkib",
+          "postalCodes": ["24782"]
+        }
+      ]
+    }
+  ]
+}

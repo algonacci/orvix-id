@@ -1,0 +1,722 @@
+{
+  "code": "96",
+  "name": "Papua Barat Daya",
+  "slug": "papua-barat-daya",
+  "capital": "Sorong",
+  "regencies": [
+    {
+      "code": "96.01",
+      "name": "Kabupaten Sorong",
+      "slug": "kabupaten-sorong",
+      "type": "kabupaten",
+      "capital": "Aimas",
+      "districts": [
+        {
+          "code": "96.01.01",
+          "name": "Makbon",
+          "postalCodes": ["98452"]
+        },
+        {
+          "code": "96.01.02",
+          "name": "Beraur",
+          "postalCodes": ["98432"]
+        },
+        {
+          "code": "96.01.03",
+          "name": "Salawati",
+          "postalCodes": ["98423"]
+        },
+        {
+          "code": "96.01.04",
+          "name": "Seget",
+          "postalCodes": ["98426"]
+        },
+        {
+          "code": "96.01.05",
+          "name": "Aimas",
+          "postalCodes": ["98444"]
+        },
+        {
+          "code": "96.01.06",
+          "name": "Klamono",
+          "postalCodes": ["98441"]
+        },
+        {
+          "code": "96.01.07",
+          "name": "Sayosa",
+          "postalCodes": ["98453"]
+        },
+        {
+          "code": "96.01.08",
+          "name": "Segun",
+          "postalCodes": ["98427"]
+        },
+        {
+          "code": "96.01.09",
+          "name": "Mayamuk",
+          "postalCodes": ["98421"]
+        },
+        {
+          "code": "96.01.10",
+          "name": "Salawati Selatan",
+          "postalCodes": ["98424"]
+        },
+        {
+          "code": "96.01.11",
+          "name": "Klabot",
+          "postalCodes": ["98436"]
+        },
+        {
+          "code": "96.01.12",
+          "name": "Klawak",
+          "postalCodes": ["98437"]
+        },
+        {
+          "code": "96.01.13",
+          "name": "Maudus",
+          "postalCodes": ["98457"]
+        },
+        {
+          "code": "96.01.14",
+          "name": "Mariat",
+          "postalCodes": ["98445"]
+        },
+        {
+          "code": "96.01.15",
+          "name": "Klayili",
+          "postalCodes": ["98451"]
+        },
+        {
+          "code": "96.01.16",
+          "name": "Klaso",
+          "postalCodes": ["98456"]
+        },
+        {
+          "code": "96.01.17",
+          "name": "Moisegen",
+          "postalCodes": ["98422"]
+        },
+        {
+          "code": "96.01.18",
+          "name": "Sorong",
+          "postalCodes": []
+        },
+        {
+          "code": "96.01.19",
+          "name": "Bagun",
+          "postalCodes": ["98431"]
+        },
+        {
+          "code": "96.01.20",
+          "name": "Wemak",
+          "postalCodes": ["98455"]
+        },
+        {
+          "code": "96.01.21",
+          "name": "Sunook",
+          "postalCodes": ["98459"]
+        },
+        {
+          "code": "96.01.22",
+          "name": "Buk",
+          "postalCodes": ["98434"]
+        },
+        {
+          "code": "96.01.23",
+          "name": "Saengkeduk",
+          "postalCodes": ["98458"]
+        },
+        {
+          "code": "96.01.24",
+          "name": "Malabotom",
+          "postalCodes": ["98443"]
+        },
+        {
+          "code": "96.01.25",
+          "name": "Konhir",
+          "postalCodes": ["98437", "98438"]
+        },
+        {
+          "code": "96.01.26",
+          "name": "Klasafet",
+          "postalCodes": ["98442"]
+        },
+        {
+          "code": "96.01.27",
+          "name": "Hobard",
+          "postalCodes": ["98435"]
+        },
+        {
+          "code": "96.01.28",
+          "name": "Salawati Tengah",
+          "postalCodes": ["98425"]
+        },
+        {
+          "code": "96.01.29",
+          "name": "Botain",
+          "postalCodes": ["98433"]
+        },
+        {
+          "code": "96.01.30",
+          "name": "Sayosa Timur",
+          "postalCodes": ["98454"]
+        }
+      ]
+    },
+    {
+      "code": "96.02",
+      "name": "Kabupaten Sorong Selatan",
+      "slug": "kabupaten-sorong-selatan",
+      "type": "kabupaten",
+      "capital": "Teminabuan",
+      "districts": [
+        {
+          "code": "96.02.01",
+          "name": "Teminabuan",
+          "postalCodes": ["98216"]
+        },
+        {
+          "code": "96.02.02",
+          "name": "Inanwatan",
+          "postalCodes": ["98223"]
+        },
+        {
+          "code": "96.02.03",
+          "name": "Sawiat",
+          "postalCodes": ["98232"]
+        },
+        {
+          "code": "96.02.04",
+          "name": "Kokoda",
+          "postalCodes": ["98221"]
+        },
+        {
+          "code": "96.02.05",
+          "name": "Moswaren",
+          "postalCodes": ["98212"]
+        },
+        {
+          "code": "96.02.06",
+          "name": "Seremuk",
+          "postalCodes": ["98214"]
+        },
+        {
+          "code": "96.02.07",
+          "name": "Wayer",
+          "postalCodes": ["98215"]
+        },
+        {
+          "code": "96.02.08",
+          "name": "Kais",
+          "postalCodes": ["98222"]
+        },
+        {
+          "code": "96.02.09",
+          "name": "Konda",
+          "postalCodes": ["98211"]
+        },
+        {
+          "code": "96.02.10",
+          "name": "Matemani",
+          "postalCodes": ["98225"]
+        },
+        {
+          "code": "96.02.11",
+          "name": "Kokoda Utara",
+          "postalCodes": ["98224"]
+        },
+        {
+          "code": "96.02.12",
+          "name": "Saifi",
+          "postalCodes": ["98213"]
+        },
+        {
+          "code": "96.02.13",
+          "name": "Fokour",
+          "postalCodes": ["98231"]
+        },
+        {
+          "code": "96.02.14",
+          "name": "Salkma",
+          "postalCodes": ["98233"]
+        },
+        {
+          "code": "96.02.15",
+          "name": "Kais Darat",
+          "postalCodes": ["98226"]
+        }
+      ]
+    },
+    {
+      "code": "96.03",
+      "name": "Kabupaten Raja Ampat",
+      "slug": "kabupaten-raja-ampat",
+      "type": "kabupaten",
+      "capital": "Waisai",
+      "districts": [
+        {
+          "code": "96.03.01",
+          "name": "Misool (Misool Utara)",
+          "postalCodes": ["98483"]
+        },
+        {
+          "code": "96.03.02",
+          "name": "Waigeo Utara",
+          "postalCodes": ["98466"]
+        },
+        {
+          "code": "96.03.03",
+          "name": "Waigeo Selatan",
+          "postalCodes": ["98475"]
+        },
+        {
+          "code": "96.03.04",
+          "name": "Salawati Utara",
+          "postalCodes": ["98495"]
+        },
+        {
+          "code": "96.03.05",
+          "name": "Ayau",
+          "postalCodes": ["98461"]
+        },
+        {
+          "code": "96.03.06",
+          "name": "Misool Timur",
+          "postalCodes": ["98486"]
+        },
+        {
+          "code": "96.03.07",
+          "name": "Waigeo Barat",
+          "postalCodes": ["98464"]
+        },
+        {
+          "code": "96.03.08",
+          "name": "Waigeo Timur",
+          "postalCodes": ["98476"]
+        },
+        {
+          "code": "96.03.09",
+          "name": "Teluk Mayalibit",
+          "postalCodes": ["98473"]
+        },
+        {
+          "code": "96.03.10",
+          "name": "Kofiau",
+          "postalCodes": ["98482"]
+        },
+        {
+          "code": "96.03.11",
+          "name": "Meos Mansar",
+          "postalCodes": ["98472"]
+        },
+        {
+          "code": "96.03.12",
+          "name": "Misool Selatan",
+          "postalCodes": ["98485"]
+        },
+        {
+          "code": "96.03.13",
+          "name": "Warwarbomi",
+          "postalCodes": ["98467"]
+        },
+        {
+          "code": "96.03.14",
+          "name": "Waigeo Barat Kepulauan",
+          "postalCodes": ["98465"]
+        },
+        {
+          "code": "96.03.15",
+          "name": "Misool Barat",
+          "postalCodes": ["98484"]
+        },
+        {
+          "code": "96.03.16",
+          "name": "Kepulauan Sembilan",
+          "postalCodes": ["98481"]
+        },
+        {
+          "code": "96.03.17",
+          "name": "Kota Waisai",
+          "postalCodes": ["98471"]
+        },
+        {
+          "code": "96.03.18",
+          "name": "Tiplol Mayalibit",
+          "postalCodes": ["98474"]
+        },
+        {
+          "code": "96.03.19",
+          "name": "Batanta Utara",
+          "postalCodes": ["98492"]
+        },
+        {
+          "code": "96.03.20",
+          "name": "Salawati Barat",
+          "postalCodes": ["98493"]
+        },
+        {
+          "code": "96.03.21",
+          "name": "Salawati Tengah",
+          "postalCodes": ["98494"]
+        },
+        {
+          "code": "96.03.22",
+          "name": "Supnin",
+          "postalCodes": ["98463"]
+        },
+        {
+          "code": "96.03.23",
+          "name": "Kepulauan Ayau",
+          "postalCodes": ["98462"]
+        },
+        {
+          "code": "96.03.24",
+          "name": "Batanta Selatan",
+          "postalCodes": ["98491"]
+        }
+      ]
+    },
+    {
+      "code": "96.04",
+      "name": "Kabupaten Tambrauw",
+      "slug": "kabupaten-tambrauw",
+      "type": "kabupaten",
+      "capital": "Fef",
+      "districts": [
+        {
+          "code": "96.04.01",
+          "name": "Fef",
+          "postalCodes": ["98366"]
+        },
+        {
+          "code": "96.04.02",
+          "name": "Miyah",
+          "postalCodes": ["98371"]
+        },
+        {
+          "code": "96.04.03",
+          "name": "Yembun",
+          "postalCodes": ["98379"]
+        },
+        {
+          "code": "96.04.04",
+          "name": "Kwoor",
+          "postalCodes": ["98369"]
+        },
+        {
+          "code": "96.04.05",
+          "name": "Sausapor",
+          "postalCodes": ["98373"]
+        },
+        {
+          "code": "96.04.06",
+          "name": "Abun",
+          "postalCodes": ["98363"]
+        },
+        {
+          "code": "96.04.07",
+          "name": "Syujak",
+          "postalCodes": ["98374"]
+        },
+        {
+          "code": "96.04.08",
+          "name": "Moraid",
+          "postalCodes": ["98361"]
+        },
+        {
+          "code": "96.04.09",
+          "name": "Kebar",
+          "postalCodes": ["98391"]
+        },
+        {
+          "code": "96.04.10",
+          "name": "Amberbaken",
+          "postalCodes": ["98381"]
+        },
+        {
+          "code": "96.04.11",
+          "name": "Senopi",
+          "postalCodes": ["98396"]
+        },
+        {
+          "code": "96.04.12",
+          "name": "Mubrani",
+          "postalCodes": ["98385"]
+        },
+        {
+          "code": "96.04.13",
+          "name": "Bikar",
+          "postalCodes": ["98365"]
+        },
+        {
+          "code": "96.04.14",
+          "name": "Bamusbama",
+          "postalCodes": ["98378"]
+        },
+        {
+          "code": "96.04.15",
+          "name": "Ases",
+          "postalCodes": ["98364"]
+        },
+        {
+          "code": "96.04.16",
+          "name": "Miyah Selatan",
+          "postalCodes": ["98372"]
+        },
+        {
+          "code": "96.04.17",
+          "name": "Ireres",
+          "postalCodes": ["98367"]
+        },
+        {
+          "code": "96.04.18",
+          "name": "Tobouw",
+          "postalCodes": ["98376"]
+        },
+        {
+          "code": "96.04.19",
+          "name": "Wilhem Roumbouts",
+          "postalCodes": ["98377"]
+        },
+        {
+          "code": "96.04.20",
+          "name": "Tinggouw",
+          "postalCodes": ["98375"]
+        },
+        {
+          "code": "96.04.21",
+          "name": "Kwesefo",
+          "postalCodes": ["98368"]
+        },
+        {
+          "code": "96.04.22",
+          "name": "Mawabuan",
+          "postalCodes": ["98395"]
+        },
+        {
+          "code": "96.04.23",
+          "name": "Kebar Timur",
+          "postalCodes": ["98393"]
+        },
+        {
+          "code": "96.04.24",
+          "name": "Kebar Selatan",
+          "postalCodes": ["98392"]
+        },
+        {
+          "code": "96.04.25",
+          "name": "Manekar",
+          "postalCodes": ["98394"]
+        },
+        {
+          "code": "96.04.26",
+          "name": "Mpur",
+          "postalCodes": ["98384"]
+        },
+        {
+          "code": "96.04.27",
+          "name": "Amberbaken Barat",
+          "postalCodes": ["98382"]
+        },
+        {
+          "code": "96.04.28",
+          "name": "Kasi",
+          "postalCodes": ["98383"]
+        },
+        {
+          "code": "96.04.29",
+          "name": "Selemkai",
+          "postalCodes": ["98362"]
+        }
+      ]
+    },
+    {
+      "code": "96.05",
+      "name": "Kabupaten Maybrat",
+      "slug": "kabupaten-maybrat",
+      "type": "kabupaten",
+      "capital": "Kumurkek",
+      "districts": [
+        {
+          "code": "96.05.01",
+          "name": "Aifat",
+          "postalCodes": ["98271"]
+        },
+        {
+          "code": "96.05.02",
+          "name": "Aifat Utara",
+          "postalCodes": ["98277"]
+        },
+        {
+          "code": "96.05.03",
+          "name": "Aifat Timur",
+          "postalCodes": ["98273"]
+        },
+        {
+          "code": "96.05.04",
+          "name": "Aifat Selatan",
+          "postalCodes": ["98272"]
+        },
+        {
+          "code": "96.05.05",
+          "name": "Aitinyo Barat",
+          "postalCodes": ["98262"]
+        },
+        {
+          "code": "96.05.06",
+          "name": "Aitinyo",
+          "postalCodes": ["98261"]
+        },
+        {
+          "code": "96.05.07",
+          "name": "Aitinyo Utara",
+          "postalCodes": ["98265"]
+        },
+        {
+          "code": "96.05.08",
+          "name": "Ayamaru",
+          "postalCodes": ["98240"]
+        },
+        {
+          "code": "96.05.09",
+          "name": "Ayamaru Utara",
+          "postalCodes": ["98248"]
+        },
+        {
+          "code": "96.05.10",
+          "name": "Ayamaru Timur",
+          "postalCodes": ["98246"]
+        },
+        {
+          "code": "96.05.11",
+          "name": "Mare",
+          "postalCodes": ["98251"]
+        },
+        {
+          "code": "96.05.12",
+          "name": "Aifat Timur Tengah",
+          "postalCodes": ["98276"]
+        },
+        {
+          "code": "96.05.13",
+          "name": "Aifat Timur Jauh",
+          "postalCodes": ["98274"]
+        },
+        {
+          "code": "96.05.14",
+          "name": "Aifat Timur Selatan",
+          "postalCodes": ["98275"]
+        },
+        {
+          "code": "96.05.15",
+          "name": "Ayamaru Selatan",
+          "postalCodes": ["98243"]
+        },
+        {
+          "code": "96.05.16",
+          "name": "Ayamaru Jaya",
+          "postalCodes": ["98242"]
+        },
+        {
+          "code": "96.05.17",
+          "name": "Ayamaru Selatan Jaya",
+          "postalCodes": ["98244"]
+        },
+        {
+          "code": "96.05.18",
+          "name": "Ayamaru Timur Selatan",
+          "postalCodes": ["98247"]
+        },
+        {
+          "code": "96.05.19",
+          "name": "Ayamaru Utara Timur",
+          "postalCodes": ["98249"]
+        },
+        {
+          "code": "96.05.20",
+          "name": "Ayamaru Tengah",
+          "postalCodes": ["98245"]
+        },
+        {
+          "code": "96.05.21",
+          "name": "Ayamaru Barat",
+          "postalCodes": ["98241"]
+        },
+        {
+          "code": "96.05.22",
+          "name": "Aitinyo Tengah",
+          "postalCodes": ["98264"]
+        },
+        {
+          "code": "96.05.23",
+          "name": "Aitinyo Raya",
+          "postalCodes": ["98263"]
+        },
+        {
+          "code": "96.05.24",
+          "name": "Mare Selatan",
+          "postalCodes": ["98252"]
+        }
+      ]
+    },
+    {
+      "code": "96.71",
+      "name": "Kota Sorong",
+      "slug": "kota-sorong",
+      "type": "kota",
+      "capital": "Sorong",
+      "districts": [
+        {
+          "code": "96.71.01",
+          "name": "Sorong",
+          "postalCodes": []
+        },
+        {
+          "code": "96.71.02",
+          "name": "Sorong Timur",
+          "postalCodes": ["98418"]
+        },
+        {
+          "code": "96.71.03",
+          "name": "Sorong Barat",
+          "postalCodes": ["98412"]
+        },
+        {
+          "code": "96.71.04",
+          "name": "Sorong Kepulauan",
+          "postalCodes": ["98413"]
+        },
+        {
+          "code": "96.71.05",
+          "name": "Sorong Utara",
+          "postalCodes": ["98410"]
+        },
+        {
+          "code": "96.71.06",
+          "name": "Sorong Manoi",
+          "postalCodes": ["98415"]
+        },
+        {
+          "code": "96.71.07",
+          "name": "Sorong Kota",
+          "postalCodes": []
+        },
+        {
+          "code": "96.71.08",
+          "name": "Klaurung",
+          "postalCodes": ["98417"]
+        },
+        {
+          "code": "96.71.09",
+          "name": "Malaimsimsa",
+          "postalCodes": ["98419"]
+        },
+        {
+          "code": "96.71.10",
+          "name": "Maladum Mes",
+          "postalCodes": ["98411"]
+        }
+      ]
+    }
+  ]
+}

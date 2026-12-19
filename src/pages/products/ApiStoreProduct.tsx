@@ -38,6 +38,9 @@ function Integration({ api }: { api: StoreApi }) {
             <p>{api.usage}</p>
             {api.disclaimer && <p className="border-l-2 border-primary/60 pl-4">{api.disclaimer}</p>}
             <p className="text-sm"><strong>Sumber data</strong><br />{api.source}</p>
+            {api.id === "regional-indonesia" && (
+              <p><Link to="/wilayah" className="font-semibold text-primary underline underline-offset-4">Jelajahi halaman wilayah Indonesia →</Link></p>
+            )}
           </>
         )}
         <a href={api.docsUrl} className="inline-block font-semibold text-primary underline underline-offset-4">Dokumentasi {api.name} →</a>

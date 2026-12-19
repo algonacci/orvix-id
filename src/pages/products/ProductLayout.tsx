@@ -21,18 +21,39 @@ export function CodeExample({ label, code }: { label: string; code: string }) {
   );
 }
 
-export default function ProductLayout({ title, description, eyebrow = "Orvix Cloud Platform", actions, children }: {
+export type ProductSeo = { title: string; description: string; keyword: string; image: string };
+export type BreadcrumbItem = { name: string; path: string };
+
+export default function ProductLayout({ title, description, eyebrow = "Orvix Cloud Platform", actions, children, seo, breadcrumb }: {
   title: string;
   description: string;
   eyebrow?: string;
   actions?: ReactNode;
   children: ReactNode;
+  seo?: ProductSeo;
+  breadcrumb?: BreadcrumbItem[];
 }) {
   return (
     <div className="pt-24">
-      <SEOHead title={title} description={description} />
+      <SEOHead seo={seo} breadcrumb={breadcrumb} />
       <header className="infra-shell bg-background py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-6">
+          {breadcrumb && (
+            <nav aria-label="Breadcrumb" className="mb-7 text-sm text-text-muted">
+              <ol className="flex flex-wrap items-center gap-2">
+                {breadcrumb.map((item, index) => (
+                  <li key={item.path} className="flex items-center gap-2">
+                    {index === breadcrumb.length - 1
+                      ? <span aria-current="page" className="text-text-secondary">{item.name}</span>
+                      : <>
+                          <Link to={item.path} className="hover:text-foreground">{item.name}</Link>
+                          <span aria-hidden="true">/</span>
+                        </>}
+                  </li>
+                ))}
+              </ol>
+            </nav>
+          )}
           <p className="text-xs font-medium uppercase tracking-[0.2em] text-primary">{eyebrow}</p>
           <h1 className="mt-4 max-w-4xl text-4xl font-extrabold leading-tight text-foreground sm:text-5xl">{title}</h1>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-text-secondary">{description}</p>

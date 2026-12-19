@@ -1,0 +1,855 @@
+{
+  "code": "36",
+  "name": "Banten",
+  "slug": "banten",
+  "capital": "Serang",
+  "regencies": [
+    {
+      "code": "36.01",
+      "name": "Kabupaten Pandeglang",
+      "slug": "kabupaten-pandeglang",
+      "type": "kabupaten",
+      "capital": "Pandeglang",
+      "districts": [
+        {
+          "code": "36.01.01",
+          "name": "Sumur",
+          "postalCodes": ["42283"]
+        },
+        {
+          "code": "36.01.02",
+          "name": "Cimanggu",
+          "postalCodes": ["42284"]
+        },
+        {
+          "code": "36.01.03",
+          "name": "Cibaliung",
+          "postalCodes": ["42285"]
+        },
+        {
+          "code": "36.01.04",
+          "name": "Cikeusik",
+          "postalCodes": ["42286"]
+        },
+        {
+          "code": "36.01.05",
+          "name": "Cigeulis",
+          "postalCodes": ["42282"]
+        },
+        {
+          "code": "36.01.06",
+          "name": "Panimbang",
+          "postalCodes": ["42281"]
+        },
+        {
+          "code": "36.01.07",
+          "name": "Angsana",
+          "postalCodes": ["42277"]
+        },
+        {
+          "code": "36.01.08",
+          "name": "Munjul",
+          "postalCodes": ["42275"]
+        },
+        {
+          "code": "36.01.09",
+          "name": "Pagelaran",
+          "postalCodes": ["42265"]
+        },
+        {
+          "code": "36.01.10",
+          "name": "Bojong",
+          "postalCodes": ["42274"]
+        },
+        {
+          "code": "36.01.11",
+          "name": "Picung",
+          "postalCodes": ["42275"]
+        },
+        {
+          "code": "36.01.12",
+          "name": "Labuan",
+          "postalCodes": ["42260"]
+        },
+        {
+          "code": "36.01.13",
+          "name": "Menes",
+          "postalCodes": ["42262"]
+        },
+        {
+          "code": "36.01.14",
+          "name": "Saketi",
+          "postalCodes": ["42278"]
+        },
+        {
+          "code": "36.01.15",
+          "name": "Cipeucang",
+          "postalCodes": ["42272"]
+        },
+        {
+          "code": "36.01.16",
+          "name": "Jiput",
+          "postalCodes": ["42263"]
+        },
+        {
+          "code": "36.01.17",
+          "name": "Mandalawangi",
+          "postalCodes": ["42261"]
+        },
+        {
+          "code": "36.01.18",
+          "name": "Cimanuk",
+          "postalCodes": ["42270"]
+        },
+        {
+          "code": "36.01.19",
+          "name": "Kaduhejo",
+          "postalCodes": ["42253"]
+        },
+        {
+          "code": "36.01.20",
+          "name": "Banjar",
+          "postalCodes": ["42252"]
+        },
+        {
+          "code": "36.01.21",
+          "name": "Pandeglang",
+          "postalCodes": ["42211", "42212", "42218", "42219"]
+        },
+        {
+          "code": "36.01.22",
+          "name": "Cadasari",
+          "postalCodes": ["42251"]
+        },
+        {
+          "code": "36.01.23",
+          "name": "Cisata",
+          "postalCodes": ["42273"]
+        },
+        {
+          "code": "36.01.24",
+          "name": "Patia",
+          "postalCodes": ["42266"]
+        },
+        {
+          "code": "36.01.25",
+          "name": "Karang Tanjung",
+          "postalCodes": ["42213"]
+        },
+        {
+          "code": "36.01.26",
+          "name": "Cikedal",
+          "postalCodes": ["42271"]
+        },
+        {
+          "code": "36.01.27",
+          "name": "Cibitung",
+          "postalCodes": ["42287"]
+        },
+        {
+          "code": "36.01.28",
+          "name": "Carita",
+          "postalCodes": ["42264"]
+        },
+        {
+          "code": "36.01.29",
+          "name": "Sukaresmi",
+          "postalCodes": ["42267"]
+        },
+        {
+          "code": "36.01.30",
+          "name": "Mekarjaya",
+          "postalCodes": ["42279"]
+        },
+        {
+          "code": "36.01.31",
+          "name": "Sindangresmi",
+          "postalCodes": ["42276"]
+        },
+        {
+          "code": "36.01.32",
+          "name": "Pulosari",
+          "postalCodes": ["42254"]
+        },
+        {
+          "code": "36.01.33",
+          "name": "Koroncong",
+          "postalCodes": ["42250"]
+        },
+        {
+          "code": "36.01.34",
+          "name": "Majasari",
+          "postalCodes": ["42211", "42214", "42215", "42216", "42217"]
+        },
+        {
+          "code": "36.01.35",
+          "name": "Sobang",
+          "postalCodes": ["42280"]
+        }
+      ]
+    },
+    {
+      "code": "36.02",
+      "name": "Kabupaten Lebak",
+      "slug": "kabupaten-lebak",
+      "type": "kabupaten",
+      "capital": "Rangkasbitung",
+      "districts": [
+        {
+          "code": "36.02.01",
+          "name": "Malingping",
+          "postalCodes": ["42391"]
+        },
+        {
+          "code": "36.02.02",
+          "name": "Panggarangan",
+          "postalCodes": ["42390"]
+        },
+        {
+          "code": "36.02.03",
+          "name": "Bayah",
+          "postalCodes": ["42393"]
+        },
+        {
+          "code": "36.02.04",
+          "name": "Cipanas",
+          "postalCodes": ["42372"]
+        },
+        {
+          "code": "36.02.05",
+          "name": "Muncang",
+          "postalCodes": ["42364"]
+        },
+        {
+          "code": "36.02.06",
+          "name": "Leuwidamar",
+          "postalCodes": ["42362"]
+        },
+        {
+          "code": "36.02.07",
+          "name": "Bojongmanik",
+          "postalCodes": ["42363"]
+        },
+        {
+          "code": "36.02.08",
+          "name": "Gunungkencana",
+          "postalCodes": ["42354"]
+        },
+        {
+          "code": "36.02.09",
+          "name": "Banjarsari",
+          "postalCodes": ["42355"]
+        },
+        {
+          "code": "36.02.10",
+          "name": "Cileles",
+          "postalCodes": ["42353"]
+        },
+        {
+          "code": "36.02.11",
+          "name": "Cimarga",
+          "postalCodes": ["42361"]
+        },
+        {
+          "code": "36.02.12",
+          "name": "Sajira",
+          "postalCodes": ["42371"]
+        },
+        {
+          "code": "36.02.13",
+          "name": "Maja",
+          "postalCodes": ["42382"]
+        },
+        {
+          "code": "36.02.14",
+          "name": "Rangkasbitung",
+          "postalCodes": ["42311", "42312", "42313", "42314", "42315", "42316", "42317", "42319"]
+        },
+        {
+          "code": "36.02.15",
+          "name": "Warunggunung",
+          "postalCodes": ["42352"]
+        },
+        {
+          "code": "36.02.16",
+          "name": "Cijaku",
+          "postalCodes": ["42397"]
+        },
+        {
+          "code": "36.02.17",
+          "name": "Cikulur",
+          "postalCodes": ["42356"]
+        },
+        {
+          "code": "36.02.18",
+          "name": "Cibadak",
+          "postalCodes": ["42357"]
+        },
+        {
+          "code": "36.02.19",
+          "name": "Cibeber",
+          "postalCodes": ["42394"]
+        },
+        {
+          "code": "36.02.20",
+          "name": "Cilograng",
+          "postalCodes": ["42398"]
+        },
+        {
+          "code": "36.02.21",
+          "name": "Wanasalam",
+          "postalCodes": ["42396"]
+        },
+        {
+          "code": "36.02.22",
+          "name": "Sobang",
+          "postalCodes": ["42315", "42318"]
+        },
+        {
+          "code": "36.02.23",
+          "name": "Curugbitung",
+          "postalCodes": ["42381"]
+        },
+        {
+          "code": "36.02.24",
+          "name": "Kalanganyar",
+          "postalCodes": ["42311", "42312"]
+        },
+        {
+          "code": "36.02.25",
+          "name": "Lebakgedong",
+          "postalCodes": ["42351"]
+        },
+        {
+          "code": "36.02.26",
+          "name": "Cihara",
+          "postalCodes": ["42392"]
+        },
+        {
+          "code": "36.02.27",
+          "name": "Cirinten",
+          "postalCodes": ["42365"]
+        },
+        {
+          "code": "36.02.28",
+          "name": "Cigemblong",
+          "postalCodes": []
+        }
+      ]
+    },
+    {
+      "code": "36.03",
+      "name": "Kabupaten Tangerang",
+      "slug": "kabupaten-tangerang",
+      "type": "kabupaten",
+      "capital": "Tigaraksa",
+      "districts": [
+        {
+          "code": "36.03.01",
+          "name": "Balaraja",
+          "postalCodes": ["15610"]
+        },
+        {
+          "code": "36.03.02",
+          "name": "Jayanti",
+          "postalCodes": ["15611"]
+        },
+        {
+          "code": "36.03.03",
+          "name": "Tigaraksa",
+          "postalCodes": ["15721"]
+        },
+        {
+          "code": "36.03.04",
+          "name": "Jambe",
+          "postalCodes": ["15720"]
+        },
+        {
+          "code": "36.03.05",
+          "name": "Cisoka",
+          "postalCodes": ["15730"]
+        },
+        {
+          "code": "36.03.06",
+          "name": "Kresek",
+          "postalCodes": ["15621"]
+        },
+        {
+          "code": "36.03.07",
+          "name": "Kronjo",
+          "postalCodes": ["15550"]
+        },
+        {
+          "code": "36.03.08",
+          "name": "Mauk",
+          "postalCodes": ["15531"]
+        },
+        {
+          "code": "36.03.09",
+          "name": "Kemiri",
+          "postalCodes": ["15530"]
+        },
+        {
+          "code": "36.03.10",
+          "name": "Sukadiri",
+          "postalCodes": ["15532"]
+        },
+        {
+          "code": "36.03.11",
+          "name": "Rajeg",
+          "postalCodes": ["15540"]
+        },
+        {
+          "code": "36.03.12",
+          "name": "Pasar Kemis",
+          "postalCodes": ["15560"]
+        },
+        {
+          "code": "36.03.13",
+          "name": "Teluknaga",
+          "postalCodes": ["15510"]
+        },
+        {
+          "code": "36.03.14",
+          "name": "Kosambi",
+          "postalCodes": ["15211", "15212", "15213", "15214", "15215"]
+        },
+        {
+          "code": "36.03.15",
+          "name": "Pakuhaji",
+          "postalCodes": ["15570"]
+        },
+        {
+          "code": "36.03.16",
+          "name": "Sepatan",
+          "postalCodes": ["15520"]
+        },
+        {
+          "code": "36.03.17",
+          "name": "Curug",
+          "postalCodes": ["15810"]
+        },
+        {
+          "code": "36.03.18",
+          "name": "Cikupa",
+          "postalCodes": ["15710"]
+        },
+        {
+          "code": "36.03.19",
+          "name": "Panongan",
+          "postalCodes": ["15711"]
+        },
+        {
+          "code": "36.03.20",
+          "name": "Legok",
+          "postalCodes": ["15820"]
+        },
+        {
+          "code": "36.03.22",
+          "name": "Pagedangan",
+          "postalCodes": ["15157", "15330", "15331", "15332", "15334", "15335", "15336", "15337", "15338", "15339"]
+        },
+        {
+          "code": "36.03.23",
+          "name": "Cisauk",
+          "postalCodes": ["15340", "15341", "15342", "15343", "15344", "15345"]
+        },
+        {
+          "code": "36.03.27",
+          "name": "Sukamulya",
+          "postalCodes": ["15612"]
+        },
+        {
+          "code": "36.03.28",
+          "name": "Kelapa Dua",
+          "postalCodes": ["15811"]
+        },
+        {
+          "code": "36.03.29",
+          "name": "Sindang Jaya",
+          "postalCodes": ["15561"]
+        },
+        {
+          "code": "36.03.30",
+          "name": "Sepatan Timur",
+          "postalCodes": ["15521"]
+        },
+        {
+          "code": "36.03.31",
+          "name": "Solear",
+          "postalCodes": ["15731"]
+        },
+        {
+          "code": "36.03.32",
+          "name": "Gunung Kaler",
+          "postalCodes": ["15620"]
+        },
+        {
+          "code": "36.03.33",
+          "name": "Mekar Baru",
+          "postalCodes": ["15551"]
+        }
+      ]
+    },
+    {
+      "code": "36.04",
+      "name": "Kabupaten Serang",
+      "slug": "kabupaten-serang",
+      "type": "kabupaten",
+      "capital": "Ciruas",
+      "districts": [
+        {
+          "code": "36.04.05",
+          "name": "Kramatwatu",
+          "postalCodes": ["42161"]
+        },
+        {
+          "code": "36.04.06",
+          "name": "Waringinkurung",
+          "postalCodes": ["42453"]
+        },
+        {
+          "code": "36.04.07",
+          "name": "Bojonegara",
+          "postalCodes": ["42454"]
+        },
+        {
+          "code": "36.04.08",
+          "name": "Pulo Ampel",
+          "postalCodes": ["42455"]
+        },
+        {
+          "code": "36.04.09",
+          "name": "Ciruas",
+          "postalCodes": ["42182"]
+        },
+        {
+          "code": "36.04.11",
+          "name": "Kragilan",
+          "postalCodes": ["42184"]
+        },
+        {
+          "code": "36.04.12",
+          "name": "Pontang",
+          "postalCodes": ["42192"]
+        },
+        {
+          "code": "36.04.13",
+          "name": "Tirtayasa",
+          "postalCodes": ["42193"]
+        },
+        {
+          "code": "36.04.14",
+          "name": "Tanara",
+          "postalCodes": ["42194"]
+        },
+        {
+          "code": "36.04.15",
+          "name": "Cikande",
+          "postalCodes": ["42186"]
+        },
+        {
+          "code": "36.04.16",
+          "name": "Kibin",
+          "postalCodes": ["42185"]
+        },
+        {
+          "code": "36.04.17",
+          "name": "Carenang",
+          "postalCodes": ["42195"]
+        },
+        {
+          "code": "36.04.18",
+          "name": "Binuang",
+          "postalCodes": ["42196"]
+        },
+        {
+          "code": "36.04.19",
+          "name": "Petir",
+          "postalCodes": ["42172"]
+        },
+        {
+          "code": "36.04.20",
+          "name": "Tunjung Teja",
+          "postalCodes": ["42174"]
+        },
+        {
+          "code": "36.04.22",
+          "name": "Baros",
+          "postalCodes": ["42173"]
+        },
+        {
+          "code": "36.04.23",
+          "name": "Cikeusal",
+          "postalCodes": ["42175"]
+        },
+        {
+          "code": "36.04.24",
+          "name": "Pamarayan",
+          "postalCodes": ["42179"]
+        },
+        {
+          "code": "36.04.25",
+          "name": "Kopo",
+          "postalCodes": ["42178"]
+        },
+        {
+          "code": "36.04.26",
+          "name": "Jawilan",
+          "postalCodes": ["42177"]
+        },
+        {
+          "code": "36.04.27",
+          "name": "Ciomas",
+          "postalCodes": ["42164"]
+        },
+        {
+          "code": "36.04.28",
+          "name": "Pabuaran",
+          "postalCodes": ["42163"]
+        },
+        {
+          "code": "36.04.29",
+          "name": "Padarincang",
+          "postalCodes": ["42168"]
+        },
+        {
+          "code": "36.04.30",
+          "name": "Anyar",
+          "postalCodes": ["42166"]
+        },
+        {
+          "code": "36.04.31",
+          "name": "Cinangka",
+          "postalCodes": ["42167"]
+        },
+        {
+          "code": "36.04.32",
+          "name": "Mancak",
+          "postalCodes": ["42165"]
+        },
+        {
+          "code": "36.04.33",
+          "name": "Gunungsari",
+          "postalCodes": ["42160"]
+        },
+        {
+          "code": "36.04.34",
+          "name": "Bandung",
+          "postalCodes": ["42176"]
+        },
+        {
+          "code": "36.04.35",
+          "name": "Lebak Wangi",
+          "postalCodes": ["42181"]
+        }
+      ]
+    },
+    {
+      "code": "36.71",
+      "name": "Kota Tangerang",
+      "slug": "kota-tangerang",
+      "type": "kota",
+      "capital": "Tangerang",
+      "districts": [
+        {
+          "code": "36.71.01",
+          "name": "Tangerang",
+          "postalCodes": ["15111", "15117", "15118", "15119"]
+        },
+        {
+          "code": "36.71.02",
+          "name": "Jatiuwung",
+          "postalCodes": ["15133", "15134", "15135", "15136", "15137"]
+        },
+        {
+          "code": "36.71.03",
+          "name": "Batuceper",
+          "postalCodes": ["15121", "15122"]
+        },
+        {
+          "code": "36.71.04",
+          "name": "Benda",
+          "postalCodes": ["15123", "15124", "15125", "15126"]
+        },
+        {
+          "code": "36.71.05",
+          "name": "Cipondoh",
+          "postalCodes": ["15141", "15146", "15147", "15148"]
+        },
+        {
+          "code": "36.71.06",
+          "name": "Ciledug",
+          "postalCodes": ["15151", "15152", "15153"]
+        },
+        {
+          "code": "36.71.07",
+          "name": "Karawaci",
+          "postalCodes": ["15112", "15113", "15114", "15115", "15116"]
+        },
+        {
+          "code": "36.71.08",
+          "name": "Periuk",
+          "postalCodes": ["15131", "15132", "15133"]
+        },
+        {
+          "code": "36.71.09",
+          "name": "Cibodas",
+          "postalCodes": ["15134", "15138", "15139"]
+        },
+        {
+          "code": "36.71.10",
+          "name": "Neglasari",
+          "postalCodes": ["15121", "15127", "15128", "15129"]
+        },
+        {
+          "code": "36.71.11",
+          "name": "Pinang",
+          "postalCodes": ["15142", "15143", "15144", "15145"]
+        },
+        {
+          "code": "36.71.12",
+          "name": "Karang Tengah",
+          "postalCodes": ["15157", "15158", "15159"]
+        },
+        {
+          "code": "36.71.13",
+          "name": "Larangan",
+          "postalCodes": ["15154", "15155", "15156"]
+        }
+      ]
+    },
+    {
+      "code": "36.72",
+      "name": "Kota Cilegon",
+      "slug": "kota-cilegon",
+      "type": "kota",
+      "capital": "Cilegon",
+      "districts": [
+        {
+          "code": "36.72.01",
+          "name": "Cibeber",
+          "postalCodes": ["42422", "42423", "42424", "42425", "42426", "42427"]
+        },
+        {
+          "code": "36.72.02",
+          "name": "Cilegon",
+          "postalCodes": ["42415", "42416", "42417", "42418", "42419"]
+        },
+        {
+          "code": "36.72.03",
+          "name": "Pulomerak",
+          "postalCodes": ["42431", "42438", "42439"]
+        },
+        {
+          "code": "36.72.04",
+          "name": "Ciwandan",
+          "postalCodes": ["42441", "42445", "42446", "42447"]
+        },
+        {
+          "code": "36.72.05",
+          "name": "Jombang",
+          "postalCodes": ["42411", "42412", "42413", "42414", "42416"]
+        },
+        {
+          "code": "36.72.06",
+          "name": "Gerogol",
+          "postalCodes": ["42436", "42438"]
+        },
+        {
+          "code": "36.72.07",
+          "name": "Purwakarta",
+          "postalCodes": ["42431", "42433", "42434", "42437"]
+        },
+        {
+          "code": "36.72.08",
+          "name": "Citangkil",
+          "postalCodes": ["42441", "42442", "42443", "42444"]
+        }
+      ]
+    },
+    {
+      "code": "36.73",
+      "name": "Kota Serang",
+      "slug": "kota-serang",
+      "type": "kota",
+      "capital": "Serang",
+      "districts": [
+        {
+          "code": "36.73.01",
+          "name": "Serang",
+          "postalCodes": ["42111", "42112", "42113", "42114", "42115", "42116", "42117", "42118", "42119"]
+        },
+        {
+          "code": "36.73.02",
+          "name": "Kasemen",
+          "postalCodes": ["42191"]
+        },
+        {
+          "code": "36.73.03",
+          "name": "Walantaka",
+          "postalCodes": ["42183"]
+        },
+        {
+          "code": "36.73.04",
+          "name": "Curug",
+          "postalCodes": ["42171"]
+        },
+        {
+          "code": "36.73.05",
+          "name": "Cipocok Jaya",
+          "postalCodes": ["42121", "42122", "42123", "42124", "42125", "42126", "42127", "42128"]
+        },
+        {
+          "code": "36.73.06",
+          "name": "Taktakan",
+          "postalCodes": ["42162"]
+        }
+      ]
+    },
+    {
+      "code": "36.74",
+      "name": "Kota Tangerang Selatan",
+      "slug": "kota-tangerang-selatan",
+      "type": "kota",
+      "capital": "Tangerang Selatan",
+      "districts": [
+        {
+          "code": "36.74.01",
+          "name": "Serpong",
+          "postalCodes": ["15310", "15311", "15318", "15321", "15322"]
+        },
+        {
+          "code": "36.74.02",
+          "name": "Serpong Utara",
+          "postalCodes": ["15320", "15323", "15324", "15325", "15326"]
+        },
+        {
+          "code": "36.74.03",
+          "name": "Pondok Aren",
+          "postalCodes": ["15220", "15221", "15222", "15223", "15224", "15225", "15226", "15227", "15228", "15229"]
+        },
+        {
+          "code": "36.74.04",
+          "name": "Ciputat",
+          "postalCodes": ["15411", "15413", "15414"]
+        },
+        {
+          "code": "36.74.05",
+          "name": "Ciputat Timur",
+          "postalCodes": ["15412", "15419"]
+        },
+        {
+          "code": "36.74.06",
+          "name": "Pamulang",
+          "postalCodes": ["15415", "15416", "15417", "15418"]
+        },
+        {
+          "code": "36.74.07",
+          "name": "Setu",
+          "postalCodes": ["15312", "15313", "15314", "15315"]
+        }
+      ]
+    }
+  ]
+}

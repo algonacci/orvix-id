@@ -81,6 +81,7 @@ Sumber title/description/OG: **`scripts/seo-metadata.mjs`**. Semua title ≤60 k
 | `/api-store/npwp-ocr` | api ocr npwp | `og/banner_api-store.webp` |
 | `/api-store/cv-extractor` | api cv parser | `og/banner_api-store.webp` |
 | `/api-store/regional-indonesia` | api data wilayah indonesia | `og/banner_api-store.webp` |
+| `/wilayah`, `/wilayah/<provinsi>`, `/wilayah/<provinsi>/<kab-kota>` | daftar wilayah indonesia; kode wilayah; kode pos | `og/banner_api-store.webp` |
 | `/api-store/schools-indonesia` | api data sekolah indonesia | `og/banner_api-store.webp` |
 | `/api-store/national-holidays` | api hari libur nasional | `og/banner_api-store.webp` |
 | `/api-store/bmkg-indonesia` | api bmkg indonesia | `og/banner_api-store.webp` |

@@ -1,0 +1,1288 @@
+{
+  "code": "18",
+  "name": "Lampung",
+  "slug": "lampung",
+  "capital": "Bandar Lampung",
+  "regencies": [
+    {
+      "code": "18.01",
+      "name": "Kabupaten Lampung Selatan",
+      "slug": "kabupaten-lampung-selatan",
+      "type": "kabupaten",
+      "capital": "Kalianda",
+      "districts": [
+        {
+          "code": "18.01.04",
+          "name": "Natar",
+          "postalCodes": ["35362"]
+        },
+        {
+          "code": "18.01.05",
+          "name": "Tanjung Bintang",
+          "postalCodes": ["35361"]
+        },
+        {
+          "code": "18.01.06",
+          "name": "Kalianda",
+          "postalCodes": ["35551"]
+        },
+        {
+          "code": "18.01.07",
+          "name": "Sidomulyo",
+          "postalCodes": ["35352"]
+        },
+        {
+          "code": "18.01.08",
+          "name": "Katibung",
+          "postalCodes": ["35452"]
+        },
+        {
+          "code": "18.01.09",
+          "name": "Penengahan",
+          "postalCodes": ["35593"]
+        },
+        {
+          "code": "18.01.10",
+          "name": "Palas",
+          "postalCodes": ["35594"]
+        },
+        {
+          "code": "18.01.13",
+          "name": "Jati Agung",
+          "postalCodes": ["35365"]
+        },
+        {
+          "code": "18.01.14",
+          "name": "Ketapang",
+          "postalCodes": ["35596"]
+        },
+        {
+          "code": "18.01.15",
+          "name": "Sragi",
+          "postalCodes": ["35597"]
+        },
+        {
+          "code": "18.01.16",
+          "name": "Raja Basa",
+          "postalCodes": ["35552"]
+        },
+        {
+          "code": "18.01.17",
+          "name": "Candipuro",
+          "postalCodes": ["35356"]
+        },
+        {
+          "code": "18.01.18",
+          "name": "Merbau Mataram",
+          "postalCodes": ["35357"]
+        },
+        {
+          "code": "18.01.21",
+          "name": "Bakauheni",
+          "postalCodes": ["35592"]
+        },
+        {
+          "code": "18.01.22",
+          "name": "Tanjung Sari",
+          "postalCodes": ["35360"]
+        },
+        {
+          "code": "18.01.23",
+          "name": "Way Sulan",
+          "postalCodes": ["35456"]
+        },
+        {
+          "code": "18.01.24",
+          "name": "Way Panji",
+          "postalCodes": ["35354"]
+        }
+      ]
+    },
+    {
+      "code": "18.02",
+      "name": "Kabupaten Lampung Tengah",
+      "slug": "kabupaten-lampung-tengah",
+      "type": "kabupaten",
+      "capital": "Gunung Sugih",
+      "districts": [
+        {
+          "code": "18.02.01",
+          "name": "Kalirejo",
+          "postalCodes": ["34174"]
+        },
+        {
+          "code": "18.02.02",
+          "name": "Bangun Rejo",
+          "postalCodes": ["34173"]
+        },
+        {
+          "code": "18.02.03",
+          "name": "Padang Ratu",
+          "postalCodes": ["34175"]
+        },
+        {
+          "code": "18.02.04",
+          "name": "Gunung Sugih",
+          "postalCodes": ["34165"]
+        },
+        {
+          "code": "18.02.05",
+          "name": "Trimurjo",
+          "postalCodes": ["34171", "34172"]
+        },
+        {
+          "code": "18.02.06",
+          "name": "Punggur",
+          "postalCodes": ["34152"]
+        },
+        {
+          "code": "18.02.07",
+          "name": "Terbanggi Besar",
+          "postalCodes": ["34163"]
+        },
+        {
+          "code": "18.02.08",
+          "name": "Seputih Raman",
+          "postalCodes": ["34155"]
+        },
+        {
+          "code": "18.02.09",
+          "name": "Rumbia",
+          "postalCodes": ["34154"]
+        },
+        {
+          "code": "18.02.10",
+          "name": "Seputih Banyak",
+          "postalCodes": ["34156"]
+        },
+        {
+          "code": "18.02.11",
+          "name": "Seputih Mataram",
+          "postalCodes": ["34164"]
+        },
+        {
+          "code": "18.02.12",
+          "name": "Seputih Surabaya",
+          "postalCodes": ["34158"]
+        },
+        {
+          "code": "18.02.13",
+          "name": "Terusan Nunyai",
+          "postalCodes": ["34167"]
+        },
+        {
+          "code": "18.02.14",
+          "name": "Bumi Ratu Nuban",
+          "postalCodes": ["34160"]
+        },
+        {
+          "code": "18.02.15",
+          "name": "Bekri",
+          "postalCodes": ["34162"]
+        },
+        {
+          "code": "18.02.16",
+          "name": "Seputih Agung",
+          "postalCodes": ["34166"]
+        },
+        {
+          "code": "18.02.17",
+          "name": "Way Pengubuan",
+          "postalCodes": []
+        },
+        {
+          "code": "18.02.18",
+          "name": "Bandar Mataram",
+          "postalCodes": ["34169"]
+        },
+        {
+          "code": "18.02.19",
+          "name": "Pubian",
+          "postalCodes": ["34176"]
+        },
+        {
+          "code": "18.02.20",
+          "name": "Selagai Lingga",
+          "postalCodes": ["34177"]
+        },
+        {
+          "code": "18.02.21",
+          "name": "Anak Tuha",
+          "postalCodes": ["34161"]
+        },
+        {
+          "code": "18.02.22",
+          "name": "Sendang Agung",
+          "postalCodes": ["34178"]
+        },
+        {
+          "code": "18.02.23",
+          "name": "Kota Gajah",
+          "postalCodes": ["34153"]
+        },
+        {
+          "code": "18.02.24",
+          "name": "Bumi Nabung",
+          "postalCodes": ["34168"]
+        },
+        {
+          "code": "18.02.25",
+          "name": "Way Seputih",
+          "postalCodes": ["34179"]
+        },
+        {
+          "code": "18.02.26",
+          "name": "Bandar Surabaya",
+          "postalCodes": ["34159"]
+        },
+        {
+          "code": "18.02.27",
+          "name": "Anak Ratu Aji",
+          "postalCodes": ["35513"]
+        },
+        {
+          "code": "18.02.28",
+          "name": "Putra Rumbia",
+          "postalCodes": ["34157"]
+        }
+      ]
+    },
+    {
+      "code": "18.03",
+      "name": "Kabupaten Lampung Utara",
+      "slug": "kabupaten-lampung-utara",
+      "type": "kabupaten",
+      "capital": "Kotabumi",
+      "districts": [
+        {
+          "code": "18.03.01",
+          "name": "Bukit Kemuning",
+          "postalCodes": ["34564"]
+        },
+        {
+          "code": "18.03.02",
+          "name": "Kotabumi",
+          "postalCodes": ["34511", "34514", "34515", "34516", "34517", "34518"]
+        },
+        {
+          "code": "18.03.03",
+          "name": "Sungkai Selatan",
+          "postalCodes": ["34554"]
+        },
+        {
+          "code": "18.03.04",
+          "name": "Tanjung Raja",
+          "postalCodes": ["34557"]
+        },
+        {
+          "code": "18.03.05",
+          "name": "Abung Timur",
+          "postalCodes": ["34583"]
+        },
+        {
+          "code": "18.03.06",
+          "name": "Abung Barat",
+          "postalCodes": ["34558"]
+        },
+        {
+          "code": "18.03.07",
+          "name": "Abung Selatan",
+          "postalCodes": ["34581"]
+        },
+        {
+          "code": "18.03.08",
+          "name": "Sungkai Utara",
+          "postalCodes": ["34563"]
+        },
+        {
+          "code": "18.03.09",
+          "name": "Kotabumi Utara",
+          "postalCodes": ["34511"]
+        },
+        {
+          "code": "18.03.10",
+          "name": "Kotabumi Selatan",
+          "postalCodes": ["34511", "34513", "34519"]
+        },
+        {
+          "code": "18.03.11",
+          "name": "Abung Tengah",
+          "postalCodes": ["34584"]
+        },
+        {
+          "code": "18.03.12",
+          "name": "Abung Tinggi",
+          "postalCodes": ["34556"]
+        },
+        {
+          "code": "18.03.13",
+          "name": "Abung Semuli",
+          "postalCodes": ["34580"]
+        },
+        {
+          "code": "18.03.14",
+          "name": "Abung Surakarta",
+          "postalCodes": ["34585"]
+        },
+        {
+          "code": "18.03.15",
+          "name": "Muara Sungkai",
+          "postalCodes": ["34559"]
+        },
+        {
+          "code": "18.03.16",
+          "name": "Bunga Mayang",
+          "postalCodes": ["34555"]
+        },
+        {
+          "code": "18.03.17",
+          "name": "Hulu Sungkai",
+          "postalCodes": ["34561"]
+        },
+        {
+          "code": "18.03.18",
+          "name": "Sungkai Tengah",
+          "postalCodes": ["34562"]
+        },
+        {
+          "code": "18.03.19",
+          "name": "Abung Pekurun",
+          "postalCodes": ["34582"]
+        },
+        {
+          "code": "18.03.20",
+          "name": "Sungkai Jaya",
+          "postalCodes": ["34553"]
+        },
+        {
+          "code": "18.03.21",
+          "name": "Sungkai Barat",
+          "postalCodes": ["34552"]
+        },
+        {
+          "code": "18.03.22",
+          "name": "Abung Kunang",
+          "postalCodes": ["34565"]
+        },
+        {
+          "code": "18.03.23",
+          "name": "Blambangan Pagar",
+          "postalCodes": ["34586"]
+        }
+      ]
+    },
+    {
+      "code": "18.04",
+      "name": "Kabupaten Lampung Barat",
+      "slug": "kabupaten-lampung-barat",
+      "type": "kabupaten",
+      "capital": "Liwa",
+      "districts": [
+        {
+          "code": "18.04.04",
+          "name": "Balik Bukit",
+          "postalCodes": ["34811", "34812", "34813", "34814", "34815", "34816", "34817", "34818"]
+        },
+        {
+          "code": "18.04.05",
+          "name": "Sumber Jaya",
+          "postalCodes": ["34870"]
+        },
+        {
+          "code": "18.04.06",
+          "name": "Belalau",
+          "postalCodes": ["34873"]
+        },
+        {
+          "code": "18.04.07",
+          "name": "Way Tenong",
+          "postalCodes": ["34884"]
+        },
+        {
+          "code": "18.04.08",
+          "name": "Sekincau",
+          "postalCodes": ["34886"]
+        },
+        {
+          "code": "18.04.09",
+          "name": "Suoh",
+          "postalCodes": ["34880"]
+        },
+        {
+          "code": "18.04.10",
+          "name": "Batu Brak",
+          "postalCodes": ["34881"]
+        },
+        {
+          "code": "18.04.11",
+          "name": "Sukau",
+          "postalCodes": ["34868"]
+        },
+        {
+          "code": "18.04.15",
+          "name": "Gedung Surian",
+          "postalCodes": ["34871"]
+        },
+        {
+          "code": "18.04.18",
+          "name": "Kebun Tebu",
+          "postalCodes": ["34867"]
+        },
+        {
+          "code": "18.04.19",
+          "name": "Air Hitam",
+          "postalCodes": ["34866"]
+        },
+        {
+          "code": "18.04.20",
+          "name": "Pagar Dewa",
+          "postalCodes": ["34885"]
+        },
+        {
+          "code": "18.04.21",
+          "name": "Batu Ketulis",
+          "postalCodes": ["34872"]
+        },
+        {
+          "code": "18.04.22",
+          "name": "Lumbok Seminung",
+          "postalCodes": ["34879"]
+        },
+        {
+          "code": "18.04.23",
+          "name": "Bandar Negeri Suoh",
+          "postalCodes": ["34882"]
+        }
+      ]
+    },
+    {
+      "code": "18.05",
+      "name": "Kabupaten Tulang Bawang",
+      "slug": "kabupaten-tulang-bawang",
+      "type": "kabupaten",
+      "capital": "Menggala",
+      "districts": [
+        {
+          "code": "18.05.02",
+          "name": "Menggala",
+          "postalCodes": ["34611", "34613", "34614"]
+        },
+        {
+          "code": "18.05.06",
+          "name": "Gedung Aji",
+          "postalCodes": ["34681"]
+        },
+        {
+          "code": "18.05.08",
+          "name": "Banjar Agung",
+          "postalCodes": ["34682"]
+        },
+        {
+          "code": "18.05.11",
+          "name": "Gedung Meneng",
+          "postalCodes": ["34597"]
+        },
+        {
+          "code": "18.05.12",
+          "name": "Rawa Jitu Selatan",
+          "postalCodes": ["34591"]
+        },
+        {
+          "code": "18.05.13",
+          "name": "Penawar Tama",
+          "postalCodes": ["34593"]
+        },
+        {
+          "code": "18.05.18",
+          "name": "Rawa Jitu Timur",
+          "postalCodes": ["34590"]
+        },
+        {
+          "code": "18.05.20",
+          "name": "Banjar Margo",
+          "postalCodes": ["34684"]
+        },
+        {
+          "code": "18.05.22",
+          "name": "Rawa Pitu",
+          "postalCodes": ["34594"]
+        },
+        {
+          "code": "18.05.23",
+          "name": "Penawar Aji",
+          "postalCodes": ["34592"]
+        },
+        {
+          "code": "18.05.25",
+          "name": "Dente Teladas",
+          "postalCodes": ["34596"]
+        },
+        {
+          "code": "18.05.26",
+          "name": "Meraksa Aji",
+          "postalCodes": ["34680"]
+        },
+        {
+          "code": "18.05.27",
+          "name": "Gedung Aji Baru",
+          "postalCodes": ["34595"]
+        },
+        {
+          "code": "18.05.29",
+          "name": "Banjar Baru",
+          "postalCodes": ["34685"]
+        },
+        {
+          "code": "18.05.30",
+          "name": "Menggala Timur",
+          "postalCodes": ["34615", "34616", "34617", "34618", "34619"]
+        }
+      ]
+    },
+    {
+      "code": "18.06",
+      "name": "Kabupaten Tanggamus",
+      "slug": "kabupaten-tanggamus",
+      "type": "kabupaten",
+      "capital": "Kota Agung",
+      "districts": [
+        {
+          "code": "18.06.01",
+          "name": "Kota Agung",
+          "postalCodes": ["35381"]
+        },
+        {
+          "code": "18.06.02",
+          "name": "Talang Padang",
+          "postalCodes": ["35377"]
+        },
+        {
+          "code": "18.06.03",
+          "name": "Wonosobo",
+          "postalCodes": ["35685"]
+        },
+        {
+          "code": "18.06.04",
+          "name": "Pulau Panggung",
+          "postalCodes": ["35678"]
+        },
+        {
+          "code": "18.06.09",
+          "name": "Cukuh Balak",
+          "postalCodes": ["35683"]
+        },
+        {
+          "code": "18.06.11",
+          "name": "Pugung",
+          "postalCodes": ["35675"]
+        },
+        {
+          "code": "18.06.12",
+          "name": "Semaka",
+          "postalCodes": ["35386"]
+        },
+        {
+          "code": "18.06.13",
+          "name": "Sumberejo",
+          "postalCodes": []
+        },
+        {
+          "code": "18.06.15",
+          "name": "Ulu Belu",
+          "postalCodes": ["35387"]
+        },
+        {
+          "code": "18.06.16",
+          "name": "Pematang Sawa",
+          "postalCodes": ["35382"]
+        },
+        {
+          "code": "18.06.17",
+          "name": "Kelumbayan",
+          "postalCodes": []
+        },
+        {
+          "code": "18.06.18",
+          "name": "Kota Agung Barat",
+          "postalCodes": ["35384"]
+        },
+        {
+          "code": "18.06.19",
+          "name": "Kota Agung Timur",
+          "postalCodes": ["35383"]
+        },
+        {
+          "code": "18.06.20",
+          "name": "Gisting",
+          "postalCodes": ["35378"]
+        },
+        {
+          "code": "18.06.21",
+          "name": "Gunung Alip",
+          "postalCodes": ["35379"]
+        },
+        {
+          "code": "18.06.24",
+          "name": "Limau",
+          "postalCodes": ["35613"]
+        },
+        {
+          "code": "18.06.25",
+          "name": "Bandar Negeri Semuong",
+          "postalCodes": ["35686"]
+        },
+        {
+          "code": "18.06.26",
+          "name": "Air Naningan",
+          "postalCodes": ["35679"]
+        },
+        {
+          "code": "18.06.27",
+          "name": "Bulok",
+          "postalCodes": ["35682"]
+        },
+        {
+          "code": "18.06.28",
+          "name": "Kelumbayan Barat",
+          "postalCodes": []
+        }
+      ]
+    },
+    {
+      "code": "18.07",
+      "name": "Kabupaten Lampung Timur",
+      "slug": "kabupaten-lampung-timur",
+      "type": "kabupaten",
+      "capital": "Sukadana",
+      "districts": [
+        {
+          "code": "18.07.01",
+          "name": "Sukadana",
+          "postalCodes": ["34194"]
+        },
+        {
+          "code": "18.07.02",
+          "name": "Labuhan Maringgai",
+          "postalCodes": ["34198"]
+        },
+        {
+          "code": "18.07.03",
+          "name": "Jabung",
+          "postalCodes": ["34384"]
+        },
+        {
+          "code": "18.07.04",
+          "name": "Pekalongan",
+          "postalCodes": ["34391"]
+        },
+        {
+          "code": "18.07.05",
+          "name": "Sekampung",
+          "postalCodes": ["34382"]
+        },
+        {
+          "code": "18.07.06",
+          "name": "Batanghari",
+          "postalCodes": ["34381"]
+        },
+        {
+          "code": "18.07.07",
+          "name": "Way Jepara",
+          "postalCodes": ["34396"]
+        },
+        {
+          "code": "18.07.08",
+          "name": "Purbolinggo",
+          "postalCodes": ["34192"]
+        },
+        {
+          "code": "18.07.09",
+          "name": "Raman Utara",
+          "postalCodes": ["34371"]
+        },
+        {
+          "code": "18.07.10",
+          "name": "Metro Kibang",
+          "postalCodes": ["34331", "34332", "34333", "34335"]
+        },
+        {
+          "code": "18.07.11",
+          "name": "Marga Tiga",
+          "postalCodes": ["34386"]
+        },
+        {
+          "code": "18.07.12",
+          "name": "Sekampung Udik",
+          "postalCodes": ["34385"]
+        },
+        {
+          "code": "18.07.13",
+          "name": "Batanghari Nuban",
+          "postalCodes": ["34372"]
+        },
+        {
+          "code": "18.07.14",
+          "name": "Bumi Agung",
+          "postalCodes": ["34182"]
+        },
+        {
+          "code": "18.07.15",
+          "name": "Bandar Sribhawono",
+          "postalCodes": ["34389"]
+        },
+        {
+          "code": "18.07.16",
+          "name": "Mataram Baru",
+          "postalCodes": ["34199"]
+        },
+        {
+          "code": "18.07.17",
+          "name": "Melinting",
+          "postalCodes": ["34377"]
+        },
+        {
+          "code": "18.07.18",
+          "name": "Gunung Pelindung",
+          "postalCodes": ["34388"]
+        },
+        {
+          "code": "18.07.19",
+          "name": "Pasir Sakti",
+          "postalCodes": ["34387"]
+        },
+        {
+          "code": "18.07.20",
+          "name": "Waway Karya",
+          "postalCodes": ["34376"]
+        },
+        {
+          "code": "18.07.21",
+          "name": "Labuhan Ratu",
+          "postalCodes": ["34375"]
+        },
+        {
+          "code": "18.07.22",
+          "name": "Braja Selebah",
+          "postalCodes": ["34196"]
+        },
+        {
+          "code": "18.07.23",
+          "name": "Way Bungur",
+          "postalCodes": ["34373"]
+        },
+        {
+          "code": "18.07.24",
+          "name": "Marga Sekampung",
+          "postalCodes": ["34383"]
+        }
+      ]
+    },
+    {
+      "code": "18.08",
+      "name": "Kabupaten Way Kanan",
+      "slug": "kabupaten-way-kanan",
+      "type": "kabupaten",
+      "capital": "Blambangan Umpu",
+      "districts": [
+        {
+          "code": "18.08.01",
+          "name": "Blambangan Umpu",
+          "postalCodes": ["34764"]
+        },
+        {
+          "code": "18.08.02",
+          "name": "Kasui",
+          "postalCodes": ["34765"]
+        },
+        {
+          "code": "18.08.03",
+          "name": "Banjit",
+          "postalCodes": ["34766"]
+        },
+        {
+          "code": "18.08.04",
+          "name": "Baradatu",
+          "postalCodes": ["34761"]
+        },
+        {
+          "code": "18.08.05",
+          "name": "Bahuga",
+          "postalCodes": ["34763"]
+        },
+        {
+          "code": "18.08.06",
+          "name": "Pakuan Ratu",
+          "postalCodes": ["34762"]
+        },
+        {
+          "code": "18.08.07",
+          "name": "Negeri Agung",
+          "postalCodes": ["34773"]
+        },
+        {
+          "code": "18.08.08",
+          "name": "Way Tuba",
+          "postalCodes": ["34772"]
+        },
+        {
+          "code": "18.08.09",
+          "name": "Rebang Tangkas",
+          "postalCodes": ["34771"]
+        },
+        {
+          "code": "18.08.10",
+          "name": "Gunung Labuhan",
+          "postalCodes": ["34768"]
+        },
+        {
+          "code": "18.08.11",
+          "name": "Negara Batin",
+          "postalCodes": ["34769"]
+        },
+        {
+          "code": "18.08.12",
+          "name": "Negeri Besar",
+          "postalCodes": ["34774"]
+        },
+        {
+          "code": "18.08.13",
+          "name": "Buay Bahuga",
+          "postalCodes": ["34767"]
+        },
+        {
+          "code": "18.08.14",
+          "name": "Bumi Agung",
+          "postalCodes": ["34760"]
+        },
+        {
+          "code": "18.08.15",
+          "name": "Umpu Semenguk",
+          "postalCodes": ["34764"]
+        }
+      ]
+    },
+    {
+      "code": "18.09",
+      "name": "Kabupaten Pesawaran",
+      "slug": "kabupaten-pesawaran",
+      "type": "kabupaten",
+      "capital": "Gedong Tataan",
+      "districts": [
+        {
+          "code": "18.09.01",
+          "name": "Gedong Tataan",
+          "postalCodes": ["35366"]
+        },
+        {
+          "code": "18.09.02",
+          "name": "Negeri Katon",
+          "postalCodes": ["35353"]
+        },
+        {
+          "code": "18.09.03",
+          "name": "Tegineneng",
+          "postalCodes": ["35363"]
+        },
+        {
+          "code": "18.09.04",
+          "name": "Way Lima",
+          "postalCodes": ["35367"]
+        },
+        {
+          "code": "18.09.05",
+          "name": "Padang Cermin",
+          "postalCodes": ["35451"]
+        },
+        {
+          "code": "18.09.06",
+          "name": "Punduh Pidada",
+          "postalCodes": ["35454"]
+        },
+        {
+          "code": "18.09.07",
+          "name": "Kedondong",
+          "postalCodes": ["35368"]
+        },
+        {
+          "code": "18.09.08",
+          "name": "Marga Punduh",
+          "postalCodes": ["35453"]
+        },
+        {
+          "code": "18.09.09",
+          "name": "Way Khilau",
+          "postalCodes": ["35368", "35369"]
+        },
+        {
+          "code": "18.09.10",
+          "name": "Teluk Pandan",
+          "postalCodes": ["35450"]
+        },
+        {
+          "code": "18.09.11",
+          "name": "Way Ratai",
+          "postalCodes": ["35455"]
+        }
+      ]
+    },
+    {
+      "code": "18.10",
+      "name": "Kabupaten Pringsewu",
+      "slug": "kabupaten-pringsewu",
+      "type": "kabupaten",
+      "capital": "Pringsewu",
+      "districts": [
+        {
+          "code": "18.10.01",
+          "name": "Pringsewu",
+          "postalCodes": ["35371"]
+        },
+        {
+          "code": "18.10.02",
+          "name": "Gading Rejo",
+          "postalCodes": ["35372"]
+        },
+        {
+          "code": "18.10.03",
+          "name": "Ambarawa",
+          "postalCodes": ["35376"]
+        },
+        {
+          "code": "18.10.04",
+          "name": "Pardasuka",
+          "postalCodes": ["35681"]
+        },
+        {
+          "code": "18.10.05",
+          "name": "Pagelaran",
+          "postalCodes": ["35375"]
+        },
+        {
+          "code": "18.10.06",
+          "name": "Banyumas",
+          "postalCodes": ["35373"]
+        },
+        {
+          "code": "18.10.07",
+          "name": "Adiluwih",
+          "postalCodes": ["35674"]
+        },
+        {
+          "code": "18.10.08",
+          "name": "Sukoharjo",
+          "postalCodes": ["35673"]
+        },
+        {
+          "code": "18.10.09",
+          "name": "Pagelaran Utara",
+          "postalCodes": ["35370"]
+        }
+      ]
+    },
+    {
+      "code": "18.11",
+      "name": "Kabupaten Mesuji",
+      "slug": "kabupaten-mesuji",
+      "type": "kabupaten",
+      "capital": "Mesuji",
+      "districts": [
+        {
+          "code": "18.11.01",
+          "name": "Mesuji",
+          "postalCodes": ["34697"]
+        },
+        {
+          "code": "18.11.02",
+          "name": "Mesuji Timur",
+          "postalCodes": ["34695"]
+        },
+        {
+          "code": "18.11.03",
+          "name": "Rawa Jitu Utara",
+          "postalCodes": ["34696"]
+        },
+        {
+          "code": "18.11.04",
+          "name": "Way Serdang",
+          "postalCodes": ["34694"]
+        },
+        {
+          "code": "18.11.05",
+          "name": "Simpang Pematang",
+          "postalCodes": ["34699"]
+        },
+        {
+          "code": "18.11.06",
+          "name": "Panca Jaya",
+          "postalCodes": ["34698"]
+        },
+        {
+          "code": "18.11.07",
+          "name": "Tanjung Raya",
+          "postalCodes": ["34692"]
+        }
+      ]
+    },
+    {
+      "code": "18.12",
+      "name": "Kabupaten Tulang Bawang Barat",
+      "slug": "kabupaten-tulang-bawang-barat",
+      "type": "kabupaten",
+      "capital": "Tulang Bawang Tengah",
+      "districts": [
+        {
+          "code": "18.12.01",
+          "name": "Tulang Bawang Tengah",
+          "postalCodes": ["34793"]
+        },
+        {
+          "code": "18.12.02",
+          "name": "Tumijajar",
+          "postalCodes": ["34794"]
+        },
+        {
+          "code": "18.12.03",
+          "name": "Tulang Bawang Udik",
+          "postalCodes": ["34791"]
+        },
+        {
+          "code": "18.12.04",
+          "name": "Gunung Terang",
+          "postalCodes": ["34784"]
+        },
+        {
+          "code": "18.12.05",
+          "name": "Gunung Agung",
+          "postalCodes": ["34783"]
+        },
+        {
+          "code": "18.12.06",
+          "name": "Way Kenanga",
+          "postalCodes": ["34788"]
+        },
+        {
+          "code": "18.12.07",
+          "name": "Lambu Kibang",
+          "postalCodes": ["34787"]
+        },
+        {
+          "code": "18.12.08",
+          "name": "Pagar Dewa",
+          "postalCodes": ["34792"]
+        },
+        {
+          "code": "18.12.09",
+          "name": "Batu Putih",
+          "postalCodes": ["34785"]
+        }
+      ]
+    },
+    {
+      "code": "18.13",
+      "name": "Kabupaten Pesisir Barat",
+      "slug": "kabupaten-pesisir-barat",
+      "type": "kabupaten",
+      "capital": "Krui",
+      "districts": [
+        {
+          "code": "18.13.01",
+          "name": "Pesisir Tengah",
+          "postalCodes": ["34894"]
+        },
+        {
+          "code": "18.13.02",
+          "name": "Pesisir Selatan",
+          "postalCodes": ["34875"]
+        },
+        {
+          "code": "18.13.03",
+          "name": "Lemong",
+          "postalCodes": ["34877", "34883"]
+        },
+        {
+          "code": "18.13.04",
+          "name": "Pesisir Utara",
+          "postalCodes": ["34876"]
+        },
+        {
+          "code": "18.13.05",
+          "name": "Karya Penggawa",
+          "postalCodes": ["34878"]
+        },
+        {
+          "code": "18.13.06",
+          "name": "Pulau Pisang",
+          "postalCodes": ["34896"]
+        },
+        {
+          "code": "18.13.07",
+          "name": "Way Krui",
+          "postalCodes": ["34898"]
+        },
+        {
+          "code": "18.13.08",
+          "name": "Krui Selatan",
+          "postalCodes": ["34874"]
+        },
+        {
+          "code": "18.13.09",
+          "name": "Ngambur",
+          "postalCodes": ["34883"]
+        },
+        {
+          "code": "18.13.10",
+          "name": "Ngaras",
+          "postalCodes": ["34888"]
+        },
+        {
+          "code": "18.13.11",
+          "name": "Bangkunat",
+          "postalCodes": ["34887"]
+        }
+      ]
+    },
+    {
+      "code": "18.71",
+      "name": "Kota Bandar Lampung",
+      "slug": "kota-bandar-lampung",
+      "type": "kota",
+      "capital": "Bandar Lampung",
+      "districts": [
+        {
+          "code": "18.71.01",
+          "name": "Kedaton",
+          "postalCodes": ["35112", "35141", "35146", "35147", "35148"]
+        },
+        {
+          "code": "18.71.02",
+          "name": "Sukarame",
+          "postalCodes": ["35131"]
+        },
+        {
+          "code": "18.71.03",
+          "name": "Tanjungkarang Barat",
+          "postalCodes": ["35151", "35152", "35155", "35156", "35159"]
+        },
+        {
+          "code": "18.71.04",
+          "name": "Panjang",
+          "postalCodes": ["35241", "35242", "35243", "35244", "35245", "35246"]
+        },
+        {
+          "code": "18.71.05",
+          "name": "Tanjungkarang Timur",
+          "postalCodes": ["35121", "35124", "35125", "35126"]
+        },
+        {
+          "code": "18.71.06",
+          "name": "Tanjungkarang Pusat",
+          "postalCodes": ["35111", "35113", "35115", "35116", "35119"]
+        },
+        {
+          "code": "18.71.07",
+          "name": "Telukbetung Selatan",
+          "postalCodes": ["35211", "35215", "35221", "35222", "35223", "35229"]
+        },
+        {
+          "code": "18.71.08",
+          "name": "Telukbetung Barat",
+          "postalCodes": ["35232", "35233", "35234", "35238", "35239"]
+        },
+        {
+          "code": "18.71.09",
+          "name": "Telukbetung Utara",
+          "postalCodes": ["35211", "35212", "35214", "35215"]
+        },
+        {
+          "code": "18.71.10",
+          "name": "Rajabasa",
+          "postalCodes": ["35144", "35145"]
+        },
+        {
+          "code": "18.71.11",
+          "name": "Tanjung Senang",
+          "postalCodes": ["35141", "35142", "35143"]
+        },
+        {
+          "code": "18.71.12",
+          "name": "Sukabumi",
+          "postalCodes": ["35122", "35132", "35134", "35244", "35245"]
+        },
+        {
+          "code": "18.71.13",
+          "name": "Kemiling",
+          "postalCodes": ["35153", "35158"]
+        },
+        {
+          "code": "18.71.14",
+          "name": "Labuhan Ratu",
+          "postalCodes": ["35142", "35148", "35149"]
+        },
+        {
+          "code": "18.71.15",
+          "name": "Way Halim",
+          "postalCodes": ["35123", "35132", "35135", "35136", "35141"]
+        },
+        {
+          "code": "18.71.16",
+          "name": "Langkapura",
+          "postalCodes": ["35152", "35154", "35155", "35157"]
+        },
+        {
+          "code": "18.71.17",
+          "name": "Enggal",
+          "postalCodes": ["35111", "35117", "35118", "35127", "35213"]
+        },
+        {
+          "code": "18.71.18",
+          "name": "Kedamaian",
+          "postalCodes": ["35122", "35128", "35129", "35132", "35133"]
+        },
+        {
+          "code": "18.71.19",
+          "name": "Telukbetung Timur",
+          "postalCodes": ["35231", "35235", "35236", "35237"]
+        },
+        {
+          "code": "18.71.20",
+          "name": "Bumi Waras",
+          "postalCodes": ["35224", "35225", "35226", "35227", "35228"]
+        }
+      ]
+    },
+    {
+      "code": "18.72",
+      "name": "Kota Metro",
+      "slug": "kota-metro",
+      "type": "kota",
+      "capital": "Metro",
+      "districts": [
+        {
+          "code": "18.72.01",
+          "name": "Metro Pusat",
+          "postalCodes": ["34111", "34113"]
+        },
+        {
+          "code": "18.72.02",
+          "name": "Metro Utara",
+          "postalCodes": ["34117", "34118", "34119"]
+        },
+        {
+          "code": "18.72.03",
+          "name": "Metro Barat",
+          "postalCodes": ["34114", "34125"]
+        },
+        {
+          "code": "18.72.04",
+          "name": "Metro Timur",
+          "postalCodes": ["34111", "34112", "34124"]
+        },
+        {
+          "code": "18.72.05",
+          "name": "Metro Selatan",
+          "postalCodes": ["34119", "34121", "34122", "34123"]
+        }
+      ]
+    }
+  ]
+}

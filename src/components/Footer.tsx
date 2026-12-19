@@ -19,6 +19,7 @@ const Footer = () => (
           <p className="section-eyebrow text-text-muted">Navigasi</p>
           <div className="mt-4 space-y-2 text-sm">
             {navigation.items.filter((item) => item.path !== "/").map((item) => <Link key={item.path} to={item.path} className="block text-text-secondary transition hover:text-foreground">{item.label}</Link>)}
+            <Link to="/wilayah" className="block text-text-secondary transition hover:text-foreground">Wilayah Indonesia</Link>
           </div>
         </div>
         <div>

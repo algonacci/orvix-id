@@ -1,0 +1,905 @@
+{
+  "code": "63",
+  "name": "Kalimantan Selatan",
+  "slug": "kalimantan-selatan",
+  "capital": "Banjarmasin",
+  "regencies": [
+    {
+      "code": "63.01",
+      "name": "Kabupaten Tanah Laut",
+      "slug": "kabupaten-tanah-laut",
+      "type": "kabupaten",
+      "capital": "Pelaihari",
+      "districts": [
+        {
+          "code": "63.01.01",
+          "name": "Takisung",
+          "postalCodes": ["70861"]
+        },
+        {
+          "code": "63.01.02",
+          "name": "Jorong",
+          "postalCodes": ["70881"]
+        },
+        {
+          "code": "63.01.03",
+          "name": "Pelaihari",
+          "postalCodes": ["70812", "70814", "70815"]
+        },
+        {
+          "code": "63.01.04",
+          "name": "Kurau",
+          "postalCodes": ["70851"]
+        },
+        {
+          "code": "63.01.05",
+          "name": "Bati Bati",
+          "postalCodes": ["70852"]
+        },
+        {
+          "code": "63.01.06",
+          "name": "Panyipatan",
+          "postalCodes": ["70871"]
+        },
+        {
+          "code": "63.01.07",
+          "name": "Kintap",
+          "postalCodes": ["70883"]
+        },
+        {
+          "code": "63.01.08",
+          "name": "Tambang Ulang",
+          "postalCodes": ["70854"]
+        },
+        {
+          "code": "63.01.09",
+          "name": "Batu Ampar",
+          "postalCodes": ["70882"]
+        },
+        {
+          "code": "63.01.10",
+          "name": "Bajuin",
+          "postalCodes": ["70815"]
+        },
+        {
+          "code": "63.01.11",
+          "name": "Bumi Makmur",
+          "postalCodes": ["70853"]
+        }
+      ]
+    },
+    {
+      "code": "63.02",
+      "name": "Kabupaten Kotabaru",
+      "slug": "kabupaten-kotabaru",
+      "type": "kabupaten",
+      "capital": "Kotabaru",
+      "districts": [
+        {
+          "code": "63.02.01",
+          "name": "Pulau Sembilan",
+          "postalCodes": ["72181"]
+        },
+        {
+          "code": "63.02.02",
+          "name": "Pulau Laut Barat",
+          "postalCodes": ["72153"]
+        },
+        {
+          "code": "63.02.03",
+          "name": "Pulau Laut Selatan",
+          "postalCodes": ["72157"]
+        },
+        {
+          "code": "63.02.04",
+          "name": "Pulau Laut Timur",
+          "postalCodes": ["72152"]
+        },
+        {
+          "code": "63.02.05",
+          "name": "Pulau Sebuku",
+          "postalCodes": ["72155"]
+        },
+        {
+          "code": "63.02.06",
+          "name": "Pulaulaut Utara",
+          "postalCodes": ["72114", "72116", "72117"]
+        },
+        {
+          "code": "63.02.07",
+          "name": "Kelumpang Selatan",
+          "postalCodes": ["72160"]
+        },
+        {
+          "code": "63.02.08",
+          "name": "Kelumpang Hulu",
+          "postalCodes": ["72162"]
+        },
+        {
+          "code": "63.02.09",
+          "name": "Kelumpang Tengah",
+          "postalCodes": ["72164"]
+        },
+        {
+          "code": "63.02.10",
+          "name": "Kelumpang Utara",
+          "postalCodes": ["72165"]
+        },
+        {
+          "code": "63.02.11",
+          "name": "Pamukan Selatan",
+          "postalCodes": ["72168"]
+        },
+        {
+          "code": "63.02.12",
+          "name": "Sampanahan",
+          "postalCodes": ["72166"]
+        },
+        {
+          "code": "63.02.13",
+          "name": "Pamukan Utara",
+          "postalCodes": ["72169"]
+        },
+        {
+          "code": "63.02.14",
+          "name": "Hampang",
+          "postalCodes": ["72163"]
+        },
+        {
+          "code": "63.02.15",
+          "name": "Sungai Durian",
+          "postalCodes": ["72167"]
+        },
+        {
+          "code": "63.02.16",
+          "name": "Pulau Laut Tengah",
+          "postalCodes": ["72156"]
+        },
+        {
+          "code": "63.02.17",
+          "name": "Kelumpang Hilir",
+          "postalCodes": ["72161"]
+        },
+        {
+          "code": "63.02.18",
+          "name": "Kelumpang Barat",
+          "postalCodes": ["72164", "72167"]
+        },
+        {
+          "code": "63.02.19",
+          "name": "Pamukan Barat",
+          "postalCodes": ["72169"]
+        },
+        {
+          "code": "63.02.20",
+          "name": "Pulau Laut Kepulauan",
+          "postalCodes": ["72154"]
+        },
+        {
+          "code": "63.02.21",
+          "name": "Pulau Laut Tanjung Selayar",
+          "postalCodes": ["72151"]
+        },
+        {
+          "code": "63.02.22",
+          "name": "Pulaulaut Sigam",
+          "postalCodes": ["72111", "72112", "72113", "72114", "72115"]
+        }
+      ]
+    },
+    {
+      "code": "63.03",
+      "name": "Kabupaten Banjar",
+      "slug": "kabupaten-banjar",
+      "type": "kabupaten",
+      "capital": "Martapura",
+      "districts": [
+        {
+          "code": "63.03.01",
+          "name": "Aluh Aluh",
+          "postalCodes": ["70655"]
+        },
+        {
+          "code": "63.03.02",
+          "name": "Kertak Hanyar",
+          "postalCodes": ["70654"]
+        },
+        {
+          "code": "63.03.03",
+          "name": "Gambut",
+          "postalCodes": ["70652"]
+        },
+        {
+          "code": "63.03.04",
+          "name": "Sungai Tabuk",
+          "postalCodes": ["70653"]
+        },
+        {
+          "code": "63.03.05",
+          "name": "Martapura",
+          "postalCodes": ["70611", "70612", "70613", "70614", "70615", "70616", "70617", "70619", "71213"]
+        },
+        {
+          "code": "63.03.06",
+          "name": "Karang Intan",
+          "postalCodes": ["70661"]
+        },
+        {
+          "code": "63.03.07",
+          "name": "Astambul",
+          "postalCodes": ["70670"]
+        },
+        {
+          "code": "63.03.08",
+          "name": "Simpang Empat",
+          "postalCodes": ["70653", "70673"]
+        },
+        {
+          "code": "63.03.09",
+          "name": "Pengaron",
+          "postalCodes": []
+        },
+        {
+          "code": "63.03.10",
+          "name": "Sungai Pinang",
+          "postalCodes": ["70678"]
+        },
+        {
+          "code": "63.03.11",
+          "name": "Aranio",
+          "postalCodes": ["70671"]
+        },
+        {
+          "code": "63.03.12",
+          "name": "Mataraman",
+          "postalCodes": ["70672"]
+        },
+        {
+          "code": "63.03.13",
+          "name": "Beruntung Baru",
+          "postalCodes": ["70656"]
+        },
+        {
+          "code": "63.03.14",
+          "name": "Martapura Barat",
+          "postalCodes": ["70618"]
+        },
+        {
+          "code": "63.03.15",
+          "name": "Martapura Timur",
+          "postalCodes": ["70617"]
+        },
+        {
+          "code": "63.03.16",
+          "name": "Sambung Makmur",
+          "postalCodes": ["70677"]
+        },
+        {
+          "code": "63.03.17",
+          "name": "Paramasan",
+          "postalCodes": ["70675"]
+        },
+        {
+          "code": "63.03.18",
+          "name": "Telaga Bauntung",
+          "postalCodes": ["70673"]
+        },
+        {
+          "code": "63.03.19",
+          "name": "Tatah Makmur",
+          "postalCodes": ["70650"]
+        },
+        {
+          "code": "63.03.20",
+          "name": "Cintapuri Darussalam",
+          "postalCodes": ["70676"]
+        }
+      ]
+    },
+    {
+      "code": "63.04",
+      "name": "Kabupaten Barito Kuala",
+      "slug": "kabupaten-barito-kuala",
+      "type": "kabupaten",
+      "capital": "Marabahan",
+      "districts": [
+        {
+          "code": "63.04.01",
+          "name": "Tabunganen",
+          "postalCodes": ["70567"]
+        },
+        {
+          "code": "63.04.02",
+          "name": "Tamban",
+          "postalCodes": ["70566"]
+        },
+        {
+          "code": "63.04.03",
+          "name": "Anjir Pasar",
+          "postalCodes": ["70565"]
+        },
+        {
+          "code": "63.04.04",
+          "name": "Anjir Muara",
+          "postalCodes": ["70564"]
+        },
+        {
+          "code": "63.04.05",
+          "name": "Alalak",
+          "postalCodes": ["70582"]
+        },
+        {
+          "code": "63.04.06",
+          "name": "Mandastana",
+          "postalCodes": ["70580"]
+        },
+        {
+          "code": "63.04.07",
+          "name": "Rantau Badauh",
+          "postalCodes": ["70561"]
+        },
+        {
+          "code": "63.04.08",
+          "name": "Belawang",
+          "postalCodes": ["70563"]
+        },
+        {
+          "code": "63.04.09",
+          "name": "Cerbon",
+          "postalCodes": ["70571"]
+        },
+        {
+          "code": "63.04.10",
+          "name": "Bakumpai",
+          "postalCodes": ["70512", "70513"]
+        },
+        {
+          "code": "63.04.11",
+          "name": "Kuripan",
+          "postalCodes": ["70552"]
+        },
+        {
+          "code": "63.04.12",
+          "name": "Tabukan",
+          "postalCodes": ["70553"]
+        },
+        {
+          "code": "63.04.13",
+          "name": "Mekarsari",
+          "postalCodes": ["70568"]
+        },
+        {
+          "code": "63.04.14",
+          "name": "Barambai",
+          "postalCodes": ["70562"]
+        },
+        {
+          "code": "63.04.15",
+          "name": "Marabahan",
+          "postalCodes": ["70511", "70513"]
+        },
+        {
+          "code": "63.04.16",
+          "name": "Wanaraya",
+          "postalCodes": ["70560"]
+        },
+        {
+          "code": "63.04.17",
+          "name": "Jejangkit",
+          "postalCodes": ["70581"]
+        }
+      ]
+    },
+    {
+      "code": "63.05",
+      "name": "Kabupaten Tapin",
+      "slug": "kabupaten-tapin",
+      "type": "kabupaten",
+      "capital": "Rantau",
+      "districts": [
+        {
+          "code": "63.05.01",
+          "name": "Binuang",
+          "postalCodes": ["71183"]
+        },
+        {
+          "code": "63.05.02",
+          "name": "Tapin Selatan",
+          "postalCodes": ["71181"]
+        },
+        {
+          "code": "63.05.03",
+          "name": "Tapin Tengah",
+          "postalCodes": ["71161"]
+        },
+        {
+          "code": "63.05.04",
+          "name": "Tapin Utara",
+          "postalCodes": ["71111", "71112", "71113", "71114"]
+        },
+        {
+          "code": "63.05.05",
+          "name": "Candi Laras Selatan",
+          "postalCodes": ["71162"]
+        },
+        {
+          "code": "63.05.06",
+          "name": "Candi Laras Utara",
+          "postalCodes": ["71171"]
+        },
+        {
+          "code": "63.05.07",
+          "name": "Bakarangan",
+          "postalCodes": ["71152"]
+        },
+        {
+          "code": "63.05.08",
+          "name": "Piani",
+          "postalCodes": ["71191"]
+        },
+        {
+          "code": "63.05.09",
+          "name": "Bungur",
+          "postalCodes": ["71153"]
+        },
+        {
+          "code": "63.05.10",
+          "name": "Lokpaikat",
+          "postalCodes": ["71154"]
+        },
+        {
+          "code": "63.05.11",
+          "name": "Salam Babaris",
+          "postalCodes": ["71185"]
+        },
+        {
+          "code": "63.05.12",
+          "name": "Hatungun",
+          "postalCodes": ["71184"]
+        }
+      ]
+    },
+    {
+      "code": "63.06",
+      "name": "Kabupaten Hulu Sungai Selatan",
+      "slug": "kabupaten-hulu-sungai-selatan",
+      "type": "kabupaten",
+      "capital": "Kandangan",
+      "districts": [
+        {
+          "code": "63.06.01",
+          "name": "Sungai Raya",
+          "postalCodes": ["71271"]
+        },
+        {
+          "code": "63.06.02",
+          "name": "Padang Batung",
+          "postalCodes": ["71281"]
+        },
+        {
+          "code": "63.06.03",
+          "name": "Telaga Langsat",
+          "postalCodes": ["71292"]
+        },
+        {
+          "code": "63.06.04",
+          "name": "Angkinang",
+          "postalCodes": ["71291"]
+        },
+        {
+          "code": "63.06.05",
+          "name": "Kandangan",
+          "postalCodes": ["71211", "71213", "71214", "71215", "71216", "71217"]
+        },
+        {
+          "code": "63.06.06",
+          "name": "Simpur",
+          "postalCodes": ["71261"]
+        },
+        {
+          "code": "63.06.07",
+          "name": "Daha Selatan",
+          "postalCodes": ["71251"]
+        },
+        {
+          "code": "63.06.08",
+          "name": "Daha Utara",
+          "postalCodes": ["71253"]
+        },
+        {
+          "code": "63.06.09",
+          "name": "Kalumpang",
+          "postalCodes": ["71262"]
+        },
+        {
+          "code": "63.06.10",
+          "name": "Loksado",
+          "postalCodes": ["71282"]
+        },
+        {
+          "code": "63.06.11",
+          "name": "Daha Barat",
+          "postalCodes": ["71252"]
+        }
+      ]
+    },
+    {
+      "code": "63.07",
+      "name": "Kabupaten Hulu Sungai Tengah",
+      "slug": "kabupaten-hulu-sungai-tengah",
+      "type": "kabupaten",
+      "capital": "Barabai",
+      "districts": [
+        {
+          "code": "63.07.01",
+          "name": "Haruyan",
+          "postalCodes": ["71363"]
+        },
+        {
+          "code": "63.07.02",
+          "name": "Batu Benawa",
+          "postalCodes": ["71371"]
+        },
+        {
+          "code": "63.07.03",
+          "name": "Labuan Amas Selatan",
+          "postalCodes": ["71361"]
+        },
+        {
+          "code": "63.07.04",
+          "name": "Labuan Amas Utara",
+          "postalCodes": ["71362"]
+        },
+        {
+          "code": "63.07.05",
+          "name": "Pandawan",
+          "postalCodes": ["71352"]
+        },
+        {
+          "code": "63.07.06",
+          "name": "Barabai",
+          "postalCodes": ["71311", "71312", "71313", "71314", "71315"]
+        },
+        {
+          "code": "63.07.07",
+          "name": "Batang Alai Selatan",
+          "postalCodes": ["71381"]
+        },
+        {
+          "code": "63.07.08",
+          "name": "Batang Alai Utara",
+          "postalCodes": ["71391"]
+        },
+        {
+          "code": "63.07.09",
+          "name": "Hantakan",
+          "postalCodes": ["71372"]
+        },
+        {
+          "code": "63.07.10",
+          "name": "Batang Alai Timur",
+          "postalCodes": ["71382"]
+        },
+        {
+          "code": "63.07.11",
+          "name": "Limpasu",
+          "postalCodes": ["71392"]
+        }
+      ]
+    },
+    {
+      "code": "63.08",
+      "name": "Kabupaten Hulu Sungai Utara",
+      "slug": "kabupaten-hulu-sungai-utara",
+      "type": "kabupaten",
+      "capital": "Amuntai",
+      "districts": [
+        {
+          "code": "63.08.01",
+          "name": "Danau Panggang",
+          "postalCodes": ["71453"]
+        },
+        {
+          "code": "63.08.02",
+          "name": "Babirik",
+          "postalCodes": ["71454"]
+        },
+        {
+          "code": "63.08.03",
+          "name": "Sungai Pandan",
+          "postalCodes": ["71455"]
+        },
+        {
+          "code": "63.08.04",
+          "name": "Amuntai Selatan",
+          "postalCodes": ["71452"]
+        },
+        {
+          "code": "63.08.05",
+          "name": "Amuntai Tengah",
+          "postalCodes": ["71412", "71413", "71414", "71417", "71418", "71419"]
+        },
+        {
+          "code": "63.08.06",
+          "name": "Amuntai Utara",
+          "postalCodes": ["71471"]
+        },
+        {
+          "code": "63.08.07",
+          "name": "Banjang",
+          "postalCodes": ["71416"]
+        },
+        {
+          "code": "63.08.08",
+          "name": "Haur Gading",
+          "postalCodes": ["71472"]
+        },
+        {
+          "code": "63.08.09",
+          "name": "Paminggir",
+          "postalCodes": ["71451"]
+        },
+        {
+          "code": "63.08.10",
+          "name": "Sungai Tabukan",
+          "postalCodes": ["71456"]
+        }
+      ]
+    },
+    {
+      "code": "63.09",
+      "name": "Kabupaten Tabalong",
+      "slug": "kabupaten-tabalong",
+      "type": "kabupaten",
+      "capital": "Tanjung",
+      "districts": [
+        {
+          "code": "63.09.01",
+          "name": "Banua Lawas",
+          "postalCodes": ["71553", "72167"]
+        },
+        {
+          "code": "63.09.02",
+          "name": "Kelua",
+          "postalCodes": ["71552"]
+        },
+        {
+          "code": "63.09.03",
+          "name": "Tanta",
+          "postalCodes": ["71561"]
+        },
+        {
+          "code": "63.09.04",
+          "name": "Tanjung",
+          "postalCodes": ["71512", "71513", "71514", "71515"]
+        },
+        {
+          "code": "63.09.05",
+          "name": "Haruai",
+          "postalCodes": ["71570"]
+        },
+        {
+          "code": "63.09.06",
+          "name": "Murung Pudak",
+          "postalCodes": ["71571"]
+        },
+        {
+          "code": "63.09.07",
+          "name": "Muara Uya",
+          "postalCodes": ["71573"]
+        },
+        {
+          "code": "63.09.08",
+          "name": "Muara Harus",
+          "postalCodes": ["71555"]
+        },
+        {
+          "code": "63.09.09",
+          "name": "Pugaan",
+          "postalCodes": ["71554"]
+        },
+        {
+          "code": "63.09.10",
+          "name": "Upau",
+          "postalCodes": ["71575"]
+        },
+        {
+          "code": "63.09.11",
+          "name": "Jaro",
+          "postalCodes": ["71574"]
+        },
+        {
+          "code": "63.09.12",
+          "name": "Bintang Ara",
+          "postalCodes": ["71572"]
+        }
+      ]
+    },
+    {
+      "code": "63.10",
+      "name": "Kabupaten Tanah Bumbu",
+      "slug": "kabupaten-tanah-bumbu",
+      "type": "kabupaten",
+      "capital": "Batulicin",
+      "districts": [
+        {
+          "code": "63.10.01",
+          "name": "Batu Licin",
+          "postalCodes": ["72211", "72214", "72215", "72216", "72217", "72218", "72271", "72273"]
+        },
+        {
+          "code": "63.10.02",
+          "name": "Kusan Hilir",
+          "postalCodes": ["72273"]
+        },
+        {
+          "code": "63.10.03",
+          "name": "Sungai Loban",
+          "postalCodes": ["72274"]
+        },
+        {
+          "code": "63.10.04",
+          "name": "Satui",
+          "postalCodes": ["72276"]
+        },
+        {
+          "code": "63.10.05",
+          "name": "Kusan Hulu",
+          "postalCodes": ["72270"]
+        },
+        {
+          "code": "63.10.06",
+          "name": "Simpang Empat",
+          "postalCodes": ["72211", "72212", "72213"]
+        },
+        {
+          "code": "63.10.07",
+          "name": "Karang Bintang",
+          "postalCodes": ["72211", "72213"]
+        },
+        {
+          "code": "63.10.08",
+          "name": "Mantewe",
+          "postalCodes": ["72211"]
+        },
+        {
+          "code": "63.10.09",
+          "name": "Angsana",
+          "postalCodes": ["72275"]
+        },
+        {
+          "code": "63.10.10",
+          "name": "Kuranji",
+          "postalCodes": ["72272", "72274"]
+        },
+        {
+          "code": "63.10.11",
+          "name": "Kusan Tengah",
+          "postalCodes": ["72273"]
+        },
+        {
+          "code": "63.10.12",
+          "name": "Teluk Kepayang",
+          "postalCodes": ["72270"]
+        }
+      ]
+    },
+    {
+      "code": "63.11",
+      "name": "Kabupaten Balangan",
+      "slug": "kabupaten-balangan",
+      "type": "kabupaten",
+      "capital": "Paringin",
+      "districts": [
+        {
+          "code": "63.11.01",
+          "name": "Juai",
+          "postalCodes": ["71665"]
+        },
+        {
+          "code": "63.11.02",
+          "name": "Halong",
+          "postalCodes": ["71666"]
+        },
+        {
+          "code": "63.11.03",
+          "name": "Awayan",
+          "postalCodes": ["71664"]
+        },
+        {
+          "code": "63.11.04",
+          "name": "Batu Mandi",
+          "postalCodes": ["71663"]
+        },
+        {
+          "code": "63.11.05",
+          "name": "Lampihong",
+          "postalCodes": ["71661"]
+        },
+        {
+          "code": "63.11.06",
+          "name": "Paringin",
+          "postalCodes": ["71614", "71616", "71662"]
+        },
+        {
+          "code": "63.11.07",
+          "name": "Paringin Selatan",
+          "postalCodes": ["71617", "71618", "71662"]
+        },
+        {
+          "code": "63.11.08",
+          "name": "Tebing Tinggi",
+          "postalCodes": ["71667"]
+        }
+      ]
+    },
+    {
+      "code": "63.71",
+      "name": "Kota Banjarmasin",
+      "slug": "kota-banjarmasin",
+      "type": "kota",
+      "capital": "Banjarmasin",
+      "districts": [
+        {
+          "code": "63.71.01",
+          "name": "Banjarmasin Selatan",
+          "postalCodes": ["70241", "70242", "70243", "70244", "70245", "70246", "70247", "70248", "70249"]
+        },
+        {
+          "code": "63.71.02",
+          "name": "Banjarmasin Timur",
+          "postalCodes": ["70234", "70235", "70236", "70237", "70238", "70239"]
+        },
+        {
+          "code": "63.71.03",
+          "name": "Banjarmasin Barat",
+          "postalCodes": ["70112", "70113", "70116", "70118", "70119", "70128", "70129", "70245"]
+        },
+        {
+          "code": "63.71.04",
+          "name": "Banjarmasin Utara",
+          "postalCodes": ["70121", "70122", "70123", "70124", "70125", "70126", "70127"]
+        },
+        {
+          "code": "63.71.05",
+          "name": "Banjarmasin Tengah",
+          "postalCodes": ["70111", "70112", "70114", "70115", "70117", "70231", "70233", "70234", "70235", "70241"]
+        }
+      ]
+    },
+    {
+      "code": "63.72",
+      "name": "Kota Banjarbaru",
+      "slug": "kota-banjarbaru",
+      "type": "kota",
+      "capital": "Banjarbaru",
+      "districts": [
+        {
+          "code": "63.72.02",
+          "name": "Landasan Ulin",
+          "postalCodes": ["70721", "70724"]
+        },
+        {
+          "code": "63.72.03",
+          "name": "Cempaka",
+          "postalCodes": ["70731", "70732", "70733", "70734"]
+        },
+        {
+          "code": "63.72.04",
+          "name": "Banjarbaru Utara",
+          "postalCodes": ["70714"]
+        },
+        {
+          "code": "63.72.05",
+          "name": "Banjarbaru Selatan",
+          "postalCodes": ["70713", "70714"]
+        },
+        {
+          "code": "63.72.06",
+          "name": "Liang Anggang",
+          "postalCodes": ["70722", "70723", "70724"]
+        }
+      ]
+    }
+  ]
+}

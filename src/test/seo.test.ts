@@ -3,8 +3,8 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { JSDOM } from "jsdom";
-import { getPrerenderPaths, ROOT } from "../../scripts/routes.mjs";
-import { getMetadata } from "../../scripts/seo-metadata.mjs";
+import { getPrerenderPaths, ROOT, SITE, wilayahPaths } from "../../scripts/routes.mjs";
+import { getMetadata, metadata, wilayahMetadata, wilayahSnapshot } from "../../scripts/seo-metadata.mjs";
 import { htmlFile, verifyHtml, verifyStatic } from "../../scripts/verify-static.mjs";
 import { aiPlan, allPlans, formatIdr, formatNumber, formatTokens, formatValidity, pricingCopy, tokenPlans } from "@/data/pricing";
 import { faqs, pricingFaqs } from "@/data/siteContent";
@@ -17,8 +17,8 @@ describe("serialized production HTML (run build:static first)", () => {
   });
   it.each(["/", "/ai-gateway"])("keeps core guides discoverable without JavaScript on %s", (path) => {
     const dom = new JSDOM(readFileSync(htmlFile(path), "utf8"));
-    const links = dom.window.document.querySelectorAll('section[aria-labelledby="guides-title"] li a');
-    const hrefs = Array.from(links, (link) => link.getAttribute("href"));
+    const links = Array.from(dom.window.document.querySelectorAll('section[aria-labelledby="guides-title"] li a')) as Element[];
+    const hrefs = links.map((link) => link.getAttribute("href"));
     expect(hrefs).toEqual(expect.arrayContaining([
       "/blog/apa-itu-ai-gateway",
       "/blog/token-ai-murah",
@@ -26,6 +26,48 @@ describe("serialized production HTML (run build:static first)", () => {
     ]));
     expect(new Set(hrefs).size).toBe(hrefs.length);
     dom.window.close();
+  });
+  it("WIL-PAGE-005: wilayah pages are canonical, indexable and sitemap lastmod uses the snapshot date", () => {
+    const sitemapDom = new JSDOM(readFileSync(join(ROOT, "dist/sitemap.xml"), "utf8"), { contentType: "text/xml" });
+    const entries = Array.from(sitemapDom.window.document.querySelectorAll("url") as NodeListOf<Element>).map((node) => ({
+      loc: node.querySelector("loc")?.textContent ?? "",
+      lastmod: node.querySelector("lastmod")?.textContent ?? "",
+    }));
+    sitemapDom.window.close();
+    const counts = new Map<string, number>();
+    for (const entry of entries) counts.set(entry.loc, (counts.get(entry.loc) ?? 0) + 1);
+    expect(counts.size).toBe(entries.length);
+    const byLoc = new Map(entries.map((entry) => [entry.loc, entry]));
+    for (const path of wilayahPaths) {
+      const loc = `${SITE}${path}`;
+      expect(counts.get(loc), `${path} sitemap count`).toBe(1);
+      expect(byLoc.get(loc)!.lastmod, `${path} lastmod`).toBe(wilayahSnapshot.meta.snapshotDate);
+      const html = readFileSync(htmlFile(path), "utf8");
+      expect(html, `${path} canonical`).toContain(`<link rel="canonical" href="${loc}"`);
+      expect(html, `${path} robots`).not.toMatch(/<meta[^>]*name="robots"[^>]*noindex/i);
+      expect(html, `${path} indexable`).toContain('content="index, follow, max-image-preview:large, max-snippet:-1"');
+    }
+  }, 60000);
+  it("WIL-PAGE-009: title and description stay within limits and are unique site-wide", () => {
+    const titles = new Map<string, string>();
+    const descriptions = new Map<string, string>();
+    for (const [path, meta] of Object.entries(metadata) as [string, { title: string; description: string }][]) {
+      expect(meta.title.length, `${path} title length`).toBeLessThanOrEqual(60);
+      expect(meta.title.length, `${path} title empty`).toBeGreaterThan(0);
+      expect(meta.description.length, `${path} description length`).toBeLessThanOrEqual(155);
+      expect(meta.description.length, `${path} description empty`).toBeGreaterThan(0);
+      expect(titles.has(meta.title), `${path} duplicate title`).toBe(false);
+      expect(descriptions.has(meta.description), `${path} duplicate description`).toBe(false);
+      titles.set(meta.title, path);
+      descriptions.set(meta.description, path);
+    }
+    expect(Object.keys(wilayahMetadata).sort()).toEqual(wilayahPaths.slice().sort());
+  });
+  it("sitemap contains every wilayah route exactly once", () => {
+    const sitemapDom = new JSDOM(readFileSync(join(ROOT, "dist/sitemap.xml"), "utf8"), { contentType: "text/xml" });
+    const locs = Array.from(sitemapDom.window.document.querySelectorAll("loc") as NodeListOf<Element>).map((node) => node.textContent ?? "");
+    sitemapDom.window.close();
+    for (const path of wilayahPaths) expect(locs.filter((loc) => loc === `${SITE}${path}`)).toHaveLength(1);
   });
   it("keeps the source fallback aligned with home and free of global schema", () => {
     const dom = new JSDOM(readFileSync(join(ROOT, "index.html"), "utf8"));

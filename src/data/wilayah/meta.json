@@ -1,0 +1,25 @@
+{
+  "snapshotDate": "2026-12-19",
+  "reference": "Kepmendagri No. 300.2.2-2430 Tahun 2025",
+  "sources": {
+    "wilayah": {
+      "repo": "cahyadsn/wilayah",
+      "url": "https://github.com/cahyadsn/wilayah",
+      "commit": "9234574b241218d2f6063bfa3893da9e5239d8d3",
+      "license": "MIT",
+      "files": ["db/wilayah.sql", "db/wilayah_level_1_2.sql"]
+    },
+    "kodepos": {
+      "repo": "sooluh/kodepos",
+      "url": "https://github.com/sooluh/kodepos",
+      "commit": "dd6d45b5b203a34dbf9064232a4f19cedbd450f7",
+      "license": "Apache-2.0",
+      "files": ["data/kodepos.json"]
+    }
+  },
+  "counts": {
+    "provinces": 38,
+    "regencies": 514,
+    "districts": 7265
+  }
+}

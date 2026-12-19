@@ -22,6 +22,9 @@ const AiPlan = lazy(() => import("./pages/AiPlan"));
 const TokenPlan = lazy(() => import("./pages/TokenPlan"));
 const Blog = lazy(() => import("./pages/Blog"));
 const BlogPost = lazy(() => import("./pages/BlogPost"));
+const WilayahIndex = lazy(() => import("./pages/wilayah/WilayahIndex"));
+const WilayahProvince = lazy(() => import("./pages/wilayah/WilayahProvince"));
+const WilayahRegency = lazy(() => import("./pages/wilayah/WilayahRegency"));
 
 function SiteNavigation() {
   const { pathname } = useLocation();
@@ -55,6 +58,9 @@ const App = () => (
           <Route path="/layanan" element={<Layanan />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<BlogPost />} />
+          <Route path="/wilayah" element={<WilayahIndex />} />
+          <Route path="/wilayah/:province" element={<WilayahProvince />} />
+          <Route path="/wilayah/:province/:regency" element={<WilayahRegency />} />
           {/* End C3 routes */}
           <Route path="/about" element={<Tentang />} />
           <Route path="/services" element={<Layanan />} />

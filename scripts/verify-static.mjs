@@ -4,7 +4,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { JSDOM } from "jsdom";
-import { apiStorePaths, documentPaths, getPrerenderPaths, getAllPages, getServiceSlugs, ROOT, SITE } from "./routes.mjs";
+import { apiStorePaths, documentPaths, getPrerenderPaths, getAllPages, getServiceSlugs, ROOT, SITE, wilayahProvincePaths, wilayahRegencyPaths } from "./routes.mjs";
 import { canonicalPath, getMetadata, getPost, metadata } from "./seo-metadata.mjs";
 import { posts } from "../src/data/blog.generated.mjs";
 
@@ -31,12 +31,20 @@ export function verifyRouteContract() {
     if (path === "/services/:slug") return getServiceSlugs().map((slug) => `/services/${slug}`);
     if (path === "/blog/:slug") return posts.map((post) => `/blog/${post.slug}`);
     if (path === "/api-store/:slug") return apiStorePaths;
+    if (path === "/wilayah/:province") return wilayahProvincePaths;
+    if (path === "/wilayah/:province/:regency") return wilayahRegencyPaths;
     return [path];
   });
   assert.deepEqual(getPrerenderPaths().sort(), concrete.sort(), "App routes and prerender inventory must agree");
+  const titles = new Map();
+  const descriptions = new Map();
   for (const [path, meta] of Object.entries(metadata)) {
     assert(meta.title.length > 0 && meta.title.length <= 60, `${path}: title exceeds 60 characters`);
     assert(meta.description.length > 0 && meta.description.length <= 155, `${path}: description exceeds 155 characters`);
+    assert(!titles.has(meta.title), `${path}: duplicate title with ${titles.get(meta.title)}`);
+    assert(!descriptions.has(meta.description), `${path}: duplicate description with ${descriptions.get(meta.description)}`);
+    titles.set(meta.title, path);
+    descriptions.set(meta.description, path);
     assert(existsSync(join(ROOT, "public", meta.image)), `${path}: OG artwork missing`);
   }
 }

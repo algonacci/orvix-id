@@ -1,0 +1,827 @@
+{
+  "code": "15",
+  "name": "Jambi",
+  "slug": "jambi",
+  "capital": "Jambi",
+  "regencies": [
+    {
+      "code": "15.01",
+      "name": "Kabupaten Kerinci",
+      "slug": "kabupaten-kerinci",
+      "type": "kabupaten",
+      "capital": "Siulak",
+      "districts": [
+        {
+          "code": "15.01.01",
+          "name": "Gunung Raya",
+          "postalCodes": ["37174"]
+        },
+        {
+          "code": "15.01.02",
+          "name": "Danau Kerinci",
+          "postalCodes": ["37172"]
+        },
+        {
+          "code": "15.01.04",
+          "name": "Sitinjau Laut",
+          "postalCodes": ["37171"]
+        },
+        {
+          "code": "15.01.05",
+          "name": "Air Hangat",
+          "postalCodes": ["37168"]
+        },
+        {
+          "code": "15.01.06",
+          "name": "Gunung Kerinci",
+          "postalCodes": ["37162"]
+        },
+        {
+          "code": "15.01.07",
+          "name": "Batang Merangin",
+          "postalCodes": ["37175"]
+        },
+        {
+          "code": "15.01.08",
+          "name": "Keliling Danau",
+          "postalCodes": ["37173"]
+        },
+        {
+          "code": "15.01.09",
+          "name": "Kayu Aro",
+          "postalCodes": ["37164"]
+        },
+        {
+          "code": "15.01.11",
+          "name": "Air Hangat Timur",
+          "postalCodes": ["37167"]
+        },
+        {
+          "code": "15.01.15",
+          "name": "Gunung Tujuh",
+          "postalCodes": ["37163"]
+        },
+        {
+          "code": "15.01.16",
+          "name": "Siulak",
+          "postalCodes": ["37160"]
+        },
+        {
+          "code": "15.01.17",
+          "name": "Depati Tujuh",
+          "postalCodes": ["37161"]
+        },
+        {
+          "code": "15.01.18",
+          "name": "Siulak Mukai",
+          "postalCodes": ["37169"]
+        },
+        {
+          "code": "15.01.19",
+          "name": "Kayu Aro Barat",
+          "postalCodes": ["37165"]
+        },
+        {
+          "code": "15.01.20",
+          "name": "Bukit Kerman",
+          "postalCodes": ["37176"]
+        },
+        {
+          "code": "15.01.21",
+          "name": "Air Hangat Barat",
+          "postalCodes": ["37166"]
+        },
+        {
+          "code": "15.01.22",
+          "name": "Tanah Cogok",
+          "postalCodes": ["37171", "37172"]
+        },
+        {
+          "code": "15.01.23",
+          "name": "Danau Kerinci Barat",
+          "postalCodes": ["37173"]
+        }
+      ]
+    },
+    {
+      "code": "15.02",
+      "name": "Kabupaten Merangin",
+      "slug": "kabupaten-merangin",
+      "type": "kabupaten",
+      "capital": "Bangko",
+      "districts": [
+        {
+          "code": "15.02.01",
+          "name": "Jangkat",
+          "postalCodes": ["37372"]
+        },
+        {
+          "code": "15.02.02",
+          "name": "Bangko",
+          "postalCodes": ["37311", "37312", "37313", "37314"]
+        },
+        {
+          "code": "15.02.03",
+          "name": "Muara Siau",
+          "postalCodes": ["37370"]
+        },
+        {
+          "code": "15.02.04",
+          "name": "Sungai Manau",
+          "postalCodes": ["37363"]
+        },
+        {
+          "code": "15.02.05",
+          "name": "Tabir",
+          "postalCodes": ["37350"]
+        },
+        {
+          "code": "15.02.06",
+          "name": "Pamenang",
+          "postalCodes": ["37352"]
+        },
+        {
+          "code": "15.02.07",
+          "name": "Tabir Ulu",
+          "postalCodes": ["37356"]
+        },
+        {
+          "code": "15.02.08",
+          "name": "Tabir Selatan",
+          "postalCodes": ["37354"]
+        },
+        {
+          "code": "15.02.09",
+          "name": "Lembah Masurai",
+          "postalCodes": ["37373"]
+        },
+        {
+          "code": "15.02.10",
+          "name": "Bangko Barat",
+          "postalCodes": ["37315"]
+        },
+        {
+          "code": "15.02.11",
+          "name": "Nalo Tantan",
+          "postalCodes": []
+        },
+        {
+          "code": "15.02.12",
+          "name": "Batang Masumai",
+          "postalCodes": ["37316"]
+        },
+        {
+          "code": "15.02.13",
+          "name": "Pamenang Barat",
+          "postalCodes": ["37318"]
+        },
+        {
+          "code": "15.02.14",
+          "name": "Tabir Ilir",
+          "postalCodes": ["37358"]
+        },
+        {
+          "code": "15.02.15",
+          "name": "Tabir Timur",
+          "postalCodes": ["37355"]
+        },
+        {
+          "code": "15.02.16",
+          "name": "Renah Pembarap",
+          "postalCodes": ["37362"]
+        },
+        {
+          "code": "15.02.17",
+          "name": "Pangkalan Jambu",
+          "postalCodes": ["37361"]
+        },
+        {
+          "code": "15.02.18",
+          "name": "Jangkat Timur",
+          "postalCodes": ["37374"]
+        },
+        {
+          "code": "15.02.19",
+          "name": "Renah Pamenang",
+          "postalCodes": ["37351"]
+        },
+        {
+          "code": "15.02.20",
+          "name": "Pamenang Selatan",
+          "postalCodes": ["37319"]
+        },
+        {
+          "code": "15.02.21",
+          "name": "Margo Tabir",
+          "postalCodes": ["37359"]
+        },
+        {
+          "code": "15.02.22",
+          "name": "Tabir Lintas",
+          "postalCodes": ["37357"]
+        },
+        {
+          "code": "15.02.23",
+          "name": "Tabir Barat",
+          "postalCodes": ["37356"]
+        },
+        {
+          "code": "15.02.24",
+          "name": "Tiang Pumpung",
+          "postalCodes": ["37353", "37371"]
+        }
+      ]
+    },
+    {
+      "code": "15.03",
+      "name": "Kabupaten Sarolangun",
+      "slug": "kabupaten-sarolangun",
+      "type": "kabupaten",
+      "capital": "Sarolangun",
+      "districts": [
+        {
+          "code": "15.03.01",
+          "name": "Batang Asai",
+          "postalCodes": ["37485"]
+        },
+        {
+          "code": "15.03.02",
+          "name": "Limun",
+          "postalCodes": ["37382"]
+        },
+        {
+          "code": "15.03.03",
+          "name": "Sarolangun",
+          "postalCodes": ["37481"]
+        },
+        {
+          "code": "15.03.04",
+          "name": "Pauh",
+          "postalCodes": ["37491"]
+        },
+        {
+          "code": "15.03.05",
+          "name": "Pelawan",
+          "postalCodes": ["37482"]
+        },
+        {
+          "code": "15.03.06",
+          "name": "Mandiangin",
+          "postalCodes": ["37492"]
+        },
+        {
+          "code": "15.03.07",
+          "name": "Air Hitam",
+          "postalCodes": ["37490"]
+        },
+        {
+          "code": "15.03.08",
+          "name": "Bathin VIII",
+          "postalCodes": ["37480"]
+        },
+        {
+          "code": "15.03.09",
+          "name": "Singkut",
+          "postalCodes": ["37483"]
+        },
+        {
+          "code": "15.03.10",
+          "name": "Cermin Nan Gedang",
+          "postalCodes": ["37381"]
+        },
+        {
+          "code": "15.03.11",
+          "name": "Mandiangin Timur",
+          "postalCodes": ["37492"]
+        }
+      ]
+    },
+    {
+      "code": "15.04",
+      "name": "Kabupaten Batanghari",
+      "slug": "kabupaten-batanghari",
+      "type": "kabupaten",
+      "capital": "Muara Bulian",
+      "districts": [
+        {
+          "code": "15.04.01",
+          "name": "Mersam",
+          "postalCodes": ["36654"]
+        },
+        {
+          "code": "15.04.02",
+          "name": "Muara Tembesi",
+          "postalCodes": ["36653"]
+        },
+        {
+          "code": "15.04.03",
+          "name": "Muara Bulian",
+          "postalCodes": ["36611", "36612", "36613", "36614"]
+        },
+        {
+          "code": "15.04.04",
+          "name": "Batin XXIV",
+          "postalCodes": ["36656"]
+        },
+        {
+          "code": "15.04.05",
+          "name": "Pemayung",
+          "postalCodes": ["36657"]
+        },
+        {
+          "code": "15.04.06",
+          "name": "Maro Sebo Ulu",
+          "postalCodes": ["36652"]
+        },
+        {
+          "code": "15.04.07",
+          "name": "Bajubang",
+          "postalCodes": ["36615"]
+        },
+        {
+          "code": "15.04.08",
+          "name": "Maro Sebo Ilir",
+          "postalCodes": ["36655"]
+        }
+      ]
+    },
+    {
+      "code": "15.05",
+      "name": "Kabupaten Muaro Jambi",
+      "slug": "kabupaten-muaro-jambi",
+      "type": "kabupaten",
+      "capital": "Sengeti",
+      "districts": [
+        {
+          "code": "15.05.01",
+          "name": "Jambi Luar Kota",
+          "postalCodes": ["36361", "36382"]
+        },
+        {
+          "code": "15.05.02",
+          "name": "Sekernan",
+          "postalCodes": ["36381"]
+        },
+        {
+          "code": "15.05.03",
+          "name": "Kumpeh",
+          "postalCodes": ["36371"]
+        },
+        {
+          "code": "15.05.04",
+          "name": "Maro Sebo",
+          "postalCodes": ["36382"]
+        },
+        {
+          "code": "15.05.05",
+          "name": "Mestong",
+          "postalCodes": ["36364"]
+        },
+        {
+          "code": "15.05.06",
+          "name": "Kumpeh Ulu",
+          "postalCodes": ["36373"]
+        },
+        {
+          "code": "15.05.07",
+          "name": "Sungai Bahar",
+          "postalCodes": ["36365"]
+        },
+        {
+          "code": "15.05.08",
+          "name": "Sungai Gelam",
+          "postalCodes": ["36363"]
+        },
+        {
+          "code": "15.05.09",
+          "name": "Bahar Utara",
+          "postalCodes": ["36367"]
+        },
+        {
+          "code": "15.05.10",
+          "name": "Bahar Selatan",
+          "postalCodes": ["36366"]
+        },
+        {
+          "code": "15.05.11",
+          "name": "Taman Rajo",
+          "postalCodes": ["36383"]
+        }
+      ]
+    },
+    {
+      "code": "15.06",
+      "name": "Kabupaten Tanjung Jabung Barat",
+      "slug": "kabupaten-tanjung-jabung-barat",
+      "type": "kabupaten",
+      "capital": "Kuala Tungkal",
+      "districts": [
+        {
+          "code": "15.06.01",
+          "name": "Tungkal Ulu",
+          "postalCodes": ["36552"]
+        },
+        {
+          "code": "15.06.02",
+          "name": "Tungkal Ilir",
+          "postalCodes": ["36557"]
+        },
+        {
+          "code": "15.06.03",
+          "name": "Pengabuan",
+          "postalCodes": ["36553"]
+        },
+        {
+          "code": "15.06.04",
+          "name": "Betara",
+          "postalCodes": ["36555"]
+        },
+        {
+          "code": "15.06.05",
+          "name": "Merlung",
+          "postalCodes": ["36554"]
+        },
+        {
+          "code": "15.06.06",
+          "name": "Tebing Tinggi",
+          "postalCodes": ["36551"]
+        },
+        {
+          "code": "15.06.07",
+          "name": "Batang Asam",
+          "postalCodes": ["36550"]
+        },
+        {
+          "code": "15.06.08",
+          "name": "Renah Mendaluh",
+          "postalCodes": ["36559"]
+        },
+        {
+          "code": "15.06.09",
+          "name": "Muara Papalik",
+          "postalCodes": ["36558"]
+        },
+        {
+          "code": "15.06.10",
+          "name": "Seberang Kota",
+          "postalCodes": ["36511", "36514"]
+        },
+        {
+          "code": "15.06.11",
+          "name": "Bram Itam",
+          "postalCodes": ["36514"]
+        },
+        {
+          "code": "15.06.12",
+          "name": "Kuala Betara",
+          "postalCodes": ["36556"]
+        },
+        {
+          "code": "15.06.13",
+          "name": "Senyerang",
+          "postalCodes": ["36513"]
+        }
+      ]
+    },
+    {
+      "code": "15.07",
+      "name": "Kabupaten Tanjung Jabung Timur",
+      "slug": "kabupaten-tanjung-jabung-timur",
+      "type": "kabupaten",
+      "capital": "Muara Sabak",
+      "districts": [
+        {
+          "code": "15.07.01",
+          "name": "Muara Sabak Timur",
+          "postalCodes": ["36762"]
+        },
+        {
+          "code": "15.07.02",
+          "name": "Nipah Panjang",
+          "postalCodes": ["36771"]
+        },
+        {
+          "code": "15.07.03",
+          "name": "Mendahara",
+          "postalCodes": ["36765"]
+        },
+        {
+          "code": "15.07.04",
+          "name": "Rantau Rasau",
+          "postalCodes": ["36772"]
+        },
+        {
+          "code": "15.07.05",
+          "name": "Sadu",
+          "postalCodes": ["36773"]
+        },
+        {
+          "code": "15.07.06",
+          "name": "Dendang",
+          "postalCodes": ["36763"]
+        },
+        {
+          "code": "15.07.07",
+          "name": "Muara Sabak Barat",
+          "postalCodes": ["36761"]
+        },
+        {
+          "code": "15.07.08",
+          "name": "Kuala Jambi",
+          "postalCodes": ["36760"]
+        },
+        {
+          "code": "15.07.09",
+          "name": "Mendahara Ulu",
+          "postalCodes": ["36766"]
+        },
+        {
+          "code": "15.07.10",
+          "name": "Geragai",
+          "postalCodes": ["36764"]
+        },
+        {
+          "code": "15.07.11",
+          "name": "Berbak",
+          "postalCodes": ["36751"]
+        }
+      ]
+    },
+    {
+      "code": "15.08",
+      "name": "Kabupaten Bungo",
+      "slug": "kabupaten-bungo",
+      "type": "kabupaten",
+      "capital": "Muara Bungo",
+      "districts": [
+        {
+          "code": "15.08.01",
+          "name": "Tanah Tumbuh",
+          "postalCodes": ["37255"]
+        },
+        {
+          "code": "15.08.02",
+          "name": "Rantau Pandan",
+          "postalCodes": ["37261"]
+        },
+        {
+          "code": "15.08.03",
+          "name": "Pasar Muaro Bungo",
+          "postalCodes": ["37214"]
+        },
+        {
+          "code": "15.08.04",
+          "name": "Jujuhan",
+          "postalCodes": ["37256"]
+        },
+        {
+          "code": "15.08.05",
+          "name": "Tanah Sepenggal",
+          "postalCodes": ["37263"]
+        },
+        {
+          "code": "15.08.06",
+          "name": "Pelepat",
+          "postalCodes": ["37262"]
+        },
+        {
+          "code": "15.08.07",
+          "name": "Limbur Lubuk Mengkuang",
+          "postalCodes": ["37213"]
+        },
+        {
+          "code": "15.08.08",
+          "name": "Muko-muko Bathin VII",
+          "postalCodes": ["37216"]
+        },
+        {
+          "code": "15.08.09",
+          "name": "Pelepat Ilir",
+          "postalCodes": ["37252"]
+        },
+        {
+          "code": "15.08.10",
+          "name": "Batin II Babeko",
+          "postalCodes": ["37210"]
+        },
+        {
+          "code": "15.08.11",
+          "name": "Bathin III",
+          "postalCodes": ["37211"]
+        },
+        {
+          "code": "15.08.12",
+          "name": "Bungo Dani",
+          "postalCodes": ["37212"]
+        },
+        {
+          "code": "15.08.13",
+          "name": "Rimbo Tengah",
+          "postalCodes": ["37215"]
+        },
+        {
+          "code": "15.08.14",
+          "name": "Bathin III Ulu",
+          "postalCodes": ["37260"]
+        },
+        {
+          "code": "15.08.15",
+          "name": "Bathin II Pelayang",
+          "postalCodes": ["37254"]
+        },
+        {
+          "code": "15.08.16",
+          "name": "Jujuhan Ilir",
+          "postalCodes": ["37257"]
+        },
+        {
+          "code": "15.08.17",
+          "name": "Tanah Sepenggal Lintas",
+          "postalCodes": ["37264"]
+        }
+      ]
+    },
+    {
+      "code": "15.09",
+      "name": "Kabupaten Tebo",
+      "slug": "kabupaten-tebo",
+      "type": "kabupaten",
+      "capital": "Muara Tebo",
+      "districts": [
+        {
+          "code": "15.09.01",
+          "name": "Tebo Tengah",
+          "postalCodes": ["37571"]
+        },
+        {
+          "code": "15.09.02",
+          "name": "Tebo Ilir",
+          "postalCodes": ["37572"]
+        },
+        {
+          "code": "15.09.03",
+          "name": "Tebo Ulu",
+          "postalCodes": ["37555"]
+        },
+        {
+          "code": "15.09.04",
+          "name": "Rimbo Bujang",
+          "postalCodes": ["37551"]
+        },
+        {
+          "code": "15.09.05",
+          "name": "Sumay",
+          "postalCodes": ["37573"]
+        },
+        {
+          "code": "15.09.06",
+          "name": "VII Koto",
+          "postalCodes": ["37561"]
+        },
+        {
+          "code": "15.09.07",
+          "name": "Rimbo Ulu",
+          "postalCodes": ["37553"]
+        },
+        {
+          "code": "15.09.08",
+          "name": "Rimbo Ilir",
+          "postalCodes": ["37552", "37553"]
+        },
+        {
+          "code": "15.09.09",
+          "name": "Tengah Ilir",
+          "postalCodes": ["37574"]
+        },
+        {
+          "code": "15.09.10",
+          "name": "Serai Serumpun",
+          "postalCodes": ["37554"]
+        },
+        {
+          "code": "15.09.11",
+          "name": "VII Koto Ilir",
+          "postalCodes": ["37562"]
+        },
+        {
+          "code": "15.09.12",
+          "name": "Muara Tabir",
+          "postalCodes": ["37570"]
+        }
+      ]
+    },
+    {
+      "code": "15.71",
+      "name": "Kota Jambi",
+      "slug": "kota-jambi",
+      "type": "kota",
+      "capital": "Jambi",
+      "districts": [
+        {
+          "code": "15.71.01",
+          "name": "Telanaipura",
+          "postalCodes": ["36122", "36123", "36124", "36129"]
+        },
+        {
+          "code": "15.71.02",
+          "name": "Jambi Selatan",
+          "postalCodes": ["36131", "36132", "36138", "36139"]
+        },
+        {
+          "code": "15.71.03",
+          "name": "Jambi Timur",
+          "postalCodes": ["36141", "36142", "36143", "36144", "36145", "36146", "36147", "36149"]
+        },
+        {
+          "code": "15.71.04",
+          "name": "Pasar Jambi",
+          "postalCodes": ["36111", "36112", "36133", "36134"]
+        },
+        {
+          "code": "15.71.05",
+          "name": "Pelayangan",
+          "postalCodes": ["36251", "36252", "36253", "36254", "36255", "36256"]
+        },
+        {
+          "code": "15.71.06",
+          "name": "Danau Teluk",
+          "postalCodes": ["36261", "36262", "36263", "36264", "36265"]
+        },
+        {
+          "code": "15.71.07",
+          "name": "Kota Baru",
+          "postalCodes": ["36126", "36127", "36128"]
+        },
+        {
+          "code": "15.71.08",
+          "name": "Jelutung",
+          "postalCodes": ["36133", "36134", "36135", "36136", "36137"]
+        },
+        {
+          "code": "15.71.09",
+          "name": "Alam Barajo",
+          "postalCodes": ["36125", "36129"]
+        },
+        {
+          "code": "15.71.10",
+          "name": "Danau Sipin",
+          "postalCodes": ["36121", "36122", "36129"]
+        },
+        {
+          "code": "15.71.11",
+          "name": "Paal Merah",
+          "postalCodes": ["36139", "36148"]
+        }
+      ]
+    },
+    {
+      "code": "15.72",
+      "name": "Kota Sungai Penuh",
+      "slug": "kota-sungai-penuh",
+      "type": "kota",
+      "capital": "Sungaipenuh",
+      "districts": [
+        {
+          "code": "15.72.01",
+          "name": "Sungai Penuh",
+          "postalCodes": ["37111", "37113"]
+        },
+        {
+          "code": "15.72.02",
+          "name": "Pesisir Bukit",
+          "postalCodes": ["37111", "37152"]
+        },
+        {
+          "code": "15.72.03",
+          "name": "Hamparan Rawang",
+          "postalCodes": ["37151"]
+        },
+        {
+          "code": "15.72.04",
+          "name": "Tanah Kampung",
+          "postalCodes": ["37121"]
+        },
+        {
+          "code": "15.72.05",
+          "name": "Kumun Debai",
+          "postalCodes": ["37111"]
+        },
+        {
+          "code": "15.72.06",
+          "name": "Pondok Tinggi",
+          "postalCodes": ["37111", "37114"]
+        },
+        {
+          "code": "15.72.07",
+          "name": "Koto Baru",
+          "postalCodes": ["37152"]
+        },
+        {
+          "code": "15.72.08",
+          "name": "Sungai Bungkal",
+          "postalCodes": ["37111", "37112"]
+        }
+      ]
+    }
+  ]
+}

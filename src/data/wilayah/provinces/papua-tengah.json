@@ -1,0 +1,730 @@
+{
+  "code": "94",
+  "name": "Papua Tengah",
+  "slug": "papua-tengah",
+  "capital": "Nabira",
+  "regencies": [
+    {
+      "code": "94.01",
+      "name": "Kabupaten Nabire",
+      "slug": "kabupaten-nabire",
+      "type": "kabupaten",
+      "capital": "Nabire",
+      "districts": [
+        {
+          "code": "94.01.01",
+          "name": "Nabire",
+          "postalCodes": ["98811", "98812", "98813", "98814", "98815", "98816", "98817", "98818", "98819", "98820", "98821", "98822"]
+        },
+        {
+          "code": "94.01.02",
+          "name": "Napan",
+          "postalCodes": ["98862"]
+        },
+        {
+          "code": "94.01.03",
+          "name": "Yaur",
+          "postalCodes": ["98852"]
+        },
+        {
+          "code": "94.01.04",
+          "name": "Uwapa",
+          "postalCodes": ["98842"]
+        },
+        {
+          "code": "94.01.05",
+          "name": "Wanggar",
+          "postalCodes": ["98854"]
+        },
+        {
+          "code": "94.01.06",
+          "name": "Siriwo",
+          "postalCodes": ["98841"]
+        },
+        {
+          "code": "94.01.07",
+          "name": "Makimi",
+          "postalCodes": ["98863"]
+        },
+        {
+          "code": "94.01.08",
+          "name": "Teluk Umar",
+          "postalCodes": ["98851"]
+        },
+        {
+          "code": "94.01.09",
+          "name": "Teluk Kimi",
+          "postalCodes": ["98831", "98832", "98833", "98834", "98835"]
+        },
+        {
+          "code": "94.01.10",
+          "name": "Yaro",
+          "postalCodes": ["98853"]
+        },
+        {
+          "code": "94.01.11",
+          "name": "Wapoga",
+          "postalCodes": ["98861"]
+        },
+        {
+          "code": "94.01.12",
+          "name": "Nabire Barat",
+          "postalCodes": ["98856"]
+        },
+        {
+          "code": "94.01.13",
+          "name": "Moora",
+          "postalCodes": ["98864"]
+        },
+        {
+          "code": "94.01.14",
+          "name": "Dipa",
+          "postalCodes": ["98843"]
+        },
+        {
+          "code": "94.01.15",
+          "name": "Menou",
+          "postalCodes": ["98855"]
+        }
+      ]
+    },
+    {
+      "code": "94.02",
+      "name": "Kabupaten Puncak Jaya",
+      "slug": "kabupaten-puncak-jaya",
+      "type": "kabupaten",
+      "capital": "Mulia",
+      "districts": [
+        {
+          "code": "94.02.01",
+          "name": "Mulia",
+          "postalCodes": ["98915"]
+        },
+        {
+          "code": "94.02.02",
+          "name": "Ilu",
+          "postalCodes": ["98935"]
+        },
+        {
+          "code": "94.02.03",
+          "name": "Fawi",
+          "postalCodes": ["98942"]
+        },
+        {
+          "code": "94.02.04",
+          "name": "Mewoluk",
+          "postalCodes": ["98945"]
+        },
+        {
+          "code": "94.02.05",
+          "name": "Yamo",
+          "postalCodes": ["98925"]
+        },
+        {
+          "code": "94.02.06",
+          "name": "Nume",
+          "postalCodes": ["98933"]
+        },
+        {
+          "code": "94.02.07",
+          "name": "Torere",
+          "postalCodes": ["98926"]
+        },
+        {
+          "code": "94.02.08",
+          "name": "Tingginambut",
+          "postalCodes": ["98922"]
+        },
+        {
+          "code": "94.02.09",
+          "name": "Pagaleme",
+          "postalCodes": ["98916"]
+        },
+        {
+          "code": "94.02.10",
+          "name": "Gurage",
+          "postalCodes": ["98911"]
+        },
+        {
+          "code": "94.02.11",
+          "name": "Irimuli",
+          "postalCodes": ["98913"]
+        },
+        {
+          "code": "94.02.12",
+          "name": "Muara",
+          "postalCodes": ["98914"]
+        },
+        {
+          "code": "94.02.13",
+          "name": "Ilamburawi",
+          "postalCodes": ["98912"]
+        },
+        {
+          "code": "94.02.14",
+          "name": "Yambi",
+          "postalCodes": ["98917"]
+        },
+        {
+          "code": "94.02.15",
+          "name": "Lumo",
+          "postalCodes": ["98944"]
+        },
+        {
+          "code": "94.02.16",
+          "name": "Molanikime",
+          "postalCodes": ["98946"]
+        },
+        {
+          "code": "94.02.17",
+          "name": "Dokome",
+          "postalCodes": ["98924"]
+        },
+        {
+          "code": "94.02.18",
+          "name": "Kalome",
+          "postalCodes": ["98921"]
+        },
+        {
+          "code": "94.02.19",
+          "name": "Wanwi",
+          "postalCodes": ["98923"]
+        },
+        {
+          "code": "94.02.20",
+          "name": "Yamoneri",
+          "postalCodes": ["98937"]
+        },
+        {
+          "code": "94.02.21",
+          "name": "Waegi",
+          "postalCodes": ["98936"]
+        },
+        {
+          "code": "94.02.22",
+          "name": "Nioga",
+          "postalCodes": ["98932"]
+        },
+        {
+          "code": "94.02.23",
+          "name": "Gubume",
+          "postalCodes": ["98931"]
+        },
+        {
+          "code": "94.02.24",
+          "name": "Taganombak",
+          "postalCodes": ["98934"]
+        },
+        {
+          "code": "94.02.25",
+          "name": "Dagai",
+          "postalCodes": ["98941"]
+        },
+        {
+          "code": "94.02.26",
+          "name": "Kiyage",
+          "postalCodes": ["98943"]
+        }
+      ]
+    },
+    {
+      "code": "94.03",
+      "name": "Kabupaten Paniai",
+      "slug": "kabupaten-paniai",
+      "type": "kabupaten",
+      "capital": "Enarotali",
+      "districts": [
+        {
+          "code": "94.03.01",
+          "name": "Paniai Timur",
+          "postalCodes": ["98711", "98712", "98713", "98714"]
+        },
+        {
+          "code": "94.03.02",
+          "name": "Paniai Barat",
+          "postalCodes": ["98723"]
+        },
+        {
+          "code": "94.03.03",
+          "name": "Aradide",
+          "postalCodes": ["98731"]
+        },
+        {
+          "code": "94.03.04",
+          "name": "Bogabaida",
+          "postalCodes": ["98736"]
+        },
+        {
+          "code": "94.03.05",
+          "name": "Bibida",
+          "postalCodes": ["98741"]
+        },
+        {
+          "code": "94.03.06",
+          "name": "Dumadama",
+          "postalCodes": ["98743"]
+        },
+        {
+          "code": "94.03.07",
+          "name": "Siriwo",
+          "postalCodes": ["98724"]
+        },
+        {
+          "code": "94.03.08",
+          "name": "Kebo",
+          "postalCodes": ["98715"]
+        },
+        {
+          "code": "94.03.09",
+          "name": "Yatamo",
+          "postalCodes": ["98726"]
+        },
+        {
+          "code": "94.03.10",
+          "name": "Ekadide",
+          "postalCodes": ["98733"]
+        },
+        {
+          "code": "94.03.11",
+          "name": "Wegee Muka",
+          "postalCodes": ["98717"]
+        },
+        {
+          "code": "94.03.12",
+          "name": "Wegee Bino",
+          "postalCodes": ["98716"]
+        },
+        {
+          "code": "94.03.13",
+          "name": "Pugo Dagi",
+          "postalCodes": ["98719"]
+        },
+        {
+          "code": "94.03.14",
+          "name": "Muye",
+          "postalCodes": ["98721"]
+        },
+        {
+          "code": "94.03.15",
+          "name": "Nakama",
+          "postalCodes": ["98722"]
+        },
+        {
+          "code": "94.03.16",
+          "name": "Teluk Deya",
+          "postalCodes": ["98727"]
+        },
+        {
+          "code": "94.03.17",
+          "name": "Yagai",
+          "postalCodes": ["98718"]
+        },
+        {
+          "code": "94.03.18",
+          "name": "Youtadi",
+          "postalCodes": ["98737"]
+        },
+        {
+          "code": "94.03.19",
+          "name": "Baya Biru",
+          "postalCodes": ["98735"]
+        },
+        {
+          "code": "94.03.20",
+          "name": "Deiyai Miyo",
+          "postalCodes": ["98725"]
+        },
+        {
+          "code": "94.03.21",
+          "name": "Dogomo",
+          "postalCodes": ["98742"]
+        },
+        {
+          "code": "94.03.22",
+          "name": "Aweida",
+          "postalCodes": ["98732"]
+        },
+        {
+          "code": "94.03.23",
+          "name": "Topiyai",
+          "postalCodes": ["98734"]
+        },
+        {
+          "code": "94.03.24",
+          "name": "Fajar Timur",
+          "postalCodes": ["98731", "98732"]
+        }
+      ]
+    },
+    {
+      "code": "94.04",
+      "name": "Kabupaten Mimika",
+      "slug": "kabupaten-mimika",
+      "type": "kabupaten",
+      "capital": "Timika",
+      "districts": [
+        {
+          "code": "94.04.01",
+          "name": "Mimika Baru",
+          "postalCodes": ["99952"]
+        },
+        {
+          "code": "94.04.02",
+          "name": "Agimuga",
+          "postalCodes": ["99964"]
+        },
+        {
+          "code": "94.04.03",
+          "name": "Mimika Timur",
+          "postalCodes": ["99962"]
+        },
+        {
+          "code": "94.04.04",
+          "name": "Mimika Barat",
+          "postalCodes": ["99975"]
+        },
+        {
+          "code": "94.04.05",
+          "name": "Jita",
+          "postalCodes": ["99965"]
+        },
+        {
+          "code": "94.04.06",
+          "name": "Jila",
+          "postalCodes": ["99961"]
+        },
+        {
+          "code": "94.04.07",
+          "name": "Mimika Timur Jauh",
+          "postalCodes": ["99971"]
+        },
+        {
+          "code": "94.04.08",
+          "name": "Mimika Tengah",
+          "postalCodes": ["99972"]
+        },
+        {
+          "code": "94.04.09",
+          "name": "Kuala Kencana",
+          "postalCodes": ["99969"]
+        },
+        {
+          "code": "94.04.10",
+          "name": "Tembagapura",
+          "postalCodes": ["99967"]
+        },
+        {
+          "code": "94.04.11",
+          "name": "Mimika Barat Jauh",
+          "postalCodes": ["99974"]
+        },
+        {
+          "code": "94.04.12",
+          "name": "Mimika Barat Tengah",
+          "postalCodes": ["99976"]
+        },
+        {
+          "code": "94.04.13",
+          "name": "Kwamki Narama",
+          "postalCodes": ["99951"]
+        },
+        {
+          "code": "94.04.14",
+          "name": "Hoya",
+          "postalCodes": ["99960"]
+        },
+        {
+          "code": "94.04.15",
+          "name": "Iwaka",
+          "postalCodes": ["99968"]
+        },
+        {
+          "code": "94.04.16",
+          "name": "Wania",
+          "postalCodes": ["99963"]
+        },
+        {
+          "code": "94.04.17",
+          "name": "Amar",
+          "postalCodes": ["99973"]
+        },
+        {
+          "code": "94.04.18",
+          "name": "Alama",
+          "postalCodes": ["99966"]
+        }
+      ]
+    },
+    {
+      "code": "94.05",
+      "name": "Kabupaten Puncak",
+      "slug": "kabupaten-puncak",
+      "type": "kabupaten",
+      "capital": "Ilaga",
+      "districts": [
+        {
+          "code": "94.05.01",
+          "name": "Ilaga",
+          "postalCodes": ["98965"]
+        },
+        {
+          "code": "94.05.02",
+          "name": "Wangbe",
+          "postalCodes": ["98955"]
+        },
+        {
+          "code": "94.05.03",
+          "name": "Beoga",
+          "postalCodes": ["98951"]
+        },
+        {
+          "code": "94.05.04",
+          "name": "Doufo",
+          "postalCodes": ["98982"]
+        },
+        {
+          "code": "94.05.05",
+          "name": "Pogoma",
+          "postalCodes": ["98976"]
+        },
+        {
+          "code": "94.05.06",
+          "name": "Sinak",
+          "postalCodes": ["98977"]
+        },
+        {
+          "code": "94.05.07",
+          "name": "Agandugume",
+          "postalCodes": ["98970"]
+        },
+        {
+          "code": "94.05.08",
+          "name": "Gome",
+          "postalCodes": ["98963"]
+        },
+        {
+          "code": "94.05.09",
+          "name": "Dervos",
+          "postalCodes": ["98981"]
+        },
+        {
+          "code": "94.05.10",
+          "name": "Beoga Barat",
+          "postalCodes": ["98952"]
+        },
+        {
+          "code": "94.05.11",
+          "name": "Beoga Timur",
+          "postalCodes": ["98953"]
+        },
+        {
+          "code": "94.05.12",
+          "name": "Ogamanim",
+          "postalCodes": ["98954"]
+        },
+        {
+          "code": "94.05.13",
+          "name": "Kembru",
+          "postalCodes": ["98972"]
+        },
+        {
+          "code": "94.05.14",
+          "name": "Bina",
+          "postalCodes": ["98971"]
+        },
+        {
+          "code": "94.05.15",
+          "name": "Sinak Barat",
+          "postalCodes": ["98978"]
+        },
+        {
+          "code": "94.05.17",
+          "name": "Yugumuak",
+          "postalCodes": ["98979"]
+        },
+        {
+          "code": "94.05.18",
+          "name": "Ilaga Utara",
+          "postalCodes": ["98966"]
+        },
+        {
+          "code": "94.05.19",
+          "name": "Mabugi",
+          "postalCodes": ["98967"]
+        },
+        {
+          "code": "94.05.20",
+          "name": "Omukia",
+          "postalCodes": ["98968"]
+        },
+        {
+          "code": "94.05.21",
+          "name": "Lambewi",
+          "postalCodes": ["98973"]
+        },
+        {
+          "code": "94.05.22",
+          "name": "Oneri",
+          "postalCodes": ["98975"]
+        },
+        {
+          "code": "94.05.23",
+          "name": "Amungkalpia",
+          "postalCodes": ["98961"]
+        },
+        {
+          "code": "94.05.24",
+          "name": "Gome Utara",
+          "postalCodes": ["98964"]
+        },
+        {
+          "code": "94.05.25",
+          "name": "Erelmakawia",
+          "postalCodes": ["98962"]
+        }
+      ]
+    },
+    {
+      "code": "94.06",
+      "name": "Kabupaten Dogiyai",
+      "slug": "kabupaten-dogiyai",
+      "type": "kabupaten",
+      "capital": "Kigamani",
+      "districts": [
+        {
+          "code": "94.06.01",
+          "name": "Kamu",
+          "postalCodes": ["98882"]
+        },
+        {
+          "code": "94.06.02",
+          "name": "Mapia",
+          "postalCodes": ["98871"]
+        },
+        {
+          "code": "94.06.03",
+          "name": "Piyaiye",
+          "postalCodes": ["98874"]
+        },
+        {
+          "code": "94.06.04",
+          "name": "Kamu Utara",
+          "postalCodes": ["98885"]
+        },
+        {
+          "code": "94.06.05",
+          "name": "Sukikai Selatan",
+          "postalCodes": ["98875"]
+        },
+        {
+          "code": "94.06.06",
+          "name": "Mapia Barat",
+          "postalCodes": ["98872"]
+        },
+        {
+          "code": "94.06.07",
+          "name": "Kamu Selatan",
+          "postalCodes": ["98883"]
+        },
+        {
+          "code": "94.06.08",
+          "name": "Kamu Timur",
+          "postalCodes": ["98884"]
+        },
+        {
+          "code": "94.06.09",
+          "name": "Mapia Tengah",
+          "postalCodes": ["98873"]
+        },
+        {
+          "code": "94.06.10",
+          "name": "Dogiyai",
+          "postalCodes": ["98881"]
+        }
+      ]
+    },
+    {
+      "code": "94.07",
+      "name": "Kabupaten Intan Jaya",
+      "slug": "kabupaten-intan-jaya",
+      "type": "kabupaten",
+      "capital": "Sugapa",
+      "districts": [
+        {
+          "code": "94.07.01",
+          "name": "Sugapa",
+          "postalCodes": ["98793"]
+        },
+        {
+          "code": "94.07.02",
+          "name": "Homeyo",
+          "postalCodes": ["98791"]
+        },
+        {
+          "code": "94.07.03",
+          "name": "Wandai",
+          "postalCodes": ["98785"]
+        },
+        {
+          "code": "94.07.04",
+          "name": "Biandoga",
+          "postalCodes": ["98784"]
+        },
+        {
+          "code": "94.07.05",
+          "name": "Agisiga",
+          "postalCodes": ["98782"]
+        },
+        {
+          "code": "94.07.06",
+          "name": "Hitadipa",
+          "postalCodes": ["98792"]
+        },
+        {
+          "code": "94.07.07",
+          "name": "Ugimba",
+          "postalCodes": ["98794"]
+        },
+        {
+          "code": "94.07.08",
+          "name": "Tomosiga",
+          "postalCodes": ["98783"]
+        }
+      ]
+    },
+    {
+      "code": "94.08",
+      "name": "Kabupaten Deiyai",
+      "slug": "kabupaten-deiyai",
+      "type": "kabupaten",
+      "capital": "Tigi",
+      "districts": [
+        {
+          "code": "94.08.01",
+          "name": "Tigi",
+          "postalCodes": ["98764"]
+        },
+        {
+          "code": "94.08.02",
+          "name": "Tigi Timur",
+          "postalCodes": ["98771"]
+        },
+        {
+          "code": "94.08.03",
+          "name": "Bowobado",
+          "postalCodes": ["98751"]
+        },
+        {
+          "code": "94.08.04",
+          "name": "Tigi Barat",
+          "postalCodes": ["98761"]
+        },
+        {
+          "code": "94.08.05",
+          "name": "Kapiraya",
+          "postalCodes": ["98752"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "code": "19",
+  "name": "Kepulauan Bangka Belitung",
+  "slug": "kepulauan-bangka-belitung",
+  "capital": "Pangkalpinang",
+  "regencies": [
+    {
+      "code": "19.01",
+      "name": "Kabupaten Bangka",
+      "slug": "kabupaten-bangka",
+      "type": "kabupaten",
+      "capital": "Sungai Liat",
+      "districts": [
+        {
+          "code": "19.01.01",
+          "name": "Sungailiat",
+          "postalCodes": ["33211", "33212", "33213", "33214", "33215"]
+        },
+        {
+          "code": "19.01.02",
+          "name": "Belinyu",
+          "postalCodes": ["33253"]
+        },
+        {
+          "code": "19.01.03",
+          "name": "Merawang",
+          "postalCodes": ["33172"]
+        },
+        {
+          "code": "19.01.04",
+          "name": "Mendo Barat",
+          "postalCodes": ["33173"]
+        },
+        {
+          "code": "19.01.05",
+          "name": "Pemali",
+          "postalCodes": ["33251", "33255"]
+        },
+        {
+          "code": "19.01.06",
+          "name": "Bakam",
+          "postalCodes": ["33252"]
+        },
+        {
+          "code": "19.01.07",
+          "name": "Riau Silip",
+          "postalCodes": ["33254"]
+        },
+        {
+          "code": "19.01.08",
+          "name": "Puding Besar",
+          "postalCodes": ["33179"]
+        }
+      ]
+    },
+    {
+      "code": "19.02",
+      "name": "Kabupaten Belitung",
+      "slug": "kabupaten-belitung",
+      "type": "kabupaten",
+      "capital": "Tanjung Pandan",
+      "districts": [
+        {
+          "code": "19.02.01",
+          "name": "Tanjungpandan",
+          "postalCodes": ["33411", "33412", "33413", "33414", "33415", "33417"]
+        },
+        {
+          "code": "19.02.02",
+          "name": "Membalong",
+          "postalCodes": ["33452"]
+        },
+        {
+          "code": "19.02.03",
+          "name": "Selat Nasik",
+          "postalCodes": ["33481"]
+        },
+        {
+          "code": "19.02.04",
+          "name": "Sijuk",
+          "postalCodes": ["33414"]
+        },
+        {
+          "code": "19.02.05",
+          "name": "Badau",
+          "postalCodes": ["33451"]
+        }
+      ]
+    },
+    {
+      "code": "19.03",
+      "name": "Kabupaten Bangka Selatan",
+      "slug": "kabupaten-bangka-selatan",
+      "type": "kabupaten",
+      "capital": "Toboali",
+      "districts": [
+        {
+          "code": "19.03.01",
+          "name": "Toboali",
+          "postalCodes": ["33783"]
+        },
+        {
+          "code": "19.03.02",
+          "name": "Lepar",
+          "postalCodes": []
+        },
+        {
+          "code": "19.03.03",
+          "name": "Airgegas",
+          "postalCodes": ["33782"]
+        },
+        {
+          "code": "19.03.04",
+          "name": "Simpang Rimba",
+          "postalCodes": ["33777"]
+        },
+        {
+          "code": "19.03.05",
+          "name": "Payung",
+          "postalCodes": ["33778"]
+        },
+        {
+          "code": "19.03.06",
+          "name": "Tukak Sadai",
+          "postalCodes": ["33784"]
+        },
+        {
+          "code": "19.03.07",
+          "name": "Pulau Besar",
+          "postalCodes": ["33779"]
+        },
+        {
+          "code": "19.03.08",
+          "name": "Kepulauan Pongok",
+          "postalCodes": ["33791"]
+        }
+      ]
+    },
+    {
+      "code": "19.04",
+      "name": "Kabupaten Bangka Tengah",
+      "slug": "kabupaten-bangka-tengah",
+      "type": "kabupaten",
+      "capital": "Koba",
+      "districts": [
+        {
+          "code": "19.04.01",
+          "name": "Koba",
+          "postalCodes": ["33681"]
+        },
+        {
+          "code": "19.04.02",
+          "name": "Pangkalan Baru",
+          "postalCodes": ["33684"]
+        },
+        {
+          "code": "19.04.03",
+          "name": "Sungai Selan",
+          "postalCodes": ["33675"]
+        },
+        {
+          "code": "19.04.04",
+          "name": "Simpang Katis",
+          "postalCodes": ["33674"]
+        },
+        {
+          "code": "19.04.05",
+          "name": "Namang",
+          "postalCodes": ["33683"]
+        },
+        {
+          "code": "19.04.06",
+          "name": "Lubuk Besar",
+          "postalCodes": ["33682"]
+        }
+      ]
+    },
+    {
+      "code": "19.05",
+      "name": "Kabupaten Bangka Barat",
+      "slug": "kabupaten-bangka-barat",
+      "type": "kabupaten",
+      "capital": "Muntok",
+      "districts": [
+        {
+          "code": "19.05.01",
+          "name": "Mentok",
+          "postalCodes": ["33311", "33312", "33313", "33351"]
+        },
+        {
+          "code": "19.05.02",
+          "name": "Simpang Teritip",
+          "postalCodes": ["33366"]
+        },
+        {
+          "code": "19.05.03",
+          "name": "Jebus",
+          "postalCodes": ["33362"]
+        },
+        {
+          "code": "19.05.04",
+          "name": "Kelapa",
+          "postalCodes": ["33364"]
+        },
+        {
+          "code": "19.05.05",
+          "name": "Tempilang",
+          "postalCodes": ["33365"]
+        },
+        {
+          "code": "19.05.06",
+          "name": "Parittiga",
+          "postalCodes": ["33363"]
+        }
+      ]
+    },
+    {
+      "code": "19.06",
+      "name": "Kabupaten Belitung Timur",
+      "slug": "kabupaten-belitung-timur",
+      "type": "kabupaten",
+      "capital": "Manggar",
+      "districts": [
+        {
+          "code": "19.06.01",
+          "name": "Manggar",
+          "postalCodes": ["33511", "33512", "33516", "33517"]
+        },
+        {
+          "code": "19.06.02",
+          "name": "Gantung",
+          "postalCodes": ["33562"]
+        },
+        {
+          "code": "19.06.03",
+          "name": "Dendang",
+          "postalCodes": ["33561"]
+        },
+        {
+          "code": "19.06.04",
+          "name": "Kelapa Kampit",
+          "postalCodes": ["33572"]
+        },
+        {
+          "code": "19.06.05",
+          "name": "Damar",
+          "postalCodes": ["33513", "33514", "33515", "33571"]
+        },
+        {
+          "code": "19.06.06",
+          "name": "Simpang Renggiang",
+          "postalCodes": ["33563"]
+        },
+        {
+          "code": "19.06.07",
+          "name": "Simpang Pesak",
+          "postalCodes": ["33560"]
+        }
+      ]
+    },
+    {
+      "code": "19.71",
+      "name": "Kota Pangkal Pinang",
+      "slug": "kota-pangkal-pinang",
+      "type": "kota",
+      "capital": "Pangkalpinang",
+      "districts": [
+        {
+          "code": "19.71.01",
+          "name": "Bukit Intan",
+          "postalCodes": ["33147", "33148", "33149"]
+        },
+        {
+          "code": "19.71.02",
+          "name": "Taman Sari",
+          "postalCodes": ["33121", "33123", "33127"]
+        },
+        {
+          "code": "19.71.03",
+          "name": "Pangkal Balam",
+          "postalCodes": ["33111", "33113", "33115"]
+        },
+        {
+          "code": "19.71.04",
+          "name": "Rangkui",
+          "postalCodes": ["33132", "33133", "33134", "33135", "33136", "33137", "33138", "33139"]
+        },
+        {
+          "code": "19.71.05",
+          "name": "Gerunggang",
+          "postalCodes": ["33123", "33124", "33125"]
+        },
+        {
+          "code": "19.71.06",
+          "name": "Gabek",
+          "postalCodes": ["33111", "33116", "33117", "33118", "33119"]
+        },
+        {
+          "code": "19.71.07",
+          "name": "Girimaya",
+          "postalCodes": ["33141", "33142", "33143", "33145", "33146"]
+        }
+      ]
+    }
+  ]
+}

@@ -3,7 +3,10 @@ import { useLocation } from "react-router-dom";
 import { emailPlaceholder, faqs, pricingFaqs, siteLocale, siteName, siteUrl, whatsappNumber } from "@/data/siteContent";
 import { aiPlan, allPlans, formatNumber, formatTokens, formatValidity, pricingCopy, tokenPlans } from "@/data/pricing";
 import { apiCatalog, apiStore, gatewayFaqs } from "@/data/products";
-import { canonicalPath, getMetadata, getPost } from "../../scripts/seo-metadata.mjs";
+import { canonicalPath, getMetadata, getPost } from "../../scripts/seo-base.mjs";
+
+type SEOHeadSeo = { title: string; description: string; keyword: string; image: string };
+type SEOHeadBreadcrumb = { name: string; path: string };
 
 type SEOHeadProps = {
   title?: string;
@@ -14,6 +17,8 @@ type SEOHeadProps = {
   type?: "website" | "article";
   noindex?: boolean;
   planFaqs?: typeof pricingFaqs;
+  seo?: SEOHeadSeo;
+  breadcrumb?: SEOHeadBreadcrumb[];
 };
 
 const organization = {
@@ -62,20 +67,21 @@ function pricingProducts(path: string, canonical: string, image: string) {
   });
 }
 
-const SEOHead = ({ path, image, noindex = false, planFaqs }: SEOHeadProps) => {
+const SEOHead = ({ path, image, noindex = false, planFaqs, seo, breadcrumb }: SEOHeadProps) => {
   const location = useLocation();
   const pathname = noindex ? "/404" : canonicalPath(path ?? location.pathname);
-  const meta = getMetadata(pathname);
+  const meta = seo ?? getMetadata(pathname);
   const canonical = `${siteUrl}${pathname}`;
   const ogImage = image ?? `${siteUrl}${meta.image}`;
   const post = noindex ? undefined : getPost(pathname);
   const type = post ? "article" : "website";
   const api = apiCatalog.find((item) => item.path === pathname);
-  const items = [{ name: "Beranda", item: `${siteUrl}/` }];
-  if (pathname.startsWith("/services/")) items.push({ name: "Layanan enterprise", item: `${siteUrl}/layanan` });
+  const breadcrumbItems = (breadcrumb ?? []).map((item) => ({ name: item.name, item: `${siteUrl}${item.path}` }));
+  const items = seo ? [] : [{ name: "Beranda", item: `${siteUrl}/` }];
+  if (!seo && pathname.startsWith("/services/")) items.push({ name: "Layanan enterprise", item: `${siteUrl}/layanan` });
   if (api) items.push({ name: "API Store", item: `${siteUrl}/api-store` });
   if (post) items.push({ name: "Blog", item: `${siteUrl}/blog` });
-  items.push({ name: meta.title, item: canonical });
+  if (!seo) items.push({ name: meta.title, item: canonical });
   const pageFaqs = planFaqs ?? (pathname === "/" ? faqs : pathname === "/harga" ? pricingFaqs : pathname === "/ai-gateway" ? gatewayFaqs : []);
   const graph = [
     // Define each referenced entity once in this page's graph; no global shell graph.
@@ -86,8 +92,8 @@ const SEOHead = ({ path, image, noindex = false, planFaqs }: SEOHeadProps) => {
       ...(!noindex ? { isPartOf: { "@id": website["@id"] } } : {}),
       primaryImageOfPage: { "@type": "ImageObject", url: ogImage, width: 1200, height: 630 },
     },
-    ...(!noindex && pathname !== "/" ? [{
-      "@type": "BreadcrumbList", itemListElement: items.map((item, index) => ({ "@type": "ListItem", position: index + 1, ...item })),
+    ...(!noindex && (pathname !== "/" || seo) ? [{
+      "@type": "BreadcrumbList", itemListElement: (seo ? breadcrumbItems : items).map((item, index) => ({ "@type": "ListItem", position: index + 1, ...item })),
     }] : []),
     ...(api?.group === "document" ? [{
       "@type": "Product", "@id": `${canonical}#product`,
