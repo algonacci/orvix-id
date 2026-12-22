@@ -1,0 +1,11 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import TokenPlan from "@/views/TokenPlan";
+import { tokenPlanFaqs } from "@/data/plans";
+---
+<BaseLayout path="/token-plan" planFaqs={tokenPlanFaqs}>
+  <TokenPlan />
+</BaseLayout>
+<script>
+  import "@/scripts/token-plan";
+</script>

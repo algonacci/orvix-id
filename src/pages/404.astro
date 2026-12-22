@@ -1,0 +1,10 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import NotFound from "@/views/NotFound";
+---
+<BaseLayout path="/404" noindex>
+  <NotFound />
+</BaseLayout>
+<script is:inline>
+  console.error("404 Error: User attempted to access non-existent route:", window.location.pathname);
+</script>

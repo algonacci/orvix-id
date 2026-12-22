@@ -1,0 +1,42 @@
+---
+import "@/index.css";
+import SEOHead from "@/components/SEOHead.astro";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+import WhatsAppButton from "@/components/WhatsAppButton";
+import type { HeadProps } from "@/lib/seo";
+
+type Props = HeadProps;
+const { path } = Astro.props;
+const aiPlan = path.replace(/\/$/, "") === "/ai-plan";
+---
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#070b14" />
+    <meta name="author" content="Orvix.id" />
+    <SEOHead {...Astro.props} />
+  </head>
+  <body>
+    <div id="root">
+      {aiPlan
+        ? <header class="absolute inset-x-0 top-0 z-10 border-b border-white/10"><nav aria-label="Navigasi AI Plan" class="container mx-auto flex h-16 items-center justify-between px-5 sm:h-20"><a href="/" class="text-2xl font-bold tracking-tight">orvix<span class="text-primary">.</span></a><a href="#checkout" class="text-sm font-semibold text-primary">Aktifkan AI Plan →</a></nav></header>
+        : <Navbar path={path} />}
+      <main class="min-h-screen">
+        <slot />
+      </main>
+      {aiPlan
+        ? <footer class="border-t border-white/10 p-8 text-center text-sm text-text-secondary">Orvix Cloud Platform · <a href="/" class="text-primary">Kembali ke beranda</a></footer>
+        : <Footer />}
+      <WhatsAppButton path={path} />
+    </div>
+    <script>
+      import "@/scripts/site";
+    </script>
+  </body>
+</html>

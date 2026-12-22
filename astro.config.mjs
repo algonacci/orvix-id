@@ -1,0 +1,28 @@
+import { copyFileSync, mkdirSync } from "node:fs";
+import { join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { defineConfig } from "astro/config";
+import react from "@astrojs/react";
+
+// /404 kept its own HTML file before the port; Vercel serves 404.html for unknown URLs.
+const notFoundCopy = {
+  name: "orvix-404-copy",
+  hooks: {
+    "astro:build:done": ({ dir }) => {
+      const dist = fileURLToPath(dir);
+      mkdirSync(join(dist, "404"), { recursive: true });
+      copyFileSync(join(dist, "404.html"), join(dist, "404", "index.html"));
+    },
+  },
+};
+
+export default defineConfig({
+  site: "https://orvix.id",
+  output: "static",
+  build: { format: "directory" },
+  devToolbar: { enabled: false },
+  server: { host: true, port: 8080 },
+  integrations: [react(), notFoundCopy],
+  // Vercel production sets VITE_GATEWAY_URL and VITE_META_PIXEL_ID; Astro only exposes PUBLIC_* by default.
+  vite: { envPrefix: ["PUBLIC_", "VITE_"] },
+});

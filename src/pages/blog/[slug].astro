@@ -1,0 +1,18 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import BlogPost from "@/views/BlogPost";
+import { getPosts, summary } from "@/lib/posts";
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({
+    params: { slug: post.slug },
+    props: { post, others: posts.filter((item) => item.slug !== post.slug).slice(0, 3).map(summary) },
+  }));
+}
+
+const { post, others } = Astro.props;
+---
+<BaseLayout path={`/blog/${post.slug}`}>
+  <BlogPost post={post} others={others} />
+</BaseLayout>

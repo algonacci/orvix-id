@@ -1,9 +1,9 @@
 import { existsSync, readFileSync, readdirSync } from "node:fs";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
+import { join } from "node:path";
 import { slugify } from "./wilayah-model.mjs";
 
-const DEFAULT_DIR = join(dirname(fileURLToPath(import.meta.url)), "../src/data/wilayah");
+// Astro bundles this module, so a path from import.meta.url would point into the build output.
+const DEFAULT_DIR = join(process.cwd(), "src/data/wilayah");
 
 function readJsonFile(path, label) {
   if (!existsSync(path)) throw new Error(`Wilayah snapshot tidak ditemukan: ${label} (${path})`);

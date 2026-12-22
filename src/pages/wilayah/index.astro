@@ -1,0 +1,12 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import WilayahIndex from "@/views/wilayah/WilayahIndex";
+import { indexBreadcrumb } from "@/views/wilayah/helpers";
+import { wilayahIndexSeo } from "@/data/wilayah/seo.mjs";
+import { loadWilayahSnapshot } from "../../../scripts/wilayah-data.mjs";
+
+const { index } = loadWilayahSnapshot();
+---
+<BaseLayout path="/wilayah" seo={wilayahIndexSeo(index)} breadcrumb={indexBreadcrumb}>
+  <WilayahIndex />
+</BaseLayout>

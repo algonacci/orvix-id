@@ -1,0 +1,20 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import WilayahRegency from "@/views/wilayah/WilayahRegency";
+import { regencyBreadcrumb } from "@/views/wilayah/helpers";
+import { regencyPath, regencySeo } from "@/data/wilayah/seo.mjs";
+import type { Province } from "@/data/wilayah/types";
+import { loadWilayahSnapshot } from "../../../../scripts/wilayah-data.mjs";
+
+export function getStaticPaths() {
+  return (loadWilayahSnapshot().provinces as Province[]).flatMap((province) => province.regencies.map((regency) => ({
+    params: { province: province.slug, regency: regency.slug },
+    props: { province, regency },
+  })));
+}
+
+const { province, regency } = Astro.props;
+---
+<BaseLayout path={regencyPath(province, regency)} seo={regencySeo(regency, province)} breadcrumb={regencyBreadcrumb(province, regency)}>
+  <WilayahRegency province={province} regency={regency} />
+</BaseLayout>

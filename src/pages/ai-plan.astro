@@ -1,0 +1,16 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import AiPlan from "@/views/AiPlan";
+import AiPlanCheckout from "@/components/AiPlanCheckout";
+import { aiPlanFaqs } from "@/data/plans";
+---
+<BaseLayout path="/ai-plan" planFaqs={aiPlanFaqs}>
+  <AiPlan>
+    <!-- Mounted in the browser like the former SPA. The server copy keeps the form in the HTML but is inert until then, so early input is not lost. -->
+    <AiPlanCheckout slot="checkout" client:only="react">
+      <div slot="fallback" class="contents" role="group" aria-disabled="true" inert>
+        <AiPlanCheckout />
+      </div>
+    </AiPlanCheckout>
+  </AiPlan>
+</BaseLayout>

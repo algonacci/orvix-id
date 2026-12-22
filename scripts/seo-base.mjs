@@ -1,7 +1,7 @@
-// Browser-safe route metadata for non-wilayah pages.
+// Route metadata for non-wilayah pages.
 import apiCatalog from "../src/data/apiCatalog.json" with { type: "json" };
-import { posts } from "../src/data/blog.generated.mjs?summary";
-export { posts };
+import { loadPosts } from "./blog.mjs";
+export const posts = loadPosts().map(({ html: _body, ...post }) => post);
 export const SITE = "https://orvix.id";
 export const aliases = { "/services": "/layanan", "/about": "/tentang", "/contact": "/kontak" };
 export const canonicalPath = (path) => aliases[path.replace(/\/+$/, "") || "/"] ?? (path.replace(/\/+$/, "") || "/");

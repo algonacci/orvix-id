@@ -3,7 +3,9 @@ import tailwindcssAnimate from "tailwindcss-animate";
 
 export default {
   darkMode: ["class"],
-  content: ["./pages/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}", "./app/**/*.{ts,tsx}", "./src/**/*.{ts,tsx}"],
+  content: ["./src/**/*.{astro,ts,tsx}"],
+  // Keeps the accordion keyframes used by .faq-content in index.css (formerly emitted via ui/accordion).
+  safelist: ["animate-accordion-down", "animate-accordion-up"],
   prefix: "",
   theme: {
     container: {
