@@ -1,5 +1,4 @@
 import { Mail, MessageCircle } from "lucide-react";
-import { Link } from "react-router-dom";
 import { docsUrl, platformUrl } from "@/data/pricing";
 import { contactCopy, emailPlaceholder, locationLabel, officeLocation, whatsappDisplay, whatsappUrl } from "@/data/siteContent";
 import ProductLayout, { PlatformLink } from "./products/ProductLayout";
@@ -15,7 +14,7 @@ const Kontak = () => (
       </div>
     </section>
     <section aria-labelledby="start-title" className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
-      <h2 id="start-title" className="text-2xl font-bold">Mulai dari platform atau dokumentasi</h2><p className="mt-4 max-w-3xl leading-relaxed text-text-secondary">Buka platform untuk mengelola produk dan saldo Anda. Untuk integrasi API, lihat panduan penggunaan di dokumentasi.</p><div className="mt-6 flex flex-wrap items-center gap-5"><PlatformLink href={platformUrl}>Buka platform</PlatformLink><a href={docsUrl} className="text-sm font-semibold text-primary underline underline-offset-4">Baca dokumentasi</a><Link to="/layanan" className="text-sm font-semibold text-primary underline underline-offset-4">Kebutuhan enterprise</Link></div>
+      <h2 id="start-title" className="text-2xl font-bold">Mulai dari platform atau dokumentasi</h2><p className="mt-4 max-w-3xl leading-relaxed text-text-secondary">Buka platform untuk mengelola produk dan saldo Anda. Untuk integrasi API, lihat panduan penggunaan di dokumentasi.</p><div className="mt-6 flex flex-wrap items-center gap-5"><PlatformLink href={platformUrl}>Buka platform</PlatformLink><a href={docsUrl} className="text-sm font-semibold text-primary underline underline-offset-4">Baca dokumentasi</a><a href="/layanan" className="text-sm font-semibold text-primary underline underline-offset-4">Kebutuhan enterprise</a></div>
     </section>
     <section className="max-w-3xl"><h2 className="text-xl font-bold">Apa yang perlu diceritakan?</h2><p className="mt-4 text-sm leading-relaxed text-text-secondary">Sebutkan tujuan aplikasi, produk yang sedang digunakan, dan kendala yang Anda temui. Untuk kebutuhan enterprise, sertakan gambaran workload dan ruang lingkup yang ingin dibahas. Jika lokasi pemrosesan data menjadi persyaratan proyek, tanyakan untuk layanan yang akan Anda gunakan.</p></section>
   </ProductLayout>

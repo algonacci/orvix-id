@@ -1,6 +1,4 @@
-import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
-import SEOHead from "@/components/SEOHead";
 import { packages, services, whatsappUrl } from "@/data/siteContent";
 
 const primaryServices = services.filter((service) => service.slug !== "ai-saas-infrastructure");
@@ -8,13 +6,6 @@ const featuredServices = primaryServices.slice(0, 4);
 
 const Layanan = () => (
   <div className="pt-24">
-    <SEOHead
-      title="Enterprise Solutions"
-      description="Layanan enterprise Orvix.id: managed cloud, cloud migration, managed hosting, DevOps, backup, monitoring, security, private cloud, dan AI infrastructure untuk workload yang butuh penanganan langsung."
-      keywords="managed cloud indonesia, jasa cloud migration, private cloud proxmox, managed hosting bisnis"
-      path="/services"
-    />
-
     <section className="infra-shell bg-background py-24">
       <div className="mx-auto max-w-5xl px-6">
         <span className="text-xs font-medium uppercase tracking-[0.2em] text-text-muted">
@@ -37,9 +28,9 @@ const Layanan = () => (
             const Icon = service.icon;
 
             return (
-              <Link
+              <a
                 key={service.slug}
-                to={service.path}
+                href={service.path}
                 className="group rounded-3xl border border-slate-200 bg-white p-7 shadow-sm transition-all hover:-translate-y-1 hover:border-cyan-200 hover:shadow-md"
               >
                 <div
@@ -63,7 +54,7 @@ const Layanan = () => (
                   Lihat detail layanan
                   <ArrowRight size={15} />
                 </span>
-              </Link>
+              </a>
             );
           })}
         </div>
@@ -72,13 +63,13 @@ const Layanan = () => (
           <p className="text-sm font-semibold text-light-text">Layanan lain</p>
           <div className="mt-4 flex flex-wrap gap-2">
             {primaryServices.slice(4).map((service) => (
-              <Link
+              <a
                 key={service.slug}
-                to={service.path}
+                href={service.path}
                 className="rounded-full border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-600 transition hover:border-cyan-300 hover:text-slate-900"
               >
                 {service.title}
-              </Link>
+              </a>
             ))}
           </div>
         </div>
@@ -148,12 +139,12 @@ const Layanan = () => (
             >
               Konsultasi Sekarang
             </a>
-            <Link
-              to="/kontak"
+            <a
+              href="/kontak"
               className="inline-flex items-center justify-center rounded-full border border-slate-200 px-6 py-3 text-sm font-semibold text-slate-900 transition-colors hover:border-cyan-300 hover:text-cyan-700"
             >
               Lihat Kontak
-            </Link>
+            </a>
           </div>
         </div>
       </div>

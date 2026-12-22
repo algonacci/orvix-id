@@ -1,5 +1,4 @@
 import { ArrowRight, Check, CircleDot, Code2, WalletCards } from "lucide-react";
-import { Link } from "react-router-dom";
 import { heroProducts, heroContent, heroMetrics, platformUrl } from "@/data/siteContent";
 import { billing, gatewayIntegration } from "@/data/products";
 
@@ -28,12 +27,12 @@ const HeroSection = () => (
             >
               {heroContent.primaryCta.label} <ArrowRight size={16} />
             </a>
-            <Link
-              to={heroContent.secondaryCta.path}
+            <a
+              href={heroContent.secondaryCta.path}
               className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.035] px-6 text-sm font-semibold text-foreground transition hover:-translate-y-0.5 hover:border-white/25"
             >
               {heroContent.secondaryCta.label} <ArrowRight size={16} />
-            </Link>
+            </a>
           </div>
           <p className="mt-5 text-xs text-text-muted">Pendaftaran gratis. Pemakaian mengikuti paket dan tarif yang dipilih.</p>
         </div>
@@ -78,9 +77,9 @@ const HeroSection = () => (
       </div>
       <div className="mt-8 flex flex-wrap justify-center gap-2">
         {heroProducts.map((item) => (
-          <Link key={item.id} to={item.path} className="rounded-full border border-white/10 bg-white/[0.025] px-4 py-2 text-xs text-text-muted hover:border-primary/50 hover:text-primary">
+          <a key={item.id} href={item.path} className="rounded-full border border-white/10 bg-white/[0.025] px-4 py-2 text-xs text-text-muted hover:border-primary/50 hover:text-primary">
             {item.short}
-          </Link>
+          </a>
         ))}
       </div>
       <div className="mt-5 flex items-center justify-center gap-2 text-xs text-text-muted"><WalletCards size={14} className="text-primary" />{billing.title} · {billing.paymentMethod}</div>

@@ -1,11 +1,9 @@
-import { Link, useParams } from "react-router-dom";
 import { ArrowRight, MessageCircle } from "lucide-react";
 import { FaqList } from "@/components/FaqSection";
 import { extractions, requestExamples } from "@/data/apiExamples";
 import { apiStorePricing as limits, formatIdr, formatNumber } from "@/data/pricing";
 import { apiBasePath, apiCatalog, apiStore, type DocumentApi, type StoreApi } from "@/data/products";
 import { whatsappUrl } from "@/data/siteContent";
-import NotFound from "../NotFound";
 import ProductLayout, { CodeExample, PlatformLink } from "./ProductLayout";
 
 const columns = "grid items-start gap-7 lg:grid-cols-2 lg:gap-12";
@@ -39,7 +37,7 @@ function Integration({ api }: { api: StoreApi }) {
             {api.disclaimer && <p className="border-l-2 border-primary/60 pl-4">{api.disclaimer}</p>}
             <p className="text-sm"><strong>Sumber data</strong><br />{api.source}</p>
             {api.id === "regional-indonesia" && (
-              <p><Link to="/wilayah" className="font-semibold text-primary underline underline-offset-4">Jelajahi halaman wilayah Indonesia →</Link></p>
+              <p><a href="/wilayah" className="font-semibold text-primary underline underline-offset-4">Jelajahi halaman wilayah Indonesia →</a></p>
             )}
           </>
         )}
@@ -138,10 +136,8 @@ function Limits({ api }: { api: StoreApi }) {
   );
 }
 
-export default function ApiStoreProduct() {
-  const { slug } = useParams();
-  const api = apiCatalog.find((item) => item.id === slug);
-  if (!api) return <NotFound />;
+export default function ApiStoreProduct({ slug }: { slug: string }) {
+  const api = apiCatalog.find((item) => item.id === slug)!;
   return (
     <ProductLayout
       key={api.id}
@@ -170,9 +166,9 @@ export default function ApiStoreProduct() {
         <h2 className="text-xl font-bold">API terkait</h2>
         <div className="mt-4 flex flex-wrap gap-3">
           {apiCatalog.filter((item) => api.related.includes(item.id)).map((item) => (
-            <Link key={item.id} to={item.path} className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-sm font-semibold text-primary hover:border-primary/50">
+            <a key={item.id} href={item.path} className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-sm font-semibold text-primary hover:border-primary/50">
               {item.name}<ArrowRight size={15} aria-hidden="true" />
-            </Link>
+            </a>
           ))}
         </div>
       </nav>

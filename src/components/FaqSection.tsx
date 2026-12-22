@@ -1,25 +1,28 @@
-import * as Accordion from "@radix-ui/react-accordion";
+import { useId } from "react";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import { faqs, whatsappUrl } from "@/data/siteContent";
 
-export const FaqList = ({ items }: { items: { question: string; answer: string }[] }) => (
-  <Accordion.Root type="single" collapsible className="overflow-hidden rounded-2xl border border-white/10 bg-white/[0.025]">
-    {items.map((item, index) => (
-      <Accordion.Item key={item.question} value={`faq-${index}`} className="border-b border-white/10 last:border-0">
-        <Accordion.Header>
-          <Accordion.Trigger className="faq-trigger flex w-full items-center justify-between gap-4 px-5 py-5 text-left text-sm font-medium text-foreground sm:px-6">
-            {item.question}
-            <ChevronDown size={17} className="shrink-0 text-text-muted transition-transform duration-200" />
-          </Accordion.Trigger>
-        </Accordion.Header>
-        {/* forceMount keeps closed answers in the HTML (hidden), so prerender needs no clicks. */}
-        <Accordion.Content forceMount className="faq-content overflow-hidden text-sm leading-7 text-text-secondary data-[state=closed]:hidden">
-          <div className="px-5 pb-5 sm:px-6">{item.answer}</div>
-        </Accordion.Content>
-      </Accordion.Item>
-    ))}
-  </Accordion.Root>
-);
+// Same markup as the former Radix accordion; closed answers stay in the HTML. Behaviour: src/scripts/faq.ts.
+export const FaqList = ({ items }: { items: { question: string; answer: string }[] }) => {
+  const id = useId();
+  return (
+    <div data-faq className="overflow-hidden rounded-2xl border border-white/10 bg-white/[0.025]" data-orientation="vertical">
+      {items.map((item, index) => (
+        <div key={item.question} data-faq-item data-state="closed" data-orientation="vertical" className="border-b border-white/10 last:border-0">
+          <h3 data-orientation="vertical" data-state="closed">
+            <button type="button" aria-controls={`${id}-answer-${index}`} aria-expanded="false" data-state="closed" data-orientation="vertical" id={`${id}-question-${index}`} className="faq-trigger flex w-full items-center justify-between gap-4 px-5 py-5 text-left text-sm font-medium text-foreground sm:px-6">
+              {item.question}
+              <ChevronDown size={17} className="shrink-0 text-text-muted transition-transform duration-200" />
+            </button>
+          </h3>
+          <div data-state="closed" id={`${id}-answer-${index}`} role="region" aria-labelledby={`${id}-question-${index}`} data-orientation="vertical" className="faq-content overflow-hidden text-sm leading-7 text-text-secondary data-[state=closed]:hidden">
+            <div className="px-5 pb-5 sm:px-6">{item.answer}</div>
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+};
 
 const FaqSection = () => (
   <section id="faq" className="px-4 py-24 sm:px-6 lg:px-8">

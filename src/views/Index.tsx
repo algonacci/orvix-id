@@ -1,5 +1,4 @@
 import BlogGuides from "@/components/BlogGuides";
-import SEOHead from "@/components/SEOHead";
 import HeroSection from "@/components/HeroSection";
 import PlatformSection from "@/components/PlatformSection";
 import CodingSection from "@/components/CodingSection";
@@ -13,7 +12,6 @@ import FinalCtaSection from "@/components/FinalCtaSection";
 
 const Index = () => (
   <>
-    <SEOHead path="/" />
     <HeroSection />
     <PlatformSection />
     <CodingSection />

@@ -1,23 +1,13 @@
-import { Link, useParams } from "react-router-dom";
 import metaData from "@/data/wilayah/meta.json";
-import { WILAYAH_BASE_PATH, provincePath, regencyApiId, regencyPath, regencySeo } from "@/data/wilayah/seo.mjs";
-import type { WilayahMeta } from "@/data/wilayah/types";
-import ProductLayout from "@/pages/products/ProductLayout";
-import NotFound from "../NotFound";
-import { PageLoading, WilayahApiSection, WilayahAttribution } from "./WilayahShared";
-import { useProvinceData } from "./useProvinceData";
+import { provincePath, regencyApiId } from "@/data/wilayah/seo.mjs";
+import type { Province, Regency, WilayahMeta } from "@/data/wilayah/types";
+import ProductLayout from "@/views/products/ProductLayout";
+import { WilayahApiSection, WilayahAttribution } from "./WilayahShared";
+import { regencyBreadcrumb } from "./helpers";
 
 const meta = metaData as unknown as WilayahMeta;
 
-export default function WilayahRegency() {
-  const { province: provinceSlug, regency: regencySlug } = useParams();
-  const { loading, data: province } = useProvinceData(provinceSlug);
-  if (loading) return <PageLoading />;
-  if (!province) return <NotFound />;
-  const regency = province.regencies.find((item) => item.slug === regencySlug);
-  if (!regency) return <NotFound />;
-
-  const path = regencyPath(province, regency);
+export default function WilayahRegency({ province, regency }: { province: Province; regency: Regency }) {
   const parentPath = provincePath(province);
   const capitalText = regency.capital || "Belum tercantum di snapshot";
   return (
@@ -25,13 +15,7 @@ export default function WilayahRegency() {
       eyebrow={`Wilayah · ${regency.type === "kota" ? "Kota" : "Kabupaten"} · Kode ${regency.code}`}
       title={regency.name}
       description={`${regency.name} berada di Provinsi ${province.name} dengan kode wilayah ${regency.code}. Berikut ${regency.districts.length} kecamatan beserta kode wilayah dan kode posnya.`}
-      seo={regencySeo(regency, province)}
-      breadcrumb={[
-        { name: "Beranda", path: "/" },
-        { name: "Wilayah", path: WILAYAH_BASE_PATH },
-        { name: province.name, path: parentPath },
-        { name: regency.name, path },
-      ]}
+      breadcrumb={regencyBreadcrumb(province, regency)}
     >
       <section aria-label="Ringkasan kabupaten/kota" className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
         <dl className="grid gap-5 sm:grid-cols-3">
@@ -42,7 +26,7 @@ export default function WilayahRegency() {
           <div>
             <dt className="text-xs font-semibold uppercase tracking-[0.18em] text-text-muted">Provinsi induk</dt>
             <dd className="mt-2 text-lg font-bold text-foreground">
-              <Link to={parentPath} className="text-primary hover:underline">{province.name}</Link>
+              <a href={parentPath} className="text-primary hover:underline">{province.name}</a>
             </dd>
           </div>
           <div>

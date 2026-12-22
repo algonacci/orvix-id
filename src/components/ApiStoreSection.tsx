@@ -1,5 +1,4 @@
 import { ArrowRight } from "lucide-react";
-import { Link } from "react-router-dom";
 import { apiStore } from "@/data/products";
 import { DocumentCards } from "./ApiStoreCards";
 
@@ -10,7 +9,7 @@ const ApiStoreSection = () => (
       <h2 className="section-title mt-4">Ekstraksi dokumen dan data Indonesia</h2>
       <p className="section-copy mb-8 mt-4 max-w-2xl">{apiStore.description}</p>
       <DocumentCards />
-      <Link to="/api-store" className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-primary">Jelajahi API Store <ArrowRight size={15} /></Link>
+      <a href="/api-store" className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-primary">Jelajahi API Store <ArrowRight size={15} /></a>
     </div>
   </section>
 );

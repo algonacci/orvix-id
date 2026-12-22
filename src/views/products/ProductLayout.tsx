@@ -1,7 +1,5 @@
 import type { ReactNode } from "react";
 import { ArrowUpRight } from "lucide-react";
-import { Link } from "react-router-dom";
-import SEOHead from "@/components/SEOHead";
 import { productNavItems } from "@/data/siteContent";
 
 export function PlatformLink({ href, children }: { href: string; children: ReactNode }) {
@@ -21,21 +19,18 @@ export function CodeExample({ label, code }: { label: string; code: string }) {
   );
 }
 
-export type ProductSeo = { title: string; description: string; keyword: string; image: string };
 export type BreadcrumbItem = { name: string; path: string };
 
-export default function ProductLayout({ title, description, eyebrow = "Orvix Cloud Platform", actions, children, seo, breadcrumb }: {
+export default function ProductLayout({ title, description, eyebrow = "Orvix Cloud Platform", actions, children, breadcrumb }: {
   title: string;
   description: string;
   eyebrow?: string;
   actions?: ReactNode;
   children: ReactNode;
-  seo?: ProductSeo;
   breadcrumb?: BreadcrumbItem[];
 }) {
   return (
     <div className="pt-24">
-      <SEOHead seo={seo} breadcrumb={breadcrumb} />
       <header className="infra-shell bg-background py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-6">
           {breadcrumb && (
@@ -46,7 +41,7 @@ export default function ProductLayout({ title, description, eyebrow = "Orvix Clo
                     {index === breadcrumb.length - 1
                       ? <span aria-current="page" className="text-text-secondary">{item.name}</span>
                       : <>
-                          <Link to={item.path} className="hover:text-foreground">{item.name}</Link>
+                          <a href={item.path} className="hover:text-foreground">{item.name}</a>
                           <span aria-hidden="true">/</span>
                         </>}
                   </li>
@@ -59,8 +54,8 @@ export default function ProductLayout({ title, description, eyebrow = "Orvix Clo
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-text-secondary">{description}</p>
           {actions && <div className="mt-8 flex flex-wrap items-center gap-4">{actions}</div>}
           <nav aria-label="Halaman produk" className="mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t border-white/10 pt-6 text-sm text-text-secondary">
-            {productNavItems.map((item) => <Link key={item.path} to={item.path} className="hover:text-primary">{item.label}</Link>)}
-            <Link to="/harga" className="hover:text-primary">Harga</Link>
+            {productNavItems.map((item) => <a key={item.path} href={item.path} className="hover:text-primary">{item.label}</a>)}
+            <a href="/harga" className="hover:text-primary">Harga</a>
           </nav>
         </div>
       </header>

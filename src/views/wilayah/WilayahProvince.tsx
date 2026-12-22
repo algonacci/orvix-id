@@ -1,20 +1,13 @@
-import { Link, useParams } from "react-router-dom";
 import metaData from "@/data/wilayah/meta.json";
-import { WILAYAH_BASE_PATH, provincePath, provinceSeo } from "@/data/wilayah/seo.mjs";
-import type { WilayahMeta } from "@/data/wilayah/types";
-import ProductLayout from "@/pages/products/ProductLayout";
-import NotFound from "../NotFound";
-import { PageLoading, WilayahApiSection, WilayahAttribution } from "./WilayahShared";
-import { useProvinceData } from "./useProvinceData";
+import { provincePath } from "@/data/wilayah/seo.mjs";
+import type { Province, WilayahMeta } from "@/data/wilayah/types";
+import ProductLayout from "@/views/products/ProductLayout";
+import { WilayahApiSection, WilayahAttribution } from "./WilayahShared";
+import { provinceBreadcrumb } from "./helpers";
 
 const meta = metaData as unknown as WilayahMeta;
 
-export default function WilayahProvince() {
-  const { province: slug } = useParams();
-  const { loading, data: province } = useProvinceData(slug);
-  if (loading) return <PageLoading />;
-  if (!province) return <NotFound />;
-
+export default function WilayahProvince({ province }: { province: Province }) {
   const kabupatenCount = province.regencies.filter((regency) => regency.type === "kabupaten").length;
   const kotaCount = province.regencies.length - kabupatenCount;
   const path = provincePath(province);
@@ -23,12 +16,7 @@ export default function WilayahProvince() {
       eyebrow={`Wilayah · Provinsi · Kode ${province.code}`}
       title={`Provinsi ${province.name}`}
       description={`${province.regencies.length} kabupaten/kota di Provinsi ${province.name}, terdiri dari ${kabupatenCount} kabupaten dan ${kotaCount} kota. Pilih kabupaten atau kota untuk melihat daftar kecamatan dan kode posnya.`}
-      seo={provinceSeo(province, province)}
-      breadcrumb={[
-        { name: "Beranda", path: "/" },
-        { name: "Wilayah", path: WILAYAH_BASE_PATH },
-        { name: province.name, path },
-      ]}
+      breadcrumb={provinceBreadcrumb(province)}
     >
       <section aria-label="Ringkasan provinsi" className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
         <dl className="grid gap-5 sm:grid-cols-3">
@@ -54,9 +42,9 @@ export default function WilayahProvince() {
         <ul className="mt-8 grid gap-3 sm:grid-cols-2">
           {province.regencies.map((regency) => (
             <li key={regency.code} data-kode={regency.code} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 rounded-xl border border-white/10 px-4 py-3">
-              <Link to={`${path}/${regency.slug}`} className="font-semibold text-foreground hover:text-primary">
+              <a href={`${path}/${regency.slug}`} className="font-semibold text-foreground hover:text-primary">
                 {regency.name}
-              </Link>
+              </a>
               <code data-row-code className="text-sm text-primary">{regency.code}</code>
             </li>
           ))}

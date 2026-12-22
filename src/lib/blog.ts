@@ -12,3 +12,9 @@ const articleDate = new Intl.DateTimeFormat("id-ID", {
 });
 
 export const formatDate = (date: string) => articleDate.format(new Date(`${date}T00:00:00Z`));
+
+export type BlogPost = {
+  slug: string; title: string; description: string; keyword: string; date: string; updated: string; readingMinutes: number; html: string;
+  cover: { url: string; alt: string; author: string; authorUrl: string; sourceUrl: string } | null;
+};
+export type BlogSummary = Omit<BlogPost, "html">;

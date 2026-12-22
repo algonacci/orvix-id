@@ -1,8 +1,5 @@
-import { useRef, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
-import { Link } from "react-router-dom";
 import { FaqList } from "@/components/FaqSection";
-import SEOHead from "@/components/SEOHead";
 import { combinedPlans, planChoice, tokenIntro, tokenPlanFaqs } from "@/data/plans";
 import { formatIdr, formatTokens, formatValidity, pricingCopy, tokenPlans, type PlanVariant } from "@/data/pricing";
 import { gatewayIntegration } from "@/data/products";
@@ -13,19 +10,19 @@ const variants = [
   { id: "no-expiry", label: "Tanpa kedaluwarsa" },
 ] as const;
 
+// Rendered for the default selection; src/scripts/token-plan.ts switches the variant in the browser.
 function PackagePicker() {
-  const expiringRadio = useRef<HTMLInputElement>(null);
-  const [selection, setSelection] = useState<PlanVariant["id"]>("expiring");
+  const selection: PlanVariant["id"] = "expiring";
 
   return (
-    <section aria-labelledby="packages-title">
+    <section aria-labelledby="packages-title" data-package-picker>
       <div className="flex flex-wrap items-center justify-between gap-5">
         <h2 id="packages-title" className="text-2xl font-bold">Pilih masa berlaku</h2>
         <fieldset className="inline-flex max-w-full rounded-xl border border-white/15 bg-background p-1">
           <legend className="sr-only">Masa berlaku paket</legend>
           {variants.map(({ id, label }) => (
             <label key={id} className="cursor-pointer">
-              <input type="radio" ref={id === "expiring" ? expiringRadio : undefined} name="validity" value={id} checked={selection === id} onChange={() => setSelection(id)} className="peer sr-only" />
+              <input type="radio" name="validity" value={id} defaultChecked={selection === id} className="peer sr-only" />
               <span className="flex min-h-11 items-center rounded-lg px-3 text-center text-sm font-semibold text-text-secondary peer-checked:bg-primary peer-checked:text-primary-foreground peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-white sm:px-5">
                 {label}
               </span>
@@ -38,29 +35,25 @@ function PackagePicker() {
         {tokenPlans.map((plan) => {
           const available = plan.variants.some(({ id }) => id === selection);
           return (
-            <article key={plan.id} className="flex flex-col rounded-2xl border border-white/15 bg-white/[.035] p-5 lg:p-6">
+            <article key={plan.id} data-variants={plan.variants.map(({ id }) => id).join(" ")} className="flex flex-col rounded-2xl border border-white/15 bg-white/[.035] p-5 lg:p-6">
               <h3 className="text-lg font-semibold text-primary">{plan.name}</h3>
               <p className="mt-2 text-3xl font-bold tracking-tight">{formatIdr(plan.priceIdr)}</p>
               <div className="my-5 border-y border-white/10 py-5">
                 {plan.variants.map((variant) => (
-                  <div key={variant.id} hidden={variant.id !== selection}>
+                  <div key={variant.id} data-variant={variant.id} hidden={variant.id !== selection}>
                     <p className="font-semibold">{formatTokens(variant.tokens)}</p>
                     <p className="mt-1 text-sm text-text-secondary">{formatValidity(variant.validityDays)}</p>
                   </div>
                 ))}
-                {!available && <p className="text-sm leading-6 text-text-secondary">Hanya tersedia untuk {formatValidity(plan.validityDays)} dengan {formatTokens(plan.tokens)}.</p>}
+                <template data-unavailable><p className="text-sm leading-6 text-text-secondary">Hanya tersedia untuk {formatValidity(plan.validityDays)} dengan {formatTokens(plan.tokens)}.</p></template>
               </div>
               <p className="mb-5 text-sm leading-6 text-text-secondary">{plan.audience}</p>
-              {available
-                ? <a href={plan.platformUrl} className="mt-auto inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-primary/40 text-sm font-semibold text-primary hover:bg-primary/10">
+              {available && <a href={plan.platformUrl} data-available className="mt-auto inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-primary/40 text-sm font-semibold text-primary hover:bg-primary/10">
                     Pilih {plan.name} <ArrowUpRight size={16} aria-hidden="true" />
-                  </a>
-                : <button type="button" onClick={() => {
-                    setSelection("expiring");
-                    expiringRadio.current?.focus();
-                  }} className="mt-auto min-h-11 rounded-xl border border-white/20 text-sm font-semibold hover:bg-white/5">
+                  </a>}
+              <template data-unavailable><button type="button" data-show-expiring className="mt-auto min-h-11 rounded-xl border border-white/20 text-sm font-semibold hover:bg-white/5">
                     Lihat varian berjangka
-                  </button>}
+                  </button></template>
             </article>
           );
         })}
@@ -72,7 +65,6 @@ function PackagePicker() {
 
 export default function TokenPlan() {
   return <>
-    <SEOHead path="/token-plan" planFaqs={tokenPlanFaqs} />
     <div className="infra-shell px-5 pb-14 pt-28 sm:pb-20 sm:pt-36">
       <div className="mx-auto max-w-6xl sm:px-5">
         <p className="section-eyebrow text-primary">Token Plan</p>
@@ -92,7 +84,7 @@ export default function TokenPlan() {
           <h2 className="text-2xl font-bold">Token Plan atau AI Plan?</h2>
           <p className="mt-4 leading-relaxed text-text-secondary">{planChoice}</p>
           <p className="mt-3 leading-relaxed text-text-secondary">{combinedPlans}</p>
-          <Link to="/ai-plan" className="mt-5 inline-block font-semibold text-primary hover:underline">Lihat AI Plan →</Link>
+          <a href="/ai-plan" className="mt-5 inline-block font-semibold text-primary hover:underline">Lihat AI Plan →</a>
         </section>
       </div>
       <section className="rounded-3xl border border-primary/20 bg-primary/[0.045] p-6 sm:p-9">

@@ -1,27 +1,13 @@
-import { Link, Navigate, useParams } from "react-router-dom";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
-import SEOHead from "@/components/SEOHead";
 import { contactCopy, findServiceBySlug, whatsappUrl } from "@/data/siteContent";
 
-const ServiceDetail = () => {
-  const { slug } = useParams();
+const ServiceDetail = ({ slug }: { slug: string }) => {
   const service = findServiceBySlug(slug);
-
-  if (!service) {
-    return <Navigate to="/layanan" replace />;
-  }
 
   const Icon = service.icon;
 
   return (
     <div className="pt-24">
-      <SEOHead
-        title={service.title}
-        description={service.summary}
-        keywords={service.tech.join(", ")}
-        path={service.path}
-      />
-
       <section className="infra-shell bg-background py-24">
         <div className="mx-auto flex max-w-6xl flex-col gap-8 px-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-3xl">
@@ -116,12 +102,12 @@ const ServiceDetail = () => {
             >
               Konsultasi Infrastruktur
             </a>
-            <Link
-              to="/layanan"
+            <a
+              href="/layanan"
               className="inline-flex items-center justify-center rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:border-primary/50 hover:text-primary"
             >
               Lihat Semua Layanan
-            </Link>
+            </a>
           </div>
         </div>
       </section>

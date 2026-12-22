@@ -1,19 +1,10 @@
-import { Link, useParams } from "react-router-dom";
-import { posts } from "@/data/blog.generated.mjs";
-import SEOHead from "@/components/SEOHead";
-import NotFound from "./NotFound";
-import { coverSrc, coverSrcSet, formatDate } from "@/lib/blog";
+import { coverSrc, coverSrcSet, formatDate, type BlogPost as Post, type BlogSummary } from "@/lib/blog";
 
-const BlogPost = () => {
-  const { slug } = useParams();
-  const post = posts.find((item) => item.slug === slug);
-  if (!post) return <NotFound />;
-  const others = posts.filter((item) => item.slug !== post.slug).slice(0, 3);
+const BlogPost = ({ post, others }: { post: Post; others: BlogSummary[] }) => {
   return (
     <div className="pt-24">
-      <SEOHead />
       <article className="mx-auto max-w-3xl px-6 py-12 sm:py-16">
-        <nav aria-label="Breadcrumb" className="text-sm text-text-muted"><Link to="/" className="hover:text-foreground">Beranda</Link> / <Link to="/blog" className="hover:text-foreground">Blog</Link></nav>
+        <nav aria-label="Breadcrumb" className="text-sm text-text-muted"><a href="/" className="hover:text-foreground">Beranda</a> / <a href="/blog" className="hover:text-foreground">Blog</a></nav>
         <h1 className="mt-6 text-3xl font-extrabold leading-tight text-foreground sm:text-5xl">{post.title}</h1>
         <p className="mt-4 text-sm text-text-muted">Tim Orvix · <time dateTime={post.date}>{formatDate(post.date)}</time> · {post.readingMinutes} menit baca</p>
         {post.cover && (
@@ -27,7 +18,7 @@ const BlogPost = () => {
       {others.length > 0 && (
         <aside aria-label="Artikel lain" className="mx-auto max-w-3xl border-t border-white/10 px-6 py-10">
           <h2 className="text-xl font-bold">Artikel lain</h2>
-          <ul className="mt-4 space-y-3">{others.map((item) => <li key={item.slug}><Link to={`/blog/${item.slug}`} className="font-semibold text-primary hover:text-cyan-300">{item.title}</Link></li>)}</ul>
+          <ul className="mt-4 space-y-3">{others.map((item) => <li key={item.slug}><a href={`/blog/${item.slug}`} className="font-semibold text-primary hover:text-cyan-300">{item.title}</a></li>)}</ul>
         </aside>
       )}
     </div>

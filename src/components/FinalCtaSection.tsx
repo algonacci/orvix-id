@@ -1,5 +1,4 @@
 import { ArrowRight } from "lucide-react";
-import { Link } from "react-router-dom";
 import { finalCta, platformUrl } from "@/data/siteContent";
 
 const FinalCtaSection = () => (
@@ -20,12 +19,12 @@ const FinalCtaSection = () => (
         >
           Daftar gratis <ArrowRight size={16} />
         </a>
-        <Link
-          to="/kontak"
+        <a
+          href="/kontak"
           className="inline-flex min-h-12 items-center justify-center rounded-xl border border-white/15 bg-white/[0.035] px-6 text-sm font-semibold text-foreground transition hover:border-primary/35 hover:text-primary"
         >
           Hubungi tim
-        </Link>
+        </a>
       </div>
     </div>
   </section>

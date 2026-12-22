@@ -1,24 +1,18 @@
-import { Helmet } from "react-helmet-async";
-import { useLocation } from "react-router-dom";
 import { emailPlaceholder, faqs, pricingFaqs, siteLocale, siteName, siteUrl, whatsappNumber } from "@/data/siteContent";
 import { aiPlan, allPlans, formatNumber, formatTokens, formatValidity, pricingCopy, tokenPlans } from "@/data/pricing";
 import { apiCatalog, apiStore, gatewayFaqs } from "@/data/products";
 import { canonicalPath, getMetadata, getPost } from "../../scripts/seo-base.mjs";
 
-type SEOHeadSeo = { title: string; description: string; keyword: string; image: string };
-type SEOHeadBreadcrumb = { name: string; path: string };
+export type PageSeo = { title: string; description: string; keyword: string; image: string };
+export type Breadcrumb = { name: string; path: string };
 
-type SEOHeadProps = {
-  title?: string;
-  description?: string;
-  keywords?: string;
-  path?: string;
+export type HeadProps = {
+  path: string;
   image?: string;
-  type?: "website" | "article";
   noindex?: boolean;
   planFaqs?: typeof pricingFaqs;
-  seo?: SEOHeadSeo;
-  breadcrumb?: SEOHeadBreadcrumb[];
+  seo?: PageSeo;
+  breadcrumb?: Breadcrumb[];
 };
 
 const organization = {
@@ -67,9 +61,9 @@ function pricingProducts(path: string, canonical: string, image: string) {
   });
 }
 
-const SEOHead = ({ path, image, noindex = false, planFaqs, seo, breadcrumb }: SEOHeadProps) => {
-  const location = useLocation();
-  const pathname = noindex ? "/404" : canonicalPath(path ?? location.pathname);
+/** Title, meta, canonical and the single JSON-LD graph for one page. */
+export function pageHead({ path, image, noindex = false, planFaqs, seo, breadcrumb }: HeadProps) {
+  const pathname = noindex ? "/404" : canonicalPath(path);
   const meta = seo ?? getMetadata(pathname);
   const canonical = `${siteUrl}${pathname}`;
   const ogImage = image ?? `${siteUrl}${meta.image}`;
@@ -119,34 +113,16 @@ const SEOHead = ({ path, image, noindex = false, planFaqs, seo, breadcrumb }: SE
     }] : []),
   ];
 
-  return (
-    <Helmet prioritizeSeoTags defer={false}>
-      <title>{meta.title}</title>
-      <meta name="description" content={meta.description} />
-      <meta name="keywords" content={meta.keyword} />
-      <link rel="canonical" href={canonical} />
-      <meta name="robots" content={noindex ? "noindex, nofollow" : "index, follow, max-image-preview:large, max-snippet:-1"} />
-      <meta property="og:type" content={type} />
-      {post && <meta property="article:published_time" content={post.date} />}
-      {post && <meta property="article:modified_time" content={post.updated} />}
-      <meta property="og:site_name" content={siteName} />
-      <meta property="og:locale" content={siteLocale} />
-      <meta property="og:title" content={meta.title} />
-      <meta property="og:description" content={meta.description} />
-      <meta property="og:url" content={canonical} />
-      <meta property="og:image" content={ogImage} />
-      <meta property="og:image:secure_url" content={ogImage} />
-      <meta property="og:image:type" content={ogImage.endsWith(".webp") ? "image/webp" : "image/jpeg"} />
-      <meta property="og:image:width" content="1200" />
-      <meta property="og:image:height" content="630" />
-      <meta property="og:image:alt" content={meta.title} />
-      <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content={meta.title} />
-      <meta name="twitter:description" content={meta.description} />
-      <meta name="twitter:image" content={ogImage} />
-      <meta name="twitter:image:alt" content={meta.title} />
-      <script type="application/ld+json">{JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c")}</script>
-    </Helmet>
-  );
-};
-export default SEOHead;
+  return {
+    title: meta.title,
+    description: meta.description,
+    keyword: meta.keyword,
+    canonical,
+    robots: noindex ? "noindex, nofollow" : "index, follow, max-image-preview:large, max-snippet:-1",
+    type,
+    post,
+    image: ogImage,
+    imageType: ogImage.endsWith(".webp") ? "image/webp" : "image/jpeg",
+    jsonLd: JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c"),
+  };
+}

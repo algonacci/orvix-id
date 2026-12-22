@@ -1,5 +1,4 @@
-import { Link } from "react-router-dom";
-import { CodeExample } from "@/pages/products/ProductLayout";
+import { CodeExample } from "@/views/products/ProductLayout";
 import { WILAYAH_API_PATH, attributionText } from "@/data/wilayah/seo.mjs";
 import type { WilayahMeta } from "@/data/wilayah/types";
 import { curlExample } from "./helpers";
@@ -15,11 +14,11 @@ export function WilayahApiSection({ endpoint, caption }: { endpoint: string; cap
         <p>
           Buat API key proyek dengan scope <code>regions:read</code>. Kirim header <code>Authorization: Bearer $ORVIX_API_KEY</code>.
           Lihat daftar endpoint, ID wilayah, dan pencarian kode pos di halaman{" "}
-          <Link to={WILAYAH_API_PATH} className="font-semibold text-primary underline underline-offset-4">API Regional Indonesia</Link>.
+          <a href={WILAYAH_API_PATH} className="font-semibold text-primary underline underline-offset-4">API Regional Indonesia</a>.
         </p>
-        <Link to={WILAYAH_API_PATH} className="inline-block text-sm font-semibold text-primary hover:underline">
+        <a href={WILAYAH_API_PATH} className="inline-block text-sm font-semibold text-primary hover:underline">
           Buka halaman API Regional Indonesia →
-        </Link>
+        </a>
       </div>
       <CodeExample label="Contoh request · curl" code={curlExample(endpoint)} />
     </section>
@@ -33,8 +32,4 @@ export function WilayahAttribution({ meta }: { meta: WilayahMeta }) {
       <p className="mt-3 max-w-4xl text-sm leading-7 text-text-secondary [overflow-wrap:anywhere]">{attributionText(meta)}</p>
     </section>
   );
-}
-
-export function PageLoading() {
-  return <div role="status" aria-busy="true" className="min-h-screen" />;
 }

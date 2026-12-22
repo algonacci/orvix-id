@@ -1,5 +1,4 @@
 import BlogGuides from "@/components/BlogGuides";
-import { Link } from "react-router-dom";
 import { gatewayExamples, gatewayFaqs, gatewayFeatures, gatewayIntegration, gatewayLinks } from "@/data/products";
 import { modelFamilies, pricingCopy } from "@/data/pricing";
 import ProductLayout, { CodeExample, PlatformLink } from "./ProductLayout";
@@ -34,7 +33,7 @@ const AiGateway = () => (
       <div className="mt-7 grid gap-6 md:grid-cols-2">
         {Object.entries(modelFamilies).map(([kind, families]) => <div key={kind} className="rounded-2xl border border-white/10 bg-white/[0.03] p-6"><h3 className="font-bold">{kind === "text" ? "Teks" : "Gambar"}</h3><ul className="mt-4 flex flex-wrap gap-2">{families.map((family) => <li key={family} className="rounded-lg bg-white/[0.04] px-3 py-2 text-sm text-foreground">{family}</li>)}</ul></div>)}
       </div>
-      <p className="mt-6 text-sm leading-relaxed text-text-secondary">{pricingCopy.tokenRate} <Link to="/harga" className="font-semibold text-primary underline underline-offset-4">Bandingkan paket</Link>.</p>
+      <p className="mt-6 text-sm leading-relaxed text-text-secondary">{pricingCopy.tokenRate} <a href="/harga" className="font-semibold text-primary underline underline-offset-4">Bandingkan paket</a>.</p>
       <div className="mt-6 flex flex-wrap gap-4"><PlatformLink href={gatewayLinks.models}>Lihat katalog model</PlatformLink><PlatformLink href={gatewayLinks.playground}>Coba di playground</PlatformLink></div>
     </section>
     <BlogGuides />

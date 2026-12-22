@@ -1,5 +1,4 @@
 import { ArrowRight, FileText, IdCard, ScanLine } from "lucide-react";
-import { Link } from "react-router-dom";
 import { apiBasePath, dataApis, documentApis, type DocumentApi } from "@/data/products";
 import { apiStorePricing, formatIdr, formatNumber } from "@/data/pricing";
 
@@ -12,7 +11,7 @@ export function DocumentCards() {
       {documentApis.map((api) => {
         const Icon = icons[api.id];
         return (
-          <Link key={api.id} to={api.path} className={card}>
+          <a key={api.id} href={api.path} className={card}>
             <div className="flex items-center justify-between text-primary">
               <Icon size={24} aria-hidden="true" />
               <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" aria-hidden="true" />
@@ -22,7 +21,7 @@ export function DocumentCards() {
             <p className="mt-auto border-t border-white/10 pt-4 text-sm text-text-secondary">
               <strong className="text-lg text-primary">{formatIdr(api.priceIdr)}</strong> per ekstraksi berhasil
             </p>
-          </Link>
+          </a>
         );
       })}
     </div>
@@ -33,7 +32,7 @@ export function DataCards() {
   return (
     <div className="grid gap-4 md:grid-cols-2">
       {dataApis.map((api) => (
-        <Link key={api.id} to={api.path} className={card}>
+        <a key={api.id} href={api.path} className={card}>
           <div className="flex items-center justify-between gap-4">
             <h3 className="text-xl font-bold">{api.name}</h3>
             <ArrowRight size={18} className="shrink-0 text-primary transition-transform group-hover:translate-x-1" aria-hidden="true" />
@@ -46,7 +45,7 @@ export function DataCards() {
           {api.sharedQuota && <p className="mt-3 text-xs leading-5 text-text-secondary">
             Kuota bersama rumah sakit dan perguruan tinggi sebesar {formatNumber(apiStorePricing.sharedDirectoryCalls)} panggilan per organisasi dalam {apiStorePricing.directoryWindowHours} jam berjalan.
           </p>}
-        </Link>
+        </a>
       ))}
     </div>
   );

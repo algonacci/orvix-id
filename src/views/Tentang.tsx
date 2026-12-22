@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import { billing, community, liveProducts, roadmapIntro, roadmapProducts } from "@/data/products";
 import { platformUrl } from "@/data/pricing";
 import { enterpriseScopeNote } from "@/data/siteContent";
@@ -15,11 +14,11 @@ const Tentang = () => (
       <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Tersedia sekarang</p>
       <h2 id="live-title" className="mt-3 text-3xl font-bold">Produk yang dapat Anda gunakan</h2>
       <div className="mt-8 grid gap-5 md:grid-cols-2">
-        {liveProducts.map((product) => <Link key={product.id} to={product.path ?? "/harga"} className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition-colors hover:border-cyan-400"><h3 className="text-xl font-bold">{product.name}</h3><p className="mt-3 text-sm leading-relaxed text-text-secondary">{product.description}</p><span className="mt-4 inline-block text-sm font-semibold text-primary">Pelajari produk →</span></Link>)}
+        {liveProducts.map((product) => <a key={product.id} href={product.path ?? "/harga"} className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition-colors hover:border-cyan-400"><h3 className="text-xl font-bold">{product.name}</h3><p className="mt-3 text-sm leading-relaxed text-text-secondary">{product.description}</p><span className="mt-4 inline-block text-sm font-semibold text-primary">Pelajari produk →</span></a>)}
       </div>
     </section>
     <section className="grid gap-8 md:grid-cols-2">
-      <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6"><h2 className="text-2xl font-bold">Untuk kebutuhan enterprise</h2><p className="mt-4 text-sm leading-relaxed text-text-secondary">{enterpriseScopeNote}</p><Link to="/layanan" className="mt-5 inline-block text-sm font-semibold text-primary underline underline-offset-4">Lihat layanan enterprise →</Link></div>
+      <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6"><h2 className="text-2xl font-bold">Untuk kebutuhan enterprise</h2><p className="mt-4 text-sm leading-relaxed text-text-secondary">{enterpriseScopeNote}</p><a href="/layanan" className="mt-5 inline-block text-sm font-semibold text-primary underline underline-offset-4">Lihat layanan enterprise →</a></div>
       <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6"><h2 className="text-2xl font-bold">Bersama komunitas developer</h2><p className="mt-4 font-semibold">{community.name}</p><p className="mt-3 text-sm leading-relaxed text-text-secondary">{community.description}</p></div>
     </section>
     <section aria-labelledby="roadmap-title" className="border-t border-white/10 pt-8">

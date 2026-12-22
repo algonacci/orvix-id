@@ -1,11 +1,7 @@
-import { Link } from "react-router-dom";
-import { posts } from "../../scripts/seo-base.mjs";
-import SEOHead from "@/components/SEOHead";
-import { coverSrc, coverSrcSet, formatDate } from "@/lib/blog";
+import { coverSrc, coverSrcSet, formatDate, type BlogSummary } from "@/lib/blog";
 
-const Blog = () => (
+const Blog = ({ posts }: { posts: BlogSummary[] }) => (
   <div className="pt-16">
-    <SEOHead />
     <header className="infra-shell bg-background py-7 sm:py-12">
       <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10">
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Blog Orvix</p>
@@ -21,8 +17,8 @@ const Blog = () => (
       <ul className="grid gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
         {posts.map((post, index) => (
           <li key={post.slug} className="min-w-0">
-            <Link
-              to={`/blog/${post.slug}`}
+            <a
+              href={`/blog/${post.slug}`}
               aria-labelledby={`title-${post.slug}`}
               className="group block h-full overflow-hidden rounded-2xl border border-white/10 bg-card p-4 text-foreground sm:flex sm:flex-col sm:p-0 transition-colors hover:border-primary/70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
             >
@@ -51,7 +47,7 @@ const Blog = () => (
                   Baca artikel <span aria-hidden="true">→</span>
                 </span>
               </div>
-            </Link>
+            </a>
           </li>
         ))}
       </ul>

@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import { DocumentCards } from "@/components/ApiStoreCards";
 import { aiPlan, apiStorePricing, aiPlanModelFamilies, codingPlan, formatIdr, formatNumber, formatTokens, formatValidity, imageCredits, pricingCopy, pricingGroups, tokenPlans } from "@/data/pricing";
 import { billing, codingPlugins } from "@/data/products";
@@ -13,7 +12,7 @@ const Harga = () => (
       <h2 id="token-title" className="mt-3 text-3xl font-bold">{pricingGroups.find((group) => group.id === "token")?.title}</h2>
       <p className="mt-4 max-w-3xl leading-relaxed text-text-secondary">Untuk Anda yang ingin memilih kuota sesuai kebutuhan, dengan pilihan masa berlaku atau tanpa kedaluwarsa. {pricingCopy.tokenRate}</p>
       <p className="mt-3 text-sm leading-relaxed text-text-secondary">Harga berlaku untuk salah satu varian yang Anda pilih. Kuota varian dengan masa berlaku dan tanpa kedaluwarsa berbeda; keduanya bukan kuota gabungan.</p>
-      <Link className="mt-4 inline-block font-semibold text-primary hover:underline" to="/token-plan">Bandingkan varian Token Plan →</Link>
+      <a className="mt-4 inline-block font-semibold text-primary hover:underline" href="/token-plan">Bandingkan varian Token Plan →</a>
       <h3 className="mt-6 text-xl font-semibold">Bagaimana memilih token AI murah untuk uji coba?</h3>
       <p className="mt-2 max-w-3xl leading-relaxed text-text-secondary">
         Mulai dengan {tokenPlans[0].name} seharga {formatIdr(tokenPlans[0].priceIdr)} untuk {formatTokens(tokenPlans[0].tokens)} selama {formatValidity(tokenPlans[0].validityDays)}. Anda bisa menguji integrasi dengan anggaran kecil dan mengisi saldo rupiah lewat QRIS. Jika pengujian berlangsung sesekali, pertimbangkan paket tanpa kedaluwarsa agar sisa kuota tetap bisa dipakai.
@@ -47,7 +46,7 @@ const Harga = () => (
           <h2 id="ai-title" className="mt-3 text-3xl font-bold">{aiPlan.name}</h2>
           <p className="mt-4 text-3xl font-extrabold">{formatIdr(aiPlan.priceIdr)} <span className="text-base font-normal text-text-muted">/ {formatValidity(aiPlan.validityDays)}</span></p>
           <p className="mt-4 leading-relaxed text-text-secondary">{aiPlan.audience}</p>
-          <div className="mt-6"><Link to="/ai-plan" className="inline-flex rounded-xl bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:bg-cyan-300">Pilih AI Plan →</Link></div>
+          <div className="mt-6"><a href="/ai-plan" className="inline-flex rounded-xl bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:bg-cyan-300">Pilih AI Plan →</a></div>
         </div>
         <div className="rounded-2xl bg-white/[0.04] p-6">
           <h3 className="text-lg font-bold">Batas pemakaian wajar (fair use)</h3>
@@ -84,7 +83,7 @@ const Harga = () => (
     <section aria-labelledby="api-store-title">
       <h2 id="api-store-title" className="text-3xl font-bold">API Store</h2>
       <p className="mb-7 mt-4 leading-relaxed text-text-secondary">
-        Harga per {apiStorePricing.lastVerified}. Anda hanya membayar ekstraksi yang berhasil. Semua <Link className="text-primary underline underline-offset-4" to="/api-store">API data Indonesia</Link> tersedia gratis.
+        Harga per {apiStorePricing.lastVerified}. Anda hanya membayar ekstraksi yang berhasil. Semua <a className="text-primary underline underline-offset-4" href="/api-store">API data Indonesia</a> tersedia gratis.
       </p>
       <DocumentCards />
     </section>

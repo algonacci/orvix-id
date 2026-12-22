@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import { ArrowRight, ArrowUpRight, Building2 } from "lucide-react";
 import { enterpriseIntro, enterpriseScopeNote, whatsappUrl } from "@/data/siteContent";
 
@@ -10,7 +9,7 @@ const EnterpriseSection = () => (
         <h2 className="section-title mt-4">Butuh penanganan langsung?</h2>
         <p className="section-copy mt-4">{enterpriseIntro}</p>
         <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-          <Link to="/layanan" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.035] px-5 text-sm font-semibold text-foreground transition hover:border-primary/35 hover:text-primary">Lihat layanan enterprise <ArrowRight size={16} /></Link>
+          <a href="/layanan" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.035] px-5 text-sm font-semibold text-foreground transition hover:border-primary/35 hover:text-primary">Lihat layanan enterprise <ArrowRight size={16} /></a>
           <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-3 text-sm font-semibold text-text-secondary transition hover:text-foreground">Diskusi via WhatsApp <ArrowUpRight size={15} /></a>
         </div>
       </div>

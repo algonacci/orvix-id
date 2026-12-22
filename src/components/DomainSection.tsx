@@ -1,5 +1,4 @@
 import { ArrowRight, Globe2 } from "lucide-react";
-import { Link } from "react-router-dom";
 import { domainContent } from "@/data/products";
 
 const DomainSection = () => (
@@ -9,7 +8,7 @@ const DomainSection = () => (
         <span className="section-eyebrow text-primary">Domain</span>
         <h2 className="section-title mt-4">Nama untuk ide Anda. Saldo yang sama.</h2>
         <p className="section-copy mt-4">{domainContent.description}</p>
-        <Link to="/domain" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary">Lihat layanan domain <ArrowRight size={15} /></Link>
+        <a href="/domain" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary">Lihat layanan domain <ArrowRight size={15} /></a>
       </div>
       <div className="rounded-[1.5rem] border border-white/10 bg-white/[0.03] p-6 sm:p-8">
         <div className="flex items-center gap-3">

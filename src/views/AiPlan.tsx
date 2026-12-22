@@ -1,7 +1,5 @@
 import { ArrowDown, ArrowUpRight, Bot, Braces, MessagesSquare, RefreshCw, Terminal } from "lucide-react";
-import { Link } from "react-router-dom";
-import SEOHead from "@/components/SEOHead";
-import AiPlanCheckout from "@/components/AiPlanCheckout";
+import type { ReactNode } from "react";
 import { FaqList } from "@/components/FaqSection";
 import { aiIntro, aiPlanFaqs, aiSteps, aiUseCases, combinedPlans, fairUseLimits, planComparison } from "@/data/plans";
 import { aiPlan, formatValidity, pricingCopy } from "@/data/pricing";
@@ -10,9 +8,9 @@ import { orvixOne, whatsappUrl } from "@/data/siteContent";
 
 const useCaseIcons = [Bot, Terminal, MessagesSquare, Braces];
 
-export default function AiPlan() {
+// The checkout island is passed in from src/pages/ai-plan.astro.
+export default function AiPlan({ checkout }: { checkout?: ReactNode }) {
   return <>
-    <SEOHead path="/ai-plan" planFaqs={aiPlanFaqs} />
     <div className="infra-shell px-5 pb-16 pt-24 sm:pb-24 sm:pt-32">
       <div className="mx-auto grid max-w-6xl items-start sm:px-5 gap-6 lg:grid-cols-[1.15fr_1fr] lg:items-center lg:gap-16">
         <div>
@@ -31,7 +29,7 @@ export default function AiPlan() {
             </a>
           </div>
         </div>
-        <AiPlanCheckout />
+        {checkout}
       </div>
     </div>
 
@@ -92,7 +90,7 @@ export default function AiPlan() {
               <p className="mb-6 mt-2 text-sm leading-6 text-text-secondary">{usage}</p>
               {path.startsWith("#")
                 ? <a className="mt-auto text-sm font-bold text-primary hover:underline" href={path}>{action} ↑</a>
-                : <Link reloadDocument className="mt-auto text-sm font-bold text-primary hover:underline" to={path}>{action} →</Link>}
+                : <a className="mt-auto text-sm font-bold text-primary hover:underline" href={path}>{action} →</a>}
             </article>
           ))}
         </div>
