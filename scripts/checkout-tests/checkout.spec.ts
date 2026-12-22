@@ -1,4 +1,4 @@
-import { test, expect, Page } from "@playwright/test";
+import { test, expect, type Page } from "@playwright/test";
 import { mkdir, writeFile } from "node:fs/promises";
 const checkout = { checkoutId: "mock-checkout", checkoutSecret: "mock-secret", amountIdr: 100000, qrisPayload: "MOCK-NON-PAYABLE-QR-FOR-UI-REVIEW", expiresAt: "2099-01-01T00:00:00Z", emailMasked: "t***@example.com" };
 const storageKey = "orvix.ai-checkout.v1";

@@ -1,7 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
-import { Link, MemoryRouter } from "react-router-dom";
-import AttributionCookie from "@/components/AttributionCookie";
+import { cleanup } from "@testing-library/react";
 import { buildAttributionCookie, captureAttributionCookie } from "@/lib/attributionCookie";
 
 const now = 1793200000000;
@@ -52,13 +50,15 @@ describe("attribution cookie", () => {
     vi.spyOn(document, "cookie", "set").mockImplementation(() => { throw new Error("blocked"); });
     expect(() => captureAttributionCookie("?utm_source=meta", "/")).not.toThrow();
   });
-  it("captures non-checkout routes and SPA query changes without overwriting on direct navigation", () => {
+  it("captures non-checkout page loads without overwriting on direct navigation", async () => {
     const setter = vi.spyOn(document, "cookie", "set").mockImplementation(() => {});
-    render(<MemoryRouter initialEntries={["/harga?utm_source=meta"]}><AttributionCookie /><Link to="/kontak">Direct</Link><Link to="/kontak?utm_source=search">Campaign</Link></MemoryRouter>);
+    // Every page runs src/scripts/attribution.ts once per load (multi-page site, no client router).
+    const visit = async (url: string) => { history.replaceState({}, "", url); vi.resetModules(); await import("@/scripts/attribution"); };
+    await visit("/harga?utm_source=meta");
     expect(decode(setter.mock.calls[0][0])).toMatchObject({ landing_path: "/harga", utm_source: "meta" });
-    fireEvent.click(screen.getByText("Direct"));
+    await visit("/kontak");
     expect(setter).toHaveBeenCalledTimes(1);
-    fireEvent.click(screen.getByText("Campaign"));
+    await visit("/kontak?utm_source=search");
     expect(setter).toHaveBeenCalledTimes(2);
     expect(decode(setter.mock.calls[1][0])).toMatchObject({ landing_path: "/kontak", utm_source: "search" });
   });

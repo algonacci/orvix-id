@@ -11,10 +11,10 @@ import { faqs, pricingFaqs } from "@/data/siteContent";
 import { apiCatalog, apiStore } from "@/data/products";
 import { aiPlanFaqs, tokenPlanFaqs } from "@/data/plans";
 
-describe("serialized production HTML (run build:static first)", () => {
+describe("serialized production HTML (run build first)", () => {
   it("has fresh complete route output, unique tags, canonical aliases, sitemap and valid schema", () => {
     expect(verifyStatic()).toBe(getPrerenderPaths().length);
-  });
+  }, 120000);
   it.each(["/", "/ai-gateway"])("keeps core guides discoverable without JavaScript on %s", (path) => {
     const dom = new JSDOM(readFileSync(htmlFile(path), "utf8"));
     const links = Array.from(dom.window.document.querySelectorAll('section[aria-labelledby="guides-title"] li a')) as Element[];
@@ -69,14 +69,33 @@ describe("serialized production HTML (run build:static first)", () => {
     sitemapDom.window.close();
     for (const path of wilayahPaths) expect(locs.filter((loc) => loc === `${SITE}${path}`)).toHaveLength(1);
   });
-  it("keeps the source fallback aligned with home and free of global schema", () => {
-    const dom = new JSDOM(readFileSync(join(ROOT, "index.html"), "utf8"));
+  it("keeps the shared layout aligned with home and free of global schema", () => {
+    // No SPA shell anymore: check the built home page and that the layout itself carries no schema.
+    const dom = new JSDOM(readFileSync(htmlFile("/"), "utf8"));
     const doc = dom.window.document;
     expect(doc.title).toBe(getMetadata("/").title);
     for (const selector of ['meta[name="description"]', 'meta[property="og:description"]', 'meta[name="twitter:description"]']) expect(doc.querySelector(selector)?.getAttribute("content")).toBe(getMetadata("/").description);
-    expect(doc.querySelectorAll('script[type="application/ld+json"]')).toHaveLength(0);
+    expect(readFileSync(join(ROOT, "src/layouts/BaseLayout.astro"), "utf8")).not.toContain("ld+json");
     dom.window.close();
   });
+  it("captures attribution on every page and ships React and the Pixel only to /ai-plan", () => {
+    const asset = (src: string) => readFileSync(join(ROOT, "dist", src), "utf8");
+    for (const path of getPrerenderPaths()) {
+      const html = readFileSync(htmlFile(path), "utf8");
+      const scripts = [...html.matchAll(/<script type="module" src="([^"]+)"/g)].map((match) => asset(match[1]));
+      const islands = [...html.matchAll(/<astro-island[^>]*component-url="([^"]+)"[^>]*renderer-url="([^"]+)"/g)].flatMap((match) => [asset(match[1]), asset(match[2])]);
+      expect(scripts.some((code) => code.includes("orvix_attr=")), `${path} attribution`).toBe(true);
+      const shipped = [...scripts, ...islands].join("\n");
+      if (path === "/ai-plan") {
+        expect(islands.length, path).toBe(2);
+        expect(shipped).toContain("connect.facebook.net/en_US/fbevents.js");
+      } else {
+        expect(islands, `${path} islands`).toHaveLength(0);
+        expect(shipped, `${path} React`).not.toMatch(/react\.(production|development)|__SECRET_INTERNALS|createRoot/);
+        expect(shipped, `${path} Pixel`).not.toContain("fbevents");
+      }
+    }
+  }, 60000);
   it("rejects duplicate fallback metadata and broken offer currency", () => {
     const html = readFileSync(htmlFile("/harga"), "utf8");
     expect(() => verifyHtml(html.replace("</head>", '<meta property="og:image" content="stale.jpg"></head>'), "/harga")).toThrow();
