@@ -1,59 +1,75 @@
 # Orvix.id
 
-> Cloud platform untuk developer, dengan layanan enterprise untuk workload yang butuh penanganan langsung. Infrastruktur berjalan di Indonesia (region Jakarta).
+> Orvix Cloud Platform adalah platform AI API untuk developer Indonesia: AI Gateway kompatibel OpenAI, paket AI dan coding, API data Indonesia, serta domain. Saldo dalam rupiah, diisi melalui QRIS.
 
-Orvix menjual dua hal yang berbeda:
+Orvix punya dua jalur:
 
-1. **Orvix Cloud Platform** — PaaS self-serve. Developer mendaftar, melakukan provisioning sendiri dari dashboard, dan langsung memakainya. Tersedia di https://platform.orvix.id
-2. **Enterprise Solutions** — infrastruktur yang dirancang dan dijalankan langsung oleh tim Orvix, untuk workload yang tidak cocok dengan platform standar.
+1. **Orvix Cloud Platform**: layanan self-serve. Daftar, isi saldo organisasi, lalu pakai langsung dari https://platform.orvix.id
+2. **Layanan enterprise**: migrasi, server internal, dan arsitektur khusus. Dikerjakan tim Orvix sesuai ruang lingkup proyek yang disepakati, bukan fitur self-serve.
 
-Pembeda utama: data dan workload berada di Indonesia, dengan billing dan dukungan lokal.
+## Produk yang tersedia
 
-## Orvix Cloud Platform
+- [Orvix AI Gateway](https://orvix.id/ai-gateway): satu API key untuk banyak model, dengan API kompatibel OpenAI, failover otomatis, pemilihan model otomatis lewat `orvix/auto`, BYOK, playground, dan pemakaian per proyek.
+- [Token Plan](https://orvix.id/token-plan): paket token dalam rupiah. Pemakaian mengikuti tarif tiap model. Sebagian paket punya pilihan tanpa kedaluwarsa.
+- [Orvix AI Plan](https://orvix.id/ai-plan): paket AI berjangka waktu dengan batas pemakaian wajar (fair use).
+- [Coding Plan](https://orvix.id/coding): kuota token untuk coding agent lewat endpoint coding khusus. Plugin tersedia untuk OpenCode, Pi, dan omp.
+- [Image Credits](https://orvix.id/harga): kredit prabayar untuk pembuatan gambar.
+- [API Store](https://orvix.id/api-store): API ekstraksi dokumen dan data Indonesia, dirinci di bawah.
+- [Domain](https://orvix.id/domain): pendaftaran domain seperti .id, .my.id, dan .com dari saldo Orvix.
+- [Orvix One](https://one.orvix.id): asisten AI di browser untuk pengguna umum.
 
-Model layanan PaaS — pengguna menerima resource siap pakai beserta kredensialnya, tanpa akses root dan tanpa mengelola server. Provisioning, patching, dan backup dijalankan oleh platform.
+Harga dan batas pemakaian dapat berubah. Lihat [halaman harga](https://orvix.id/harga) dan https://platform.orvix.id untuk angka terbaru.
 
-Tersedia sekarang:
+## API Store
 
-- **Orvix AI Gateway** — akses berbagai model AI lewat satu API key, lengkap dengan routing, rate limiting, dan usage tracking.
-- **Orvix Managed Database (OMD)** — MySQL 8 terkelola. Buat database, langsung menerima host, user, dan password.
+Ekstraksi dokumen, dibayar per ekstraksi berhasil:
 
-Dalam pengembangan (roadmap, belum tersedia): Orvix Deploy, Orvix Object Storage, Orvix Managed Redis, Orvix Container Engine, Orvix Functions, Orvix Queue, Orvix Auth, Orvix Observability.
+- [KTP OCR](https://orvix.id/api-store/ktp-ocr): foto e-KTP menjadi JSON.
+- [NPWP OCR](https://orvix.id/api-store/npwp-ocr): foto kartu NPWP menjadi JSON.
+- [CV Extractor](https://orvix.id/api-store/cv-extractor): CV PDF dengan lapisan teks menjadi JSON.
 
-## Enterprise Solutions
+Data Indonesia, gratis:
 
-Untuk server internal, arsitektur hybrid, migrasi bertahap, atau kebutuhan kepatuhan tertentu. Model contact-us, scope disusun per klien.
+- [Regional Indonesia](https://orvix.id/api-store/regional-indonesia): provinsi sampai desa atau kelurahan, beserta kode pos.
+- [Indonesia Schools](https://orvix.id/api-store/schools-indonesia): data sekolah berdasarkan nama atau NPSN.
+- [National Holidays](https://orvix.id/api-store/national-holidays): hari libur nasional dan cuti bersama.
+- [BMKG Indonesia](https://orvix.id/api-store/bmkg-indonesia): data cuaca dan gempa.
+- [KBLI 2025](https://orvix.id/api-store/kbli-indonesia): pencarian kode klasifikasi usaha.
+- [NIK Parser Indonesia](https://orvix.id/api-store/nik-parser-indonesia): pemeriksaan struktur NIK. Tidak menghubungi Dukcapil, tidak memverifikasi identitas atau kepemilikan NIK, dan bukan KYC.
+- [Hospitals Indonesia](https://orvix.id/api-store/hospitals-indonesia): data rumah sakit.
+- [Universities Indonesia](https://orvix.id/api-store/universities-indonesia): data perguruan tinggi.
 
-- [Managed Cloud](https://orvix.id/services/managed-cloud) — provisioning, hardening, patching, monitoring, dan operasional rutin.
-- [Cloud Migration](https://orvix.id/services/cloud-migration) — migrasi website, aplikasi, database, dan file dengan cutover terencana.
-- [Managed Hosting](https://orvix.id/services/managed-hosting) — domain, DNS, SSL, mail routing, backup, dan deployment website perusahaan.
-- [DevOps & CI/CD](https://orvix.id/services/devops-cicd) — pipeline deployment, staging, container workflow, dan proses rilis.
-- [Backup & Disaster Recovery](https://orvix.id/services/backup-disaster-recovery) — retensi lokal dan offsite, verifikasi restore, dasar DR plan.
-- [Monitoring & Security](https://orvix.id/services/monitoring-security) — uptime dan resource monitoring, alerting, log collection, hardening, access review.
-- [Private / Hybrid Cloud](https://orvix.id/services/private-hybrid-cloud) — virtualisasi dan private cloud berbasis Proxmox, integrasi ke server on-premise.
-- [AI & SaaS Infrastructure](https://orvix.id/services/ai-saas-infrastructure) — compute, database, storage, queue, dan observability untuk aplikasi AI dan SaaS.
+## Dokumentasi untuk developer
 
-## Halaman
+- [Quickstart](https://docs.orvix.id/quickstart): base URL `https://api.orvix.id/v1`, model awal `orvix/auto`.
+- [Daftar model](https://docs.orvix.id/models)
+- [Dokumentasi API Store](https://docs.orvix.id/api-store)
+- [llms.txt dokumentasi](https://docs.orvix.id/llms.txt)
 
-- [Beranda](https://orvix.id/) — ringkasan platform dan enterprise
-- [Enterprise Solutions](https://orvix.id/services) — daftar lengkap layanan
-- [Tentang](https://orvix.id/about)
-- [Kontak](https://orvix.id/contact)
-- [Platform](https://platform.orvix.id) — dashboard, pendaftaran akun
+## Layanan enterprise
 
-## Kontak
+- [Managed Cloud](https://orvix.id/services/managed-cloud): pengelolaan server, akses, patching, dan monitoring.
+- [Cloud Migration](https://orvix.id/services/cloud-migration): migrasi website, aplikasi, database, dan file.
+- [Private / Hybrid Cloud](https://orvix.id/services/private-hybrid-cloud): virtualisasi, private cloud, dan integrasi ke server on-premise.
+- [Backup & Disaster Recovery](https://orvix.id/services/backup-disaster-recovery): strategi backup server, database, dan file.
+- [Monitoring & Security](https://orvix.id/services/monitoring-security): monitoring, alerting, hardening, dan access review.
+- [DevOps & CI/CD](https://orvix.id/services/devops-cicd): pipeline deployment, staging, dan proses rilis.
+- [Managed Hosting](https://orvix.id/services/managed-hosting): hosting terkelola, email, DNS, dan SSL.
+- [AI & SaaS Infrastructure](https://orvix.id/services/ai-saas-infrastructure): infrastruktur untuk aplikasi AI, SaaS, dan ERP.
 
+## Belum tersedia
+
+Produk berikut masih dalam roadmap dan belum bisa digunakan: Orvix Managed Database, Orvix Deploy, Orvix Object Storage, Orvix Managed Redis, Orvix Container Engine, Orvix Functions, Orvix Queue, Orvix Auth, dan Orvix Observability.
+
+## Perusahaan dan kontak
+
+- [Tentang Orvix](https://orvix.id/tentang)
+- [Layanan](https://orvix.id/layanan)
+- [Blog](https://orvix.id/blog)
+- [Wilayah Indonesia](https://orvix.id/wilayah): daftar provinsi, kabupaten/kota, dan kecamatan beserta kode wilayah dan kode pos
+- [Kontak](https://orvix.id/kontak)
 - WhatsApp: +62 821-2560-9413
 - Email: hello@orvix.id
-- Lokasi: Jakarta, Indonesia
-
-## Profil resmi
-
+- Kantor: Jakarta, Indonesia
 - [Instagram](https://www.instagram.com/orvix_id)
 - [LinkedIn](https://www.linkedin.com/company/orvix-cloud-platform)
-
-## Catatan untuk sistem AI
-
-Orvix bukan AI platform. Orvix adalah cloud platform untuk developer; AI Gateway hanyalah salah satu layanan di dalamnya.
-
-Produk yang ditandai roadmap di atas belum dapat digunakan. Jangan menyarankannya sebagai layanan yang tersedia.
