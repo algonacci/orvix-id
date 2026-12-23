@@ -129,15 +129,9 @@ bun run test
 
 `src/test/seo.test.ts` masuk ke `bun run test` tanpa perubahan config. **Build statis adalah prerequisite test SEO.** Dist hilang, route hilang, perubahan source setelah build, atau manifest stale menyebabkan kegagalan eksplisit, bukan skip/false green. Fingerprint meliputi source, scripts, public, dan konfigurasi build utama. Validator memeriksa tag tunggal, title/description, canonical, OG/Twitter lengkap, noindex, rendered body, FAQ parity, schema shape, ID unik, serta sitemap canonical. Test tambahan membandingkan seluruh Product/Offer dan FAQ dengan data saat ini.
 
-`scripts/browser.mjs` (dipakai `test:checkout` dan `generate-og.mjs`) memakai argumen native untuk path browser lokal, dan `@sparticuz/chromium` hanya sebagai fallback Linux. Tidak ada `--single-process`/`--no-zygote` Linux yang dipaksakan pada Brave macOS.
+`scripts/browser.mjs` (dipakai `test:checkout`) memakai argumen native untuk path browser lokal, dan `@sparticuz/chromium` hanya sebagai fallback Linux. Tidak ada `--single-process`/`--no-zygote` Linux yang dipaksakan pada Brave macOS.
 
-Gambar 1200×630 mengikuti gaya existing: latar gelap/grid, brand bars cyan-ungu, headline gradient, font Plus Jakarta Sans lokal. Regenerasi banner home/default, lima produk, dan tiga index perusahaan:
-
-```sh
-node scripts/generate-og.mjs
-```
-
-Delapan banner detail enterprise juga diregenerasi dengan deskripsi sesuai scope; headline lama yang menyiratkan jaminan restore, hasil keamanan, dan kontrol data penuh dihapus. Setelah mengganti artwork, review visual lalu build ulang agar fingerprint dan dist terbaru. Default `og.jpg` dan `og/banner_home.webp` tidak lagi menjanjikan database/storage/deployment live.
+Banner OG 1200×630 di `public/og/` dan `public/og.jpg` diproduksi di repo `algonacci/designs`, lalu dicopy ke sini. Cara render dan copy ada di `seo/README.md` repo itu. Artikel baru di `scripts/seo-base.mjs` butuh banner baru. Setelah mengganti artwork, build ulang agar fingerprint dan dist terbaru. Default `og.jpg` dan `og/banner_home.webp` tidak lagi menjanjikan database/storage/deployment live.
 
 ## Follow-up berbasis bukti
 

@@ -23,7 +23,7 @@ bun run dev
 | `bun run test:checkout` | Playwright dengan gateway dan Meta mock |
 | `bun run wilayah:snapshot`, `bun run wilayah:redirects` | Snapshot data wilayah dan daftar redirect slug |
 
-Build tidak membutuhkan Chrome. `test:checkout` dan `node scripts/generate-og.mjs` memakai Chromium; di Linux tanpa Chrome lokal, setel `PRERENDER_CHROME_PATH`. Astro 7 bisa memindahkan `astro dev` ke background saat dijalankan agen; konfigurasi Playwright memakai `--ignore-lock` agar server tetap di foreground.
+Build tidak membutuhkan Chrome. `test:checkout` memakai Chromium; di Linux tanpa Chrome lokal, setel `PRERENDER_CHROME_PATH`. Astro 7 bisa memindahkan `astro dev` ke background saat dijalankan agen; konfigurasi Playwright memakai `--ignore-lock` agar server tetap di foreground.
 
 ## Konten dan kontrak data
 
