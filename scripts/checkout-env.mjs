@@ -9,6 +9,6 @@ export function assertCheckoutEnv(env) {
 export const requireCheckoutEnv = {
   name: "orvix-require-checkout-env",
   configResolved({ command, mode, env }) {
-    if (command === "build" && (mode === "cloudflare" || process.env.VERCEL_ENV === "production")) assertCheckoutEnv(env);
+    if (command === "build" && mode === "cloudflare") assertCheckoutEnv(env);
   },
 };
