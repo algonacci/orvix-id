@@ -15,6 +15,7 @@ bun run dev
 | --- | --- |
 | `bun run dev` | Server pengembangan Astro di port 8080 |
 | `bun run build` | `astro build` ke `dist/`, lalu validasi HTML, schema, sitemap, dan manifest fingerprint |
+| `bun run deploy` | Build produksi lalu deploy ke Cloudflare |
 | `bun run preview` | Tinjau hasil build lokal |
 | `bun run check` | `astro check` (tipe `.astro`, `.ts`, `.tsx`) |
 | `bun run lint` | ESLint |
@@ -71,4 +72,14 @@ Cookie ini hanya dapat ditulis browser pada domain yang sesuai melalui HTTPS.
 
 ## Deployment
 
-Vercel men-deploy branch **`main`** ke produksi sesuai konfigurasi proyek. `vercel.json` menjalankan `npm run build` dan menyajikan `dist/`; tidak ada adapter atau SSR. URL tak dikenal dilayani `404.html`. Gunakan branch kerja dan review sebelum merge ke `main`; deployment preview mengikuti konfigurasi integrasi Vercel.
+Hosting sedang dipindah ke Cloudflare Workers Static Assets. Sampai domain dialihkan, `orvix.id` tetap disajikan Vercel dan setiap push ke `main` otomatis live di sana.
+
+```sh
+bun run deploy    # build dengan .env.cloudflare, validasi, lalu wrangler deploy
+```
+
+- `.env.cloudflare` berisi `VITE_GATEWAY_URL` dan `VITE_META_PIXEL_ID`. Keduanya publik karena tertanam di bundle. Build produksi gagal kalau salah satunya kosong.
+- `wrangler.jsonc`: URL tanpa garis miring di akhir (`/harga/` diarahkan ke `/harga`) dan `404.html` untuk URL tak dikenal. Domain asli belum dipasang.
+- `public/_headers`: HSTS, aturan cache, dan `noindex` untuk alamat `workers.dev`. `public/_redirects` dibuat oleh `bun run wilayah:redirects`.
+- `vercel.json` dan env di Vercel tetap ada sebagai titik balik.
+- Tidak ada skrip Worker, cron, D1, KV, atau R2: request aset statis gratis dan tidak dihitung ke batas 100.000 request per hari. Batas paket gratis 20.000 file per versi dan 25 MiB per file; build sekarang sekitar 650 file dan 19 MB.
