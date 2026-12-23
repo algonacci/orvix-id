@@ -91,6 +91,7 @@ export default {
           from: { height: "var(--radix-accordion-content-height)" },
           to: { height: "0" },
         },
+        appear: { from: { visibility: "hidden" }, to: { visibility: "visible" } },
         "fade-in-up": {
           from: { opacity: "0", transform: "translateY(30px)" },
           to: { opacity: "1", transform: "translateY(0)" },
@@ -99,6 +100,7 @@ export default {
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        "appear-late": "appear 1ms 8s both",
         "fade-in-up": "fade-in-up 0.6s ease-out forwards",
       },
     },

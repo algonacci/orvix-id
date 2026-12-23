@@ -97,6 +97,8 @@ trigger?.addEventListener("pointerdown", (event) => {
   if (menu) closeMenu(false);
   else { event.preventDefault(); openMenu(false); }
 });
+// Screen readers and voice control send only a click, with detail 0.
+trigger?.addEventListener("click", (event) => { if (event.detail === 0 && !menu) openMenu(true); });
 trigger?.addEventListener("keydown", (event) => {
   if (event.key === "Enter" || event.key === " ") {
     event.preventDefault();

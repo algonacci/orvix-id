@@ -22,7 +22,7 @@ function PackagePicker() {
           <legend className="sr-only">Masa berlaku paket</legend>
           {variants.map(({ id, label }) => (
             <label key={id} className="cursor-pointer">
-              <input type="radio" name="validity" value={id} defaultChecked={selection === id} className="peer sr-only" />
+              <input type="radio" name="validity" value={id} autoComplete="off" defaultChecked={selection === id} className="peer sr-only" />
               <span className="flex min-h-11 items-center rounded-lg px-3 text-center text-sm font-semibold text-text-secondary peer-checked:bg-primary peer-checked:text-primary-foreground peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-white sm:px-5">
                 {label}
               </span>
