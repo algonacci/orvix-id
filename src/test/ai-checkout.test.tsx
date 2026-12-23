@@ -36,6 +36,39 @@ describe("checkout security contract", () => {
     expect(JSON.stringify(attribution)).not.toContain("private");
     expect(attribution.event_source_url).toBeUndefined(); // jsdom HTTP: never send insecure source.
   });
+  describe("campaign cookie fallback", () => {
+    const now = Date.now();
+    const stub = (value: unknown, extra = "") => vi.spyOn(document, "cookie", "get").mockReturnValue(`orvix_attr=${encodeURIComponent(JSON.stringify(value))}${extra}`);
+    const stored = { v: 1, utm_source: "meta", utm_campaign: "stories", fbclid: "old-click", fbc_ts: now - 86400000, landing_path: "/", ts: now };
+    it("sends the stored campaign with its real click time when the URL has none", async () => {
+      history.replaceState({}, "", "/ai-plan"); stub(stored, "; _fbp=fb.1.1.2");
+      const fetch = vi.fn().mockResolvedValue(response(fixture, 201)); vi.stubGlobal("fetch", fetch);
+      render(<AiPlanCheckout />);
+      fireEvent.change(screen.getByLabelText("Email"), { target: { value: "test@example.com" } });
+      fireEvent.change(screen.getByLabelText("Konfirmasi email"), { target: { value: "test@example.com" } });
+      fireEvent.click(screen.getByRole("button", { name: /Bayar/ }));
+      await waitFor(() => expect(fetch).toHaveBeenCalled());
+      expect(JSON.parse(fetch.mock.calls[0][1].body).attribution).toEqual({ utm_source: "meta", utm_campaign: "stories", fbclid: "old-click", fbc: `fb.1.${now - 86400000}.old-click`, fbp: "fb.1.1.2" });
+    });
+    it("never mixes the stored campaign into one from the URL", () => {
+      history.replaceState({}, "", "/ai-plan?utm_source=google"); stub(stored);
+      expect(captureAttribution()).toEqual({ utm_source: "google" });
+    });
+    it("keeps the most recent click between _fbc and the stored one", () => {
+      history.replaceState({}, "", "/ai-plan");
+      stub(stored, `; _fbc=fb.1.${now - 2 * 86400000}.older`);
+      expect(captureAttribution().fbc).toBe(`fb.1.${now - 86400000}.old-click`);
+      stub(stored, `; _fbc=fb.1.${now}.newer`);
+      expect(captureAttribution().fbc).toBe(`fb.1.${now}.newer`);
+    });
+    it("ignores broken, foreign or unsafe cookie data", () => {
+      history.replaceState({}, "", "/ai-plan");
+      vi.spyOn(document, "cookie", "get").mockReturnValue("orvix_attr=%broken"); expect(captureAttribution()).toEqual({});
+      for (const value of [null, { ...stored, v: 2 }, { v: 1, utm_source: "private@example.com", utm_term: 5, fbclid: "a\u0000b" }]) { stub(value); expect(captureAttribution()).toEqual({}); }
+      stub({ ...stored, fbc_ts: now + 86400000 }); expect(captureAttribution().fbc).toBeUndefined();
+      vi.spyOn(document, "cookie", "get").mockImplementation(() => { throw new DOMException("blocked", "SecurityError"); }); expect(captureAttribution()).toEqual({});
+    });
+  });
   it("blocks Pixel for blank configuration, other routes, automation and bots", () => {
     history.replaceState({}, "", "/ai-plan"); expect(pixelAllowed("")).toBe(false);
     history.replaceState({}, "", "/harga"); expect(pixelAllowed("123")).toBe(false);

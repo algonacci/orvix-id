@@ -67,7 +67,7 @@ Cookie ini hanya dapat ditulis browser pada domain yang sesuai melalui HTTPS.
 - Nilai harus printable ASCII sepanjang 1–200 karakter; nilai dengan alamat email diabaikan. Path tidak valid membatalkan penulisan. Jangan memasukkan PII ke label kampanye atau path.
 - Seluruh cookie setelah encoding, termasuk nama dan atribut, harus kurang dari 1.024 byte; payload terlalu besar diabaikan.
 - Last non-direct touch: hanya URL dengan parameter atribusi valid yang menulis ulang cookie. Kunjungan langsung atau parameter seluruhnya tidak valid mempertahankan cookie sebelumnya. Kegagalan akses cookie tidak mengganggu halaman.
-- Pixel dan atribusi body checkout tetap memakai implementasi yang sudah ada. Test cookie mencakup parsing, validasi, ukuran, timestamp klik, pemuatan halaman, dan storage yang diblokir (`bun run test`).
+- Checkout `/ai-plan` memakai cookie ini hanya bila URL tidak membawa parameter kampanye, dengan `fbc` dari waktu klik aslinya. Test cookie mencakup parsing, validasi, ukuran, timestamp klik, pemuatan halaman, dan storage yang diblokir (`bun run test`).
 
 ## Deployment
 

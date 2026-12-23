@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { readAttributionCookie } from "@/lib/attributionCookie";
 
 export const checkoutKey = "orvix.ai-checkout.v1";
 const date = z.string().refine((v) => Number.isFinite(Date.parse(v)));
@@ -79,8 +80,13 @@ export function captureAttribution() {
     const value = url.searchParams.get(key);
     if (value && /^[\x20-\x7e]{1,500}$/.test(value)) result[key] = value;
   }
+  let cookies = "";
+  try { cookies = document.cookie; } catch { /* Blocked cookies must not break checkout. */ }
+  if (!Object.keys(result).length) Object.assign(result, readAttributionCookie(cookies));
   for (const name of ["fbc", "fbp"]) {
-    const value = document.cookie.split("; ").find((c) => c.startsWith(`_${name}=`))?.split("=").slice(1).join("=");
+    const value = cookies.split("; ").find((c) => c.startsWith(`_${name}=`))?.split("=").slice(1).join("=");
+    // _fbc can hold an older ad click, because the Pixel only runs on /ai-plan.
+    if (name === "fbc" && result.fbc && Number(value?.split(".")[2]) < Number(result.fbc.split(".")[2])) continue;
     if (value && /^[\x20-\x7e]{1,500}$/.test(value)) result[name] = value;
   }
   if (url.protocol === "https:") result.event_source_url = `${url.origin}${url.pathname}`;
