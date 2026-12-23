@@ -82,5 +82,6 @@ bun run deploy    # build dengan .env.cloudflare, validasi, lalu wrangler deploy
 - `wrangler.jsonc`: URL tanpa garis miring di akhir (`/harga/` diarahkan ke `/harga`) dan `404.html` untuk URL tak dikenal. Domain asli `orvix.id` ada di `routes`.
 - `public/_headers`: HSTS, aturan cache, dan `noindex` untuk alamat `workers.dev`. `public/_redirects` dibuat oleh `bun run wilayah:redirects`.
 - `www` ke apex dan HTTP ke HTTPS diatur di Redirect Rules zona `orvix.id`, bukan di repo.
+- Response Header Transform Rule `_astro gagal jangan di-cache` di zona yang sama mengirim `no-store` untuk respons 4xx/5xx di `/_astro/`. Tanpa rule ini, JS checkout yang sempat 404 sesaat setelah deploy tersimpan setahun di browser. Jangan dihapus selama `_headers` memberi `immutable` untuk `/_astro/*`.
 - Rollback rilis: `bunx wrangler@4 rollback`. Project Vercel sudah dihapus 23 Des 2026.
 - Tidak ada skrip Worker, cron, D1, KV, atau R2: request aset statis gratis dan tidak dihitung ke batas 100.000 request per hari. Batas paket gratis 20.000 file per versi dan 25 MiB per file; build sekarang sekitar 650 file dan 19 MB.
