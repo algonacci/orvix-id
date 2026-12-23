@@ -1,4 +1,4 @@
-// build:static is an explicit prerequisite: never silently skip missing/stale dist.
+// `bun run build` is an explicit prerequisite: never silently skip missing/stale dist.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";

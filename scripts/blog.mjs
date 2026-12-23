@@ -1,15 +1,3 @@
-// Parses the blog Markdown in src/content/blog/*.md. The Astro content
-// collection (src/content.config.ts), metadata and sitemap all use this parser,
-// so article HTML, reading time and dates come from one place. Articles are
-// plain static content, never fetched from an API, and go through the same
-// verify-static checks as every other page.
-//
-// Front matter (between --- lines): title, description, date (YYYY-MM-DD),
-// keyword, optional updated. The file name is the slug. Optional cover_query:
-// scripts/blog-cover.mjs turns it into an Unsplash cover photo with credit.
-//
-// Usage: node scripts/blog.mjs   (validates every post and prints the count)
-
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -77,7 +65,7 @@ export function markdownToHtml(markdown) {
 }
 
 function parse(file, source) {
-  const raw = readFileSync(join(source, file), "utf8");
+  const raw = readFileSync(join(source, file), "utf8").replace(/\r\n/g, "\n");
   const match = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   if (!match) throw new Error(`${file}: missing front matter`);
   const data = Object.fromEntries(match[1].split("\n").filter(Boolean).map((line) => {

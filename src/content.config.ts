@@ -15,7 +15,8 @@ const blog = defineCollection({
           store.set({ id: post.slug, data: await parseData({ id: post.slug, data: post }), rendered: { html } });
         }
       };
-      watcher?.on("change", (file) => { if (file.includes("/src/content/blog/")) void sync(); });
+      const onFile = (file: string) => { if (file.replaceAll("\\", "/").includes("/src/content/blog/")) void sync(); };
+      for (const event of ["add", "change", "unlink"] as const) watcher?.on(event, onFile);
       await sync();
     },
   },
