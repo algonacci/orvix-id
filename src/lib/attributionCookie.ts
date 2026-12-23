@@ -13,6 +13,33 @@ function validValue(value: string | null): value is string {
     && !/[^\s@]+@[^\s@]+/.test(value);
 }
 
+function storedAttribution(cookies: string): Record<string, unknown> | null {
+  try {
+    const raw = cookies.split(";").map(value => value.trim()).find(value => value.startsWith(prefix));
+    const stored = raw ? JSON.parse(decodeURIComponent(raw.slice(prefix.length))) : null;
+    return stored?.v === 1 ? stored : null;
+  } catch { return null; }
+}
+
+function clickTime(stored: Record<string, unknown>, now: number): number | undefined {
+  const time = stored.fbc_ts;
+  return typeof time === "number" && Number.isSafeInteger(time) && time > 0 && time <= now ? time : undefined;
+}
+
+export function readAttributionCookie(cookies: string, now = Date.now()): Partial<Record<typeof fields[number] | "fbc", string>> {
+  const stored = storedAttribution(cookies);
+  if (!stored) return {};
+  const result: ReturnType<typeof readAttributionCookie> = {};
+  for (const field of fields) {
+    const value = stored[field];
+    if (typeof value === "string" && validValue(value)) result[field] = value;
+  }
+  // Without fbc the gateway dates the click at checkout time, which can be days late here.
+  const time = clickTime(stored, now);
+  if (result.fbclid && time) result.fbc = `fb.1.${time}.${result.fbclid}`;
+  return result;
+}
+
 /** Build only allowlisted attribution; never retain the full URL, query or fragment. */
 export function buildAttributionCookie(search: string, pathname: string, cookies = "", now = Date.now()): string | undefined {
   const params = new URLSearchParams(search);
@@ -28,13 +55,8 @@ export function buildAttributionCookie(search: string, pathname: string, cookies
   } catch { return; }
   const attribution: Attribution = { v: 1, ...values, landing_path: pathname, ts: now };
   if (values.fbclid) {
-    attribution.fbc_ts = now;
-    try {
-      const previous = cookies.split(";").map(value => value.trim()).find(value => value.startsWith(prefix));
-      const stored = previous ? JSON.parse(decodeURIComponent(previous.slice(prefix.length))) : null;
-      if (stored?.v === 1 && stored.fbclid === values.fbclid && Number.isSafeInteger(stored.fbc_ts)
-        && stored.fbc_ts > 0 && stored.fbc_ts <= now) attribution.fbc_ts = stored.fbc_ts;
-    } catch { /* An unreadable cookie must not prevent a fresh touch. */ }
+    const stored = storedAttribution(cookies);
+    attribution.fbc_ts = (stored?.fbclid === values.fbclid && clickTime(stored, now)) || now;
   }
   const cookie = `${prefix}${encodeURIComponent(JSON.stringify(attribution))}${attributes}`;
   // All characters are ASCII after encoding. Include name and attributes in the byte budget.

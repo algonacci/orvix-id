@@ -79,7 +79,12 @@ describe("serialized production HTML (run build first)", () => {
     dom.window.close();
   });
   it("captures attribution on every page and ships React and the Pixel only to /ai-plan", () => {
-    const asset = (src: string) => readFileSync(join(ROOT, "dist", src), "utf8");
+    const asset = (src: string, seen = new Set<string>()): string => {
+      if (seen.has(src)) return "";
+      seen.add(src);
+      const code = readFileSync(join(ROOT, "dist", src), "utf8");
+      return [code, ...[...code.matchAll(/(?:from|import)\s*["']\.\/([^"']+\.js)["']/g)].map((match) => asset(`/_astro/${match[1]}`, seen))].join("\n");
+    };
     for (const path of getPrerenderPaths()) {
       const html = readFileSync(htmlFile(path), "utf8");
       const scripts = [...html.matchAll(/<script type="module" src="([^"]+)"/g)].map((match) => asset(match[1]));
