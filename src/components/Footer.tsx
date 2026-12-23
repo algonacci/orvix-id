@@ -5,7 +5,7 @@ const Footer = () => (
     <div className="mx-auto max-w-7xl px-2 py-8 sm:px-0">
       <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-[1fr_0.7fr_0.7fr_0.8fr]">
         <div className="max-w-md">
-          <a href="/" className="inline-flex items-center gap-2.5 font-display text-xl font-semibold text-foreground"><img src="/logo.svg" alt="" className="h-7 w-7" aria-hidden="true" />{siteName}</a>
+          <a href="/" className="inline-flex items-center gap-2.5 font-display text-xl font-semibold text-foreground"><img src="/logo.svg" alt="" width={28} height={28} className="h-7 w-7" aria-hidden="true" />{siteName}</a>
           <p className="mt-3 text-sm leading-7 text-text-secondary">Cloud platform untuk developer Indonesia: AI Gateway, paket AI dan coding, API data Indonesia, dan domain. Layanan enterprise untuk kebutuhan yang perlu ditangani langsung.</p>
         </div>
         <div>
