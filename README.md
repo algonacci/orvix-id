@@ -15,6 +15,7 @@ bun run dev
 | --- | --- |
 | `bun run dev` | Server pengembangan Astro di port 8080 |
 | `bun run build` | `astro build` ke `dist/`, lalu validasi HTML, schema, sitemap, dan manifest fingerprint |
+| `bun run deploy` | Build produksi lalu deploy ke Cloudflare |
 | `bun run preview` | Tinjau hasil build lokal |
 | `bun run check` | `astro check` (tipe `.astro`, `.ts`, `.tsx`) |
 | `bun run lint` | ESLint |
@@ -71,4 +72,16 @@ Cookie ini hanya dapat ditulis browser pada domain yang sesuai melalui HTTPS.
 
 ## Deployment
 
-Vercel men-deploy branch **`main`** ke produksi sesuai konfigurasi proyek. `vercel.json` menjalankan `npm run build` dan menyajikan `dist/`; tidak ada adapter atau SSR. URL tak dikenal dilayani `404.html`. Gunakan branch kerja dan review sebelum merge ke `main`; deployment preview mengikuti konfigurasi integrasi Vercel.
+Cloudflare Workers Static Assets, Worker `orvix-id`, domain `orvix.id`. Tidak ada kode Worker atau SSR; Cloudflare hanya menyajikan `dist/`.
+
+```sh
+bun run deploy
+```
+
+Perintah itu membangun dengan `.env.cloudflare`, memvalidasi hasilnya, lalu menjalankan `wrangler deploy`. Jalankan dari `main` yang bersih di workstation yang sudah `bunx wrangler login`. **Merge ke `main` tidak otomatis men-deploy.**
+
+- `wrangler.jsonc`: domain, URL tanpa garis miring di akhir (`/harga/` diarahkan ke `/harga`), dan `404.html` untuk URL tak dikenal.
+- `public/_headers`: HSTS dan aturan cache. `public/_redirects`: dibuat oleh `bun run wilayah:redirects`.
+- `www` ke apex dan HTTP ke HTTPS diatur di Cloudflare Redirect Rules zona `orvix.id`, bukan di repo.
+- Rollback rilis: `bunx wrangler@4 rollback`.
+- Kuota: request aset statis gratis dan tidak memakai jatah 100.000 request Worker per hari, karena tidak ada kode Worker yang jalan. Batas free plan: 20.000 file per versi (sekarang sekitar 650) dan 25 MiB per file.

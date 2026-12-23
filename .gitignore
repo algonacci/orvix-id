@@ -27,3 +27,6 @@ playwright-report/
 
 # Astro
 .astro/
+
+# Wrangler
+.wrangler/

@@ -15,6 +15,7 @@ import {
 import { metadata, wilayahMetadata, wilayahSnapshot } from "../../scripts/seo-metadata.mjs";
 import { htmlFile } from "../../scripts/verify-static.mjs";
 import { buildRedirects, buildSlugMap, buildSnapshot } from "../../scripts/wilayah-model.mjs";
+import { redirectsFile } from "../../scripts/wilayah-redirects.mjs";
 import { loadWilayahSnapshot, validateWilayahSnapshot, wilayahPathList } from "../../scripts/wilayah-data.mjs";
 import { WILAYAH_API_PATH, WILAYAH_BASE_PATH, provincePath, regencyPath, attributionText } from "@/data/wilayah/seo.mjs";
 
@@ -157,7 +158,7 @@ describe("wilayah data invariants", () => {
     expect(committed["32.04"]).not.toBe(committed["32.73"]);
   });
 
-  it("WIL-PAGE-004 (K7): removed or renamed slugs map to parent, and vercel redirects stay synced", () => {
+  it("WIL-PAGE-004 (K7): removed or renamed slugs map to parent, and _redirects stays synced", () => {
     const redirects = buildRedirects(
       { "32": "jawa-barat", "32.04": "kabupaten-bandung", "32.99": "kabupaten-lama" },
       { "32": "jawa-barat", "32.04": "kabupaten-bandung-baru" },
@@ -169,9 +170,9 @@ describe("wilayah data invariants", () => {
     ]);
     expect(buildRedirects({ "99": "provinsi-lama" }, {}, [])).toEqual([{ source: "/wilayah/provinsi-lama", destination: "/wilayah" }]);
     const mapping = JSON.parse(readFileSync(join(ROOT, "src/data/wilayah/redirects.json"), "utf8"));
-    const vercel = JSON.parse(readFileSync(join(ROOT, "vercel.json"), "utf8"));
     expect(mapping).toEqual([]);
-    expect(vercel.redirects).toEqual(mapping.map((entry) => ({ ...entry, statusCode: 301 })));
+    expect(readFileSync(join(ROOT, "public/_redirects"), "utf8").replace(/\r\n/g, "\n")).toBe(redirectsFile(mapping));
+    expect(redirectsFile(redirects)).toContain("\n/wilayah/jawa-barat/kabupaten-bandung /wilayah/jawa-barat 301\n");
   });
 
   it("WIL-PAGE-010: broken snapshot throws clear errors", () => {
