@@ -144,6 +144,43 @@ describe("checkout UI", () => {
     expect(!!sessionStorage.getItem(checkoutKey)).toBe(!["fulfilled", "expired"].includes(status));
     expect(screen.queryByRole("button", { name: /Kirim ulang/ }) !== null).toBe(status === "fulfilled");
   });
+  describe("QR expired while the gateway still reports pending", () => {
+    const start = Date.parse("2026-12-23T10:00:00Z");
+    const stored = { ...fixture, expiresAt: new Date(start + 5_000).toISOString() };
+    const reply = (status: string) => Promise.resolve(response({ status, expiresAt: stored.expiresAt, emailMasked: stored.emailMasked }));
+    const advance = (ms: number) => act(async () => { await vi.advanceTimersByTimeAsync(ms); });
+    const newQr = () => screen.queryByRole("button", { name: "Buat QR baru" });
+    beforeEach(() => { vi.useFakeTimers({ now: start }); saveCheckout(stored); });
+    afterEach(() => { vi.useRealTimers(); });
+    it("offers a new QR only after the grace period, then replaces the old checkout", async () => {
+      const fresh = { ...fixture, checkoutId: "new-id", checkoutSecret: "new-secret", expiresAt: new Date(start + 900_000).toISOString() };
+      const fetch = vi.fn((_url: string, init: RequestInit) => init.method === "POST" ? Promise.resolve(response(fresh, 201)) : reply("pending"));
+      vi.stubGlobal("fetch", fetch); render(<AiPlanCheckout />);
+      await advance(30_000);
+      expect(screen.getByRole("heading", { name: "Memeriksa pembayaran" })).toBeVisible(); expect(newQr()).toBeNull();
+      await advance(10_000);
+      fireEvent.click(newQr()!);
+      expect(sessionStorage.getItem(checkoutKey)).toBeNull();
+      for (const label of ["Email", "Konfirmasi email"]) fireEvent.change(screen.getByLabelText(label), { target: { value: "test@example.com" } });
+      fetch.mockImplementation((_url, init) => init.method === "POST" ? Promise.resolve(response(fresh, 201)) : Promise.resolve(response({ status: "pending", expiresAt: fresh.expiresAt, emailMasked: fresh.emailMasked })));
+      fireEvent.click(screen.getByRole("button", { name: /Bayar/ }));
+      await advance(4_000);
+      expect(screen.getByRole("heading", { name: "Scan QRIS untuk membayar" })).toBeVisible();
+      expect(restoreCheckout().checkout?.checkoutId).toBe("new-id");
+    });
+    it("lets a late payment win over the new QR button", async () => {
+      let status = "pending"; vi.stubGlobal("fetch", vi.fn(() => reply(status))); render(<AiPlanCheckout />);
+      await advance(40_000); expect(newQr()).not.toBeNull();
+      status = "paid"; await advance(4_000);
+      expect(screen.getByRole("heading", { name: "Pembayaran diterima" })).toBeVisible(); expect(newQr()).toBeNull();
+    });
+    it("does not offer a new QR while the status cannot be confirmed", async () => {
+      const fetch = vi.fn().mockImplementationOnce(() => reply("pending")).mockRejectedValue(new TypeError("offline"));
+      vi.stubGlobal("fetch", fetch); render(<AiPlanCheckout />);
+      await advance(120_000);
+      expect(fetch.mock.calls.length).toBeGreaterThan(5); expect(newQr()).toBeNull();
+    });
+  });
   it("offers safe reopen on invalid/evicted secret", async () => {
     saveCheckout(fixture); vi.stubGlobal("fetch", vi.fn().mockResolvedValue(response({}, 404))); render(<AiPlanCheckout />);
     fireEvent.click(await screen.findByRole("button", { name: "Buka kembali dengan email" }));
