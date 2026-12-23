@@ -5,10 +5,10 @@ const Blog = ({ posts }: { posts: BlogSummary[] }) => (
     <header className="infra-shell bg-background py-7 sm:py-12">
       <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10">
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Blog Orvix</p>
-        <h1 className="mt-3 max-w-4xl text-balance text-3xl font-extrabold leading-tight tracking-tight text-foreground sm:text-4xl lg:text-5xl">
+        <h1 className="mt-3 max-w-4xl text-balance text-3xl font-extrabold leading-tight tracking-tight text-foreground sm:text-4xl sm:leading-10 lg:text-5xl lg:leading-none">
           Panduan AI API dan cloud untuk developer Indonesia
         </h1>
-        <p className="mt-4 max-w-3xl text-pretty text-base leading-relaxed text-text-secondary sm:text-lg">
+        <p className="mt-4 max-w-3xl text-pretty text-base leading-relaxed text-text-secondary sm:text-lg sm:leading-7">
           Pilih model AI, integrasikan API, dan hitung biaya aplikasi dalam rupiah.
         </p>
       </div>
@@ -20,7 +20,7 @@ const Blog = ({ posts }: { posts: BlogSummary[] }) => (
             <a
               href={`/blog/${post.slug}`}
               aria-labelledby={`title-${post.slug}`}
-              className="group block h-full overflow-hidden rounded-2xl border border-white/10 bg-card p-4 text-foreground sm:flex sm:flex-col sm:p-0 transition-colors hover:border-primary/70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+              className="group block h-full overflow-hidden rounded-2xl border border-white/10 bg-card p-4 text-foreground sm:flex sm:flex-col sm:p-0 transition-colors hover:border-primary/70 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
             >
               {post.cover && (
                 <img
@@ -39,7 +39,7 @@ const Blog = ({ posts }: { posts: BlogSummary[] }) => (
                 <p className="text-xs font-medium text-text-muted">
                   <time dateTime={post.date}>{formatDate(post.date)}</time> · {post.readingMinutes} menit baca
                 </p>
-                <h2 id={`title-${post.slug}`} className="mt-2 text-balance text-lg font-bold leading-snug tracking-tight group-hover:text-primary group-focus-visible:text-primary sm:mt-3 sm:text-xl">
+                <h2 id={`title-${post.slug}`} className="mt-2 text-balance text-lg font-bold leading-snug tracking-tight group-hover:text-primary group-focus-visible:text-primary sm:mt-3 sm:text-xl sm:leading-7">
                   {post.title}
                 </h2>
                 <p className="clear-both pt-2 text-sm leading-relaxed text-text-secondary">{post.description}</p>

@@ -38,7 +38,7 @@ const HeroSection = () => (
         </div>
 
         <div className="gradient-stroke rounded-[1.4rem] p-px">
-          <div className="deployment-window rounded-[1.35rem]">
+          <div className="deployment-window">
             <div className="deployment-window-bar">
               <div className="window-dots" aria-hidden="true"><i /><i /><i /></div>
               <span>orvix / ai-gateway</span>

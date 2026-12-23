@@ -4,7 +4,7 @@ import { productNavItems } from "@/data/siteContent";
 
 export function PlatformLink({ href, children }: { href: string; children: ReactNode }) {
   return (
-    <a href={href} className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-cyan-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-600">
+    <a href={href} className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-cyan-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-600">
       {children}<ArrowUpRight size={16} aria-hidden="true" className="shrink-0" />
     </a>
   );
@@ -14,7 +14,7 @@ export function CodeExample({ label, code }: { label: string; code: string }) {
   return (
     <figure className="min-w-0 overflow-hidden rounded-2xl border border-white/10 bg-background text-foreground">
       <figcaption className="border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-wide text-text-secondary">{label}</figcaption>
-      <pre className="whitespace-pre-wrap break-words p-5 text-xs leading-7 [overflow-wrap:anywhere] sm:text-sm"><code>{code}</code></pre>
+      <pre className="whitespace-pre-wrap p-5 text-xs leading-7 [overflow-wrap:anywhere] sm:text-sm sm:leading-5"><code>{code}</code></pre>
     </figure>
   );
 }
@@ -50,7 +50,7 @@ export default function ProductLayout({ title, description, eyebrow = "Orvix Clo
             </nav>
           )}
           <p className="text-xs font-medium uppercase tracking-[0.2em] text-primary">{eyebrow}</p>
-          <h1 className="mt-4 max-w-4xl text-4xl font-extrabold leading-tight text-foreground sm:text-5xl">{title}</h1>
+          <h1 className="mt-4 max-w-4xl text-4xl font-extrabold leading-tight text-foreground sm:text-5xl sm:leading-none">{title}</h1>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-text-secondary">{description}</p>
           {actions && <div className="mt-8 flex flex-wrap items-center gap-4">{actions}</div>}
           <nav aria-label="Halaman produk" className="mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t border-white/10 pt-6 text-sm text-text-secondary">

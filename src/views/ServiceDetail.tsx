@@ -44,7 +44,7 @@ const ServiceDetail = ({ slug }: { slug: string }) => {
 
       <section className="bg-light-bg py-20">
         <div className="mx-auto grid max-w-6xl gap-10 px-6 lg:grid-cols-[1.35fr_0.9fr]">
-          <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
+          <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-xs">
             <h2 className="text-2xl font-bold text-light-text">Ruang lingkup yang ditangani</h2>
             <div className="mt-6 space-y-4">
               {service.deliverables.map((item) => (
@@ -57,7 +57,7 @@ const ServiceDetail = ({ slug }: { slug: string }) => {
           </div>
 
           <div className="space-y-8">
-            <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
+            <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-xs">
               <h2 className="text-xl font-bold text-light-text">Cocok untuk</h2>
               <div className="mt-5 space-y-3">
                 {service.useCases.map((item) => (
@@ -68,7 +68,7 @@ const ServiceDetail = ({ slug }: { slug: string }) => {
               </div>
             </div>
 
-            <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
+            <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-xs">
               <h2 className="text-xl font-bold text-light-text">Stack & pendekatan</h2>
               <div className="mt-5 flex flex-wrap gap-2">
                 {service.tech.map((item) => (
@@ -90,7 +90,7 @@ const ServiceDetail = ({ slug }: { slug: string }) => {
           <h2 className="text-3xl font-bold text-foreground sm:text-4xl">
             Diskusikan kebutuhan {service.shortTitle.toLowerCase()} Anda bersama Orvix.id
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-text-secondary sm:text-base">
+          <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-text-secondary sm:text-base sm:leading-6">
             {contactCopy}
           </p>
           <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">

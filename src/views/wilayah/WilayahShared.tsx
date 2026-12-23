@@ -7,7 +7,7 @@ export function WilayahApiSection({ endpoint, caption }: { endpoint: string; cap
   return (
     <section aria-labelledby="wilayah-api-title" className="grid items-start gap-7 lg:grid-cols-2 lg:gap-12">
       <div className="min-w-0 space-y-4 leading-7 text-text-secondary [overflow-wrap:anywhere]">
-        <h2 id="wilayah-api-title" className="text-2xl font-bold leading-tight text-foreground sm:text-3xl">
+        <h2 id="wilayah-api-title" className="text-2xl font-bold leading-tight text-foreground sm:text-3xl sm:leading-9">
           Ambil data ini lewat API Regional Indonesia
         </h2>
         <p>{caption}</p>

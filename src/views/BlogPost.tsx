@@ -5,7 +5,7 @@ const BlogPost = ({ post, others }: { post: Post; others: BlogSummary[] }) => {
     <div className="pt-24">
       <article className="mx-auto max-w-3xl px-6 py-12 sm:py-16">
         <nav aria-label="Breadcrumb" className="text-sm text-text-muted"><a href="/" className="hover:text-foreground">Beranda</a> / <a href="/blog" className="hover:text-foreground">Blog</a></nav>
-        <h1 className="mt-6 text-3xl font-extrabold leading-tight text-foreground sm:text-5xl">{post.title}</h1>
+        <h1 className="mt-6 text-3xl font-extrabold leading-tight text-foreground sm:text-5xl sm:leading-none">{post.title}</h1>
         <p className="mt-4 text-sm text-text-muted">Tim Orvix · <time dateTime={post.date}>{formatDate(post.date)}</time> · {post.readingMinutes} menit baca</p>
         {post.cover && (
           <figure className="mt-8">

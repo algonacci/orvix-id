@@ -23,7 +23,7 @@ function PackagePicker() {
           {variants.map(({ id, label }) => (
             <label key={id} className="cursor-pointer">
               <input type="radio" name="validity" value={id} autoComplete="off" defaultChecked={selection === id} className="peer sr-only" />
-              <span className="flex min-h-11 items-center rounded-lg px-3 text-center text-sm font-semibold text-text-secondary peer-checked:bg-primary peer-checked:text-primary-foreground peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-white sm:px-5">
+              <span className="flex min-h-11 items-center rounded-lg px-3 text-center text-sm font-semibold text-text-secondary peer-checked:bg-primary peer-checked:text-primary-foreground peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-white sm:px-5">
                 {label}
               </span>
             </label>
@@ -68,7 +68,7 @@ export default function TokenPlan() {
     <div className="infra-shell px-5 pb-14 pt-28 sm:pb-20 sm:pt-36">
       <div className="mx-auto max-w-6xl sm:px-5">
         <p className="section-eyebrow text-primary">Token Plan</p>
-        <h1 className="mt-4 max-w-3xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl">{tokenIntro.title}</h1>
+        <h1 className="mt-4 max-w-3xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl sm:leading-none">{tokenIntro.title}</h1>
         <p className="mt-5 max-w-xl text-balance text-lg leading-relaxed text-text-secondary">{tokenIntro.summary}</p>
       </div>
     </div>
