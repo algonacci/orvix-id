@@ -1,4 +1,5 @@
 import { ArrowRight, ChevronDown, Menu, X } from "lucide-react";
+import Logo from "@/components/Logo";
 import { navigation } from "@/data/siteContent";
 
 // Menus stay in <template> until opened, so closed menus add nothing to the page (src/scripts/site.ts).
@@ -9,9 +10,7 @@ const Navbar = ({ path }: { path: string }) => {
     <nav aria-label="Navigasi utama" className="fixed left-0 right-0 top-0 z-50 border-b border-white/[0.08] bg-background/75 px-4 backdrop-blur-xl sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl py-3.5">
         <div className="flex items-center justify-between gap-4">
-          <a href="/" data-close-mobile-nav className="inline-flex items-center gap-2.5 font-display text-lg font-semibold tracking-[-0.02em] text-foreground">
-            <img src="/logo.svg" alt="" className="h-7 w-7" aria-hidden="true" />Orvix<span className="-ml-2.5 text-primary">.id</span>
-          </a>
+          <Logo />
           <div className="hidden items-center gap-6 md:flex lg:gap-7">
             <button
               type="button"
