@@ -8,7 +8,7 @@ import ProductLayout, { CodeExample, PlatformLink } from "./ProductLayout";
 
 const columns = "grid items-start gap-7 lg:grid-cols-2 lg:gap-12";
 const copy = "min-w-0 space-y-4 leading-7 text-text-secondary [overflow-wrap:anywhere]";
-const heading = "text-2xl font-bold leading-tight text-foreground sm:text-3xl";
+const heading = "text-2xl font-bold leading-tight text-foreground sm:text-3xl sm:leading-9";
 
 function QuoteLink({ api }: { api: DocumentApi }) {
   const message = `Halo Orvix, saya ingin meminta penawaran ${api.name} untuk volume besar.\nPerkiraan volume per bulan: … dokumen.`;

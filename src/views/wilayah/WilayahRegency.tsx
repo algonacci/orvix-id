@@ -37,7 +37,7 @@ export default function WilayahRegency({ province, regency }: { province: Provin
       </section>
 
       <section aria-labelledby="kecamatan-title">
-        <h2 id="kecamatan-title" className="text-2xl font-bold leading-tight text-foreground sm:text-3xl">
+        <h2 id="kecamatan-title" className="text-2xl font-bold leading-tight text-foreground sm:text-3xl sm:leading-9">
           Daftar {regency.districts.length} kecamatan di {regency.name}
         </h2>
         <ul className="mt-8 divide-y divide-white/10 rounded-2xl border border-white/10">

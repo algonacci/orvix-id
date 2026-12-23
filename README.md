@@ -4,7 +4,7 @@ Situs profil **Orvix Cloud Platform** untuk developer Indonesia, dengan jalur la
 
 ## Pengembangan
 
-Stack: Astro 7 (output statis), TypeScript, Tailwind CSS 3, dan React hanya untuk island checkout `/ai-plan`. Node 24 dan Bun; `bun.lock` adalah satu-satunya lockfile.
+Stack: Astro 7 (output statis), TypeScript, Tailwind CSS 4, dan React hanya untuk island checkout `/ai-plan`. Node 24 dan Bun; `bun.lock` adalah satu-satunya lockfile.
 
 ```sh
 bun install --frozen-lockfile

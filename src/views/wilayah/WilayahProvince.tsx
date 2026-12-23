@@ -36,7 +36,7 @@ export default function WilayahProvince({ province }: { province: Province }) {
       </section>
 
       <section aria-labelledby="kabkota-title">
-        <h2 id="kabkota-title" className="text-2xl font-bold leading-tight text-foreground sm:text-3xl">
+        <h2 id="kabkota-title" className="text-2xl font-bold leading-tight text-foreground sm:text-3xl sm:leading-9">
           Daftar {province.regencies.length} kabupaten/kota di {province.name}
         </h2>
         <ul className="mt-8 grid gap-3 sm:grid-cols-2">

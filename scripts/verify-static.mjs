@@ -18,7 +18,7 @@ export function sourceFingerprint() {
     }
   }
   for (const path of ["src", "scripts", "public"]) add(path);
-  for (const path of ["astro.config.mjs", "package.json", "vitest.config.ts", "tailwind.config.ts", "postcss.config.js", "tsconfig.json", "bun.lock"]) hash.update(path).update(readFileSync(join(ROOT, path)));
+  for (const path of ["astro.config.mjs", "package.json", "vitest.config.ts", "tsconfig.json", "bun.lock"]) hash.update(path).update(readFileSync(join(ROOT, path)));
   return hash.digest("hex");
 }
 

@@ -31,7 +31,7 @@ const Layanan = () => (
               <a
                 key={service.slug}
                 href={service.path}
-                className="group rounded-3xl border border-slate-200 bg-white p-7 shadow-sm transition-all hover:-translate-y-1 hover:border-cyan-200 hover:shadow-md"
+                className="group rounded-3xl border border-slate-200 bg-white p-7 shadow-xs transition-all hover:-translate-y-1 hover:border-cyan-200 hover:shadow-md"
               >
                 <div
                   className={`flex h-12 w-12 items-center justify-center rounded-xl ${service.accent}`}
@@ -59,7 +59,7 @@ const Layanan = () => (
           })}
         </div>
 
-        <div className="mt-5 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
+        <div className="mt-5 rounded-3xl border border-slate-200 bg-white p-5 shadow-xs">
           <p className="text-sm font-semibold text-light-text">Layanan lain</p>
           <div className="mt-4 flex flex-wrap gap-2">
             {primaryServices.slice(4).map((service) => (
@@ -119,7 +119,7 @@ const Layanan = () => (
 
     <section className="bg-light-bg py-20">
       <div className="mx-auto max-w-5xl px-6">
-        <div className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-sm sm:p-10">
+        <div className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-xs sm:p-10">
           <span className="text-xs font-medium uppercase tracking-[0.2em] text-slate-400">
             Diskusi Kebutuhan
           </span>

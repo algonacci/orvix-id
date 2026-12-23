@@ -9,7 +9,7 @@ const FinalCtaSection = () => (
         Mulai membangun dengan Orvix.
         <span className="hero-gradient-text mt-1 block">Mulai dari satu API key.</span>
       </h2>
-      <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-text-secondary sm:text-base">{finalCta}</p>
+      <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-text-secondary sm:text-base sm:leading-6">{finalCta}</p>
       <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
         <a
           href={platformUrl}

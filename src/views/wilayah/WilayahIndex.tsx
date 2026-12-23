@@ -36,7 +36,7 @@ export default function WilayahIndex() {
       </section>
 
       <section aria-labelledby="provinsi-title">
-        <h2 id="provinsi-title" className="text-2xl font-bold leading-tight text-foreground sm:text-3xl">
+        <h2 id="provinsi-title" className="text-2xl font-bold leading-tight text-foreground sm:text-3xl sm:leading-9">
           Daftar {index.provinces.length} provinsi di Indonesia
         </h2>
         <p className="mt-3 max-w-3xl leading-7 text-text-secondary">

@@ -4,7 +4,7 @@ import { MessageCircle } from "lucide-react";
 const WhatsAppButton = ({ path }: { path: string }) => {
   const onBlogIndex = path.replace(/\/$/, "") === "/blog";
   const placement = onBlogIndex
-    ? "absolute right-5 top-20 z-10 size-10 sm:right-6 sm:top-24 lg:right-10 min-[1360px]:fixed min-[1360px]:bottom-6 min-[1360px]:right-6 min-[1360px]:top-auto min-[1360px]:size-14"
+    ? "absolute right-5 top-20 z-10 size-10 sm:right-6 sm:top-24 lg:right-10 min-[85rem]:fixed min-[85rem]:bottom-6 min-[85rem]:right-6 min-[85rem]:top-auto min-[85rem]:size-14"
     : "fixed bottom-6 right-6 z-50 size-14";
 
   return (

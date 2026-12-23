@@ -14,11 +14,11 @@ export default function AiPlan({ checkout }: { checkout?: ReactNode }) {
     <div className="infra-shell px-5 pb-16 pt-24 sm:pb-24 sm:pt-32">
       <div className="mx-auto grid max-w-6xl items-start sm:px-5 gap-6 lg:grid-cols-[1.15fr_1fr] lg:items-center lg:gap-16">
         <div>
-          <h1 className="text-4xl font-bold leading-[1.1] tracking-tight sm:text-6xl">
+          <h1 className="text-4xl font-bold leading-[1.1] tracking-tight sm:text-6xl sm:leading-none">
             AI Plan dengan <span className="block text-primary">kuota harian</span>
           </h1>
-          <p className="mt-3 max-w-lg text-sm leading-relaxed text-text-secondary sm:mt-6 sm:text-lg">{aiIntro.summary}</p>
-          <div className="mt-3 flex max-w-lg gap-3 text-sm leading-relaxed sm:mt-6 sm:text-base">
+          <p className="mt-3 max-w-lg text-sm leading-relaxed text-text-secondary sm:mt-6 sm:text-lg sm:leading-7">{aiIntro.summary}</p>
+          <div className="mt-3 flex max-w-lg gap-3 text-sm leading-relaxed sm:mt-6 sm:text-base sm:leading-6">
             <RefreshCw size={18} aria-hidden="true" className="mt-1 shrink-0 text-primary" />
             <p className="text-balance">{aiIntro.daily}</p>
           </div>
