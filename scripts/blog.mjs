@@ -39,6 +39,15 @@ export function markdownToHtml(markdown) {
       html.push(`<pre><code${lang ? ` class="language-${lang}"` : ""}>${escapeHtml(body.join("\n"))}</code></pre>`);
       continue;
     }
+    if (line.startsWith("|") && /^\|(\s*:?-+:?\s*\|)+\s*$/.test(lines[i + 1] ?? "")) {
+      flushParagraph(); flushList();
+      const cells = (row) => row.trim().replace(/^\||\|$/g, "").split("|").map((cell) => inline(cell.trim()));
+      const head = cells(line).map((cell) => `<th scope="col">${cell}</th>`).join("");
+      const rows = [];
+      for (i++; lines[i + 1]?.startsWith("|"); i++) rows.push(`<tr>${cells(lines[i + 1]).map((cell) => `<td>${cell}</td>`).join("")}</tr>`);
+      html.push(`<table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>`);
+      continue;
+    }
     const heading = line.match(/^(#{2,4})\s+(.*)$/);
     if (heading) {
       flushParagraph(); flushList();

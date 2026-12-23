@@ -31,6 +31,12 @@
     "/services/private-hybrid-cloud",
     "/services/ai-saas-infrastructure",
     "/blog",
+    "/blog/api-bmkg-gempa-dan-cuaca",
+    "/blog/api-wilayah-indonesia",
+    "/blog/arti-nik-ktp",
+    "/blog/error-429-api-ai",
+    "/blog/npwp-16-digit",
+    "/blog/perbedaan-kbli-2020-dan-2025",
     "/blog/evaluasi-ringkasan-rapat-ai",
     "/blog/mengukur-waktu-respons-api-ai",
     "/blog/validasi-hasil-ekstraksi-cv",
@@ -231,6 +237,42 @@
       "description": "Artikel dan panduan seputar AI gateway, API kompatibel OpenAI, cloud, dan pengembangan aplikasi untuk developer serta bisnis di Indonesia.",
       "image": "/og/banner_blog.webp",
       "keyword": "blog ai developer indonesia"
+    },
+    "/blog/api-bmkg-gempa-dan-cuaca": {
+      "title": "API BMKG: Ambil Data Gempa dan Prakiraan Cuaca | Orvix",
+      "description": "Alamat API BMKG berubah pada Desember 2026. Ini endpoint terbarunya, bentuk JSON, contoh kode dengan cache, dan kewajiban atribusi.",
+      "image": "/og/banner_blog-api-bmkg-gempa-dan-cuaca.webp",
+      "keyword": "API BMKG"
+    },
+    "/blog/api-wilayah-indonesia": {
+      "title": "API Wilayah Indonesia: Beda Kode BPS dan Kemendagri | Orvix",
+      "description": "Kode 3171 bisa berarti Jakarta Selatan atau Jakarta Pusat. Kenali sistem kode di API wilayah sebelum memakainya di formulir alamat.",
+      "image": "/og/banner_blog-api-wilayah-indonesia.webp",
+      "keyword": "API wilayah Indonesia"
+    },
+    "/blog/arti-nik-ktp": {
+      "title": "Arti NIK KTP: Struktur 16 Digit dan Validasinya | Orvix",
+      "description": "Baca kode wilayah, tanggal lahir, dan nomor urut dalam NIK, lalu periksa strukturnya di formulir tanpa menganggapnya sebagai bukti identitas.",
+      "image": "/og/banner_blog-arti-nik-ktp.webp",
+      "keyword": "arti NIK KTP"
+    },
+    "/blog/error-429-api-ai": {
+      "title": "Error 429 di API AI: Penyebab dan Cara Retry | Orvix",
+      "description": "Bedakan 429 karena laju permintaan dan 429 karena kuota habis, lalu pasang retry dengan Retry-After, jeda acak, dan batas waktu.",
+      "image": "/og/banner_blog-error-429-api-ai.webp",
+      "keyword": "error 429 API AI"
+    },
+    "/blog/npwp-16-digit": {
+      "title": "NPWP 16 Digit: Konversi dari 15 Digit dan NITKU | Orvix",
+      "description": "Kapan NPWP 15 digit cukup ditambah angka 0, kapan harus diganti NIK atau NITKU, dan cara menyiapkan kolom serta validasinya di aplikasi.",
+      "image": "/og/banner_blog-npwp-16-digit.webp",
+      "keyword": "NPWP 16 digit"
+    },
+    "/blog/perbedaan-kbli-2020-dan-2025": {
+      "title": "Perbedaan KBLI 2020 dan 2025 serta Konversi Kodenya | Orvix",
+      "description": "Lihat perubahan kode usaha software, cara konversi KBLI 2020 ke 2025, dan alasan kolom versi wajib ada di database aplikasi Anda.",
+      "image": "/og/banner_blog-perbedaan-kbli-2020-dan-2025.webp",
+      "keyword": "perbedaan KBLI 2020 dan 2025"
     },
     "/blog/evaluasi-ringkasan-rapat-ai": {
       "title": "Cara Menguji Akurasi Ringkasan Rapat AI | Orvix",
@@ -448,6 +490,36 @@
       "path": "/blog",
       "changefreq": "weekly",
       "priority": "0.9"
+    },
+    {
+      "path": "/blog/api-bmkg-gempa-dan-cuaca",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/blog/api-wilayah-indonesia",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/blog/arti-nik-ktp",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/blog/error-429-api-ai",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/blog/npwp-16-digit",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/blog/perbedaan-kbli-2020-dan-2025",
+      "changefreq": "monthly",
+      "priority": "0.8"
     },
     {
       "path": "/blog/evaluasi-ringkasan-rapat-ai",
