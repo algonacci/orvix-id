@@ -1,9 +1,9 @@
-import { FormEvent, useEffect, useRef, useState } from "react";
+import { type FormEvent, useEffect, useRef, useState } from "react";
 import { QRCodeSVG } from "qrcode.react";
 import { CheckCircle2, LockKeyhole, Mail, QrCode } from "lucide-react";
 import { aiPlan, formatIdr, pricingCopy } from "@/data/pricing";
 import { whatsappUrl } from "@/data/siteContent";
-import { captureAttribution, Checkout, CheckoutError, checkoutRequest, checkoutSchema, CheckoutStatus, errorCopy, gatewayUrl, restoreCheckout, saveCheckout, statusSchema } from "@/lib/aiCheckout";
+import { captureAttribution, type Checkout, CheckoutError, checkoutRequest, checkoutSchema, type CheckoutStatus, errorCopy, gatewayUrl, restoreCheckout, saveCheckout, statusSchema } from "@/lib/aiCheckout";
 import { startPixel, trackPixel } from "@/lib/aiPixel";
 
 const button = "min-h-12 w-full rounded-xl bg-primary px-5 py-3 font-bold text-primary-foreground transition hover:brightness-110 disabled:opacity-50";

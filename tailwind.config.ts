@@ -3,7 +3,9 @@ import tailwindcssAnimate from "tailwindcss-animate";
 
 export default {
   darkMode: ["class"],
-  content: ["./pages/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}", "./app/**/*.{ts,tsx}", "./src/**/*.{ts,tsx}"],
+  content: ["./src/**/*.{astro,ts,tsx}"],
+  // Keeps the accordion keyframes used by .faq-content in index.css (formerly emitted via ui/accordion).
+  safelist: ["animate-accordion-down", "animate-accordion-up"],
   prefix: "",
   theme: {
     container: {
@@ -89,6 +91,7 @@ export default {
           from: { height: "var(--radix-accordion-content-height)" },
           to: { height: "0" },
         },
+        appear: { from: { visibility: "hidden" }, to: { visibility: "visible" } },
         "fade-in-up": {
           from: { opacity: "0", transform: "translateY(30px)" },
           to: { opacity: "1", transform: "translateY(0)" },
@@ -97,6 +100,7 @@ export default {
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        "appear-late": "appear 1ms 8s both",
         "fade-in-up": "fade-in-up 0.6s ease-out forwards",
       },
     },

@@ -1,0 +1,10 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import Blog from "@/views/Blog";
+import { getPosts, summary } from "@/lib/posts";
+
+const posts = (await getPosts()).map(summary);
+---
+<BaseLayout path="/blog">
+  <Blog posts={posts} />
+</BaseLayout>

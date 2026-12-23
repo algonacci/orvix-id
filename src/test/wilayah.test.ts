@@ -287,21 +287,24 @@ describe("wilayah data invariants", () => {
         expect(page.rows.length, path).toBeGreaterThan(0);
       }
     }
-    const assetsDir = join(ROOT, "dist/assets");
+    // Astro build: wilayah pages render on the server; check every script they load instead of route chunks.
+    const assetsDir = join(ROOT, "dist/_astro");
     const files = readdirSync(assetsDir).filter((name: string) => name.endsWith(".js"));
     const chunkText = new Map(files.map((name) => [name, readFileSync(join(assetsDir, name), "utf8")]));
-    const wilayahChunks = files.filter((name) => {
-      const text = chunkText.get(name)!;
-      return /^(Wilayah|useProvinceData)/.test(name) || text.includes("postalCodes") || text.includes("data-wilayah-attribution");
-    });
-    expect(wilayahChunks.length).toBeGreaterThan(0);
+    const wilayahChunks = new Set<string>();
+    for (const path of wilayahPaths) {
+      const dom = new JSDOM(readFileSync(htmlFile(path), "utf8"));
+      for (const script of Array.from<Element>(dom.window.document.querySelectorAll("script[src]"))) wilayahChunks.add(script.getAttribute("src")!.replace("/_astro/", ""));
+      expect(dom.window.document.querySelectorAll("script:not([src]):not([type='application/ld+json'])"), path).toHaveLength(0);
+      dom.window.close();
+    }
+    expect(wilayahChunks.size).toBeGreaterThan(0);
     for (const name of wilayahChunks) {
       expect(chunkText.get(name)!, name).not.toMatch(/\bfetch\s*\(/);
+      expect(chunkText.get(name)!, name).not.toContain("postalCodes");
+      expect(chunkText.get(name)!, name).not.toContain("data-wilayah-attribution");
     }
-    const main = files.find((name) => /^index-.*\.js$/.test(name))!;
-    expect(main).toBeDefined();
-    expect(chunkText.get(main)!).not.toContain("postalCodes");
-    expect(chunkText.get(main)!).not.toContain("data-wilayah-attribution");
+    for (const [name, text] of chunkText) expect(text, name).not.toContain("postalCodes");
   }, 60000);
 
   it("WIL-PAGE-008: wilayah copy avoids forbidden claims", () => {
@@ -321,6 +324,7 @@ describe("wilayah data invariants", () => {
     };
     const files = [
       ...collect(join(ROOT, "src/pages/wilayah")),
+      ...collect(join(ROOT, "src/views/wilayah")),
       ...collect(join(ROOT, "src/data/wilayah")),
       join(ROOT, "scripts/seo-metadata.mjs"),
       join(ROOT, "scripts/wilayah-model.mjs"),

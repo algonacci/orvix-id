@@ -4,7 +4,7 @@ Situs profil **Orvix Cloud Platform** untuk developer Indonesia, dengan jalur la
 
 ## Pengembangan
 
-Stack: React, TypeScript, Vite, Tailwind CSS, dan komponen shadcn/ui. Gunakan Bun untuk memasang dependensi dan menjalankan skrip.
+Stack: Astro 7 (output statis), TypeScript, Tailwind CSS 3, dan React hanya untuk island checkout `/ai-plan`. Node 24 dan Bun; `bun.lock` adalah satu-satunya lockfile.
 
 ```sh
 bun install --frozen-lockfile
@@ -13,15 +13,16 @@ bun run dev
 
 | Perintah | Kegunaan |
 | --- | --- |
-| `bun run dev` | Server pengembangan Vite |
-| `bun run build` | Generate sitemap dan build produksi ke `dist/` |
-| `bun run build:static` | Build produksi lalu prerender setiap route |
+| `bun run dev` | Server pengembangan Astro di port 8080 |
+| `bun run build` | `astro build` ke `dist/`, lalu validasi HTML, schema, sitemap, dan manifest fingerprint |
 | `bun run preview` | Tinjau hasil build lokal |
+| `bun run check` | `astro check` (tipe `.astro`, `.ts`, `.tsx`) |
 | `bun run lint` | ESLint |
-| `bun run test` | Unit test Vitest, termasuk kontrak data |
-| `bun run test:watch` | Vitest mode watch |
+| `bun run test` | Unit test Vitest; jalankan `bun run build` dulu karena test SEO membaca `dist/` |
+| `bun run test:checkout` | Playwright dengan gateway dan Meta mock |
+| `bun run wilayah:snapshot`, `bun run wilayah:redirects` | Snapshot data wilayah dan daftar redirect slug |
 
-Prerender menggunakan Chromium. Di mesin lokal yang membutuhkan browser sendiri, jalankan `PRERENDER_CHROME_PATH="/path/to/chrome" bun run build:static`. `PRERENDER_PORT` dan `PRERENDER_CONCURRENCY` dapat disetel jika diperlukan. Vite build saja belum menghasilkan HTML prerender per route.
+Build tidak membutuhkan Chrome. `test:checkout` dan `node scripts/generate-og.mjs` memakai Chromium; di Linux tanpa Chrome lokal, setel `PRERENDER_CHROME_PATH`. Astro 7 bisa memindahkan `astro dev` ke background saat dijalankan agen; konfigurasi Playwright memakai `--ignore-lock` agar server tetap di foreground.
 
 ## Konten dan kontrak data
 
@@ -29,9 +30,10 @@ Prerender menggunakan Chromium. Di mesin lokal yang membutuhkan browser sendiri,
 - **`src/data/products.ts`**: katalog produk typed, status `live | segera`, tautan platform, model-feature copy, plugin coding, katalog API, contoh TLD, billing, serta roadmap. Produk live wajib memiliki URL platform.
 - **`src/data/siteContent.tsx`**: metadata, navigasi, hero, FAQ, kontak, teaser Orvix One, dan konten enterprise. Mengekspor ulang pricing dan products untuk kompatibilitas impor lama.
 - **`src/data/siteContent.test.ts`**: invariant produk dan harga yang harus tetap lolos saat konten diperbarui.
-- **`src/components/`**, **`src/pages/`**: presentasi data. Jangan menduplikasi harga, jumlah model, atau daftar produk di komponen.
-- **`src/components/SEOHead.tsx`**, **`SEO.md`**: metadata dan strategi pemisahan intent developer/enterprise.
-- **`scripts/routes.mjs`**, **`scripts/generate-sitemap.mjs`**, **`scripts/prerender.mjs`**: daftar route, sitemap, dan HTML statis. Sinkronkan saat menambah route di `src/App.tsx`.
+- **`src/pages/`** (route Astro), **`src/layouts/`**, **`src/views/`** dan **`src/components/`** (TSX yang dirender di server): presentasi data. Jangan menduplikasi harga, jumlah model, atau daftar produk di komponen.
+- **`src/lib/seo.ts`**, **`src/components/SEOHead.astro`**, **`SEO.md`**: satu sumber head, OG, Twitter, dan JSON-LD, serta strategi pemisahan intent developer/enterprise.
+- **`src/content/blog/*.md`**: artikel blog (Content Collection, diparse oleh `scripts/blog.mjs`).
+- **`scripts/routes.mjs`**: inventory route untuk sitemap (`src/pages/sitemap.xml.ts`) dan validator. Sinkronkan saat menambah halaman di `src/pages/`.
 
 ### Memperbarui harga: satu file
 
@@ -39,7 +41,7 @@ Edit **`src/data/pricing.ts`** setelah memverifikasi harga terbaru. Harga menggu
 
 Perbarui `lastVerified` dan angka terkait; `pricingCopy`, teks produk, dan FAQ akan mengikuti data. Gunakan `formatIdr`, `formatTokens`, `formatNumber`, dan `formatValidity` saat merender angka.
 
-**Makna “mulai dari”:** `startingPriceIdr` adalah minimum dari **Token Plan**, bukan dari semua pembelian. Pasangkan dengan `startingPriceScope` atau gunakan `pricingCopy.startingPrice`. `lowestPaidProductPriceIdr` adalah minimum dari semua paket berbayar, termasuk Image Credits. API Store memakai tarif per ekstraksi yang berhasil di `apiStorePricing`, terpisah dari harga paket. Katalog `apiCatalog.json` dipakai bersama oleh `products.ts`, metadata, dan prerender. Harga domain tidak dicetak karena mengikuti registrar.
+**Makna “mulai dari”:** `startingPriceIdr` adalah minimum dari **Token Plan**, bukan dari semua pembelian. Pasangkan dengan `startingPriceScope` atau gunakan `pricingCopy.startingPrice`. `lowestPaidProductPriceIdr` adalah minimum dari semua paket berbayar, termasuk Image Credits. API Store memakai tarif per ekstraksi yang berhasil di `apiStorePricing`, terpisah dari harga paket. Katalog `apiCatalog.json` dipakai bersama oleh `products.ts`, metadata, dan halaman statis. Harga domain tidak dicetak karena mengikuti registrar.
 
 Jalankan test, lint, dan build statis setelah memperbarui data. Verifikasi juga tampilan desktop/mobile jika perubahan memengaruhi layout.
 
@@ -49,13 +51,13 @@ Gunakan fakta produksi yang diverifikasi, bukan visi roadmap sebagai klaim fitur
 
 ## AI Plan checkout
 
-Halaman publik `/ai-plan`: [kontrak, env, mock browser, dan checklist rilis](docs/ai-plan-checkout.md). Jalankan build statis sebelum test karena test SEO memeriksa fingerprint source. Registry lockfile memakai npm publik; `scripts/normalize-lock-registry.mjs` mempertahankan versi/integritas saat mengganti mirror lama yang tidak dapat diakses.
+Halaman publik `/ai-plan`: [kontrak, env, mock browser, dan checklist rilis](docs/ai-plan-checkout.md). Jalankan `bun run build` sebelum test karena test SEO memeriksa fingerprint source.
 
 Layanan enterprise adalah penawaran dengan ruang lingkup proyek yang disepakati, bukan fitur self-serve platform. Pertahankan pemisahan intent tersebut saat memperbarui halaman dan SEO.
 
 ## Cookie atribusi lintas subdomain
 
-`src/components/AttributionCookie.tsx` menangkap atribusi pada semua route, termasuk navigasi SPA.
+`src/scripts/attribution.ts` (dimuat setiap halaman lewat `BaseLayout.astro`) menangkap atribusi saat halaman dimuat.
 Helper `src/lib/attributionCookie.ts` menulis JSON URL-encoded `orvix_attr` dengan
 `Domain=.orvix.id; Path=/; Max-Age=2419200` (28 hari), `SameSite=Lax`, dan `Secure`.
 Cookie ini hanya dapat ditulis browser pada domain yang sesuai melalui HTTPS.
@@ -65,8 +67,8 @@ Cookie ini hanya dapat ditulis browser pada domain yang sesuai melalui HTTPS.
 - Nilai harus printable ASCII sepanjang 1–200 karakter; nilai dengan alamat email diabaikan. Path tidak valid membatalkan penulisan. Jangan memasukkan PII ke label kampanye atau path.
 - Seluruh cookie setelah encoding, termasuk nama dan atribut, harus kurang dari 1.024 byte; payload terlalu besar diabaikan.
 - Last non-direct touch: hanya URL dengan parameter atribusi valid yang menulis ulang cookie. Kunjungan langsung atau parameter seluruhnya tidak valid mempertahankan cookie sebelumnya. Kegagalan akses cookie tidak mengganggu halaman.
-- Pixel dan atribusi body checkout tetap memakai implementasi yang sudah ada. Test cookie mencakup parsing, validasi, ukuran, timestamp klik, navigasi SPA, dan storage yang diblokir (`bun run test`).
+- Pixel dan atribusi body checkout tetap memakai implementasi yang sudah ada. Test cookie mencakup parsing, validasi, ukuran, timestamp klik, pemuatan halaman, dan storage yang diblokir (`bun run test`).
 
 ## Deployment
 
-Vercel men-deploy branch **`main`** ke produksi sesuai konfigurasi proyek. `vercel.json` menjalankan build statis: sitemap → Vite build → prerender, dengan rewrite SPA untuk route aplikasi. Gunakan branch kerja dan review sebelum merge ke `main`; deployment preview mengikuti konfigurasi integrasi Vercel.
+Vercel men-deploy branch **`main`** ke produksi sesuai konfigurasi proyek. `vercel.json` menjalankan `npm run build` dan menyajikan `dist/`; tidak ada adapter atau SSR. URL tak dikenal dilayani `404.html`. Gunakan branch kerja dan review sebelum merge ke `main`; deployment preview mengikuti konfigurasi integrasi Vercel.

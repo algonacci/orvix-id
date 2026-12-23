@@ -1,12 +1,11 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { existsSync, readFileSync, readdirSync } from "node:fs";
-import { join } from "node:path";
+import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { join, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { JSDOM } from "jsdom";
 import { apiStorePaths, documentPaths, getPrerenderPaths, getAllPages, getServiceSlugs, ROOT, SITE, wilayahProvincePaths, wilayahRegencyPaths } from "./routes.mjs";
-import { canonicalPath, getMetadata, getPost, metadata } from "./seo-metadata.mjs";
-import { posts } from "../src/data/blog.generated.mjs";
+import { canonicalPath, getMetadata, getPost, metadata, posts } from "./seo-metadata.mjs";
 
 export const htmlFile = (path, dist = join(ROOT, "dist")) => join(dist, path === "/" ? "index.html" : `${path}/index.html`);
 export function sourceFingerprint() {
@@ -19,13 +18,22 @@ export function sourceFingerprint() {
     }
   }
   for (const path of ["src", "scripts", "public"]) add(path);
-  for (const path of ["index.html", "package.json", "vite.config.ts", "vitest.config.ts", "tailwind.config.ts", "bun.lock"]) hash.update(path).update(readFileSync(join(ROOT, path)));
+  for (const path of ["astro.config.mjs", "package.json", "vitest.config.ts", "tailwind.config.ts", "postcss.config.js", "tsconfig.json", "bun.lock"]) hash.update(path).update(readFileSync(join(ROOT, path)));
   return hash.digest("hex");
 }
 
+// Astro file routes as patterns: src/pages/api-store/[slug].astro → /api-store/:slug, 404.astro → *.
+export function pageRoutes(dir = join(ROOT, "src/pages")) {
+  const files = readdirSync(dir, { recursive: true }).filter((file) => file.endsWith(".astro")).map((file) => file.split(sep).join("/"));
+  return files.map((file) => {
+    if (file === "404.astro") return "*";
+    const path = `/${file.replace(/\.astro$/, "").replace(/(^|\/)index$/, "")}`.replace(/\[([^\]]+)\]/g, ":$1").replace(/\/$/, "");
+    return path || "/";
+  });
+}
+
 export function verifyRouteContract() {
-  const app = readFileSync(join(ROOT, "src/App.tsx"), "utf8");
-  const routes = [...app.matchAll(/<Route path="([^"]+)"/g)].map((m) => m[1]);
+  const routes = pageRoutes();
   const concrete = routes.flatMap((path) => {
     if (path === "*") return ["/404"];
     if (path === "/services/:slug") return getServiceSlugs().map((slug) => `/services/${slug}`);
@@ -35,7 +43,7 @@ export function verifyRouteContract() {
     if (path === "/wilayah/:province/:regency") return wilayahRegencyPaths;
     return [path];
   });
-  assert.deepEqual(getPrerenderPaths().sort(), concrete.sort(), "App routes and prerender inventory must agree");
+  assert.deepEqual(getPrerenderPaths().sort(), concrete.sort(), "Astro page routes and route inventory must agree");
   const titles = new Map();
   const descriptions = new Map();
   for (const [path, meta] of Object.entries(metadata)) {
@@ -122,14 +130,14 @@ export function verifyStatic({ dist = join(ROOT, "dist"), freshness = true } = {
   verifyRouteContract();
   if (freshness) {
     const manifestPath = join(dist, "prerender-manifest.json");
-    assert(existsSync(manifestPath), "Run bun run build:static before tests: prerender manifest missing");
+    assert(existsSync(manifestPath), "Run bun run build before tests: prerender manifest missing");
     const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
-    assert.equal(manifest.fingerprint, sourceFingerprint(), "Prerender output is stale: run bun run build:static before tests");
+    assert.equal(manifest.fingerprint, sourceFingerprint(), "Build output is stale: run bun run build before tests");
     assert.deepEqual(manifest.routes, getPrerenderPaths());
   }
   for (const path of getPrerenderPaths()) {
     const file = htmlFile(path, dist);
-    assert(existsSync(file), `Missing ${file}; run bun run build:static`);
+    assert(existsSync(file), `Missing ${file}; run bun run build`);
     verifyHtml(readFileSync(file, "utf8"), path);
   }
   const sitemap = new JSDOM(readFileSync(join(dist, "sitemap.xml"), "utf8"), { contentType: "text/xml" });
@@ -139,4 +147,9 @@ export function verifyStatic({ dist = join(ROOT, "dist"), freshness = true } = {
   assert.equal(readFileSync(join(dist, "404.html"), "utf8"), readFileSync(htmlFile("/404", dist), "utf8"));
   return getPrerenderPaths().length;
 }
-if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) console.log(`Verified ${verifyStatic()} static routes.`);
+// Runs after astro build (npm run build): verify the serialized output, then record which sources it came from.
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+  const count = verifyStatic({ freshness: false });
+  writeFileSync(join(ROOT, "dist", "prerender-manifest.json"), JSON.stringify({ fingerprint: sourceFingerprint(), routes: getPrerenderPaths() }, null, 2));
+  console.log(`Verified ${count} serialized HTML files, schema graphs and canonical sitemap.`);
+}

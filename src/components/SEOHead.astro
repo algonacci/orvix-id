@@ -1,0 +1,31 @@
+---
+import { siteLocale, siteName } from "@/data/siteContent";
+import { pageHead, type HeadProps } from "@/lib/seo";
+
+const head = pageHead(Astro.props as HeadProps);
+---
+<title>{head.title}</title>
+<meta name="description" content={head.description} />
+<meta name="keywords" content={head.keyword} />
+<link rel="canonical" href={head.canonical} />
+<meta name="robots" content={head.robots} />
+<meta property="og:type" content={head.type} />
+{head.post && <meta property="article:published_time" content={head.post.date} />}
+{head.post && <meta property="article:modified_time" content={head.post.updated} />}
+<meta property="og:site_name" content={siteName} />
+<meta property="og:locale" content={siteLocale} />
+<meta property="og:title" content={head.title} />
+<meta property="og:description" content={head.description} />
+<meta property="og:url" content={head.canonical} />
+<meta property="og:image" content={head.image} />
+<meta property="og:image:secure_url" content={head.image} />
+<meta property="og:image:type" content={head.imageType} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content={head.title} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={head.title} />
+<meta name="twitter:description" content={head.description} />
+<meta name="twitter:image" content={head.image} />
+<meta name="twitter:image:alt" content={head.title} />
+<script type="application/ld+json" is:inline set:html={head.jsonLd} />

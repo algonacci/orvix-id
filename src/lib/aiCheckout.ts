@@ -24,6 +24,7 @@ export function saveCheckout(checkout: Checkout | null) {
   } catch { return false; }
 }
 export function restoreCheckout(): { checkout: Checkout | null; invalid: boolean } {
+  if (typeof window === "undefined") return { checkout: null, invalid: false }; // Astro server render: empty form.
   try {
     const raw = sessionStorage.getItem(checkoutKey);
     if (!raw) return { checkout: null, invalid: false };
@@ -71,6 +72,7 @@ export function errorCopy(error: unknown) {
     : "Koneksi terputus atau respons belum tersedia. Kami akan memeriksa lagi; jangan bayar ulang.";
 }
 export function captureAttribution() {
+  if (typeof window === "undefined") return {};
   const url = new URL(window.location.href);
   const result: Record<string, string> = {};
   for (const key of ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "fbclid"]) {

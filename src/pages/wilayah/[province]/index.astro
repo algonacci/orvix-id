@@ -1,0 +1,17 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import WilayahProvince from "@/views/wilayah/WilayahProvince";
+import { provinceBreadcrumb } from "@/views/wilayah/helpers";
+import { provincePath, provinceSeo } from "@/data/wilayah/seo.mjs";
+import type { Province } from "@/data/wilayah/types";
+import { loadWilayahSnapshot } from "../../../../scripts/wilayah-data.mjs";
+
+export function getStaticPaths() {
+  return (loadWilayahSnapshot().provinces as Province[]).map((province) => ({ params: { province: province.slug }, props: { province } }));
+}
+
+const { province } = Astro.props;
+---
+<BaseLayout path={provincePath(province)} seo={provinceSeo(province, province)} breadcrumb={provinceBreadcrumb(province)}>
+  <WilayahProvince province={province} />
+</BaseLayout>

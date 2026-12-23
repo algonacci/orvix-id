@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import { footerCopy, navigation, siteName } from "@/data/siteContent";
 
 const Footer = () => (
@@ -6,20 +5,20 @@ const Footer = () => (
     <div className="mx-auto max-w-7xl px-2 py-8 sm:px-0">
       <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-[1fr_0.7fr_0.7fr_0.8fr]">
         <div className="max-w-md">
-          <Link to="/" className="inline-flex items-center gap-2.5 font-display text-xl font-semibold text-foreground"><img src="/logo.svg" alt="" className="h-7 w-7" aria-hidden="true" />{siteName}</Link>
+          <a href="/" className="inline-flex items-center gap-2.5 font-display text-xl font-semibold text-foreground"><img src="/logo.svg" alt="" className="h-7 w-7" aria-hidden="true" />{siteName}</a>
           <p className="mt-3 text-sm leading-7 text-text-secondary">Cloud platform untuk developer Indonesia: AI Gateway, paket AI dan coding, API data Indonesia, dan domain. Layanan enterprise untuk kebutuhan yang perlu ditangani langsung.</p>
         </div>
         <div>
           <p className="section-eyebrow text-text-muted">{navigation.productsLabel}</p>
           <div className="mt-4 space-y-2 text-sm">
-            {navigation.products.map((item) => <Link key={item.path} to={item.path} className="block text-text-secondary transition hover:text-foreground">{item.label}</Link>)}
+            {navigation.products.map((item) => <a key={item.path} href={item.path} className="block text-text-secondary transition hover:text-foreground">{item.label}</a>)}
           </div>
         </div>
         <div>
           <p className="section-eyebrow text-text-muted">Navigasi</p>
           <div className="mt-4 space-y-2 text-sm">
-            {navigation.items.filter((item) => item.path !== "/").map((item) => <Link key={item.path} to={item.path} className="block text-text-secondary transition hover:text-foreground">{item.label}</Link>)}
-            <Link to="/wilayah" className="block text-text-secondary transition hover:text-foreground">Wilayah Indonesia</Link>
+            {navigation.items.filter((item) => item.path !== "/").map((item) => <a key={item.path} href={item.path} className="block text-text-secondary transition hover:text-foreground">{item.label}</a>)}
+            <a href="/wilayah" className="block text-text-secondary transition hover:text-foreground">Wilayah Indonesia</a>
           </div>
         </div>
         <div>

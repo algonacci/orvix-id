@@ -1,0 +1,20 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import AiPlan from "@/views/AiPlan";
+import AiPlanCheckout from "@/components/AiPlanCheckout";
+import { aiPlanFaqs } from "@/data/plans";
+import { whatsappUrl } from "@/data/siteContent";
+---
+<BaseLayout path="/ai-plan" planFaqs={aiPlanFaqs}>
+  <AiPlan>
+    <!-- Mounted in the browser like the former SPA. The server copy keeps the form in the HTML but is inert until then, so early input is not lost. -->
+    <AiPlanCheckout slot="checkout" client:only="react">
+      <div slot="fallback" class="contents" role="group" aria-disabled="true" inert>
+        <AiPlanCheckout />
+      </div>
+      <p slot="fallback" class="fixed inset-x-4 bottom-4 z-40 mx-auto max-w-md animate-appear-late rounded-xl border border-white/20 bg-background p-4 text-center text-sm leading-6 text-foreground">
+        Form pembayaran belum aktif? <a href="/ai-plan" class="text-primary underline underline-offset-4">Muat ulang halaman</a> atau <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="text-primary underline underline-offset-4">hubungi kami lewat WhatsApp</a>.
+      </p>
+    </AiPlanCheckout>
+  </AiPlan>
+</BaseLayout>

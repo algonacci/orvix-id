@@ -5,7 +5,7 @@ import puppeteer from "puppeteer-core";
 import { browserOptions } from "./browser.mjs";
 import { ROOT } from "./routes.mjs";
 import { getMetadata } from "./seo-metadata.mjs";
-import { posts } from "../src/data/blog.generated.mjs";
+import { posts } from "./seo-base.mjs";
 
 // Article titles split onto two lines at the question mark/colon, else mid-title.
 const splitTitle = (title) => {

@@ -1,5 +1,4 @@
 import { ArrowRight, Terminal } from "lucide-react";
-import { Link } from "react-router-dom";
 import { codingIntro, codingPlugins, codingSetup } from "@/data/products";
 import { codingPlan, formatTokens, pricingCopy } from "@/data/pricing";
 
@@ -13,7 +12,7 @@ const CodingSection = () => (
         <div className="mt-6 flex flex-wrap gap-2">
           {codingPlugins.map((plugin) => <span key={plugin} className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5 text-xs text-text-secondary">{plugin}</span>)}
         </div>
-        <Link to="/coding" className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-primary">Kenali Coding Plan <ArrowRight size={15} /></Link>
+        <a href="/coding" className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-primary">Kenali Coding Plan <ArrowRight size={15} /></a>
       </div>
       <div className="rounded-2xl border border-primary/20 bg-[#080e1a] p-5 sm:p-7">
         <div className="flex items-center gap-2 text-primary"><Terminal size={17} /><span className="text-xs font-semibold uppercase tracking-[0.18em]">{codingPlan.name}</span></div>

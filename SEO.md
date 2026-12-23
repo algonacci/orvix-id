@@ -66,7 +66,7 @@ Istilah teknis enterprise tidak menyatakan seluruh fitur tersebut tersedia sebag
 
 ## Peta halaman
 
-Sumber title/description/OG: **`scripts/seo-metadata.mjs`**. Semua title ≤60 karakter dan description ≤155 karakter, termasuk suffix brand. SEOHead menggunakan metadata terpusat agar deskripsi panjang di halaman enterprise lama tidak bocor ke hasil statis.
+Sumber title/description/OG: **`scripts/seo-metadata.mjs`**. Semua title ≤60 karakter dan description ≤155 karakter, termasuk suffix brand. `src/lib/seo.ts` (`pageHead`) dan `src/components/SEOHead.astro` menggunakan metadata terpusat agar deskripsi panjang di halaman enterprise lama tidak bocor ke hasil statis.
 
 | Canonical route | Target utama | OG di public/ |
 | --- | --- | --- |
@@ -107,30 +107,29 @@ Aliases `/services` → `/layanan`, `/about` → `/tentang`, `/contact` → `/ko
 
 ## Structured data
 
-- Satu graph JSON-LD yang dikelola Helmet per halaman; tidak ada graph permanen dalam shell `index.html`.
+- Satu graph JSON-LD per halaman dari `pageHead`; tidak ada graph permanen dalam `BaseLayout.astro`.
 - `Organization` pada home, juga didefinisikan sekali pada halaman indexable lain agar referensi lokal lengkap. Kontak berasal dari data situs; tidak ada alamat kantor atau klaim residency. `WebSite` dan `WebPage` terhubung lewat `@id`.
 - `BreadcrumbList` pada halaman selain home, dengan parent enterprise `/layanan` untuk detail layanan.
 - Halaman produk API Store memakai metadata dari `src/data/apiCatalog.json` dan breadcrumb melalui `/api-store`. Setiap produk ekstraksi memiliki satu `Product` dengan satu `Offer` per ekstraksi berhasil. Tarif IDR mengikuti `apiStorePricing`. API gratis memakai `WebPage` dan `BreadcrumbList` tanpa penawaran berbayar. Lihat [dokumentasi API Store](https://docs.orvix.id/api-store) untuk batas serta cakupan akses.
 - `/harga`: satu `Product` per plan dari `pricing.ts`; setiap varian Token Plan menjadi `Offer` terpisah dengan kuota dan masa berlaku sendiri, harga integer IDR, dan URL platform dari data. AI Plan mencantumkan seluruh fair use dan lineup note; coding/image mencantumkan kuota serta masa berlaku. Tidak ada offer domain atau harga roadmap. Masa berlaku paket bukan `priceValidUntil` dan bukan langganan bulanan kalender.
 - Halaman `/ai-plan` menampilkan satu `Product` untuk AI Plan. Halaman `/token-plan` menampilkan satu `Product` per paket dan satu `Offer` per varian. Keduanya memakai data harga dan kuota yang sama dengan `/harga`.
-- `FAQPage` di beranda, Harga, AI Gateway, AI Plan dan Token Plan memakai data FAQ yang sama dengan UI. Pertanyaan/jawaban harus cocok persis. Prerender membuka FAQ home untuk memperoleh markup jawaban yang lazy-mounted, lalu menyimpannya dalam panel tertutup/hidden yang dapat dibuka pengguna. Halaman paket menggunakan komponen FAQ bersama. Schema tidak menjanjikan eligibility rich result Google.
+- `FAQPage` di beranda, Harga, AI Gateway, AI Plan dan Token Plan memakai data FAQ yang sama dengan UI. Pertanyaan/jawaban harus cocok persis. Jawaban FAQ dirender di HTML dalam panel tertutup/hidden yang dapat dibuka pengguna. Halaman paket menggunakan komponen FAQ bersama. Schema tidak menjanjikan eligibility rich result Google.
 - Tidak ada rating, review, customer count, sertifikasi, atau free-AI offer yang dibuat-buat. Daftar gratis berarti pendaftaran akun, bukan pemakaian AI gratis.
 
 ## Build, gambar, dan verifikasi
 
 ```sh
-# Native Chrome/Brave dideteksi pada macOS; bisa override path browser.
-PRERENDER_PORT=45684 bun run build:static
+bun run build
+bun run check
 bun run lint
 bun run test
-bunx tsc --noEmit -p tsconfig.app.json
 ```
 
-`build:static` menghasilkan sitemap → Vite bundle → seluruh route statis → validasi HTML terserialisasi → manifest fingerprint. `scripts/routes.mjs` berbagi inventory dengan metadata; validator membandingkannya dengan App dan slug data enterprise sehingga route baru tidak bisa hilang diam-diam. Sitemap berisi URL canonical. Prerender juga mencakup tiga alias dan 404, serta mengikuti katalog API dan daftar artikel. `/ai-plan` indexable, dengan canonical dan metadata terpusat. Pixel tidak dimuat oleh prerender/bot.
+`bun run build` menjalankan `astro build` (seluruh route statis, termasuk sitemap dari `scripts/routes.mjs`) lalu `scripts/verify-static.mjs`: validasi HTML terserialisasi dan manifest fingerprint. Validator membandingkan inventory route dengan `src/pages/` dan slug data enterprise sehingga route baru tidak bisa hilang diam-diam. Sitemap berisi URL canonical. Build juga mencakup tiga alias dan 404, serta mengikuti katalog API, data wilayah, dan artikel. `/ai-plan` indexable, dengan canonical dan metadata terpusat. Pixel hanya dimuat di `/ai-plan` dan tidak untuk bot atau browser otomatis.
 
-`src/test/seo.test.ts` masuk ke `bun run test` tanpa perubahan config. **Build statis adalah prerequisite test SEO.** Dist hilang, route hilang, perubahan source setelah build, atau manifest stale menyebabkan kegagalan eksplisit, bukan skip/false green. Fingerprint meliputi source, scripts, public, shell dan konfigurasi build utama. Validator memeriksa tag tunggal, title/description, canonical, OG/Twitter lengkap, noindex, rendered body, FAQ parity, schema shape, ID unik, serta sitemap canonical. Test tambahan membandingkan seluruh Product/Offer dan FAQ dengan data saat ini.
+`src/test/seo.test.ts` masuk ke `bun run test` tanpa perubahan config. **Build statis adalah prerequisite test SEO.** Dist hilang, route hilang, perubahan source setelah build, atau manifest stale menyebabkan kegagalan eksplisit, bukan skip/false green. Fingerprint meliputi source, scripts, public, dan konfigurasi build utama. Validator memeriksa tag tunggal, title/description, canonical, OG/Twitter lengkap, noindex, rendered body, FAQ parity, schema shape, ID unik, serta sitemap canonical. Test tambahan membandingkan seluruh Product/Offer dan FAQ dengan data saat ini.
 
-`scripts/browser.mjs` memakai argumen native untuk path browser lokal, dan `@sparticuz/chromium` hanya sebagai fallback Linux. Tidak ada `--single-process`/`--no-zygote` Linux yang dipaksakan pada Brave macOS. Server prerender ditutup bila launch gagal.
+`scripts/browser.mjs` (dipakai `test:checkout` dan `generate-og.mjs`) memakai argumen native untuk path browser lokal, dan `@sparticuz/chromium` hanya sebagai fallback Linux. Tidak ada `--single-process`/`--no-zygote` Linux yang dipaksakan pada Brave macOS.
 
 Gambar 1200×630 mengikuti gaya existing: latar gelap/grid, brand bars cyan-ungu, headline gradient, font Plus Jakarta Sans lokal. Regenerasi banner home/default, lima produk, dan tiga index perusahaan:
 

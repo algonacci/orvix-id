@@ -8,7 +8,7 @@ daily reset `00.00 WIB` matches `plans.service.ts` (Asia/Jakarta day).
 
 - Set `VITE_GATEWAY_URL` at build time. Empty/invalid config disables checkout; there is no production fallback.
 - Production candidate **https://gateway.orvix.id** requires founder confirmation in Vercel. This task does not configure or deploy production.
-- `VITE_META_PIXEL_ID=4302084656749999` is public configuration. Empty means no script/events. Never put CAPI tokens in Vite env.
+- `VITE_META_PIXEL_ID=4302084656749999` is public configuration. Empty means no script/events. Never put CAPI tokens in client env. Astro exposes `VITE_*` through `vite.envPrefix` in `astro.config.mjs`.
 - Preview must have its **actual origin** explicitly added to gateway `ORVIX_ID_PREVIEW_ORIGINS`; no Vercel wildcard. Actual origin reported by the Vercel bot on [frontend PR #6](https://github.com/algonacci/orvix-id/pull/6#issuecomment-6423048597): `https://orvix-id-git-feat-ai-plan-landing-checkout-algonaccis-projects.vercel.app`. Vercel reported Ready for implementation commit `6fe38cc`. Gateway allowlist configuration is still pending; no live checkout request was made.
 - Gateway rollout/migration and platform PR #35 return-path handling are coordinated release prerequisites.
 - Real payment, inbox delivery, Meta Test Events/CAPI dedup, and live custom-provider compatibility require founder-authorized validation before ads. All verification here uses mocks.
@@ -27,13 +27,13 @@ Pixel loads only on `/ai-plan`, excludes automation/bots/prerender, disables aut
 
 ```sh
 bun install --frozen-lockfile
-bun run build:static
+bun run build
 bun run test
 bun run lint
-bunx tsc --noEmit -p tsconfig.app.json
+bun run check
 bun run test:checkout
 ```
 
-Browser tests start a local Vite server with a `.invalid` mock gateway, intercept all API/Meta traffic, and block other external requests. No public mock route or live payment is used. Browser path comes from `PRERENDER_CHROME_PATH` or the same native detection used by prerender.
+Browser tests start a local Astro dev server with a `.invalid` mock gateway, intercept all API/Meta traffic, and block other external requests. No public mock route or live payment is used. Browser path comes from `PRERENDER_CHROME_PATH` or the native detection in `scripts/browser.mjs`.
 
 Screenshots are generated at `docs/screenshots/ai-plan/` for 390px mobile and desktop: form, QR, paid, fulfilled, expired, failed, invalid secret (404), missing secret. The checked-in images use fictitious emails and non-payable QR data. Reproduce with `bun run test:checkout`.
