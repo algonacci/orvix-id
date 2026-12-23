@@ -85,6 +85,8 @@ test("QR refresh restoration, paid continues polling, fulfilled Purchase is dedu
   await page.getByLabel("Email", { exact: true }).fill("test@example.com"); await page.getByLabel("Konfirmasi email").fill("test@example.com");
   await page.getByRole("button", { name: /Bayar/ }).click();
   await expect(page.getByRole("heading", { name: "Scan QRIS untuk membayar" })).toBeVisible();
+  // A reload before fbevents.js has run would drop the queued event.
+  await expect.poll(() => pixelCalls.some((call) => call[1] === "InitiateCheckout")).toBe(true);
   await page.reload(); await expect(page.getByRole("heading", { name: "Scan QRIS untuk membayar" })).toBeVisible();
   state = "paid"; await expect(page.getByRole("heading", { name: "Pembayaran diterima" })).toBeVisible({ timeout: 10000 });
   const count = gets;
