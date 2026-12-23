@@ -72,14 +72,15 @@ Cookie ini hanya dapat ditulis browser pada domain yang sesuai melalui HTTPS.
 
 ## Deployment
 
-Hosting sedang dipindah ke Cloudflare Workers Static Assets. Sampai domain dialihkan, `orvix.id` tetap disajikan Vercel dan setiap push ke `main` otomatis live di sana.
+Situs disajikan Cloudflare Workers Static Assets lewat Worker `orvix-id`. **Merge ke `main` tidak otomatis live**: jalankan `bun run deploy` dari `main` di workstation yang sudah `bunx wrangler login`.
 
 ```sh
 bun run deploy    # build dengan .env.cloudflare, validasi, lalu wrangler deploy
 ```
 
 - `.env.cloudflare` berisi `VITE_GATEWAY_URL` dan `VITE_META_PIXEL_ID`. Keduanya publik karena tertanam di bundle. Build produksi gagal kalau salah satunya kosong.
-- `wrangler.jsonc`: URL tanpa garis miring di akhir (`/harga/` diarahkan ke `/harga`) dan `404.html` untuk URL tak dikenal. Domain asli belum dipasang.
+- `wrangler.jsonc`: URL tanpa garis miring di akhir (`/harga/` diarahkan ke `/harga`) dan `404.html` untuk URL tak dikenal. Domain asli `orvix.id` ada di `routes`.
 - `public/_headers`: HSTS, aturan cache, dan `noindex` untuk alamat `workers.dev`. `public/_redirects` dibuat oleh `bun run wilayah:redirects`.
-- `vercel.json` dan env di Vercel tetap ada sebagai titik balik.
+- `www` ke apex dan HTTP ke HTTPS diatur di Redirect Rules zona `orvix.id`, bukan di repo.
+- Rollback rilis: `bunx wrangler@4 rollback`. Project Vercel sudah dihapus 23 Des 2026.
 - Tidak ada skrip Worker, cron, D1, KV, atau R2: request aset statis gratis dan tidak dihitung ke batas 100.000 request per hari. Batas paket gratis 20.000 file per versi dan 25 MiB per file; build sekarang sekitar 650 file dan 19 MB.
