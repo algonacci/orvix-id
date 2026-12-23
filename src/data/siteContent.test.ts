@@ -148,7 +148,7 @@ describe("API Store", () => {
       expect(api.source).toBeTruthy();
       expect(requestExamples(api).curl).toContain(`https://api.orvix.id/v1${api.endpoint}`);
       expect(getMetadata(api.path)).toMatchObject({
-        title: `${api.title} | Orvix`, description: api.description, keyword: api.keyword, image: "/og/banner_api-store.webp",
+        title: `${api.title} | Orvix`, description: api.description, keyword: api.keyword, image: `/og/banner_api-${api.id}.webp`,
       });
       expect(api.related.length).toBeGreaterThan(0);
       for (const id of api.related) expect(apiCatalog.some((item) => item.id === id && item !== api)).toBe(true);

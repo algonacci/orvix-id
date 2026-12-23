@@ -6,7 +6,6 @@ export const SITE = "https://orvix.id";
 export const aliases = { "/services": "/layanan", "/about": "/tentang", "/contact": "/kontak" };
 export const canonicalPath = (path) => aliases[path.replace(/\/+$/, "") || "/"] ?? (path.replace(/\/+$/, "") || "/");
 const page = (title, description, image, keyword) => ({ title, description, image, keyword });
-const apiBanner = "/og/banner_api-store.webp";
 const apiPages = Object.entries({ ...apiCatalog.document, ...apiCatalog.data });
 export const metadata = {
   "/ai-plan": page("AI Plan — Langganan AI dengan Kuota Harian | Orvix", "Mencari langganan AI murah atau paket AI bulanan? Cek kuota harian untuk agent pribadi, OpenCode, dan Orvix One. Bayar dengan QRIS tanpa login.", "/og/banner_ai-gateway.webp", "langganan ai murah, paket ai bulanan"),
@@ -15,8 +14,8 @@ export const metadata = {
   "/harga": page("Harga Token AI dan Paket Coding dalam Rupiah | Orvix", "Bandingkan harga token AI, pilihan kuota, dan masa berlaku paket Orvix. Lihat juga AI Plan dan Coding Plan. Isi saldo rupiah lewat QRIS.", "/og/banner_harga.webp", "harga token ai"),
   "/ai-gateway": page("AI Gateway Indonesia, Kompatibel OpenAI | Orvix", "Gunakan satu API key untuk berbagai model AI dengan format kompatibel OpenAI. Coba di playground, pantau pemakaian tiap proyek, dan bayar dalam rupiah.", "/og/banner_ai-gateway.webp", "ai gateway indonesia"),
   "/coding": page("Coding Plan untuk Developer Indonesia | Orvix", "Paket token coding untuk OpenCode, Pi, dan omp melalui plugin serta endpoint khusus. Lihat kuota, masa berlaku, dan panduan setup di platform.", "/og/banner_coding.webp", "coding ai indonesia"),
-  "/api-store": page("API Store — Ekstraksi Dokumen dan Data Indonesia | Orvix", "Bandingkan API OCR KTP, OCR NPWP, dan CV Parser. Temukan juga API data Indonesia gratis, contoh integrasi, batas pemakaian, dan harga ekstraksi.", apiBanner, "api data indonesia"),
-  ...Object.fromEntries(apiPages.map(([id, api]) => [`/api-store/${id}`, page(`${api.title} | Orvix`, api.description, apiBanner, api.keyword)])),
+  "/api-store": page("API Store — Ekstraksi Dokumen dan Data Indonesia | Orvix", "Bandingkan API OCR KTP, OCR NPWP, dan CV Parser. Temukan juga API data Indonesia gratis, contoh integrasi, batas pemakaian, dan harga ekstraksi.", "/og/banner_api-store.webp", "api data indonesia"),
+  ...Object.fromEntries(apiPages.map(([id, api]) => [`/api-store/${id}`, page(`${api.title} | Orvix`, api.description, `/og/banner_api-${id}.webp`, api.keyword)])),
   "/domain": page("Daftar Domain .id & Domain Indonesia | Orvix", "Daftarkan domain .id dan ekstensi lainnya dengan saldo Orvix. Kelola dalam akun yang sama; cek ketersediaan serta harga terbaru di platform.", "/og/banner_domain.webp", "daftar domain .id"),
   "/layanan": page("Jasa Kelola Cloud & Server Indonesia | Orvix", "Diskusikan managed cloud, migrasi server, DevOps, backup, dan private cloud untuk bisnis. Ruang lingkup layanan enterprise disepakati per proyek.", "/og/banner_services.webp", "managed cloud indonesia"),
   "/tentang": page("Tentang Orvix | Cloud dan API AI untuk Developer Indonesia", "Kenali Orvix dan pilih layanan untuk proyek Anda. Akses model AI, API data Indonesia, dan domain dalam satu akun dengan pembayaran rupiah lewat QRIS.", "/og/banner_about.webp", "orvix cloud platform indonesia"),

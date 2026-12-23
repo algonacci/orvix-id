@@ -91,67 +91,67 @@
     "/api-store/ktp-ocr": {
       "title": "API OCR KTP dari Foto ke JSON | Orvix",
       "description": "Ambil NIK, nama, tanggal lahir, dan alamat dari foto e-KTP. Periksa peringatan format dan koreksi wilayah sebelum mengisi formulir.",
-      "image": "/og/banner_api-store.webp",
+      "image": "/og/banner_api-ktp-ocr.webp",
       "keyword": "api ocr ktp"
     },
     "/api-store/npwp-ocr": {
       "title": "API OCR NPWP untuk mengubah foto kartu menjadi JSON | Orvix",
       "description": "Baca nomor NPWP, nama, NIK, alamat, dan KPP dari kartu wajib pajak. Lihat juga alamat asli dan kode KPP dari nomor NPWP.",
-      "image": "/og/banner_api-store.webp",
+      "image": "/og/banner_api-npwp-ocr.webp",
       "keyword": "api ocr npwp"
     },
     "/api-store/cv-extractor": {
       "title": "API CV Parser untuk mengubah CV PDF menjadi JSON | Orvix",
       "description": "Ubah CV PDF dengan lapisan teks menjadi data kandidat. Ambil kontak, keahlian, riwayat kerja, pendidikan, serta teks asli CV.",
-      "image": "/og/banner_api-store.webp",
+      "image": "/og/banner_api-cv-extractor.webp",
       "keyword": "api cv parser"
     },
     "/api-store/regional-indonesia": {
       "title": "API Data Wilayah Indonesia dan Kode Pos | Orvix",
       "description": "Susun pilihan alamat dari provinsi sampai desa atau kelurahan. Cari kode pos dari alamat lengkap atau temukan lokasi dari kode pos.",
-      "image": "/og/banner_api-store.webp",
+      "image": "/og/banner_api-regional-indonesia.webp",
       "keyword": "api data wilayah indonesia"
     },
     "/api-store/schools-indonesia": {
       "title": "API Data Sekolah Indonesia lewat Nama atau NPSN | Orvix",
       "description": "Cari sekolah berdasarkan nama atau ambil detail sekolah dengan Nomor Pokok Sekolah Nasional (NPSN).",
-      "image": "/og/banner_api-store.webp",
+      "image": "/og/banner_api-schools-indonesia.webp",
       "keyword": "api data sekolah indonesia"
     },
     "/api-store/national-holidays": {
       "title": "API Hari Libur Nasional dan Cuti Bersama | Orvix",
       "description": "Buat kalender libur Indonesia, periksa tanggal tertentu, atau cari hari libur berikutnya. Pisahkan libur nasional dari cuti bersama.",
-      "image": "/og/banner_api-store.webp",
+      "image": "/og/banner_api-national-holidays.webp",
       "keyword": "api hari libur nasional"
     },
     "/api-store/bmkg-indonesia": {
       "title": "API BMKG Indonesia untuk Cuaca dan Gempa | Orvix",
       "description": "Ambil data gempa terbaru, daftar gempa yang dirasakan, atau cuaca di desa dan kelurahan berdasarkan kode wilayah Kemendagri.",
-      "image": "/og/banner_api-store.webp",
+      "image": "/og/banner_api-bmkg-indonesia.webp",
       "keyword": "api bmkg indonesia"
     },
     "/api-store/kbli-indonesia": {
       "title": "API KBLI 2025 untuk Pencarian Kode Usaha | Orvix",
       "description": "Cari kode Klasifikasi Baku Lapangan Usaha Indonesia dari judul kegiatan usaha, lalu telusuri kategori dan rincian kodenya.",
-      "image": "/og/banner_api-store.webp",
+      "image": "/og/banner_api-kbli-indonesia.webp",
       "keyword": "api kbli 2025"
     },
     "/api-store/nik-parser-indonesia": {
       "title": "API NIK Parser Indonesia untuk Cek Struktur NIK | Orvix",
       "description": "Periksa struktur NIK 16 digit dan baca wilayah serta perkiraan tanggal lahir. Gunakan daftar masalah untuk menandai isian yang perlu diperbaiki.",
-      "image": "/og/banner_api-store.webp",
+      "image": "/og/banner_api-nik-parser-indonesia.webp",
       "keyword": "api nik parser indonesia"
     },
     "/api-store/hospitals-indonesia": {
       "title": "API Data Rumah Sakit Indonesia per Wilayah | Orvix",
       "description": "Cari rumah sakit berdasarkan nama, kelas, kepemilikan, atau wilayah. Gunakan kode Kemenkes untuk mengambil detail satu rumah sakit.",
-      "image": "/og/banner_api-store.webp",
+      "image": "/og/banner_api-hospitals-indonesia.webp",
       "keyword": "api data rumah sakit indonesia"
     },
     "/api-store/universities-indonesia": {
       "title": "API Data Perguruan Tinggi Indonesia | Orvix",
       "description": "Temukan universitas dan perguruan tinggi lain berdasarkan nama, kelompok, provinsi, atau kabupaten dan kota.",
-      "image": "/og/banner_api-store.webp",
+      "image": "/og/banner_api-universities-indonesia.webp",
       "keyword": "api data perguruan tinggi indonesia"
     },
     "/domain": {
