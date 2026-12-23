@@ -3,8 +3,9 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { defineConfig } from "astro/config";
 import react from "@astrojs/react";
+import { requireCheckoutEnv } from "./scripts/checkout-env.mjs";
 
-// /404 kept its own HTML file before the port; Vercel serves 404.html for unknown URLs.
+// /404 kept its own HTML file before the port; the host serves 404.html for unknown URLs.
 const notFoundCopy = {
   name: "orvix-404-copy",
   hooks: {
@@ -23,6 +24,6 @@ export default defineConfig({
   devToolbar: { enabled: false },
   server: { host: true, port: 8080 },
   integrations: [react(), notFoundCopy],
-  // Vercel production sets VITE_GATEWAY_URL and VITE_META_PIXEL_ID; Astro only exposes PUBLIC_* by default.
-  vite: { envPrefix: ["PUBLIC_", "VITE_"] },
+  // .env.cloudflare sets VITE_GATEWAY_URL and VITE_META_PIXEL_ID; Astro only exposes PUBLIC_* by default.
+  vite: { envPrefix: ["PUBLIC_", "VITE_"], plugins: [requireCheckoutEnv] },
 });

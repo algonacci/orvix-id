@@ -1,0 +1,16 @@
+{
+  "name": "orvix-id",
+  "compatibility_date": "2026-12-21",
+  "routes": [
+    {
+      "pattern": "orvix.id",
+      "custom_domain": true
+    }
+  ],
+  "assets": {
+    "directory": "./dist",
+    // Canonical dan sitemap tanpa garis miring; default Cloudflare justru redirect ke versi ber-"/".
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

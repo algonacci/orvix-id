@@ -9,6 +9,8 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build && node scripts/verify-static.mjs",
+    "build:cloudflare": "astro build --mode cloudflare && node scripts/verify-static.mjs",
+    "deploy": "bun run build:cloudflare && bunx wrangler@4 deploy",
     "preview": "astro preview",
     "check": "astro check",
     "wilayah:snapshot": "node scripts/wilayah-snapshot.mjs",
