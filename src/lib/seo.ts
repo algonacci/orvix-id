@@ -97,7 +97,8 @@ export function pageHead({ path, image, noindex = false, planFaqs, seo, breadcru
       offers: [{
         "@type": "Offer", "@id": `${canonical}#offer`, name: api.name,
         description: apiStore.priceLabel, price: api.priceIdr, priceCurrency: "IDR",
-        url: api.platformUrl, seller: { "@id": organization["@id"] },
+        url: api.platformUrl, availability: "https://schema.org/InStock",
+        seller: { "@id": organization["@id"] },
       }],
     }] : []),
     ...(post ? [{
