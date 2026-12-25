@@ -13,7 +13,7 @@ import {
   wilayahRegencyPaths,
 } from "../../scripts/routes.mjs";
 import { metadata, wilayahMetadata, wilayahSnapshot } from "../../scripts/seo-metadata.mjs";
-import { htmlFile } from "../../scripts/verify-static.mjs";
+import { htmlFile, releaseClosedWindows } from "../../scripts/verify-static.mjs";
 import { buildRedirects, buildSlugMap, buildSnapshot } from "../../scripts/wilayah-model.mjs";
 import { redirectsFile } from "../../scripts/wilayah-redirects.mjs";
 import { loadWilayahSnapshot, validateWilayahSnapshot, wilayahPathList } from "../../scripts/wilayah-data.mjs";
@@ -77,10 +77,14 @@ function parsePage(path: string): ParsedPage {
   return { h1, pageCode, rows, visibleBreadcrumb, breadcrumbLinks, jsonBreadcrumb, attribution, hasApiLink, text };
 }
 
-function parsedPages() {
+async function parsedPages() {
   if (!pageCache) {
-    pageCache = new Map();
-    for (const path of wilayahPaths) pageCache.set(path, parsePage(path));
+    const pages = new Map<string, ParsedPage>();
+    for (const path of wilayahPaths) {
+      pages.set(path, parsePage(path));
+      await releaseClosedWindows();
+    }
+    pageCache = pages;
   }
   return pageCache;
 }
@@ -219,8 +223,8 @@ describe("wilayah data invariants", () => {
     }
   });
 
-  it("WIL-PAGE-002: every page shows the name and code of its own snapshot record", () => {
-    const pages = parsedPages();
+  it("WIL-PAGE-002: every page shows the name and code of its own snapshot record", async () => {
+    const pages = await parsedPages();
     for (const path of wilayahPaths) {
       const page = pages.get(path)!;
       const expected = pageExpectation(path);
@@ -236,8 +240,8 @@ describe("wilayah data invariants", () => {
     }
   }, 60000);
 
-  it("WIL-PAGE-003: child lists equal snapshot descendants exactly", () => {
-    const pages = parsedPages();
+  it("WIL-PAGE-003: child lists equal snapshot descendants exactly", async () => {
+    const pages = await parsedPages();
     for (const path of wilayahPaths) {
       const page = pages.get(path)!;
       const expected = pageExpectation(path);
@@ -246,8 +250,8 @@ describe("wilayah data invariants", () => {
     }
   }, 60000);
 
-  it("WIL-PAGE-006: breadcrumb, parent link and API link match on every page", () => {
-    const pages = parsedPages();
+  it("WIL-PAGE-006: breadcrumb, parent link and API link match on every page", async () => {
+    const pages = await parsedPages();
     for (const path of wilayahPaths) {
       const page = pages.get(path)!;
       const expected = pageExpectation(path);
@@ -259,8 +263,8 @@ describe("wilayah data invariants", () => {
     }
   }, 60000);
 
-  it("WIL-PAGE-007: every page shows source attribution and snapshot date", () => {
-    const pages = parsedPages();
+  it("WIL-PAGE-007: every page shows source attribution and snapshot date", async () => {
+    const pages = await parsedPages();
     const required = attributionText(snapshot.meta);
     for (const path of wilayahPaths) {
       const page = pages.get(path)!;
@@ -272,8 +276,8 @@ describe("wilayah data invariants", () => {
     }
   }, 60000);
 
-  it("WIL-PAGE-011: static HTML contains all lists and postal codes, and territory chunks do not fetch", () => {
-    const pages = parsedPages();
+  it("WIL-PAGE-011: static HTML contains all lists and postal codes, and territory chunks do not fetch", async () => {
+    const pages = await parsedPages();
     for (const path of wilayahPaths) {
       const page = pages.get(path)!;
       const expected = pageExpectation(path);
@@ -298,6 +302,7 @@ describe("wilayah data invariants", () => {
       for (const script of Array.from<Element>(dom.window.document.querySelectorAll("script[src]"))) wilayahChunks.add(script.getAttribute("src")!.replace("/_astro/", ""));
       expect(dom.window.document.querySelectorAll("script:not([src]):not([type='application/ld+json'])"), path).toHaveLength(0);
       dom.window.close();
+      await releaseClosedWindows();
     }
     expect(wilayahChunks.size).toBeGreaterThan(0);
     for (const name of wilayahChunks) {
@@ -308,7 +313,7 @@ describe("wilayah data invariants", () => {
     for (const [name, text] of chunkText) expect(text, name).not.toContain("postalCodes");
   }, 60000);
 
-  it("WIL-PAGE-008: wilayah copy avoids forbidden claims", () => {
+  it("WIL-PAGE-008: wilayah copy avoids forbidden claims", async () => {
     const forbidden = [
       { name: "resmi", pattern: /\bresmi(?:nya)?\b/i },
       { name: "terverifikasi", pattern: /\bterverifikasi(?:nya)?\b/i },
@@ -341,7 +346,7 @@ describe("wilayah data invariants", () => {
         expect(`${meta.title} ${meta.description} ${meta.keyword}`, item.name).not.toMatch(item.pattern);
       }
     }
-    for (const [path, page] of parsedPages()) {
+    for (const [path, page] of await parsedPages()) {
       for (const item of forbidden) {
         expect(page.text, `${path}: ${item.name}`).not.toMatch(item.pattern);
       }

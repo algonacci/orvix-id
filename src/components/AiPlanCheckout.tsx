@@ -2,7 +2,7 @@ import { type FormEvent, useEffect, useRef, useState } from "react";
 import { QRCodeSVG } from "qrcode.react";
 import { CheckCircle2, LockKeyhole, Mail, QrCode } from "lucide-react";
 import { aiPlan, formatIdr, pricingCopy } from "@/data/pricing";
-import { whatsappUrl } from "@/data/siteContent";
+import { whatsappFor } from "@/data/siteContent";
 import { captureAttribution, type Checkout, CheckoutError, checkoutRequest, checkoutSchema, type CheckoutStatus, errorCopy, gatewayUrl, restoreCheckout, saveCheckout, statusSchema } from "@/lib/aiCheckout";
 import { startPixel, trackPixel } from "@/lib/aiPixel";
 
@@ -124,6 +124,6 @@ export default function AiPlanCheckout() {
     {view === "invalid" && <div className="mt-5 space-y-5"><p className="text-text-secondary">Kunci checkout tidak tersedia atau sudah tidak valid. Masukkan email yang sama untuk membuka kembali checkout. Jika sudah membayar, cek email atau hubungi kami; jangan bayar ulang.</p><button onClick={reopen} className={button}>Buka kembali dengan email</button></div>}
     {error && <p role="alert" className="mt-4 rounded-xl border border-amber-300/20 bg-amber-300/5 p-3 text-sm text-amber-200">{error}</p>}
     {notice && <p role="status" className="mt-4 text-sm text-primary">{notice}</p>}
-    <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="mt-6 block text-center text-sm text-primary underline underline-offset-4">Butuh bantuan? WhatsApp Orvix</a>
+    <a href={whatsappFor("/ai-plan")} target="_blank" rel="noopener noreferrer" className="mt-6 block text-center text-sm text-primary underline underline-offset-4">Butuh bantuan? WhatsApp Orvix</a>
   </section>;
 }

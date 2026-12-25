@@ -73,7 +73,7 @@ export function pageHead({ path, image, noindex = false, planFaqs, seo, breadcru
   const breadcrumbItems = (breadcrumb ?? []).map((item) => ({ name: item.name, item: `${siteUrl}${item.path}` }));
   const items = seo ? [] : [{ name: "Beranda", item: `${siteUrl}/` }];
   if (!seo && pathname.startsWith("/services/")) items.push({ name: "Layanan enterprise", item: `${siteUrl}/layanan` });
-  if (api) items.push({ name: "API Store", item: `${siteUrl}/api-store` });
+  if (api || pathname === "/api-store/privasi") items.push({ name: "API Store", item: `${siteUrl}/api-store` });
   if (post) items.push({ name: "Blog", item: `${siteUrl}/blog` });
   if (!seo) items.push({ name: meta.title, item: canonical });
   const pageFaqs = planFaqs ?? (pathname === "/" ? faqs : pathname === "/harga" ? pricingFaqs : pathname === "/ai-gateway" ? gatewayFaqs : []);

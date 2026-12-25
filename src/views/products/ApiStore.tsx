@@ -1,5 +1,6 @@
 import { DataCards, DocumentCards } from "@/components/ApiStoreCards";
 import { apiStore } from "@/data/products";
+import { apiStorePrivacyPath } from "@/data/siteContent";
 import { apiStorePricing } from "@/data/pricing";
 import ProductLayout, { PlatformLink } from "./ProductLayout";
 
@@ -15,7 +16,7 @@ const ApiStore = () => (
   >
     <section aria-labelledby="document-title">
       <h2 id="document-title" className="text-3xl font-bold">Ekstraksi dokumen</h2>
-      <p className="mb-7 mt-3 text-text-secondary">Bayar dari saldo organisasi. Jika ekstraksi gagal, Orvix mengembalikan seluruh biaya.</p>
+      <p className="mb-7 mt-3 text-text-secondary">Bayar dari saldo organisasi. Jika ekstraksi gagal, Orvix mengembalikan seluruh biaya. Isi dokumen tidak disimpan. <a href={apiStorePrivacyPath} className="font-semibold text-primary underline underline-offset-4">Baca privasi data API Store</a></p>
       <DocumentCards />
     </section>
     <section aria-labelledby="data-title">

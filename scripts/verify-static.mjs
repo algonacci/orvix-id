@@ -7,6 +7,8 @@ import { JSDOM } from "jsdom";
 import { apiStorePaths, documentPaths, getPrerenderPaths, getAllPages, getServiceSlugs, ROOT, SITE, wilayahProvincePaths, wilayahRegencyPaths } from "./routes.mjs";
 import { canonicalPath, getMetadata, getPost, metadata, posts } from "./seo-metadata.mjs";
 
+// A closed JSDOM window is only freed after the event loop turns; a synchronous loop over every page runs out of heap.
+export const releaseClosedWindows = () => new Promise((resolve) => setImmediate(resolve));
 export const htmlFile = (path, dist = join(ROOT, "dist")) => join(dist, path === "/" ? "index.html" : `${path}/index.html`);
 export function sourceFingerprint() {
   const hash = createHash("sha256");
@@ -126,7 +128,7 @@ export function verifyHtml(html, path) {
   } finally { dom.window.close(); }
 }
 
-export function verifyStatic({ dist = join(ROOT, "dist"), freshness = true } = {}) {
+export async function verifyStatic({ dist = join(ROOT, "dist"), freshness = true } = {}) {
   verifyRouteContract();
   if (freshness) {
     const manifestPath = join(dist, "prerender-manifest.json");
@@ -139,6 +141,7 @@ export function verifyStatic({ dist = join(ROOT, "dist"), freshness = true } = {
     const file = htmlFile(path, dist);
     assert(existsSync(file), `Missing ${file}; run bun run build`);
     verifyHtml(readFileSync(file, "utf8"), path);
+    await releaseClosedWindows();
   }
   const sitemap = new JSDOM(readFileSync(join(dist, "sitemap.xml"), "utf8"), { contentType: "text/xml" });
   const urls = [...sitemap.window.document.querySelectorAll("loc")].map((node) => node.textContent);
@@ -149,7 +152,7 @@ export function verifyStatic({ dist = join(ROOT, "dist"), freshness = true } = {
 }
 // Runs after astro build (npm run build): verify the serialized output, then record which sources it came from.
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
-  const count = verifyStatic({ freshness: false });
+  const count = await verifyStatic({ freshness: false });
   writeFileSync(join(ROOT, "dist", "prerender-manifest.json"), JSON.stringify({ fingerprint: sourceFingerprint(), routes: getPrerenderPaths() }, null, 2));
   console.log(`Verified ${count} serialized HTML files, schema graphs and canonical sitemap.`);
 }

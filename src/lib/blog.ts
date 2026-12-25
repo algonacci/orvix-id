@@ -18,3 +18,15 @@ export type BlogPost = {
   cover: { url: string; alt: string; author: string; authorUrl: string; sourceUrl: string } | null;
 };
 export type BlogSummary = Omit<BlogPost, "html">;
+
+const plainText = (html: string) => html.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&quot;/g, "'").replace(/"/g, "'").trim();
+
+export function keyboardScrollable(html: string) {
+  return html
+    .replace(/<table>([\s\S]*?<\/tr>)/g, (_, head: string) => {
+      const columns = [...head.matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((cell) => plainText(cell[1])).filter(Boolean);
+      return `<table tabindex="0" aria-label="Tabel: ${columns.join(", ")}">${head}`;
+    })
+    .replace(/<pre>(<code(?: class="language-([\w-]+)")?)/g, (_, code: string, lang?: string) =>
+      `<pre tabindex="0" role="region" aria-label="Contoh kode${lang ? ` ${lang}` : ""}">${code}`);
+}

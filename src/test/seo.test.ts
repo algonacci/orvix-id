@@ -12,8 +12,8 @@ import { apiCatalog, apiStore } from "@/data/products";
 import { aiPlanFaqs, tokenPlanFaqs } from "@/data/plans";
 
 describe("serialized production HTML (run build first)", () => {
-  it("has fresh complete route output, unique tags, canonical aliases, sitemap and valid schema", () => {
-    expect(verifyStatic()).toBe(getPrerenderPaths().length);
+  it("has fresh complete route output, unique tags, canonical aliases, sitemap and valid schema", async () => {
+    expect(await verifyStatic()).toBe(getPrerenderPaths().length);
   }, 120000);
   it.each(["/", "/ai-gateway"])("keeps core guides discoverable without JavaScript on %s", (path) => {
     const dom = new JSDOM(readFileSync(htmlFile(path), "utf8"));

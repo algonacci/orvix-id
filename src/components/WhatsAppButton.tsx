@@ -1,4 +1,4 @@
-import { whatsappUrl } from "@/data/siteContent";
+import { whatsappFor } from "@/data/siteContent";
 import { MessageCircle } from "lucide-react";
 
 const WhatsAppButton = ({ path }: { path: string }) => {
@@ -9,7 +9,7 @@ const WhatsAppButton = ({ path }: { path: string }) => {
 
   return (
     <a
-      href={whatsappUrl}
+      href={whatsappFor(path)}
       target="_blank"
       rel="noopener noreferrer"
       className={`${placement} hidden items-center justify-center rounded-full bg-[#25D366] shadow-lg hover:scale-110 transition-transform sm:flex`}
