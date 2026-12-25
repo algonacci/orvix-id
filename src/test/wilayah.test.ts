@@ -196,6 +196,9 @@ describe("wilayah data invariants", () => {
     const badPostal = clone();
     badPostal.provinces[0].regencies[0].districts[0].postalCodes = ["123"];
     expect(() => validateWilayahSnapshot(badPostal)).toThrow(/kode pos/);
+    const badCapital = clone();
+    badCapital.provinces[0].regencies[0].capital = "\tUngaran";
+    expect(() => validateWilayahSnapshot(badCapital)).toThrow(/ibukota/);
     expect(() => buildSnapshot({ provinces: [], regencies: [], districts: [], kodeposRows: [], meta: {} })).toThrow(/kosong/);
     expect(() => buildSnapshot({
       provinces: [{ code: "11", name: "Aceh", capital: "Banda Aceh" }],

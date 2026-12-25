@@ -73,6 +73,7 @@ export function verifyRouteContract() {
 }
 
 export function verifyHtml(html, path) {
+  assert(!html.includes("\0"), `${path}: NUL byte in the HTML, see experimentalDisableStreaming in astro.config.mjs`);
   // Parse serialized files, never a post-hydration browser DOM. Count tags before
   // reading values, so duplicate shell fallbacks cannot silently pass.
   const dom = new JSDOM(html);
