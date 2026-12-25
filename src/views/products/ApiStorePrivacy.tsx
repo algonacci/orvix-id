@@ -52,7 +52,7 @@ export default function ApiStorePrivacy() {
             </li>
           ))}
         </ol>
-        <p>Inilah yang kami maksud dengan zero data retention: isi dokumen tidak disimpan setelah permintaan selesai.</p>
+        <p>Inilah yang kami maksud dengan zero data retention: Orvix tidak menyimpan isi dokumen setelah permintaan selesai.</p>
       </Part>
 
       <Part id="disimpan" title="Apa yang disimpan dan apa yang tidak">
