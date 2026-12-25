@@ -140,8 +140,6 @@ export const id = {
     enterpriseWhatsapp: "Diskusi via WhatsApp",
     roadmapEyebrow: "Segera",
     roadmapTitle: "Dalam roadmap Orvix Cloud Platform.",
-    guidesTitle: "Panduan developer di Blog Orvix",
-    guidesLang: undefined as string | undefined,
     faqTitle: "Jawaban sebelum mulai.",
     faqCopy: "Tentang token, paket AI, pembayaran, dan produk yang tersedia hari ini.",
     faqAsk: "Tanya melalui WhatsApp",

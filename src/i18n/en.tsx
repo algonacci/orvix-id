@@ -437,8 +437,6 @@ export const en: Content = {
     enterpriseWhatsapp: "Talk on WhatsApp",
     roadmapEyebrow: "Coming soon",
     roadmapTitle: "On the Orvix Cloud Platform roadmap.",
-    guidesTitle: "Developer guides on the Orvix blog (in Indonesian)",
-    guidesLang: "id",
     faqTitle: "Answers before you start.",
     faqCopy: "About tokens, AI plans, payment, and the products available today.",
     faqAsk: "Ask on WhatsApp",
