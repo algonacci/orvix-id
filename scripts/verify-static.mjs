@@ -4,6 +4,7 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { JSDOM } from "jsdom";
+import { cspAllows } from "./csp.mjs";
 import { apiStorePaths, documentPaths, getPrerenderPaths, getAllPages, getServiceSlugs, ROOT, SITE, wilayahProvincePaths, wilayahRegencyPaths } from "./routes.mjs";
 import { canonicalPath, getMetadata, getPost, metadata, posts } from "./seo-metadata.mjs";
 
@@ -79,6 +80,7 @@ export function verifyHtml(html, path) {
     for (const [key, value] of Object.entries({ title: meta.title, description: meta.description, image: `${SITE}${meta.image}`, "image:alt": meta.title, card: "summary_large_image" })) one(`meta[name="twitter:${key}"]`, "content", value);
     one('meta[name="robots"]', "content", path === "/404" ? "noindex, nofollow" : "index, follow, max-image-preview:large, max-snippet:-1");
     assert(doc.querySelector("#root h1"), `${path}: empty app shell`);
+    for (const { src } of doc.querySelectorAll('img[src^="http"]')) assert(cspAllows("img-src", src), `${path}: CSP in public/_headers blocks ${src}`);
     const scripts = doc.querySelectorAll('script[type="application/ld+json"]');
     assert.equal(scripts.length, 1, `${path}: one owned JSON-LD graph`);
     const json = JSON.parse(scripts[0].textContent);
