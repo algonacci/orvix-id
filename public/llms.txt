@@ -57,6 +57,39 @@ Data Indonesia, gratis:
 - [Managed Hosting](https://orvix.id/services/managed-hosting): hosting terkelola, email, DNS, dan SSL.
 - [AI & SaaS Infrastructure](https://orvix.id/services/ai-saas-infrastructure): infrastruktur untuk aplikasi AI, SaaS, dan ERP.
 
+## English pages
+
+- [Orvix Cloud Platform](https://orvix.id/en)
+- [Orvix AI Gateway for developers in Indonesia](https://orvix.id/en/ai-gateway)
+- [AI token plans from Rp15,000](https://orvix.id/en/token-plan)
+- [Coding Plan for coding agents](https://orvix.id/en/coding)
+- [AI token and Orvix plan pricing](https://orvix.id/en/pricing)
+- [Document extraction and Indonesian data APIs](https://orvix.id/en/api-store)
+- [KTP OCR API: ID Card Photo to JSON](https://orvix.id/en/api-store/ktp-ocr)
+- [NPWP OCR API: Tax ID Card Photo to JSON](https://orvix.id/en/api-store/npwp-ocr)
+- [CV Parser API: Turn PDF Resumes into JSON](https://orvix.id/en/api-store/cv-extractor)
+- [Indonesia Regions and Postal Code API](https://orvix.id/en/api-store/regional-indonesia)
+- [Indonesian Schools API by Name or NPSN](https://orvix.id/en/api-store/schools-indonesia)
+- [Indonesian Public Holidays and Joint Leave API](https://orvix.id/en/api-store/national-holidays)
+- [BMKG Indonesia API for Weather and Earthquakes](https://orvix.id/en/api-store/bmkg-indonesia)
+- [KBLI 2025 API for Business Code Lookup](https://orvix.id/en/api-store/kbli-indonesia)
+- [NIK Parser API for Indonesian ID Number Structure](https://orvix.id/en/api-store/nik-parser-indonesia)
+- [Indonesian Hospitals API by Region](https://orvix.id/en/api-store/hospitals-indonesia)
+- [Indonesian Universities and Colleges API](https://orvix.id/en/api-store/universities-indonesia)
+- [Data privacy in API Store](https://orvix.id/en/api-store/privacy)
+- [Domains in your Orvix account](https://orvix.id/en/domain)
+- [Enterprise services](https://orvix.id/en/services)
+- [Managed Cloud](https://orvix.id/en/services/managed-cloud)
+- [Cloud Migration](https://orvix.id/en/services/cloud-migration)
+- [Private / Hybrid Cloud](https://orvix.id/en/services/private-hybrid-cloud)
+- [Backup & Disaster Recovery](https://orvix.id/en/services/backup-disaster-recovery)
+- [Monitoring & Security](https://orvix.id/en/services/monitoring-security)
+- [DevOps & CI/CD](https://orvix.id/en/services/devops-cicd)
+- [Managed Hosting](https://orvix.id/en/services/managed-hosting)
+- [AI & SaaS Infrastructure](https://orvix.id/en/services/ai-saas-infrastructure)
+- [About Orvix Cloud Platform](https://orvix.id/en/about)
+- [Contact Orvix](https://orvix.id/en/contact)
+
 ## Belum tersedia
 
 Produk berikut masih dalam roadmap dan belum bisa digunakan: Orvix Managed Database, Orvix Deploy, Orvix Object Storage, Orvix Managed Redis, Orvix Container Engine, Orvix Functions, Orvix Queue, Orvix Auth, dan Orvix Observability.

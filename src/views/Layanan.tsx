@@ -1,22 +1,24 @@
 import { ArrowRight } from "lucide-react";
-import { packages, services, whatsappFor } from "@/data/siteContent";
+import { useContent } from "@/i18n/content";
+import { LocalLink, pathFor, useLocale, withLocale } from "@/i18n/locale";
 
-const primaryServices = services.filter((service) => service.slug !== "ai-saas-infrastructure");
-const featuredServices = primaryServices.slice(0, 4);
-
-const Layanan = () => (
+const Layanan = () => {
+  const { services: t, whatsapp, site: { packages, services } } = useContent();
+  const primaryServices = services.filter((service) => service.slug !== "ai-saas-infrastructure");
+  const featuredServices = primaryServices.slice(0, 4);
+  const page = pathFor("/layanan", useLocale()).href;
+  return (
   <div className="pt-24">
     <section className="infra-shell bg-background py-24">
       <div className="mx-auto max-w-5xl px-6">
         <span className="text-xs font-medium uppercase tracking-[0.2em] text-text-muted">
-          Enterprise Solutions
+          {t.eyebrow}
         </span>
         <h1 className="mt-4 text-4xl font-extrabold text-foreground sm:text-5xl">
-          Untuk workload yang butuh penanganan langsung
+          {t.title}
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-relaxed text-text-secondary">
-          Di luar Orvix Cloud Platform, tim kami menangani server internal, arsitektur hybrid,
-          migrasi bertahap, dan kebutuhan infrastruktur lain yang tidak cocok dengan setup standar.
+          {t.intro}
         </p>
       </div>
     </section>
@@ -28,9 +30,9 @@ const Layanan = () => (
             const Icon = service.icon;
 
             return (
-              <a
+              <LocalLink
                 key={service.slug}
-                href={service.path}
+                to={service.path}
                 className="group rounded-3xl border border-slate-200 bg-white p-7 shadow-xs transition-all hover:-translate-y-1 hover:border-cyan-200 hover:shadow-md"
               >
                 <div
@@ -51,25 +53,25 @@ const Layanan = () => (
                   ))}
                 </div>
                 <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-slate-900 transition-colors group-hover:text-cyan-700">
-                  Lihat detail layanan
+                  {t.detail}
                   <ArrowRight size={15} />
                 </span>
-              </a>
+              </LocalLink>
             );
           })}
         </div>
 
         <div className="mt-5 rounded-3xl border border-slate-200 bg-white p-5 shadow-xs">
-          <p className="text-sm font-semibold text-light-text">Layanan lain</p>
+          <p className="text-sm font-semibold text-light-text">{t.others}</p>
           <div className="mt-4 flex flex-wrap gap-2">
             {primaryServices.slice(4).map((service) => (
-              <a
+              <LocalLink
                 key={service.slug}
-                href={service.path}
+                to={service.path}
                 className="rounded-full border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-600 transition hover:border-cyan-300 hover:text-slate-900"
               >
                 {service.title}
-              </a>
+              </LocalLink>
             ))}
           </div>
         </div>
@@ -80,10 +82,10 @@ const Layanan = () => (
       <div className="mx-auto max-w-6xl px-6">
         <div className="mb-10 max-w-3xl">
           <span className="text-xs font-medium uppercase tracking-[0.2em] text-text-muted">
-            Paket
+            {t.packagesEyebrow}
           </span>
           <h2 className="mt-4 text-3xl font-bold text-foreground sm:text-4xl">
-            Paket layanan yang bisa dimulai bertahap
+            {t.packagesTitle}
           </h2>
         </div>
         <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-6">
@@ -121,35 +123,35 @@ const Layanan = () => (
       <div className="mx-auto max-w-5xl px-6">
         <div className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-xs sm:p-10">
           <span className="text-xs font-medium uppercase tracking-[0.2em] text-slate-400">
-            Diskusi Kebutuhan
+            {t.discussEyebrow}
           </span>
           <h2 className="mt-4 text-2xl font-bold text-light-text">
-            Butuh kombinasi layanan yang lebih spesifik?
+            {t.discussTitle}
           </h2>
           <p className="mt-4 text-sm leading-relaxed text-slate-600">
-            Ceritakan kondisi server, aplikasi, atau cloud yang sedang berjalan. Orvix.id bantu
-            review dan susun langkah teknis yang paling masuk akal.
+            {t.discuss}
           </p>
           <div className="mt-8 flex flex-col gap-4 sm:flex-row">
             <a
-              href={whatsappFor("/layanan")}
+              href={whatsapp.link(whatsapp.topic(page))}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
             >
-              Konsultasi Sekarang
+              {t.consult}
             </a>
-            <a
-              href="/kontak"
+            <LocalLink
+              to="/kontak"
               className="inline-flex items-center justify-center rounded-full border border-slate-200 px-6 py-3 text-sm font-semibold text-slate-900 transition-colors hover:border-cyan-300 hover:text-cyan-700"
             >
-              Lihat Kontak
-            </a>
+              {t.contact}
+            </LocalLink>
           </div>
         </div>
       </div>
     </section>
   </div>
-);
+  );
+};
 
-export default Layanan;
+export default withLocale(Layanan);

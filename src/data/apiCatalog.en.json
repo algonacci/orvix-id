@@ -1,0 +1,78 @@
+{
+  "document": {
+    "ktp-ocr": {
+      "title": "KTP OCR API: ID Card Photo to JSON",
+      "keyword": "ktp ocr api",
+      "description": "Pull the [[NIK]] (identity number), name, birth date, and address from an [[e-KTP]] (Indonesian ID card) photo. Check format warnings and region fixes."
+    },
+    "npwp-ocr": {
+      "title": "NPWP OCR API: Tax ID Card Photo to JSON",
+      "keyword": "npwp ocr api",
+      "description": "Read the [[NPWP]] number, name, NIK, address, and tax office ([[KPP]]) from a taxpayer card, plus the printed address and the KPP code from the NPWP number."
+    },
+    "cv-extractor": {
+      "title": "CV Parser API: Turn PDF Resumes into JSON",
+      "keyword": "cv parser api",
+      "description": "Turn a PDF CV with a text layer into candidate data. Extract contacts, skills, work history, education, and the original CV text."
+    }
+  },
+  "data": {
+    "regional-indonesia": {
+      "title": "Indonesia Regions and Postal Code API",
+      "keyword": "indonesia regions api",
+      "description": "Build address pickers from province down to village. Look up a postal code from a full address, or find locations from a postal code.",
+      "source": "[[API Wilayah Indonesia]] / Emsifa. Postal code data comes from sooluh/kodepos under the Apache-2.0 license and is hosted by Orvix.",
+      "usage": "Start with the list of provinces. Use the ID the user picks to fetch regencies or cities, then districts and villages. A postal code lookup needs the names of all four region levels and can return more than one location."
+    },
+    "schools-indonesia": {
+      "title": "Indonesian Schools API by Name or NPSN",
+      "keyword": "indonesia schools api",
+      "description": "Search schools by name, or get a school's details with its National School Number ([[Nomor Pokok Sekolah Nasional]], NPSN).",
+      "source": "[[Kemendikdasmen]], Indonesia's Ministry of Primary and Secondary Education",
+      "usage": "Put the school name in search. Use meta.pagination to move between pages. For details, add the NPSN to the path /schools/{npsn}. An NPSN must be eight ASCII letters or digits. A code that is not found returns 404 not_found."
+    },
+    "national-holidays": {
+      "title": "Indonesian Public Holidays and Joint Leave API",
+      "keyword": "indonesia public holidays api",
+      "description": "Build an Indonesian holiday calendar, check a specific date, or find the next holiday. Keep public holidays apart from joint leave days ([[cuti bersama]]).",
+      "source": "[[SKB 3 Menteri]], the joint decree of three ministers",
+      "usage": "Choose the year with year and filter with kind=libur_nasional or kind=cuti_bersama. Without a filter you get both. If the data for that year has not been published, the API returns dataset_not_available. Do not read that as a year without holidays."
+    },
+    "bmkg-indonesia": {
+      "title": "BMKG Indonesia API for Weather and Earthquakes",
+      "keyword": "bmkg api",
+      "description": "Get the latest earthquake, a list of felt earthquakes, or the weather for a village using region codes from the Ministry of Home Affairs ([[Kemendagri]]).",
+      "source": "Open data from [[BMKG]], Indonesia's meteorology, climatology, and geophysics agency",
+      "usage": "Pass a village code in the NN.NN.NN.NNNN format as adm4. For the latest earthquake, use /bmkg/earthquakes/latest. Check meta.cache before you show the weather. When the source is down, the API can serve data up to six hours old."
+    },
+    "kbli-indonesia": {
+      "title": "KBLI 2025 API for Business Code Lookup",
+      "keyword": "kbli 2025 api",
+      "description": "Look up Indonesian Standard Industrial Classification ([[Klasifikasi Baku Lapangan Usaha Indonesia]]) codes by activity, then browse categories and details.",
+      "source": "[[BPS]] (Statistics Indonesia), [[KBLI]] 2025",
+      "usage": "Use q to search titles. Narrow the results with level or parent to walk down the code tree. If you already know the code, request its details at /kbli/codes/{code} with one to five digits."
+    },
+    "nik-parser-indonesia": {
+      "title": "NIK Parser API for Indonesian ID Number Structure",
+      "keyword": "nik parser api",
+      "description": "Check the structure of a 16-digit NIK and read its region and estimated date of birth. Use the issue list to flag entries that need fixing.",
+      "source": "A copy of administrative codes hosted by Orvix. Region coverage can lag behind administrative changes.",
+      "usage": "Send the NIK in a JSON body from the NIK variable, never in the URL. The birth year is an estimate. Even with HTTP status 200, check structurally_valid and issues to catch dates or region codes that are not recognized.",
+      "disclaimer": "The parser only checks structure. It does not contact [[Dukcapil]], the civil registry, verify identity or NIK ownership, or perform KYC."
+    },
+    "hospitals-indonesia": {
+      "title": "Indonesian Hospitals API by Region",
+      "keyword": "indonesia hospitals api",
+      "description": "Search hospitals by name, class, ownership, or region. Use the Ministry of Health ([[Kemenkes]]) code to get the details of a single hospital.",
+      "source": "SumoPod API Services",
+      "usage": "Filter the list with class and ownership. Fill province_code and regency_code with Ministry of Home Affairs ([[Kemendagri]]) codes from Regional Indonesia. Use /hospitals/{code} for a hospital's details by its [[Kemenkes]] code."
+    },
+    "universities-indonesia": {
+      "title": "Indonesian Universities and Colleges API",
+      "keyword": "indonesia universities api",
+      "description": "Find universities and other higher education institutions by name, group, province, or regency and city.",
+      "source": "SumoPod API Services",
+      "usage": "Filter with group for [[PTN]], [[PTS]], [[PTA]], or [[PTK]] (state, private, religious, and government agency institutions). Get details through /universities/{id}. The ID comes from the data provider and can change when the data is reloaded. Avoid using it as a permanent key or as a [[PDDikti]] code."
+    }
+  }
+}

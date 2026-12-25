@@ -1,8 +1,12 @@
 import { ArrowRight, Check, CircleDot, Code2, WalletCards } from "lucide-react";
-import { heroProducts, heroContent, heroMetrics, platformUrl } from "@/data/siteContent";
-import { billing, gatewayIntegration } from "@/data/products";
+import { platformUrl } from "@/data/siteContent";
+import { gatewayIntegration } from "@/data/products";
+import { useContent } from "@/i18n/content";
+import { LocalLink } from "@/i18n/locale";
 
-const HeroSection = () => (
+const HeroSection = () => {
+  const { common, hero, site: { heroContent, heroMetrics }, products: { billing, liveProducts: heroProducts } } = useContent();
+  return (
   <section className="infra-shell relative overflow-hidden px-4 pb-16 pt-28 sm:px-6 sm:pt-32 lg:px-8 lg:pb-24">
     <div className="hero-orb hero-orb-blue" />
     <div className="hero-orb hero-orb-purple" />
@@ -14,8 +18,8 @@ const HeroSection = () => (
             {heroContent.title}
           </div>
           <h1 className="mt-6 text-[3rem] font-bold leading-[0.98] tracking-[-0.065em] text-foreground sm:text-[3.8rem] lg:text-[4.3rem]">
-            Akses AI,{" "}
-            <span className="hero-gradient-text mt-2 block">bangun aplikasi Anda.</span>
+            {hero.headlineStart}{" "}
+            <span className="hero-gradient-text mt-2 block">{hero.headlineEnd}</span>
           </h1>
           <p className="mt-6 max-w-xl text-base leading-7 text-text-secondary sm:leading-8">{heroContent.description}</p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
@@ -27,14 +31,14 @@ const HeroSection = () => (
             >
               {heroContent.primaryCta.label} <ArrowRight size={16} />
             </a>
-            <a
-              href={heroContent.secondaryCta.path}
+            <LocalLink
+              to={heroContent.secondaryCta.path}
               className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.035] px-6 text-sm font-semibold text-foreground transition hover:-translate-y-0.5 hover:border-white/25"
             >
               {heroContent.secondaryCta.label} <ArrowRight size={16} />
-            </a>
+            </LocalLink>
           </div>
-          <p className="mt-5 text-xs text-text-muted">Pendaftaran gratis. Pemakaian mengikuti paket dan tarif yang dipilih.</p>
+          <p className="mt-5 text-xs text-text-muted">{hero.note}</p>
         </div>
 
         <div className="gradient-stroke rounded-[1.4rem] p-px">
@@ -47,20 +51,20 @@ const HeroSection = () => (
             <div className="p-5 sm:p-7">
               <div className="flex items-start justify-between gap-4">
                 <div>
-                  <p className="font-display text-lg font-semibold text-foreground">Satu pintu ke AI</p>
-                  <p className="mt-1 text-xs text-text-muted">API kompatibel OpenAI untuk aplikasi Anda</p>
+                  <p className="font-display text-lg font-semibold text-foreground">{hero.windowTitle}</p>
+                  <p className="mt-1 text-xs text-text-muted">{hero.windowSubtitle}</p>
                 </div>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-300/20 bg-emerald-300/[0.08] px-2.5 py-1 text-[10px] font-semibold text-emerald-300">
                   <Check size={11} /> Live
                 </span>
               </div>
               <div className="mt-6 rounded-xl border border-white/10 bg-[#070d18] p-4 font-mono text-[11px] leading-6 text-text-secondary">
-                <p className="mb-3 text-text-muted">Konfigurasi integrasi</p>
+                <p className="mb-3 text-text-muted">{hero.config}</p>
                 <p className="break-all"><span className="text-primary">baseURL</span>: <span className="text-foreground">{gatewayIntegration.baseUrl}</span></p>
                 <p><span className="text-primary">model</span>: <span className="text-emerald-200">{gatewayIntegration.model}</span></p>
               </div>
               <a href={platformUrl} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 text-xs font-semibold text-primary hover:text-cyan-200">
-                Buka platform <ArrowRight size={14} />
+                {hero.openPlatform} <ArrowRight size={14} />
               </a>
             </div>
           </div>
@@ -77,14 +81,15 @@ const HeroSection = () => (
       </div>
       <div className="mt-8 flex flex-wrap justify-center gap-2">
         {heroProducts.map((item) => (
-          <a key={item.id} href={item.path} className="rounded-full border border-white/10 bg-white/[0.025] px-4 py-2 text-xs text-text-muted hover:border-primary/50 hover:text-primary">
+          <LocalLink key={item.id} to={item.path!} suffix={common.inIndonesian} className="rounded-full border border-white/10 bg-white/[0.025] px-4 py-2 text-xs text-text-muted hover:border-primary/50 hover:text-primary">
             {item.short}
-          </a>
+          </LocalLink>
         ))}
       </div>
       <div className="mt-5 flex items-center justify-center gap-2 text-xs text-text-muted"><WalletCards size={14} className="text-primary" />{billing.title} · {billing.paymentMethod}</div>
     </div>
   </section>
-);
+  );
+};
 
 export default HeroSection;

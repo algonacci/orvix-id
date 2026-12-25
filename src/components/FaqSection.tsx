@@ -1,6 +1,6 @@
 import { useId } from "react";
 import { ArrowRight, ChevronDown } from "lucide-react";
-import { faqs, whatsappUrl } from "@/data/siteContent";
+import { useContent } from "@/i18n/content";
 
 // Same markup as the former Radix accordion; closed answers stay in the HTML. Behaviour: src/scripts/faq.ts.
 export const FaqList = ({ items }: { items: { question: string; answer: string }[] }) => {
@@ -24,23 +24,26 @@ export const FaqList = ({ items }: { items: { question: string; answer: string }
   );
 };
 
-const FaqSection = () => (
+const FaqSection = () => {
+  const { home, whatsapp, site: { faqs } } = useContent();
+  return (
   <section id="faq" className="px-4 py-24 sm:px-6 lg:px-8">
     <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.8fr_1.2fr]">
       <div className="max-w-lg">
         <span className="section-eyebrow text-text-muted">FAQ</span>
-        <h2 className="section-title mt-4">Jawaban sebelum mulai.</h2>
+        <h2 className="section-title mt-4">{home.faqTitle}</h2>
         <p className="section-copy mt-4">
-          Tentang token, paket AI, pembayaran, dan produk yang tersedia hari ini.
+          {home.faqCopy}
         </p>
-        <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary">
-          Tanya melalui WhatsApp <ArrowRight size={15} />
+        <a href={whatsapp.link()} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary">
+          {home.faqAsk} <ArrowRight size={15} />
         </a>
       </div>
 
       <FaqList items={faqs} />
     </div>
   </section>
-);
+  );
+};
 
 export default FaqSection;

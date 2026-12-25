@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { ArrowUpRight } from "lucide-react";
-import { productNavItems } from "@/data/siteContent";
+import { useContent } from "@/i18n/content";
+import { LocalLink } from "@/i18n/locale";
 
 export function PlatformLink({ href, children }: { href: string; children: ReactNode }) {
   return (
@@ -23,12 +24,13 @@ export type BreadcrumbItem = { name: string; path: string };
 
 export default function ProductLayout({ title, description, eyebrow = "Orvix Cloud Platform", actions, children, breadcrumb }: {
   title: string;
-  description: string;
+  description: ReactNode;
   eyebrow?: string;
   actions?: ReactNode;
   children: ReactNode;
   breadcrumb?: BreadcrumbItem[];
 }) {
+  const { layout, products: { productNavItems } } = useContent();
   return (
     <div className="pt-24">
       <header className="infra-shell bg-background py-16 sm:py-20">
@@ -41,7 +43,7 @@ export default function ProductLayout({ title, description, eyebrow = "Orvix Clo
                     {index === breadcrumb.length - 1
                       ? <span aria-current="page" className="text-text-secondary">{item.name}</span>
                       : <>
-                          <a href={item.path} className="hover:text-foreground">{item.name}</a>
+                          <LocalLink to={item.path} className="hover:text-foreground">{item.name}</LocalLink>
                           <span aria-hidden="true">/</span>
                         </>}
                   </li>
@@ -53,9 +55,9 @@ export default function ProductLayout({ title, description, eyebrow = "Orvix Clo
           <h1 className="mt-4 max-w-4xl text-4xl font-extrabold leading-tight text-foreground sm:text-5xl sm:leading-none">{title}</h1>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-text-secondary">{description}</p>
           {actions && <div className="mt-8 flex flex-wrap items-center gap-4">{actions}</div>}
-          <nav aria-label="Halaman produk" className="mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t border-white/10 pt-6 text-sm text-text-secondary">
-            {productNavItems.map((item) => <a key={item.path} href={item.path} className="hover:text-primary">{item.label}</a>)}
-            <a href="/harga" className="hover:text-primary">Harga</a>
+          <nav aria-label={layout.productNav} className="mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t border-white/10 pt-6 text-sm text-text-secondary">
+            {productNavItems.map((item) => <LocalLink key={item.path} to={item.path} className="hover:text-primary">{item.label}</LocalLink>)}
+            <LocalLink to="/harga" className="hover:text-primary">{layout.pricing}</LocalLink>
           </nav>
         </div>
       </header>
