@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { loadPosts, markdownToHtml } from "../../scripts/blog.mjs";
+import { keyboardScrollable } from "@/lib/blog";
 
 describe("article tables", () => {
   it("keeps the text around a table and formats its cells", () => {
@@ -15,5 +16,19 @@ describe("article tables", () => {
         expect(new Set(widths).size, `${slug}: ${table.slice(0, 80)}`).toBe(1);
       }
     }
+  });
+});
+
+describe("article scroll areas", () => {
+  it("lets keyboard users reach every table and code block with a name", () => {
+    let count = 0;
+    for (const { slug, html } of loadPosts() as { slug: string; html: string }[]) {
+      for (const [tag] of keyboardScrollable(html).matchAll(/<(?:pre|table)\b[^>]*>/g)) {
+        count++;
+        expect(tag, slug).toMatch(/tabindex="0"/);
+        expect(tag, slug).toMatch(/aria-label="[^"]+"/);
+      }
+    }
+    expect(count).toBeGreaterThan(0);
   });
 });
