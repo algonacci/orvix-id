@@ -1,0 +1,14 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import ServiceDetail from "@/views/ServiceDetail";
+import { services } from "@/data/siteContent";
+
+export function getStaticPaths() {
+  return services.map((service) => ({ params: { slug: service.slug } }));
+}
+
+const { slug } = Astro.params;
+---
+<BaseLayout path={`/en/services/${slug}`}>
+  <ServiceDetail slug={slug} locale="en" />
+</BaseLayout>

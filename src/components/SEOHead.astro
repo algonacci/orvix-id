@@ -1,19 +1,23 @@
 ---
-import { siteLocale, siteName } from "@/data/siteContent";
+import { siteName } from "@/data/siteContent";
+import { content } from "@/i18n/content";
+import { localeOf } from "@/i18n/locale";
 import { pageHead, type HeadProps } from "@/lib/seo";
 
 const head = pageHead(Astro.props as HeadProps);
+const { ogLocale } = content[localeOf(Astro.props.path)];
 ---
 <title>{head.title}</title>
 <meta name="description" content={head.description} />
 <meta name="keywords" content={head.keyword} />
 <link rel="canonical" href={head.canonical} />
+{head.alternates.map(([hreflang, href]) => <link rel="alternate" hreflang={hreflang} href={href} />)}
 <meta name="robots" content={head.robots} />
 <meta property="og:type" content={head.type} />
 {head.post && <meta property="article:published_time" content={head.post.date} />}
 {head.post && <meta property="article:modified_time" content={head.post.updated} />}
 <meta property="og:site_name" content={siteName} />
-<meta property="og:locale" content={siteLocale} />
+<meta property="og:locale" content={ogLocale} />
 <meta property="og:title" content={head.title} />
 <meta property="og:description" content={head.description} />
 <meta property="og:url" content={head.canonical} />

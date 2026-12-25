@@ -124,7 +124,7 @@ function setMobile(open: boolean) {
     panelTemplate.before(panel);
   } else current?.remove();
   toggle.setAttribute("aria-expanded", String(open));
-  toggle.setAttribute("aria-label", open ? "Tutup menu" : "Buka menu");
+  toggle.setAttribute("aria-label", (open ? toggle.dataset.labelClose : toggle.dataset.labelOpen) ?? "");
   toggle.replaceChildren(icons.content.children[open ? 1 : 0].cloneNode(true));
 }
 

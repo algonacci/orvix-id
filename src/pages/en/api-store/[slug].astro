@@ -1,0 +1,14 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import ApiStoreProduct from "@/views/products/ApiStoreProduct";
+import { apiCatalog } from "@/data/products";
+
+export function getStaticPaths() {
+  return apiCatalog.map((api) => ({ params: { slug: api.id } }));
+}
+
+const { slug } = Astro.params;
+---
+<BaseLayout path={`/en/api-store/${slug}`}>
+  <ApiStoreProduct slug={slug} locale="en" />
+</BaseLayout>

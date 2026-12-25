@@ -7,13 +7,16 @@ import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import type { HeadProps } from "@/lib/seo";
 import { apiStorePrivacyPath } from "@/data/siteContent";
+import { content } from "@/i18n/content";
+import { localeOf } from "@/i18n/locale";
 
 type Props = HeadProps;
 const { path } = Astro.props;
 const aiPlan = path.replace(/\/$/, "") === "/ai-plan";
+const locale = localeOf(path);
 ---
 <!doctype html>
-<html lang="id">
+<html lang={content[locale].htmlLang}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -28,14 +31,14 @@ const aiPlan = path.replace(/\/$/, "") === "/ai-plan";
     <div id="root">
       {aiPlan
         ? <header class="absolute inset-x-0 top-0 z-10 border-b border-white/10 px-4 sm:px-6 lg:px-8"><nav aria-label="Navigasi AI Plan" class="mx-auto flex h-[66px] max-w-7xl items-center justify-between md:h-[68px]"><Logo /><a href="#checkout" class="text-sm font-semibold text-primary">Aktifkan AI Plan →</a></nav></header>
-        : <Navbar path={path} />}
+        : <Navbar path={path} locale={locale} />}
       <main class="min-h-screen">
         <slot />
       </main>
       {aiPlan
         ? <footer class="border-t border-white/10 p-8 text-center text-sm text-text-secondary">Orvix Cloud Platform · <a href="/" class="text-primary">Kembali ke beranda</a> · <a href={apiStorePrivacyPath} class="text-primary">Privasi API Store</a></footer>
-        : <Footer />}
-      <WhatsAppButton path={path} />
+        : <Footer locale={locale} />}
+      <WhatsAppButton path={path} locale={locale} />
     </div>
     <script>
       import "@/scripts/site";

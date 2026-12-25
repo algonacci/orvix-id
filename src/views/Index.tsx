@@ -9,6 +9,7 @@ import OrvixOneSection from "@/components/OrvixOneSection";
 import RoadmapSection from "@/components/RoadmapSection";
 import FaqSection from "@/components/FaqSection";
 import FinalCtaSection from "@/components/FinalCtaSection";
+import { withLocale } from "@/i18n/locale";
 
 const Index = () => (
   <>
@@ -26,4 +27,4 @@ const Index = () => (
   </>
 );
 
-export default Index;
+export default withLocale(Index);

@@ -1,4 +1,6 @@
 import { posts } from "../../scripts/seo-base.mjs";
+import { useContent } from "@/i18n/content";
+import { LocalLink } from "@/i18n/locale";
 
 const coreGuides = new Set([
   "apa-itu-ai-gateway",
@@ -11,17 +13,18 @@ const guides = [
 ];
 
 export default function BlogGuides() {
+  const { home } = useContent();
   return (
     <section aria-labelledby="guides-title" className="mx-auto w-full max-w-6xl px-6 py-12">
       <h2 id="guides-title" className="text-3xl font-bold">
-        <a href="/blog" className="hover:underline">Panduan developer di Blog Orvix</a>
+        <LocalLink to="/blog" className="hover:underline">{home.guidesTitle}</LocalLink>
       </h2>
-      <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <ul lang={home.guidesLang} className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {guides.map((post) => (
           <li key={post.slug}>
-            <a href={`/blog/${post.slug}`} className="font-semibold text-primary underline underline-offset-4">
+            <LocalLink to={`/blog/${post.slug}`} className="font-semibold text-primary underline underline-offset-4">
               {post.title}
-            </a>
+            </LocalLink>
           </li>
         ))}
       </ul>
