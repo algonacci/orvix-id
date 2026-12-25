@@ -1,6 +1,9 @@
 import { z } from "zod";
 import { readAttributionCookie } from "@/lib/attributionCookie";
 
+// Otherwise zod probes `new Function` while building a schema, and the CSP reports it as eval.
+z.config({ jitless: true });
+
 export const checkoutKey = "orvix.ai-checkout.v1";
 const date = z.string().refine((v) => Number.isFinite(Date.parse(v)));
 export const checkoutSchema = z.object({
