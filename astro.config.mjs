@@ -24,7 +24,8 @@ export default defineConfig({
   build: { format: "directory" },
   devToolbar: { enabled: false },
   server: { host: true, port: 8080 },
-  integrations: [react(), notFoundCopy],
+  // React 18 streams in 2 KB blocks and pads a block with NUL bytes when a multi-byte character does not fit.
+  integrations: [react({ experimentalDisableStreaming: true }), notFoundCopy],
   // .env.cloudflare sets VITE_GATEWAY_URL and VITE_META_PIXEL_ID; Astro only exposes PUBLIC_* by default.
   vite: { envPrefix: ["PUBLIC_", "VITE_"], plugins: [tailwindcss(), requireCheckoutEnv] },
 });

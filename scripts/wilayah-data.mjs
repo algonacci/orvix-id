@@ -76,7 +76,7 @@ export function validateWilayahSnapshot({ meta, index, provinces, slugs }) {
       if (regency.type !== (regency.name.startsWith("Kota ") ? "kota" : "kabupaten")) fail(`tipe kabupaten/kota tidak cocok: ${regency.code}`);
       if (regency.type === "kota") kotaCount += 1;
       else kabupatenCount += 1;
-      if (typeof regency.capital !== "string") fail(`ibukota kabupaten/kota bukan string: ${regency.code}`);
+      if (typeof regency.capital !== "string" || regency.capital !== regency.capital.trim()) fail(`ibukota kabupaten/kota bukan string atau punya spasi di tepi: ${regency.code}`);
       expectedSlugs[regency.code] = regency.slug;
       if (!Array.isArray(regency.districts) || regency.districts.length === 0) fail(`daftar kecamatan kosong: ${regency.code}`);
       for (const district of regency.districts) {

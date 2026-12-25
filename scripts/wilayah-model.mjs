@@ -49,7 +49,7 @@ export function parseRegencyRows(sql) {
   return [...sql.matchAll(/^\('([^']+)','((?:[^'\\]|\\.)*)','((?:[^'\\]|\\.)*)'/gm)].map((match) => ({
     code: match[1],
     name: match[2].replace(/\\'/g, "'"),
-    capital: match[3].replace(/\\'/g, "'"),
+    capital: match[3].replace(/\\'/g, "'").trim(),
   }));
 }
 
