@@ -3,7 +3,7 @@
     "ktp-ocr": {
       "title": "KTP OCR API: ID Card Photo to JSON",
       "keyword": "ktp ocr api",
-      "description": "Pull the NIK (identity number), name, birth date, and address from an [[e-KTP]] (Indonesian ID card) photo. Check format warnings and region fixes."
+      "description": "Pull the [[NIK]] (identity number), name, birth date, and address from an [[e-KTP]] (Indonesian ID card) photo. Check format warnings and region fixes."
     },
     "npwp-ocr": {
       "title": "NPWP OCR API: Tax ID Card Photo to JSON",

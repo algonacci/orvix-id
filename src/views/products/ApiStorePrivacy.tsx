@@ -60,7 +60,7 @@ function ApiStorePrivacy() {
           </div>
           <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5">
             <h3 className="font-bold text-foreground">{t.notStored}</h3>
-            <p className="mt-2 text-sm leading-6">{t.notStoredCopy}</p>
+            <p className="mt-2 text-sm leading-6">{rich(t.notStoredCopy)}</p>
           </div>
         </div>
         <p>{t.resend}</p>
