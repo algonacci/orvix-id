@@ -4,7 +4,7 @@ import { getMetadata } from "../../scripts/seo-metadata.mjs";
 import { extractions, requestExamples } from "./apiExamples";
 import { aiPlan, apiStorePricing, allPlans, codingPlan, formatIdr, formatTokens, imageCredits, lastVerified, lowestPaidProductPriceIdr, modelCount, pricingCopy, startingPriceIdr, startingPriceScope, tokenPlans } from "./pricing";
 import { apiCatalog, apiStore, dataApis, documentApis, billing, gatewayExamples, heroBadges, heroProducts, liveProducts, platformProducts, roadmapProducts } from "./products";
-import { heroContent, heroMetrics, orvixOne } from "./siteContent";
+import { apiStorePrivacyPath, heroContent, heroMetrics, orvixOne } from "./siteContent";
 import { aiIntro, aiPlanFaqs, aiSteps, aiUseCases, fairUseLimits, planComparison, tokenIntro, tokenPlanFaqs } from "./plans";
 import { getPrerenderPaths } from "../../scripts/routes.mjs";
 
@@ -135,8 +135,9 @@ describe("gateway integration examples", () => {
 
 describe("API Store", () => {
   it("exposes one route, source, scope and distinct metadata per product", () => {
-    const paths = getAllPages().map(({ path }) => path).filter((path) => path.startsWith("/api-store/"));
+    const paths = getAllPages().map(({ path }) => path).filter((path) => path.startsWith("/api-store/") && path !== apiStorePrivacyPath);
     expect(apiCatalog).toHaveLength(11);
+    expect(apiCatalog.map((api) => api.path)).not.toContain(apiStorePrivacyPath);
     expect(new Set(apiCatalog.map((api) => api.id)).size).toBe(apiCatalog.length);
     expect(paths.sort()).toEqual(apiCatalog.map((api) => api.path).sort());
     expect(new Set(paths.map((path) => getMetadata(path).title)).size).toBe(paths.length);

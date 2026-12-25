@@ -3,7 +3,7 @@ import { FaqList } from "@/components/FaqSection";
 import { extractions, requestExamples } from "@/data/apiExamples";
 import { apiStorePricing as limits, formatIdr, formatNumber } from "@/data/pricing";
 import { apiBasePath, apiCatalog, apiStore, type DocumentApi, type StoreApi } from "@/data/products";
-import { whatsappUrl } from "@/data/siteContent";
+import { apiStorePrivacyPath, whatsappText } from "@/data/siteContent";
 import ProductLayout, { CodeExample, PlatformLink } from "./ProductLayout";
 
 const columns = "grid items-start gap-7 lg:grid-cols-2 lg:gap-12";
@@ -13,7 +13,7 @@ const heading = "text-2xl font-bold leading-tight text-foreground sm:text-3xl sm
 function QuoteLink({ api }: { api: DocumentApi }) {
   const message = `Halo Orvix, saya ingin meminta penawaran ${api.name} untuk volume besar.\nPerkiraan volume per bulan: … dokumen.`;
   return (
-    <a href={`${whatsappUrl}?text=${encodeURIComponent(message)}`} target="_blank" rel="noopener noreferrer"
+    <a href={whatsappText(message)} target="_blank" rel="noopener noreferrer"
       className="inline-flex items-center gap-2 rounded-xl border border-primary/40 px-4 py-3 text-sm font-semibold text-primary hover:bg-primary/10">
       <MessageCircle size={17} className="shrink-0" aria-hidden="true" />
       <span className="text-balance">Butuh volume besar? Minta penawaran</span>
@@ -124,7 +124,7 @@ function Limits({ api }: { api: StoreApi }) {
             Panggilan tidak memotong saldo. Catatan pemakaian proyek mencakup produk, operasi, status, dan latensi.</p>
         ))}
         {api.group === "document" && <p><strong className="text-foreground">Privasi dokumen</strong><br />
-          Orvix tidak menyimpan file yang Anda unggah. {image && "Foto diproses di memori dan dikirim ke model untuk dibaca. "}Catatan pemakaian hanya memuat produk, operasi, status, dan latensi.</p>}
+          Orvix tidak menyimpan file yang Anda unggah. {image && "Foto diproses di memori dan dikirim ke model untuk dibaca. "}Catatan pemakaian hanya memuat produk, operasi, status, dan latensi. <a href={apiStorePrivacyPath} className="font-semibold text-primary underline underline-offset-4">Baca privasi data API Store</a></p>}
         {image && <>
           <p><strong className="text-foreground">Gambar yang ditolak</strong><br />
             Maksimal {limits.rejectedImagesPerHour} penolakan per produk per organisasi dalam satu jam berjalan. Hanya kartu yang salah (<code>{image.rejection}</code>) atau gambar tak terbaca (<code>unreadable_image</code>) yang dihitung. Setelah itu, API mengembalikan <code>429 too_many_rejected_images</code> dengan <code>Retry-After</code>.</p>

@@ -1,4 +1,4 @@
-import { footerCopy, navigation, siteName } from "@/data/siteContent";
+import { apiStorePrivacyPath, footerCopy, navigation, siteName } from "@/data/siteContent";
 
 const Footer = () => (
   <footer className="border-t border-white/10 px-4 pb-10 pt-14 sm:px-6 lg:px-8">
@@ -27,7 +27,7 @@ const Footer = () => (
           <p className="mt-3 text-sm leading-6 text-text-secondary">{footerCopy.billing}</p>
         </div>
       </div>
-      <div className="mt-10 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-text-muted sm:flex-row sm:items-center sm:justify-between"><span>{footerCopy.copyright}</span><span>Orvix Cloud Platform</span></div>
+      <div className="mt-10 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-text-muted sm:flex-row sm:items-center sm:justify-between"><span>{footerCopy.copyright}</span><span className="flex flex-wrap gap-x-5 gap-y-2"><a href={apiStorePrivacyPath} className="hover:text-foreground">Privasi API Store</a><span>Orvix Cloud Platform</span></span></div>
     </div>
   </footer>
 );

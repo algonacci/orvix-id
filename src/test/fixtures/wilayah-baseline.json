@@ -7,6 +7,7 @@
     "/ai-gateway",
     "/coding",
     "/api-store",
+    "/api-store/privasi",
     "/api-store/ktp-ocr",
     "/api-store/npwp-ocr",
     "/api-store/cv-extractor",
@@ -93,6 +94,12 @@
       "description": "Bandingkan API OCR KTP, OCR NPWP, dan CV Parser. Temukan juga API data Indonesia gratis, contoh integrasi, batas pemakaian, dan harga ekstraksi.",
       "image": "/og/banner_api-store.webp",
       "keyword": "api data indonesia"
+    },
+    "/api-store/privasi": {
+      "title": "Privasi Data API Store | Orvix",
+      "description": "Isi KTP, NPWP, dan CV yang dikirim ke API Store tidak disimpan. Pahami peran Orvix dan pelanggan, data yang dicatat, dan hak pemilik data di UU PDP.",
+      "image": "/og/banner_api-store.webp",
+      "keyword": "privasi data api store"
     },
     "/api-store/ktp-ocr": {
       "title": "API OCR KTP dari Foto ke JSON | Orvix",
@@ -369,6 +376,11 @@
     {
       "path": "/api-store",
       "changefreq": "weekly",
+      "priority": "0.9"
+    },
+    {
+      "path": "/api-store/privasi",
+      "changefreq": "monthly",
       "priority": "0.9"
     },
     {

@@ -4,7 +4,7 @@ import { FaqList } from "@/components/FaqSection";
 import { aiIntro, aiPlanFaqs, aiSteps, aiUseCases, combinedPlans, fairUseLimits, planComparison } from "@/data/plans";
 import { aiPlan, formatValidity, pricingCopy } from "@/data/pricing";
 import { gatewayIntegration } from "@/data/products";
-import { orvixOne, whatsappUrl } from "@/data/siteContent";
+import { orvixOne, whatsappFor } from "@/data/siteContent";
 
 const useCaseIcons = [Bot, Terminal, MessagesSquare, Braces];
 
@@ -99,7 +99,7 @@ export default function AiPlan({ checkout }: { checkout?: ReactNode }) {
       <section aria-labelledby="faq-title" className="mx-auto max-w-3xl">
         <h2 id="faq-title" className="mb-7 text-balance text-3xl font-bold">Pertanyaan tentang AI Plan</h2>
         <FaqList items={aiPlanFaqs} />
-        <a href={whatsappUrl} className="mt-6 inline-block text-sm text-primary hover:underline">Hubungi Orvix melalui WhatsApp →</a>
+        <a href={whatsappFor("/ai-plan")} className="mt-6 inline-block text-sm text-primary hover:underline">Hubungi Orvix melalui WhatsApp →</a>
       </section>
     </div>
   </>;

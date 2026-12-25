@@ -18,7 +18,7 @@ import {
   Zap,
 } from "lucide-react";
 import { aiPlan, codingPlan, formatNumber, formatTokens, formatValidity, lastVerified, modelCount, platformUrl, pricingCopy } from "./pricing";
-import { billing, liveProducts } from "./products";
+import { apiCatalog, billing, liveProducts } from "./products";
 export {
   aiPlan, aiPlanModelFamilies, allPlans, codingPlan, communityCampaignName, docsUrl,
   domainTldCount, formatIdr, formatNumber, formatTokens, formatValidity, imageCredits,
@@ -49,7 +49,9 @@ export const ogImageBase = `${siteUrl}/og`;
 
 export const whatsappNumber = "6282125609413";
 export const whatsappDisplay = "0821-2560-9413";
-export const whatsappUrl = `https://wa.me/${whatsappNumber}`;
+export const whatsappText = (message: string) => `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+export const whatsappLink = (topic?: string) => whatsappText(topic ? `Halo Orvix, saya ingin bertanya tentang ${topic}.` : "Halo Orvix, saya ingin bertanya.");
+export const whatsappUrl = whatsappLink();
 export const emailPlaceholder = "hello@orvix.id";
 export const locationLabel = "Indonesia";
 export const officeLocation = "Jakarta, Indonesia";
@@ -142,9 +144,8 @@ export const serviceCategories = [
   "Hybrid Cloud",
 ];
 
-// Rounded down from the production user count (1,426 on 15 Oct 2026).
-// Update the floor and date together; never round up.
-export const registeredDevelopers = { floor: 1400, asOf: "2026-10-15" };
+// Update the count and month together; never round up.
+export const registeredDevelopers = { count: 2000, asOf: "Desember 2026" };
 
 export const heroMetrics: MetricItem[] = [
   {
@@ -163,8 +164,8 @@ export const heroMetrics: MetricItem[] = [
     detail: "Isi saldo melalui QRIS.",
   },
   {
-    value: `${formatNumber(registeredDevelopers.floor)}+ developer`,
-    label: "Terdaftar",
+    value: `${formatNumber(registeredDevelopers.count)} developer`,
+    label: `Terdaftar, ${registeredDevelopers.asOf}`,
     detail: `Akun terdaftar di Orvix per ${registeredDevelopers.asOf}.`,
   },
 ];
@@ -586,6 +587,19 @@ export const industries = [
 
 export const findServiceBySlug = (slug?: string) =>
   services.find((service) => service.slug === slug);
+
+export const apiStorePrivacyPath = "/api-store/privasi";
+
+export function whatsappTopic(path: string) {
+  const clean = path.replace(/\/+$/, "") || "/";
+  if (clean === apiStorePrivacyPath) return "privasi data API Store";
+  if (clean === "/layanan" || clean === "/services") return "layanan enterprise Orvix";
+  return services.find((service) => service.path === clean)?.title
+    ?? apiCatalog.find((api) => api.path === clean)?.name
+    ?? liveProducts.find((product) => product.path === clean && product.id !== "image-credits")?.name;
+}
+
+export const whatsappFor = (path: string) => whatsappLink(whatsappTopic(path));
 
 export const enterpriseServices = enterpriseSlugs
   .map((slug) => services.find((service) => service.slug === slug))

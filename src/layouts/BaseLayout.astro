@@ -6,6 +6,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import type { HeadProps } from "@/lib/seo";
+import { apiStorePrivacyPath } from "@/data/siteContent";
 
 type Props = HeadProps;
 const { path } = Astro.props;
@@ -32,7 +33,7 @@ const aiPlan = path.replace(/\/$/, "") === "/ai-plan";
         <slot />
       </main>
       {aiPlan
-        ? <footer class="border-t border-white/10 p-8 text-center text-sm text-text-secondary">Orvix Cloud Platform · <a href="/" class="text-primary">Kembali ke beranda</a></footer>
+        ? <footer class="border-t border-white/10 p-8 text-center text-sm text-text-secondary">Orvix Cloud Platform · <a href="/" class="text-primary">Kembali ke beranda</a> · <a href={apiStorePrivacyPath} class="text-primary">Privasi API Store</a></footer>
         : <Footer />}
       <WhatsAppButton path={path} />
     </div>

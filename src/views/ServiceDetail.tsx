@@ -1,5 +1,5 @@
 import { ArrowRight, CheckCircle2 } from "lucide-react";
-import { contactCopy, findServiceBySlug, whatsappUrl } from "@/data/siteContent";
+import { contactCopy, findServiceBySlug, whatsappLink } from "@/data/siteContent";
 
 const ServiceDetail = ({ slug }: { slug: string }) => {
   const service = findServiceBySlug(slug);
@@ -30,7 +30,7 @@ const ServiceDetail = ({ slug }: { slug: string }) => {
             </div>
             <p className="text-sm leading-relaxed text-text-secondary">{service.summary}</p>
             <a
-              href={whatsappUrl}
+              href={whatsappLink(service.title)}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary transition-opacity hover:opacity-85"
@@ -95,7 +95,7 @@ const ServiceDetail = ({ slug }: { slug: string }) => {
           </p>
           <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
             <a
-              href={whatsappUrl}
+              href={whatsappLink(service.title)}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"

@@ -1,5 +1,5 @@
 import { ArrowRight } from "lucide-react";
-import { packages, services, whatsappUrl } from "@/data/siteContent";
+import { packages, services, whatsappFor } from "@/data/siteContent";
 
 const primaryServices = services.filter((service) => service.slug !== "ai-saas-infrastructure");
 const featuredServices = primaryServices.slice(0, 4);
@@ -132,7 +132,7 @@ const Layanan = () => (
           </p>
           <div className="mt-8 flex flex-col gap-4 sm:flex-row">
             <a
-              href={whatsappUrl}
+              href={whatsappFor("/layanan")}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
