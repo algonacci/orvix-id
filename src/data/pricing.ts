@@ -101,7 +101,7 @@ export const uncensoredTerms = {
     { name: "GLM 5.3 Flash Uncensored", logo: "/model-logos/zai.png" },
     { name: "Qwen4 35B A3B Uncensored", logo: "/model-logos/qwen-color.png" },
   ],
-  cachedTokenPercent: 50,
+  cachedTokenPercent: 38,
 };
 
 export const allPlans: PricingPlan[] = [...tokenPlans, aiPlan, codingPlan, imageCredits, ...uncensoredPlans];
