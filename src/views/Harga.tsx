@@ -84,8 +84,15 @@ const Harga = () => {
       <p className="mt-4 max-w-3xl leading-relaxed text-text-secondary">{t.uncensoredIntro}</p>
       <div className="mt-6 grid gap-8 lg:grid-cols-2">
         <div>
-          <ul className="list-disc space-y-1.5 pl-5 text-sm leading-relaxed">
-            {uncensoredTerms.models.map((model) => <li key={model}>{model}</li>)}
+          <ul className="space-y-3 text-sm">
+            {uncensoredTerms.models.map(({ name, logo }) => (
+              <li key={name} className="flex items-center gap-3">
+                <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-white p-1.5">
+                  <img src={logo} alt="" width={20} height={20} loading="lazy" className="size-full object-contain" />
+                </span>
+                {name}
+              </li>
+            ))}
           </ul>
           <p className="mt-4 text-sm leading-relaxed text-text-secondary">{t.uncensoredUsage(number(uncensoredTerms.cachedTokenPercent))}</p>
           <div className="mt-6 grid gap-6 sm:grid-cols-2">

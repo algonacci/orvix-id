@@ -96,7 +96,11 @@ export const uncensoredPlans: PricingPlan[] = [
     audience: uncensoredAudience, platformUrl: `${platformUrl}/token-plan`, lastVerified },
 ];
 export const uncensoredTerms = {
-  models: ["DeepSeek V4.1 Flash Uncensored", "GLM 5.3 Flash Uncensored", "Qwen4 35B A3B Uncensored"],
+  models: [
+    { name: "DeepSeek V4.1 Flash Uncensored", logo: "/model-logos/deepseek-color.png" },
+    { name: "GLM 5.3 Flash Uncensored", logo: "/model-logos/zai.png" },
+    { name: "Qwen4 35B A3B Uncensored", logo: "/model-logos/qwen-color.png" },
+  ],
   cachedTokenPercent: 50,
 };
 
