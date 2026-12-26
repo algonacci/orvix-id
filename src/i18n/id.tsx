@@ -3,7 +3,7 @@ import { combinedPlans, planChoice, tokenIntro, tokenPlanFaqs } from "@/data/pla
 import { extractions } from "@/data/apiExamples";
 import {
   aiPlan, aiPlanModelFamilies, codingPlan, formatIdr, formatNumber, formatTokens, formatValidity,
-  imageCredits, pricingCopy, pricingGroups, tokenPlans, type PricingPlan,
+  imageCredits, pricingCopy, pricingGroups, tokenPlans, uncensoredPlans, type PricingPlan,
 } from "@/data/pricing";
 import {
   apiCatalog, apiStore, billing, codingIntro, codingSetup, community, dataApis, documentApis, domainContent, gatewayFaqs,
@@ -69,6 +69,7 @@ export const id = {
     aiPlan,
     codingPlan,
     imageCredits,
+    uncensoredPlans,
     pricingGroups: pricingGroups as { id: string; title: string; plans: PricingPlan[] }[],
     aiPlanModelFamilies,
     tokenIntro,
@@ -180,6 +181,19 @@ export const id = {
     chooseCoding: "Pilih Coding Plan",
     creditsValidity: (credits: string, validity: string) => `${credits} · Berlaku ${validity}`,
     buyImageCredits: "Beli Image Credits",
+    uncensoredIntro: "Kuota token yang hanya berlaku untuk tiga model uncensored di bawah ini.",
+    uncensoredQuota: (tokens: string, validity: string) => `${tokens} selama ${validity}`,
+    uncensoredUsage: (cached: string) => `Token input dan output dihitung penuh. Token cache dihitung ${cached}%. Setelah kuota habis, request dibayar dari Token Plan, lalu dari Orvix Credits.`,
+    uncensoredRulesTitle: "Aturan pemakaian",
+    uncensoredRulesIntro: "Anda harus berusia 18 tahun ke atas dan menyetujui aturan ini sebelum membeli.",
+    uncensoredRules: [
+      "Dilarang memakai paket ini untuk kekerasan, terorisme, senjata untuk melukai orang, eksploitasi, atau menyakiti diri.",
+      "Dilarang membuat atau menyebarkan materi seksual yang melibatkan anak, atau konten intim seseorang tanpa izinnya.",
+      "Dilarang membuat malware, mencuri kredensial, menipu, membuka data pribadi orang untuk merugikannya, atau menyerang sistem tanpa izin pemiliknya.",
+      "Agen AI harus meminta persetujuan manusia sebelum tindakan yang berdampak besar pada keselamatan, uang, atau privasi, dan dihentikan bila membahayakan.",
+      "Dilarang mengakali pengaman, batas permintaan, atau penangguhan akun.",
+    ],
+    uncensoredConsequence: "Pelanggaran bisa berujung penangguhan API key atau akun.",
     apiStoreCopy: (date: string, link: (label: string) => ReactNode) => <>Harga per {date}. Anda hanya membayar ekstraksi yang berhasil. Semua {link("API data Indonesia")} tersedia gratis.</>,
     faqTitle: "Pertanyaan tentang paket",
   },

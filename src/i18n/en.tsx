@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import catalogEn from "@/data/apiCatalog.en.json";
 import { extractions } from "@/data/apiExamples";
 import {
-  aiPlan, aiPlanModelFamilies, apiStorePricing, codingPlan, domainTldCount, imageCredits, lastVerified, modelCount, startingPriceIdr, startingPriceScope, tokenPlans,
+  aiPlan, aiPlanModelFamilies, apiStorePricing, codingPlan, domainTldCount, imageCredits, lastVerified, modelCount, startingPriceIdr, startingPriceScope, tokenPlans, uncensoredPlans,
   type PricingPlan, type TokenPlan,
 } from "@/data/pricing";
 import { apiCatalog, apiStore as idApiStore, billing, codingSetup, community, dataApis, domainContent, liveProducts, roadmapProducts, type StoreApi } from "@/data/products";
@@ -45,6 +45,7 @@ const enAiPlan: typeof aiPlan = {
 };
 const enCodingPlan: typeof codingPlan = { ...codingPlan, audience: "For developers who use coding agents through plugins and the dedicated coding endpoint." };
 const enImageCredits: typeof imageCredits = { ...imageCredits, audience: "For anyone who needs credits to generate images." };
+const enUncensoredPlans: PricingPlan[] = uncensoredPlans.map((plan) => ({ ...plan, audience: "For anyone who only uses uncensored models. Buyers must be 18 or older." }));
 const pricingGroups: { id: string; title: string; plans: PricingPlan[] }[] = [
   { id: "token", title: "Token Plan", plans: enTokenPlans },
   { id: "ai", title: "AI Plan", plans: [enAiPlan] },
@@ -349,6 +350,7 @@ export const en: Content = {
     aiPlan: enAiPlan,
     codingPlan: enCodingPlan,
     imageCredits: enImageCredits,
+    uncensoredPlans: enUncensoredPlans,
     pricingGroups,
     aiPlanModelFamilies,
     tokenIntro,
@@ -477,6 +479,19 @@ export const en: Content = {
     chooseCoding: "Choose Coding Plan",
     creditsValidity: (amount: string, term: string) => `${amount} · Valid for ${term}`,
     buyImageCredits: "Buy Image Credits",
+    uncensoredIntro: "A token quota that only works on the three uncensored models below.",
+    uncensoredQuota: (amount: string, term: string) => `${amount} for ${term}`,
+    uncensoredUsage: (cached: string) => `Input and output tokens count in full. Cached tokens count as ${cached}%. When the quota runs out, requests are paid from Token Plan, then from Orvix Credits.`,
+    uncensoredRulesTitle: "Usage rules",
+    uncensoredRulesIntro: "You must be 18 or older and agree to these rules before you buy.",
+    uncensoredRules: [
+      "Do not use this plan for violence, terrorism, weapons meant to hurt people, exploitation, or self-harm.",
+      "Do not create or share sexual material involving children, or intimate content of anyone without their consent.",
+      "Do not create malware, steal credentials, commit fraud, expose personal data to harm someone, or attack systems without the owner's permission.",
+      "AI agents must get human approval before actions with serious effects on safety, money, or privacy, and must be stopped if they become harmful.",
+      "Do not bypass safeguards, rate limits, or account suspensions.",
+    ],
+    uncensoredConsequence: "Violations can lead to suspension of your API key or account.",
     apiStoreCopy: (date: string, link: (label: string) => ReactNode) => <>Prices as of {date}. You only pay for successful extractions. All {link("Indonesian data APIs")} are free.</>,
     faqTitle: "Questions about plans",
   },
