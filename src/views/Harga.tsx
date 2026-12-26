@@ -1,5 +1,5 @@
 import { DocumentCards } from "@/components/ApiStoreCards";
-import { apiStorePricing } from "@/data/pricing";
+import { apiStorePricing, uncensoredTerms } from "@/data/pricing";
 import { codingPlugins } from "@/data/products";
 import { FaqList } from "@/components/FaqSection";
 import { useContent } from "@/i18n/content";
@@ -7,7 +7,7 @@ import { LocalLink, withLocale } from "@/i18n/locale";
 import ProductLayout, { PlatformLink } from "./products/ProductLayout";
 
 const Harga = () => {
-  const { format, pricing: t, plans: { aiPlan, aiPlanModelFamilies, codingPlan, imageCredits, pricingCopy, pricingGroups, tokenPlans }, products: { billing }, site: { pricingFaqs } } = useContent();
+  const { format, pricing: t, plans: { aiPlan, aiPlanModelFamilies, codingPlan, imageCredits, pricingCopy, pricingGroups, tokenPlans, uncensoredPlans }, products: { billing }, site: { pricingFaqs } } = useContent();
   const { idr, number, tokens, validity } = format;
   return (
   <ProductLayout title={t.title} description={t.description} actions={<PlatformLink href={billing.platformUrl}>{t.topUp(billing.paymentMethod)}</PlatformLink>}>
@@ -78,6 +78,37 @@ const Harga = () => {
         <div className="mt-6"><PlatformLink href={imageCredits.platformUrl}>{t.buyImageCredits}</PlatformLink></div>
       </section>
     </div>
+
+    <section aria-labelledby="uncensored-title" className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
+      <h2 id="uncensored-title" className="text-2xl font-bold">Uncensored Plan</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-text-secondary">{t.uncensoredIntro}</p>
+      <div className="mt-6 grid gap-8 lg:grid-cols-2">
+        <div>
+          <ul className="list-disc space-y-1.5 pl-5 text-sm leading-relaxed">
+            {uncensoredTerms.models.map((model) => <li key={model}>{model}</li>)}
+          </ul>
+          <p className="mt-4 text-sm leading-relaxed text-text-secondary">{t.uncensoredUsage(number(uncensoredTerms.cachedTokenPercent))}</p>
+          <div className="mt-6 grid gap-6 sm:grid-cols-2">
+            {uncensoredPlans.map((plan) => (
+              <div key={plan.id} className="flex flex-col border-t border-white/10 pt-5">
+                <h3 className="font-semibold">{plan.name}</h3>
+                <p className="mt-2 text-3xl font-extrabold">{idr(plan.priceIdr)}</p>
+                <p className="mb-5 mt-2 text-sm text-text-secondary">{t.uncensoredQuota(tokens(plan.tokens), validity(plan.validityDays))}</p>
+                <div className="mt-auto"><PlatformLink href={plan.platformUrl}>{t.choose(tokens(plan.tokens))}</PlatformLink></div>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div>
+          <h3 className="text-lg font-bold">{t.uncensoredRulesTitle}</h3>
+          <p className="mt-3 text-sm leading-relaxed">{t.uncensoredRulesIntro}</p>
+          <ul className="mt-4 list-disc space-y-3 pl-5 text-sm leading-relaxed text-text-secondary">
+            {t.uncensoredRules.map((rule) => <li key={rule}>{rule}</li>)}
+          </ul>
+          <p className="mt-4 text-sm leading-relaxed">{t.uncensoredConsequence}</p>
+        </div>
+      </div>
+    </section>
 
     <p className="border-y border-white/10 py-5 text-sm leading-relaxed text-text-secondary">{pricingCopy.footnote}</p>
 

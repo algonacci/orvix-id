@@ -24,7 +24,7 @@ export const apiStorePricing = {
   concurrentImages: 10,
 };
 
-export type PlanCategory = "token" | "ai" | "coding" | "image";
+export type PlanCategory = "token" | "ai" | "coding" | "image" | "uncensored";
 export type PlanVariant = {
   id: "expiring" | "no-expiry";
   tokens: number;
@@ -88,7 +88,19 @@ export const imageCredits = {
   platformUrl: `${platformUrl}/image-credits`, lastVerified,
 } satisfies PricingPlan;
 
-export const allPlans: PricingPlan[] = [...tokenPlans, aiPlan, codingPlan, imageCredits];
+const uncensoredAudience = "Untuk Anda yang hanya memakai model uncensored. Khusus pengguna berusia 18 tahun ke atas.";
+export const uncensoredPlans: PricingPlan[] = [
+  { id: "uncensored-10m", name: "Uncensored Plan 10M", category: "uncensored", priceIdr: 25_000, tokens: 10_000_000, credits: null, validityDays: 7,
+    audience: uncensoredAudience, platformUrl: `${platformUrl}/token-plan`, lastVerified },
+  { id: "uncensored-45m", name: "Uncensored Plan 45M", category: "uncensored", priceIdr: 100_000, tokens: 45_000_000, credits: null, validityDays: 30,
+    audience: uncensoredAudience, platformUrl: `${platformUrl}/token-plan`, lastVerified },
+];
+export const uncensoredTerms = {
+  models: ["DeepSeek V4.1 Flash Uncensored", "GLM 5.3 Flash Uncensored", "Qwen4 35B A3B Uncensored"],
+  cachedTokenPercent: 50,
+};
+
+export const allPlans: PricingPlan[] = [...tokenPlans, aiPlan, codingPlan, imageCredits, ...uncensoredPlans];
 // Home teaser means cheapest Token Plan, NOT cheapest purchase across all products.
 export const startingPriceIdr = Math.min(...tokenPlans.map((plan) => plan.priceIdr));
 export const startingPriceScope = "Token Plan";

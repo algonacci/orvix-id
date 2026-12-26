@@ -35,10 +35,10 @@ const websiteFor = (t: Content) => ({
 });
 
 function pricingProducts(t: Content, path: string, canonical: string, image: string, seller: string) {
-  const { aiPlan, codingPlan, imageCredits, pricingCopy, tokenPlans } = t.plans;
+  const { aiPlan, codingPlan, imageCredits, pricingCopy, tokenPlans, uncensoredPlans } = t.plans;
   const { tokens: formatTokens, validity: formatValidity } = t.format;
   const plans = {
-    "/harga": [...tokenPlans, aiPlan, codingPlan, imageCredits],
+    "/harga": [...tokenPlans, aiPlan, codingPlan, imageCredits, ...uncensoredPlans],
     "/ai-plan": [aiPlan],
     "/token-plan": tokenPlans,
   }[path] ?? [];

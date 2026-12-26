@@ -13,6 +13,7 @@ Orvix punya dua jalur:
 - [Token Plan](https://orvix.id/token-plan): paket token dalam rupiah. Pemakaian mengikuti tarif tiap model. Sebagian paket punya pilihan tanpa kedaluwarsa.
 - [Orvix AI Plan](https://orvix.id/ai-plan): paket AI berjangka waktu dengan batas pemakaian wajar (fair use).
 - [Coding Plan](https://orvix.id/coding): kuota token untuk coding agent lewat endpoint coding khusus. Plugin tersedia untuk OpenCode, Pi, dan omp.
+- [Uncensored Plan](https://orvix.id/harga): kuota token khusus tiga model uncensored, untuk pengguna berusia 18 tahun ke atas yang menyetujui aturan pemakaian.
 - [Image Credits](https://orvix.id/harga): kredit prabayar untuk pembuatan gambar.
 - [API Store](https://orvix.id/api-store): API ekstraksi dokumen dan data Indonesia, dirinci di bawah.
 - [Domain](https://orvix.id/domain): pendaftaran domain seperti .id, .my.id, dan .com dari saldo Orvix.
