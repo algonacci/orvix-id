@@ -83,3 +83,12 @@ export const tokenPlanFaqs: FaqItem[] = [
   { question: "Bisakah saya memakai Token Plan bersama AI Plan?", answer: `Bisa. ${combinedPlans}` },
   { question: "Di mana saya bisa membeli Token Plan?", answer: tokenIntro.purchase },
 ];
+
+export const uncensoredPlanFaqs: FaqItem[] = [
+  { question: "Apakah model uncensored menjawab semua permintaan?", answer: "Tidak. Model ini lebih jarang menolak, tetapi penyedia model tetap bisa menyaring atau menolak sebagian request. Aturan pemakaian Orvix juga tetap berlaku." },
+  { question: "Apa yang terjadi jika kuota habis?", answer: "Request berikutnya dibayar dari Token Plan yang aktif, lalu dari Orvix Credits. Anda juga bisa membeli Uncensored Plan lagi kapan saja." },
+  { question: "Saya sudah punya Token Plan. Kuota mana yang dipakai dulu?", answer: "Untuk tiga model uncensored, kuota Uncensored Plan dipakai lebih dulu. Request ke model lain tidak mengurangi kuota ini." },
+  { question: "Apakah sisa kuota masih bisa dipakai setelah masa berlaku berakhir?", answer: "Tidak. Sisa kuota hangus saat masa paketnya berakhir. Jika Anda membeli dua paket, kuota yang lebih dulu berakhir dipakai duluan." },
+  { question: "Bagaimana cara membayarnya?", answer: "Isi saldo organisasi lewat QRIS di platform Orvix, lalu beli paketnya dari saldo itu. Anda perlu membaca dan menyetujui aturan pemakaian sebelum membeli." },
+  { question: "Ke mana request saya dikirim?", answer: "Request diteruskan ke penyedia model pihak ketiga untuk diproses. Jangan kirim data pribadi orang lain tanpa izin mereka." },
+];

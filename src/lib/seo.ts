@@ -41,6 +41,7 @@ function pricingProducts(t: Content, path: string, canonical: string, image: str
     "/harga": [...tokenPlans, aiPlan, codingPlan, imageCredits, ...uncensoredPlans],
     "/ai-plan": [aiPlan],
     "/token-plan": tokenPlans,
+    "/uncensored-plan": uncensoredPlans,
   }[path] ?? [];
   return plans.map((plan) => {
     const variants = tokenPlans.find((token) => token.id === plan.id)?.variants ?? [plan];
@@ -54,7 +55,7 @@ function pricingProducts(t: Content, path: string, canonical: string, image: str
         return {
           "@type": "Offer", "@id": `${canonical}#${plan.id}-${variant.id}-offer`,
           name: t.seo.offerName(plan.name, quota, formatValidity(variant.validityDays)),
-          description: `${quota}. ${formatValidity(variant.validityDays)}. ${plan.category === "token" || plan.category === "ai" ? detail : plan.audience} ${pricingCopy.footnote}`,
+          description: `${quota}. ${formatValidity(variant.validityDays)}. ${plan.category === "token" || plan.category === "ai" ? detail : plan.audience} ${plan.category === "uncensored" ? "" : pricingCopy.footnote}`.trim(),
           price: plan.priceIdr, priceCurrency: "IDR", url: plan.platformUrl,
           availability: "https://schema.org/InStock", seller: { "@id": seller },
         };
@@ -83,6 +84,7 @@ export function pageHead({ path, image, noindex = false, planFaqs, seo, breadcru
   const items = seo ? [] : [{ name: t.seo.home, item: url(home) }];
   if (!seo && source.startsWith("/services/")) items.push({ name: t.seo.enterprise, item: url(locale === "en" ? "/en/services" : "/layanan") });
   if (api || source === "/api-store/privasi") items.push({ name: "API Store", item: url(locale === "en" ? "/en/api-store" : "/api-store") });
+  if (source === "/uncensored-plan/ketentuan") items.push({ name: "Uncensored Plan", item: url(locale === "en" ? "/en/uncensored-plan" : "/uncensored-plan") });
   if (post) items.push({ name: "Blog", item: `${siteUrl}/blog` });
   if (!seo) items.push({ name: meta.title, item: canonical });
   const pageFaqs = planFaqs ?? (source === "/" ? t.site.faqs : source === "/harga" ? t.site.pricingFaqs : source === "/ai-gateway" ? t.products.gatewayFaqs : []);

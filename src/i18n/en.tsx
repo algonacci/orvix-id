@@ -65,6 +65,14 @@ const tokenIntro = {
   purchase: "Sign in to the Orvix platform, choose the plan and its variant, then pay from your organization balance. Top up first if you need to.",
 };
 const termOnly = enTokenPlans.filter((plan) => plan.variants.every((variant) => variant.validityDays !== null));
+const uncensoredPlanFaqs = [
+  { question: "Do uncensored models answer every request?", answer: "No. These models refuse less often, but model providers can still filter or refuse some requests. The Orvix usage rules also still apply." },
+  { question: "What happens when the quota runs out?", answer: "The next requests are paid from your active Token Plan, then from Orvix Credits. You can also buy Uncensored Plan again at any time." },
+  { question: "I already have a Token Plan. Which quota is used first?", answer: "For the three uncensored models, your Uncensored Plan quota is used first. Requests to other models do not reduce this quota." },
+  { question: "Can I use leftover quota after the plan ends?", answer: "No. Leftover quota expires when the plan period ends. If you bought two plans, the quota that ends first is used first." },
+  { question: "How do I pay?", answer: "Top up your organization balance with QRIS on the Orvix platform, then buy the plan from that balance. You need to read and accept the usage rules before you buy." },
+  { question: "Where are my requests sent?", answer: "Requests are passed to third-party model providers for processing. Do not send other people's personal data without their permission." },
+];
 const tokenPlanFaqs = [
   { question: "Does every plan have a no-expiry option?", answer: `${termOnly.map((plan) => plan.name).join(", ")} only comes as a time-limited variant. ${variantChoice}` },
   { question: "Can I combine the quota of both variants?", answer: "When you buy a plan, you receive the quota of the variant you chose only." },
@@ -290,7 +298,7 @@ const whatsappLink = (topic?: string) => whatsappText(topic ? `Hi Orvix, I have 
 function whatsappTopic(path: string) {
   const clean = indonesianPaths[path.replace(/\/+$/, "") || "/"];
   if (clean === "/api-store/privasi") return "API Store data privacy";
-  if (clean === "/uncensored-plan/ketentuan") return "Uncensored Plan";
+  if (clean === "/uncensored-plan" || clean === "/uncensored-plan/ketentuan") return "Uncensored Plan";
   if (clean === "/layanan") return "Orvix enterprise services";
   return services.find((service) => service.path === clean)?.title
     ?? apiCatalog.find((api) => api.path === clean)?.name
@@ -359,6 +367,7 @@ export const en: Content = {
     planChoice,
     combinedPlans,
     tokenPlanFaqs,
+    uncensoredPlanFaqs,
   },
   products: {
     liveProducts: enLiveProducts,
@@ -484,6 +493,7 @@ export const en: Content = {
     uncensoredIntro: "A token quota that only works on the three uncensored models below.",
     uncensoredQuota: (amount: string, term: string) => `${amount} for ${term}`,
     uncensoredUsage: (cached: string) => `Input and output tokens count in full. Cached tokens count as ${cached}%. When the quota runs out, requests are paid from Token Plan, then from Orvix Credits.`,
+    uncensoredMore: "See the Uncensored Plan page →",
     uncensoredRulesTitle: "Usage rules",
     uncensoredRulesIntro: "You must be 18 or older and agree to these rules before you buy.",
     uncensoredRules: [
@@ -512,6 +522,44 @@ export const en: Content = {
     buy: "Buy on the platform",
     apiGuide: "API integration guide →",
     faqTitle: "Questions about Token Plan",
+  },
+  uncensoredPlan: {
+    title: (price: string) => `Uncensored AI API from ${price}`,
+    summary: "Uncensored Plan is a token quota for uncensored models from DeepSeek, GLM, and Qwen. Pay once in rupiah, then call the models over an OpenAI-compatible API.",
+    age: "For users aged 18 or older. Usage rules apply.",
+    pick: "Choose a quota",
+    readTerms: "Read the terms",
+    modelsLabel: "Models in Uncensored Plan",
+    packagesTitle: "Two quota sizes",
+    packagesCopy: "Both plans cover the same models. They differ in token count and validity. New input tokens and output tokens count one to one on all three models.",
+    buy: (amount: string) => `Buy ${amount}`,
+    priceNote: "Paid from your organization balance. Current prices are on platform.orvix.id.",
+    whatTitle: "What is an uncensored model?",
+    what: [
+      "An uncensored model is a version of an AI model adjusted to refuse fewer requests. A standard model sometimes stops as soon as a topic sounds sensitive, even when the purpose is reasonable.",
+      "Model providers can still filter some requests. Answers can also be wrong or inappropriate, so check them before you use them.",
+    ],
+    usesTitle: "When is it useful?",
+    uses: [
+      "Writing a novel or script with dark themes.",
+      "Sorting abusive comments for content moderation.",
+      "Discussing health, legal, or historical topics that standard models often refuse.",
+    ],
+    setupTitle: "How to use Uncensored Plan",
+    setup: (baseUrl: ReactNode): ReactNode[] => [
+      "Sign in to the Orvix platform and top up your organization balance with QRIS.",
+      "Open the Token Plan page, find the Uncensored Plan section, accept the rules, then buy a plan.",
+      <>Send requests to {baseUrl} with your Orvix API key and one of the uncensored model IDs.</>,
+    ],
+    apiGuide: "API integration guide →",
+    compareTitle: "Uncensored Plan, Token Plan, or AI Plan?",
+    compare: [
+      { name: "Uncensored Plan", copy: "Only for the three uncensored models. Choose it if those models are what you came for.", path: "" },
+      { name: "Token Plan", copy: "One quota for a range of models, uncensored ones included. Usage follows each model's rate.", path: "/token-plan" },
+      { name: "AI Plan", copy: "A daily quota for everyday use. Uncensored models are not included.", path: "/ai-plan" },
+    ],
+    fullTerms: "Full Uncensored Plan terms →",
+    faqTitle: "Questions about Uncensored Plan",
   },
   gateway: {
     title: "Orvix AI Gateway for developers in Indonesia",
@@ -623,7 +671,7 @@ export const en: Content = {
     eyebrow: "Uncensored Plan · Terms",
     title: "Uncensored Plan Terms",
     effective: "Effective 27 December 2026. Version uncensored-2026-12-v1.",
-    breadcrumb: ["Home", "Uncensored Plan Terms"],
+    breadcrumb: ["Home", "Uncensored Plan", "Terms"],
     sections: [
       { title: "Who can buy", body: "You must be 18 or older and accept these terms before you buy." },
       { title: "What the plan covers", body: "The quota works only with three uncensored models: DeepSeek V4.1 Flash Uncensored, GLM 5.3 Flash Uncensored, and Qwen4 35B A3B Uncensored. Input and output tokens count in full, and cached tokens count at 38%. The quota is valid until the plan period ends. Once it runs out, requests are paid from Token Plan, then from Orvix Credits." },

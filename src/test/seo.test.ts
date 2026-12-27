@@ -6,10 +6,10 @@ import { JSDOM } from "jsdom";
 import { getPrerenderPaths, ROOT, SITE, wilayahPaths } from "../../scripts/routes.mjs";
 import { getMetadata, metadata, wilayahMetadata, wilayahSnapshot } from "../../scripts/seo-metadata.mjs";
 import { htmlFile, verifyHtml, verifyStatic } from "../../scripts/verify-static.mjs";
-import { aiPlan, allPlans, formatIdr, formatNumber, formatTokens, formatValidity, pricingCopy, tokenPlans } from "@/data/pricing";
+import { aiPlan, allPlans, formatIdr, formatNumber, formatTokens, formatValidity, pricingCopy, tokenPlans, uncensoredPlans } from "@/data/pricing";
 import { faqs, pricingFaqs } from "@/data/siteContent";
 import { apiCatalog, apiStore } from "@/data/products";
-import { aiPlanFaqs, tokenPlanFaqs } from "@/data/plans";
+import { aiPlanFaqs, tokenPlanFaqs, uncensoredPlanFaqs } from "@/data/plans";
 
 describe("serialized production HTML (run build first)", () => {
   it("has fresh complete route output, unique tags, canonical aliases, sitemap and valid schema", async () => {
@@ -110,6 +110,7 @@ describe("serialized production HTML (run build first)", () => {
     ["/harga", allPlans],
     ["/token-plan", tokenPlans],
     ["/ai-plan", [aiPlan]],
+    ["/uncensored-plan", uncensoredPlans],
   ] as const)("matches %s plan prices, variants, validity and fair use to source data", (path, plans) => {
     const html = readFileSync(htmlFile(path), "utf8");
     const graph = verifyHtml(html, path);
@@ -141,7 +142,7 @@ describe("serialized production HTML (run build first)", () => {
       });
     }
   });
-  it.each([["/", faqs], ["/harga", pricingFaqs], ["/ai-plan", aiPlanFaqs], ["/token-plan", tokenPlanFaqs]] as const)("matches %s FAQ schema to the visible data contract", (path, data) => {
+  it.each([["/", faqs], ["/harga", pricingFaqs], ["/ai-plan", aiPlanFaqs], ["/token-plan", tokenPlanFaqs], ["/uncensored-plan", uncensoredPlanFaqs]] as const)("matches %s FAQ schema to the visible data contract", (path, data) => {
     const graph = verifyHtml(readFileSync(htmlFile(path), "utf8"), path);
     expect(graph.find((node) => node["@type"] === "FAQPage").mainEntity).toEqual(data.map((faq) => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })));
   });

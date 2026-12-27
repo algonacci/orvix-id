@@ -97,9 +97,9 @@ export const uncensoredPlans: PricingPlan[] = [
 ];
 export const uncensoredTerms = {
   models: [
-    { name: "DeepSeek V4.1 Flash Uncensored", logo: "/model-logos/deepseek-red.png" },
-    { name: "GLM 5.3 Flash Uncensored", logo: "/model-logos/zai-red.png" },
-    { name: "Qwen4 35B A3B Uncensored", logo: "/model-logos/qwen-red.png" },
+    { id: "orvix/deepseek-v4.1-flash-uncensored", name: "DeepSeek V4.1 Flash Uncensored", logo: "/model-logos/deepseek-red.png" },
+    { id: "orvix/glm-5.3-flash-uncensored", name: "GLM 5.3 Flash Uncensored", logo: "/model-logos/zai-red.png" },
+    { id: "orvix/qwen4-35b-a3b-uncensored", name: "Qwen4 35B A3B Uncensored", logo: "/model-logos/qwen-red.png" },
   ],
   cachedTokenPercent: 38,
 };

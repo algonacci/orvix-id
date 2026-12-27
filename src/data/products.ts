@@ -123,8 +123,9 @@ export const gatewayIntegration = {
   modelsDocsUrl: `${docsUrl}/models`,
 };
 export const apiBasePath = new URL(gatewayIntegration.baseUrl).pathname;
+export const chatCurl = (model: string) => `curl ${gatewayIntegration.baseUrl}/chat/completions \\\n  -H "Authorization: Bearer ${gatewayIntegration.apiKeyPlaceholder}" \\\n  -H "Content-Type: application/json" \\\n  -d '{"model":"${model}","messages":[{"role":"user","content":"Halo Orvix!"}]}'`;
 export const gatewayExamples = {
-  curl: `curl ${gatewayIntegration.baseUrl}/chat/completions \\\n  -H "Authorization: Bearer ${gatewayIntegration.apiKeyPlaceholder}" \\\n  -H "Content-Type: application/json" \\\n  -d '{"model":"${gatewayIntegration.model}","messages":[{"role":"user","content":"Halo Orvix!"}]}'`,
+  curl: chatCurl(gatewayIntegration.model),
   javascript: `import OpenAI from "openai";
 
 const client = new OpenAI({

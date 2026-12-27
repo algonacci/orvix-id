@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { combinedPlans, planChoice, tokenIntro, tokenPlanFaqs } from "@/data/plans";
+import { combinedPlans, planChoice, tokenIntro, tokenPlanFaqs, uncensoredPlanFaqs } from "@/data/plans";
 import { extractions } from "@/data/apiExamples";
 import {
   aiPlan, aiPlanModelFamilies, codingPlan, formatIdr, formatNumber, formatTokens, formatValidity,
@@ -77,6 +77,7 @@ export const id = {
     planChoice,
     combinedPlans,
     tokenPlanFaqs,
+    uncensoredPlanFaqs,
   },
   products: {
     liveProducts,
@@ -185,6 +186,7 @@ export const id = {
     uncensoredIntro: "Kuota token yang hanya berlaku untuk tiga model uncensored di bawah ini.",
     uncensoredQuota: (tokens: string, validity: string) => `${tokens} selama ${validity}`,
     uncensoredUsage: (cached: string) => `Token input dan output dihitung penuh. Token cache dihitung ${cached}%. Setelah kuota habis, request dibayar dari Token Plan, lalu dari Orvix Credits.`,
+    uncensoredMore: "Lihat halaman Uncensored Plan →",
     uncensoredRulesTitle: "Aturan pemakaian",
     uncensoredRulesIntro: "Anda harus berusia 18 tahun ke atas dan menyetujui aturan ini sebelum membeli.",
     uncensoredRules: [
@@ -213,6 +215,44 @@ export const id = {
     buy: "Beli di platform",
     apiGuide: "Panduan integrasi API →",
     faqTitle: "Pertanyaan tentang Token Plan",
+  },
+  uncensoredPlan: {
+    title: (price: string) => `API AI uncensored mulai ${price}`,
+    summary: "Uncensored Plan adalah kuota token untuk model uncensored dari DeepSeek, GLM, dan Qwen. Bayar sekali dalam rupiah, lalu panggil modelnya lewat API yang kompatibel dengan OpenAI.",
+    age: "Khusus pengguna berusia 18 tahun ke atas. Aturan pemakaian berlaku.",
+    pick: "Pilih kuota",
+    readTerms: "Baca ketentuannya",
+    modelsLabel: "Model dalam Uncensored Plan",
+    packagesTitle: "Dua pilihan kuota",
+    packagesCopy: "Isi kedua paket sama, bedanya jumlah token dan masa berlaku. Token input baru dan output dihitung satu banding satu untuk ketiga model.",
+    buy: (tokens: string) => `Beli ${tokens}`,
+    priceNote: "Dibayar dari saldo organisasi. Harga terbaru ada di platform.orvix.id.",
+    whatTitle: "Apa itu model uncensored?",
+    what: [
+      "Model uncensored adalah versi model AI yang disesuaikan supaya lebih jarang menolak permintaan. Model biasa kadang berhenti begitu topiknya terdengar sensitif, walau tujuannya wajar.",
+      "Penyedia model tetap bisa menyaring sebagian request. Jawabannya juga bisa salah atau tidak pantas, jadi periksa dulu sebelum dipakai.",
+    ],
+    usesTitle: "Kapan model ini berguna?",
+    uses: [
+      "Menulis novel atau naskah dengan tema gelap.",
+      "Memilah komentar kasar untuk moderasi konten.",
+      "Membahas topik kesehatan, hukum, atau sejarah yang sering ditolak model biasa.",
+    ],
+    setupTitle: "Cara memakai Uncensored Plan",
+    setup: (baseUrl: ReactNode): ReactNode[] => [
+      "Masuk ke platform Orvix dan isi saldo organisasi lewat QRIS.",
+      "Buka halaman Token Plan, cari bagian Uncensored Plan, setujui aturannya, lalu beli paketnya.",
+      <>Kirim request ke {baseUrl} dengan API key Orvix dan salah satu ID model uncensored.</>,
+    ],
+    apiGuide: "Panduan integrasi API →",
+    compareTitle: "Uncensored Plan, Token Plan, atau AI Plan?",
+    compare: [
+      { name: "Uncensored Plan", copy: "Hanya untuk tiga model uncensored. Pilih ini jika Anda memang datang untuk model tersebut.", path: "" },
+      { name: "Token Plan", copy: "Untuk berbagai model dalam satu kuota, termasuk model uncensored. Pemakaiannya mengikuti tarif tiap model.", path: "/token-plan" },
+      { name: "AI Plan", copy: "Kuota harian untuk pemakaian rutin. Model uncensored tidak termasuk.", path: "/ai-plan" },
+    ],
+    fullTerms: "Ketentuan lengkap Uncensored Plan →",
+    faqTitle: "Pertanyaan tentang Uncensored Plan",
   },
   gateway: {
     title: "AI Gateway Indonesia dari Orvix",
@@ -324,7 +364,7 @@ export const id = {
     eyebrow: "Uncensored Plan · Ketentuan",
     title: "Ketentuan Uncensored Plan",
     effective: "Berlaku sejak 27 Desember 2026. Versi uncensored-2026-12-v1.",
-    breadcrumb: ["Beranda", "Ketentuan Uncensored Plan"],
+    breadcrumb: ["Beranda", "Uncensored Plan", "Ketentuan"],
     sections: [
       { title: "Siapa yang boleh membeli", body: "Anda harus berusia 18 tahun ke atas dan menyetujui ketentuan ini sebelum membeli." },
       { title: "Isi paket", body: "Kuota hanya berlaku untuk tiga model uncensored: DeepSeek V4.1 Flash Uncensored, GLM 5.3 Flash Uncensored, dan Qwen4 35B A3B Uncensored. Token input dan output dihitung penuh, token cache dihitung 38%. Kuota berlaku sampai masa paket berakhir. Setelah kuota habis, request dibayar dari Token Plan, lalu dari Orvix Credits." },

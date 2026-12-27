@@ -589,12 +589,13 @@ export const findServiceBySlug = (slug?: string) =>
   services.find((service) => service.slug === slug);
 
 export const apiStorePrivacyPath = "/api-store/privasi";
+export const uncensoredPlanPath = "/uncensored-plan";
 export const uncensoredTermsPath = "/uncensored-plan/ketentuan";
 
 export function whatsappTopic(path: string) {
   const clean = path.replace(/\/+$/, "") || "/";
   if (clean === apiStorePrivacyPath) return "privasi data API Store";
-  if (clean === uncensoredTermsPath) return "Uncensored Plan";
+  if (clean === uncensoredPlanPath || clean === uncensoredTermsPath) return "Uncensored Plan";
   if (clean === "/layanan" || clean === "/services") return "layanan enterprise Orvix";
   return services.find((service) => service.path === clean)?.title
     ?? apiCatalog.find((api) => api.path === clean)?.name
@@ -617,7 +618,10 @@ export const navItems = [
 ];
 export const productNavItems = liveProducts
   .filter((product) => ["ai-gateway", "token-plan", "ai-plan", "coding-plan", "api-store", "domain"].includes(product.id))
-  .map((product) => ({ label: product.id === "coding-plan" ? "Coding" : product.short, path: product.path! }));
+  .flatMap((product) => [
+    { label: product.id === "coding-plan" ? "Coding" : product.short, path: product.path! },
+    ...(product.id === "ai-plan" ? [{ label: "Uncensored Plan", path: uncensoredPlanPath }] : []),
+  ]);
 export const navigation = { productsLabel: "Produk", products: productNavItems, items: navItems, login: { label: "Masuk", url: platformUrl } };
 export const footerCopy = { copyright: `© ${lastVerified.slice(0, 4)} ${siteName}`, billing: "Saldo rupiah, top-up melalui QRIS" };
 export const heroContent = {

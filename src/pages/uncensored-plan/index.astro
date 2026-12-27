@@ -1,0 +1,8 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import UncensoredPlan from "@/views/UncensoredPlan";
+import { uncensoredPlanFaqs } from "@/data/plans";
+---
+<BaseLayout path="/uncensored-plan" planFaqs={uncensoredPlanFaqs}>
+  <UncensoredPlan />
+</BaseLayout>

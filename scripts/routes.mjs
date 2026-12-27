@@ -25,7 +25,7 @@ export function getAllPages() {
     return {
       path: page,
       lastmod: isWilayah ? wilayahSnapshot.meta.snapshotDate : getPost(path)?.updated,
-      changefreq: ["/", "/harga", "/ai-plan", "/token-plan", "/ai-gateway", "/coding", "/api-store", "/blog"].includes(path) ? "weekly" : "monthly",
+      changefreq: ["/", "/harga", "/ai-plan", "/token-plan", "/uncensored-plan", "/ai-gateway", "/coding", "/api-store", "/blog"].includes(path) ? "weekly" : "monthly",
       priority: path === "/" ? "1.0" : isWilayah ? "0.8" : path.startsWith("/services/") || path.startsWith("/blog/") || apiStorePaths.includes(path) ? "0.8" : "0.9",
     };
   });
