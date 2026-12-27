@@ -589,10 +589,12 @@ export const findServiceBySlug = (slug?: string) =>
   services.find((service) => service.slug === slug);
 
 export const apiStorePrivacyPath = "/api-store/privasi";
+export const uncensoredTermsPath = "/uncensored-plan/ketentuan";
 
 export function whatsappTopic(path: string) {
   const clean = path.replace(/\/+$/, "") || "/";
   if (clean === apiStorePrivacyPath) return "privasi data API Store";
+  if (clean === uncensoredTermsPath) return "Uncensored Plan";
   if (clean === "/layanan" || clean === "/services") return "layanan enterprise Orvix";
   return services.find((service) => service.path === clean)?.title
     ?? apiCatalog.find((api) => api.path === clean)?.name

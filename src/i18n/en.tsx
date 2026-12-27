@@ -290,6 +290,7 @@ const whatsappLink = (topic?: string) => whatsappText(topic ? `Hi Orvix, I have 
 function whatsappTopic(path: string) {
   const clean = indonesianPaths[path.replace(/\/+$/, "") || "/"];
   if (clean === "/api-store/privasi") return "API Store data privacy";
+  if (clean === "/uncensored-plan/ketentuan") return "Uncensored Plan";
   if (clean === "/layanan") return "Orvix enterprise services";
   return services.find((service) => service.path === clean)?.title
     ?? apiCatalog.find((api) => api.path === clean)?.name
@@ -337,6 +338,7 @@ export const en: Content = {
     billing: "Rupiah balance, top up with QRIS",
     copyright: `© ${lastVerified.slice(0, 4)} Orvix.id`,
     privacy: "API Store privacy",
+    uncensoredTerms: "Uncensored Plan terms",
   },
   seo: {
     home: "Home",
@@ -616,6 +618,29 @@ export const en: Content = {
     readDocs: "Read the documentation →",
     questionsTitle: (name: string) => `Questions about ${name}`,
     related: "Related APIs",
+  },
+  uncensoredTerms: {
+    eyebrow: "Uncensored Plan · Terms",
+    title: "Uncensored Plan Terms",
+    effective: "Effective 27 December 2026. Version uncensored-2026-12-v1.",
+    breadcrumb: ["Home", "Uncensored Plan Terms"],
+    sections: [
+      { title: "Who can buy", body: "You must be 18 or older and accept these terms before you buy." },
+      { title: "What the plan covers", body: "The quota works only with three uncensored models: DeepSeek V4.1 Flash Uncensored, GLM 5.3 Flash Uncensored, and Qwen4 35B A3B Uncensored. Input and output tokens count in full, and cached tokens count at 38%. The quota is valid until the plan period ends. Once it runs out, requests are paid from Token Plan, then from Orvix Credits." },
+      { title: "Usage rules", rules: [
+        "Do not use this plan for violence, terrorism, weapons meant to hurt people, exploitation, or self-harm.",
+        "Do not create or share sexual material involving children, or intimate content of anyone without their consent.",
+        "Do not create malware, steal credentials, commit fraud, expose personal data to harm someone, or attack systems without the owner's permission.",
+        "AI agents must get human approval before actions with serious effects on safety, money, or privacy, and must be stopped if they become harmful.",
+        "Do not bypass safeguards, rate limits, or account suspensions.",
+      ] },
+      { title: "Your responsibility", body: "You are responsible for how your API key is used and for anything you create or share with it. Model answers can be wrong or inappropriate, so check them before you use them." },
+      { title: "Processing by model providers", body: "Your requests are sent to third-party model providers. A provider may filter or refuse some requests." },
+      { title: "Violations", body: "Violations can lead to suspension of your API key or account. Unused quota is not refunded if the suspension was caused by a violation." },
+      { title: "Refunds", body: "If we cannot provide the service, the unused part of your quota is refunded pro rata." },
+      { title: "Acceptance record", body: "When you accept, we store your name, your email, the time, and the version of these terms." },
+      { title: "Changes", body: "If the usage rules change, we ask you to accept them again." },
+    ],
   },
   privacy: {
     eyebrow: "API Store · Data privacy",

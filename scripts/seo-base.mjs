@@ -26,7 +26,7 @@ export const englishPaths = {
   "/": "/en", "/ai-gateway": "/en/ai-gateway", "/coding": "/en/coding", "/token-plan": "/en/token-plan", "/harga": "/en/pricing", "/domain": "/en/domain",
   "/tentang": "/en/about", "/kontak": "/en/contact", "/layanan": "/en/services",
   ...Object.fromEntries(Object.keys(servicesEn).map((slug) => [`/services/${slug}`, `/en/services/${slug}`])),
-  "/api-store": "/en/api-store", "/api-store/privasi": "/en/api-store/privacy",
+  "/api-store": "/en/api-store", "/api-store/privasi": "/en/api-store/privacy", "/uncensored-plan/ketentuan": "/en/uncensored-plan/terms",
   ...Object.fromEntries(apiPagesEn.map(([id]) => [`/api-store/${id}`, `/en/api-store/${id}`])),
 };
 export const indonesianPaths = Object.fromEntries(Object.entries(englishPaths).map(([id, en]) => [en, id]));
@@ -40,6 +40,7 @@ export const metadata = {
   "/coding": page("Coding Plan untuk Developer Indonesia | Orvix", "Paket token coding untuk OpenCode, Pi, dan omp melalui plugin serta endpoint khusus. Lihat kuota, masa berlaku, dan panduan setup di platform.", "/og/banner_coding.webp", "coding ai indonesia"),
   "/api-store": page("API Store — Ekstraksi Dokumen dan Data Indonesia | Orvix", "Bandingkan API OCR KTP, OCR NPWP, dan CV Parser. Temukan juga API data Indonesia gratis, contoh integrasi, batas pemakaian, dan harga ekstraksi.", "/og/banner_api-store.webp", "api data indonesia"),
   "/api-store/privasi": page("Privasi Data API Store | Orvix", "Isi KTP, NPWP, dan CV yang dikirim ke API Store tidak disimpan. Pahami peran Orvix dan pelanggan, data yang dicatat, dan hak pemilik data di UU PDP.", "/og/banner_api-store.webp", "privasi data api store"),
+  "/uncensored-plan/ketentuan": page("Ketentuan Uncensored Plan | Orvix", "Ketentuan pembelian dan pemakaian Uncensored Plan Orvix: syarat usia, isi kuota, aturan pemakaian, penangguhan akun, dan pengembalian dana.", "/og/banner_harga.webp", "ketentuan uncensored plan"),
   ...Object.fromEntries(apiPages.map(([id, api]) => [`/api-store/${id}`, page(`${api.title} | Orvix`, api.description, `/og/banner_api-${id}.webp`, api.keyword)])),
   "/domain": page("Daftar Domain .id & Domain Indonesia | Orvix", "Daftarkan domain .id dan ekstensi lainnya dengan saldo Orvix. Kelola dalam akun yang sama; cek ketersediaan serta harga terbaru di platform.", "/og/banner_domain.webp", "daftar domain .id"),
   "/layanan": page("Jasa Kelola Cloud & Server Indonesia | Orvix", "Diskusikan managed cloud, migrasi server, DevOps, backup, dan private cloud untuk bisnis. Ruang lingkup layanan enterprise disepakati per proyek.", "/og/banner_services.webp", "managed cloud indonesia"),
@@ -62,6 +63,7 @@ export const metadata = {
   "/en/coding": page("Coding Plan for AI Coding Agents | Orvix", "A coding token plan for OpenCode, Pi, and omp through plugins and a dedicated endpoint. See quota, validity, and the setup guide on the platform.", "/og/banner_coding_en.webp", "ai coding plan"),
   "/en/api-store": page("API Store: Document and Indonesian Data APIs | Orvix", "Compare the KTP OCR, NPWP OCR, and CV Parser APIs. Find free Indonesian data APIs too, with integration examples, usage limits, and extraction pricing.", "/og/banner_api-store_en.webp", "indonesian data api"),
   "/en/api-store/privacy": page("API Store Data Privacy | Orvix", "KTP, NPWP, and CV content sent to API Store is not stored. Learn the roles of Orvix and the customer, what is logged, and data subject rights under UU PDP.", "/og/banner_api-store_en.webp", "api store data privacy"),
+  "/en/uncensored-plan/terms": page("Uncensored Plan Terms | Orvix", "Terms for buying and using the Orvix Uncensored Plan: age requirement, what the quota covers, usage rules, account suspension, and refunds.", "/og/banner_harga_en.webp", "uncensored plan terms"),
   ...Object.fromEntries(apiPagesEn.map(([id, api]) => [`/en/api-store/${id}`, page(`${api.title} | Orvix`, plainText(api.description), `/og/banner_api-${id}_en.webp`, api.keyword)])),
   "/en/domain": page("Register .id and Indonesian Domains | Orvix", "Register .id and other extensions with your Orvix balance. Manage them in the same account; check availability and current prices on the platform.", "/og/banner_domain_en.webp", "register .id domain"),
   "/en/services": page("Managed Cloud and Server Services in Indonesia | Orvix", "Talk to us about managed cloud, server migration, DevOps, backup, and private cloud for your business. Enterprise scope is agreed per project.", "/og/banner_services_en.webp", "managed cloud indonesia"),
