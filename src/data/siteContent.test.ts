@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { getAllPages } from "../../scripts/routes.mjs";
 import { getMetadata } from "../../scripts/seo-metadata.mjs";
 import { extractions, requestExamples } from "./apiExamples";
-import { aiPlan, apiStorePricing, allPlans, codingPlan, formatIdr, formatTokens, imageCredits, lastVerified, lowestPaidProductPriceIdr, modelCount, pricingCopy, startingPriceIdr, startingPriceScope, tokenPlans } from "./pricing";
+import { aiPlan, apiStorePricing, allPlans, codingPlan, formatIdr, formatTokens, imageCredits, lastVerified, lowestPaidProductPriceIdr, modelCount, pricingCopy, startingPriceIdr, startingPriceScope, tokenPlans, uncensoredPlans } from "./pricing";
 import { apiCatalog, apiStore, dataApis, documentApis, billing, gatewayExamples, heroBadges, heroProducts, liveProducts, platformProducts, roadmapProducts } from "./products";
 import { apiStorePrivacyPath, heroContent, heroMetrics, orvixOne } from "./siteContent";
 import { aiIntro, aiPlanFaqs, aiSteps, aiUseCases, fairUseLimits, planComparison, tokenIntro, tokenPlanFaqs } from "./plans";
@@ -93,7 +93,7 @@ describe("rupiah pricing contract", () => {
   });
 
   it("stores all paid prices as positive integer rupiah with a platform destination and verification date", () => {
-    expect(allPlans).toHaveLength(7);
+    expect(allPlans).toHaveLength(9);
     for (const plan of allPlans) {
       expect(Number.isInteger(plan.priceIdr)).toBe(true);
       expect(plan.priceIdr).toBeGreaterThan(0);
@@ -118,6 +118,7 @@ describe("rupiah pricing contract", () => {
     expect(aiPlan.fairUse).toEqual({ requestsPerMinute: 20, concurrentRequests: 5, dailyTokens: 20_000_000, cachedTokenPercent: 10 });
     expect([codingPlan.priceIdr, codingPlan.tokens, codingPlan.validityDays]).toEqual([150_000, 60_000_000, 30]);
     expect([imageCredits.priceIdr, imageCredits.credits, imageCredits.validityDays]).toEqual([10_000, 100, 365]);
+    expect(uncensoredPlans.map(({ priceIdr, tokens, validityDays }) => [priceIdr, tokens, validityDays])).toEqual([[25_000, 10_000_000, 7], [100_000, 45_000_000, 30]]);
   });
 });
 describe("gateway integration examples", () => {
