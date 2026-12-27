@@ -77,6 +77,7 @@ Data Indonesia, gratis:
 - [Indonesian Hospitals API by Region](https://orvix.id/en/api-store/hospitals-indonesia)
 - [Indonesian Universities and Colleges API](https://orvix.id/en/api-store/universities-indonesia)
 - [Data privacy in API Store](https://orvix.id/en/api-store/privacy)
+- [Uncensored Plan terms](https://orvix.id/en/uncensored-plan/terms)
 - [Domains in your Orvix account](https://orvix.id/en/domain)
 - [Enterprise services](https://orvix.id/en/services)
 - [Managed Cloud](https://orvix.id/en/services/managed-cloud)
