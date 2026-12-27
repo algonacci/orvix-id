@@ -56,6 +56,7 @@ export const id = {
     billing: footerCopy.billing,
     copyright: footerCopy.copyright,
     privacy: "Privasi API Store",
+    uncensoredTerms: "Ketentuan Uncensored Plan",
   },
   seo: {
     home: "Beranda",
@@ -304,6 +305,29 @@ export const id = {
     readDocs: "Baca dokumentasi →",
     questionsTitle: (name: string) => `Pertanyaan tentang ${name}`,
     related: "API terkait",
+  },
+  uncensoredTerms: {
+    eyebrow: "Uncensored Plan · Ketentuan",
+    title: "Ketentuan Uncensored Plan",
+    effective: "Berlaku sejak 27 Desember 2026. Versi uncensored-2026-12-v1.",
+    breadcrumb: ["Beranda", "Ketentuan Uncensored Plan"],
+    sections: [
+      { title: "Siapa yang boleh membeli", body: "Anda harus berusia 18 tahun ke atas dan menyetujui ketentuan ini sebelum membeli." },
+      { title: "Isi paket", body: "Kuota hanya berlaku untuk tiga model uncensored: DeepSeek V4.1 Flash Uncensored, GLM 5.3 Flash Uncensored, dan Qwen4 35B A3B Uncensored. Token input dan output dihitung penuh, token cache dihitung 38%. Kuota berlaku sampai masa paket berakhir. Setelah kuota habis, request dibayar dari Token Plan, lalu dari Orvix Credits." },
+      { title: "Aturan pemakaian", rules: [
+        "Dilarang memakai paket ini untuk kekerasan, terorisme, senjata untuk melukai orang, eksploitasi, atau menyakiti diri.",
+        "Dilarang membuat atau menyebarkan materi seksual yang melibatkan anak, atau konten intim seseorang tanpa izinnya.",
+        "Dilarang membuat malware, mencuri kredensial, menipu, membuka data pribadi orang untuk merugikannya, atau menyerang sistem tanpa izin pemiliknya.",
+        "Agen AI harus meminta persetujuan manusia sebelum tindakan yang berdampak besar pada keselamatan, uang, atau privasi, dan dihentikan bila membahayakan.",
+        "Dilarang mengakali pengaman, batas permintaan, atau penangguhan akun.",
+      ] },
+      { title: "Tanggung jawab Anda", body: "Anda bertanggung jawab atas pemakaian API key Anda dan hasil yang Anda buat atau sebarkan. Jawaban model bisa salah atau tidak pantas, jadi periksa sebelum dipakai." },
+      { title: "Pemrosesan oleh penyedia model", body: "Request Anda dikirim ke penyedia model pihak ketiga. Penyedia bisa menyaring atau menolak sebagian request." },
+      { title: "Pelanggaran", body: "Pelanggaran bisa berujung penangguhan API key atau akun. Sisa kuota tidak dikembalikan jika penangguhan terjadi karena pelanggaran." },
+      { title: "Pengembalian dana", body: "Jika layanan tidak bisa kami sediakan, sisa kuota yang belum terpakai dikembalikan secara prorata." },
+      { title: "Catatan persetujuan", body: "Saat Anda setuju, kami menyimpan nama, email, waktu, dan versi ketentuan." },
+      { title: "Perubahan", body: "Jika aturan pemakaian berubah, kami meminta persetujuan Anda lagi." },
+    ] as { title: string; body?: string; rules?: string[] }[],
   },
   privacy: {
     eyebrow: "API Store · Privasi data",
