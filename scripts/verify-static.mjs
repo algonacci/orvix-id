@@ -122,7 +122,7 @@ export function verifyHtml(html, path) {
     assert.equal(articles.length, getPost(canonicalPath(path)) ? 1 : 0, `${path}: BlogPosting only on articles`);
     for (const article of articles) assert(article.headline && article.datePublished && article.author && article.publisher, `${path}: incomplete BlogPosting`);
     const faq = graph.filter((node) => node["@type"] === "FAQPage");
-    assert.equal(faq.length, ["/", "/harga", "/ai-gateway", "/ai-plan", "/token-plan"].includes(source) ? 1 : 0, `${path}: FAQ only where rendered`);
+    assert.equal(faq.length, ["/", "/harga", "/ai-gateway", "/ai-plan", "/token-plan", "/uncensored-plan"].includes(source) ? 1 : 0, `${path}: FAQ only where rendered`);
     const bodyText = doc.querySelector("#root").textContent.replace(/\s+/g, " ");
     for (const question of faq[0]?.mainEntity ?? []) {
       assert.equal(question["@type"], "Question");
@@ -131,7 +131,7 @@ export function verifyHtml(html, path) {
       assert(bodyText.includes(question.acceptedAnswer.text), `${path}: FAQ answer missing from content`);
     }
     const products = graph.filter((node) => node["@type"] === "Product");
-    assert.equal(products.length > 0, ["/harga", "/ai-plan", "/token-plan"].includes(source) || documentPaths.includes(source));
+    assert.equal(products.length > 0, ["/harga", "/ai-plan", "/token-plan", "/uncensored-plan"].includes(source) || documentPaths.includes(source));
     if (documentPaths.includes(source)) assert.equal(products.length, 1);
     for (const product of products) {
       assert(product.name && product.description && product.image);

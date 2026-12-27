@@ -1,6 +1,7 @@
 import { DocumentCards } from "@/components/ApiStoreCards";
 import { apiStorePricing, uncensoredTerms } from "@/data/pricing";
 import { codingPlugins } from "@/data/products";
+import { uncensoredPlanPath } from "@/data/siteContent";
 import { FaqList } from "@/components/FaqSection";
 import { useContent } from "@/i18n/content";
 import { LocalLink, withLocale } from "@/i18n/locale";
@@ -82,6 +83,7 @@ const Harga = () => {
     <section aria-labelledby="uncensored-title" className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
       <h2 id="uncensored-title" className="text-2xl font-bold">Uncensored Plan</h2>
       <p className="mt-4 max-w-3xl leading-relaxed text-text-secondary">{t.uncensoredIntro}</p>
+      <LocalLink className="mt-3 inline-block font-semibold text-primary hover:underline" to={uncensoredPlanPath}>{t.uncensoredMore}</LocalLink>
       <div className="mt-6 grid gap-8 lg:grid-cols-2">
         <div>
           <ul className="space-y-3 text-sm">

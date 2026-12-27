@@ -8,6 +8,7 @@
     "/coding",
     "/api-store",
     "/api-store/privasi",
+    "/uncensored-plan",
     "/uncensored-plan/ketentuan",
     "/api-store/ktp-ocr",
     "/api-store/npwp-ocr",
@@ -59,6 +60,7 @@
     "/en/coding",
     "/en/api-store",
     "/en/api-store/privacy",
+    "/en/uncensored-plan",
     "/en/uncensored-plan/terms",
     "/en/api-store/ktp-ocr",
     "/en/api-store/npwp-ocr",
@@ -132,6 +134,12 @@
       "description": "Isi KTP, NPWP, dan CV yang dikirim ke API Store tidak disimpan. Pahami peran Orvix dan pelanggan, data yang dicatat, dan hak pemilik data di UU PDP.",
       "image": "/og/banner_api-store.webp",
       "keyword": "privasi data api store"
+    },
+    "/uncensored-plan": {
+      "title": "API AI Uncensored dalam Rupiah: Uncensored Plan | Orvix",
+      "description": "Kuota token untuk DeepSeek, GLM, dan Qwen versi uncensored lewat API kompatibel OpenAI. Mulai 10 juta token, bayar sekali dalam rupiah. Khusus 18+.",
+      "image": "/og/banner_uncensored-plan.webp",
+      "keyword": "api ai uncensored, uncensored plan"
     },
     "/uncensored-plan/ketentuan": {
       "title": "Ketentuan Uncensored Plan | Orvix",
@@ -415,6 +423,12 @@
       "image": "/og/banner_api-store_en.webp",
       "keyword": "api store data privacy"
     },
+    "/en/uncensored-plan": {
+      "title": "Uncensored AI API in Rupiah: Uncensored Plan | Orvix",
+      "description": "Token quota for uncensored DeepSeek, GLM, and Qwen models over an OpenAI-compatible API. From 10 million tokens, paid once in rupiah. For ages 18+.",
+      "image": "/og/banner_uncensored-plan_en.webp",
+      "keyword": "uncensored ai api, uncensored llm api"
+    },
     "/en/uncensored-plan/terms": {
       "title": "Uncensored Plan Terms | Orvix",
       "description": "Terms for buying and using the Orvix Uncensored Plan: age requirement, what the quota covers, usage rules, account suspension, and refunds.",
@@ -605,6 +619,11 @@
     {
       "path": "/api-store/privasi",
       "changefreq": "monthly",
+      "priority": "0.9"
+    },
+    {
+      "path": "/uncensored-plan",
+      "changefreq": "weekly",
       "priority": "0.9"
     },
     {
@@ -840,6 +859,11 @@
     {
       "path": "/en/api-store/privacy",
       "changefreq": "monthly",
+      "priority": "0.9"
+    },
+    {
+      "path": "/en/uncensored-plan",
+      "changefreq": "weekly",
       "priority": "0.9"
     },
     {

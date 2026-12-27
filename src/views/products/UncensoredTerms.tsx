@@ -1,17 +1,17 @@
-import { uncensoredTermsPath } from "@/data/siteContent";
+import { uncensoredPlanPath, uncensoredTermsPath } from "@/data/siteContent";
 import { useContent } from "@/i18n/content";
 import { withLocale } from "@/i18n/locale";
 import ProductLayout from "./ProductLayout";
 
 function UncensoredTerms() {
   const { uncensoredTerms: t } = useContent();
-  const [home, terms] = t.breadcrumb;
+  const [home, plan, terms] = t.breadcrumb;
   return (
     <ProductLayout
       eyebrow={t.eyebrow}
       title={t.title}
       description={t.effective}
-      breadcrumb={[{ name: home, path: "/" }, { name: terms, path: uncensoredTermsPath }]}
+      breadcrumb={[{ name: home, path: "/" }, { name: plan, path: uncensoredPlanPath }, { name: terms, path: uncensoredTermsPath }]}
     >
       <ol className="max-w-3xl space-y-12">
         {t.sections.map(({ title, body, rules }, index) => (
