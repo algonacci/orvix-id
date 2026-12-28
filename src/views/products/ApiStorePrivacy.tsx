@@ -74,6 +74,13 @@ function ApiStorePrivacy() {
         <p><strong className="text-foreground">{t.whereTitle}</strong>{t.where}</p>
       </Part>
 
+      <Part id="website" title={t.siteTitle}>
+        <p>{t.measurement}</p>
+        <p>{t.cookies}</p>
+        <p><a href="https://tools.google.com/dlpage/gaoptout" className="font-semibold text-primary underline underline-offset-4">{t.optOut}</a></p>
+        <p>{t.attribution}</p>
+      </Part>
+
       <Part id="kontak" title={t.contactTitle}>
         <p>{t.contact(whatsappDisplay)}</p>
         <a href={whatsapp.link(whatsapp.topic(page))} target="_blank" rel="noopener noreferrer"
