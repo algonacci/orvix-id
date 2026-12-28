@@ -5,7 +5,7 @@ import {
   aiPlan, aiPlanModelFamilies, apiStorePricing, codingPlan, domainTldCount, imageCredits, lastVerified, modelCount, startingPriceIdr, startingPriceScope, tokenPlans, uncensoredPlans,
   type PricingPlan, type TokenPlan,
 } from "@/data/pricing";
-import { apiCatalog, apiStore as idApiStore, billing, codingSetup, community, dataApis, domainContent, liveProducts, roadmapProducts, type StoreApi } from "@/data/products";
+import { apiCatalog, apiStore as idApiStore, billing, codingPlugins, codingSetup, community, dataApis, domainContent, liveProducts, roadmapProducts, type StoreApi } from "@/data/products";
 import { heroContent, heroMetrics, navigation, orvixOne, packages, productNavItems, registeredDevelopers, services, whatsappText } from "@/data/siteContent";
 import { indonesianPaths } from "../../scripts/seo-base.mjs";
 import type { Content } from "./id";
@@ -389,11 +389,18 @@ export const en: Content = {
       { title: "Playground", description: "Try models in the playground before you build them into your app." },
       { title: "Usage per project", description: "See AI usage broken down by project." },
     ],
+    gatewayPlans: [
+      { name: "Token Plan", path: "/token-plan", price: `From ${idr(startingPriceIdr)}`, quota: "Pay once per plan. Quota is used at the rate of the model you pick.", fit: "Apps and experiments on the general API, with usage that goes up and down." },
+      { name: "AI Plan", path: "/ai-plan", price: pricingCopy.aiPlanPrice, quota: `Up to ${tokens(aiPlan.fairUse.dailyTokens)} counted per day, with fair use limits.`, fit: "Daily use for a personal assistant, light coding, and small projects." },
+      { name: codingPlan.name, path: "/coding", price: pricingCopy.codingPlanPrice, quota: `${tokens(codingPlan.tokens)} through a dedicated coding endpoint.`, fit: `Coding agents such as ${codingPlugins.join(", ")}.` },
+    ],
     gatewayFaqs: [
       { question: "How do I start using Orvix AI Gateway?", answer: "Create an API key on the Orvix platform, then use the base URL listed in the quickstart. You can use the OpenAI SDK as in the JavaScript example on this page." },
       { question: "How is failover different from automatic model selection?", answer: "Failover tries another route when a route fails. Automatic model selection picks a model based on the request, and the name of the model used appears in the response." },
       { question: "Can I use an API key from my own model provider?", answer: "Yes. For BYOK, add your own API key on the platform, then use the model's original ID without the orvix/ prefix. Managed models use the orvix/ prefix." },
       { question: "Where can I try models and see which ones are available?", answer: "Use the playground to try models. The model catalog on the platform shows the models and IDs available to your project." },
+      { question: "Which AI providers are affordable?", answer: `It depends on the model and on how long the answers are, so compare the cost per finished task. One Orvix API key lets you test model families such as ${aiPlanModelFamilies.join(", ")}. The smallest Token Plan costs ${idr(tokenPlans[0].priceIdr)} for ${tokens(tokenPlans[0].tokens!)}, valid for ${validity(tokenPlans[0].validityDays)}. When you compare that with a provider's dollar price, count the exchange rate, taxes, and top-up fees too.` },
+      { question: "How do I pay for an AI API without a credit card?", answer: "Top up your organization balance on the Orvix platform with QRIS from a banking or e-wallet app, then buy a Token Plan or Coding Plan from that balance. AI Plan can be paid directly with QRIS using an email address, without signing in first." },
     ],
   },
   api: {
@@ -585,6 +592,31 @@ export const en: Content = {
     compare: "Compare plans",
     catalog: "Browse the model catalog",
     playground: "Try it in the playground",
+    plansTitle: "Three ways to pay for AI usage",
+    plansCopy: "Every plan is priced in rupiah. They differ in how quota is counted and which endpoint you call.",
+    plansColumns: ["Plan", "Price", "Quota", "Good for"],
+    plansMore: "See every plan size and how long it lasts",
+    versusTitle: "Rupiah gateway, direct provider, or dollar gateway",
+    versusCopy: "If your app uses a single model and a company credit card is ready, a direct account with the model provider is often enough. A gateway starts to help when you want to switch models without opening new accounts.",
+    versusColumns: ["Compared", "Orvix AI Gateway", "Direct to a model provider", "Dollar gateway, e.g. OpenRouter"],
+    versusRows: (fee) => [
+      ["How you pay", "QRIS from a banking or e-wallet app", "Whatever each provider accepts", "Credit or debit card and USDC. AliPay only in some countries, and Indonesia is not one of them"],
+      ["Currency", "Rupiah", "Set by the provider", "US dollars"],
+      ["Costs beyond the model rate", "Plan prices are already in rupiah", "Exchange rate and taxes set by the provider and your bank", `${fee.percent}% on each card top-up, at least ${fee.minimum}, before taxes and exchange rate`],
+      ["Accounts and API keys", "One API key for every model in the catalog", "One account and API key per provider", "One API key for every model in the catalog"],
+      ["Integration", "OpenAI format, change the base URL and model ID", "The provider's own SDK or format", "OpenAI format, change the base URL and model ID"],
+    ],
+    versusSource: (faq: ReactNode, pricing: ReactNode) => <>OpenRouter details come from its {faq} and {pricing}, read on 28 December 2026, and may change.</>,
+    versusFaq: "FAQ",
+    versusPricing: "pricing page",
+    versusMore: "Read the full Orvix and OpenRouter comparison",
+    toolsTitle: "Indonesian data for your AI app",
+    toolsCopy: "Use these free pages to check data before your app sends it to a model.",
+    tools: [
+      { label: "NIK structure check", path: "/cek-nik" },
+      { label: "2027 national holiday calendar", path: "/libur-nasional/2027" },
+      { label: "Indonesian region and postal codes", path: "/wilayah" },
+    ],
     faqTitle: "Frequently asked questions",
   },
   coding: {
