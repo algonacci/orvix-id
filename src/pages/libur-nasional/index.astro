@@ -1,0 +1,12 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import HolidaysIndex from "@/views/holidays/HolidaysIndex";
+import { holidaysIndexBreadcrumb } from "@/views/holidays/helpers";
+import { holidaysIndexSeo } from "@/data/holidays/seo.mjs";
+import { loadHolidaySnapshot } from "../../../scripts/holidays-data.mjs";
+
+loadHolidaySnapshot();
+---
+<BaseLayout path="/libur-nasional" seo={holidaysIndexSeo} breadcrumb={holidaysIndexBreadcrumb}>
+  <HolidaysIndex />
+</BaseLayout>

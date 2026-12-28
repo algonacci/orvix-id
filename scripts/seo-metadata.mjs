@@ -2,6 +2,8 @@
 import { aliases, canonicalPath, getPost, metadata as baseMetadata, posts, SITE } from "./seo-base.mjs";
 import { loadWilayahSnapshot } from "./wilayah-data.mjs";
 import { provincePath, regencyPath, regencySeo, provinceSeo, wilayahIndexSeo } from "../src/data/wilayah/seo.mjs";
+import { cekNikSeo, holidaysIndexSeo, holidaysYearPath, holidaysYearSeo } from "../src/data/holidays/seo.mjs";
+import { loadHolidaySnapshot } from "./holidays-data.mjs";
 
 export { aliases, canonicalPath, getPost, posts, SITE };
 export const wilayahSnapshot = loadWilayahSnapshot();
@@ -19,7 +21,17 @@ for (const province of wilayahSnapshot.provinces) {
   }
 }
 
-export const metadata = { ...baseMetadata, ...wilayahMetadata };
+export const holidaySnapshot = loadHolidaySnapshot();
+export const publicDataMetadata = {
+  "/libur-nasional": page(holidaysIndexSeo.title, holidaysIndexSeo.description, holidaysIndexSeo.image, holidaysIndexSeo.keyword),
+  ...Object.fromEntries(holidaySnapshot.meta.years.map((year) => {
+    const seo = holidaysYearSeo(year);
+    return [holidaysYearPath(year), page(seo.title, seo.description, seo.image, seo.keyword)];
+  })),
+  "/cek-nik": page(cekNikSeo.title, cekNikSeo.description, cekNikSeo.image, cekNikSeo.keyword),
+};
+
+export const metadata = { ...baseMetadata, ...publicDataMetadata, ...wilayahMetadata };
 
 export function getMetadata(path) {
   return metadata[canonicalPath(path)] ?? metadata["/404"];

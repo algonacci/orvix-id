@@ -113,7 +113,7 @@ Pakai validasi struktur untuk pekerjaan yang lebih kecil, yaitu mengurangi salah
 
 ## Menambahkan nama wilayah lewat API
 
-Fungsi di atas hanya mengembalikan kode wilayah. Untuk memperoleh nama provinsi, kabupaten atau kota, dan kecamatannya, Anda perlu tabel wilayah. [API NIK Parser Indonesia](/api-store/nik-parser-indonesia) dari Orvix mengerjakan bagian itu dan gratis dipanggil dengan API key proyek.
+Fungsi di atas hanya mengembalikan kode wilayah. Untuk memperoleh nama provinsi, kabupaten atau kota, dan kecamatannya, Anda perlu tabel wilayah. Anda bisa mencoba pembacaan struktur di [cek struktur NIK](/cek-nik) tanpa mengirim nomor ke server, atau memakai [API NIK Parser Indonesia](/api-store/nik-parser-indonesia) dari Orvix yang gratis dipanggil dengan API key proyek.
 
 ```bash
 curl -X POST "https://api.orvix.id/v1/nik/parse" \

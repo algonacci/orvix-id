@@ -1,0 +1,46 @@
+{
+  "year": 2026,
+  "source": {
+    "title": "Keputusan Bersama Menteri Agama, Menteri Ketenagakerjaan, dan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi tentang Hari Libur Nasional dan Cuti Bersama Tahun 2026",
+    "numbers": {
+      "menteriAgama": "1497 Tahun 2025",
+      "menteriKetenagakerjaan": "2 Tahun 2025",
+      "menteriPanrb": "5 Tahun 2025"
+    },
+    "established": "2025-09-19",
+    "accessed": "2026-12-28",
+    "urls": [
+      "https://www.kemenkopmk.go.id/sites/default/files/pengumuman/2025-09/SKB%20Libur%20Nasional%20dan%20Cuti%20Bersama%20Tahun%202026.pdf",
+      "https://jdih.kemnaker.go.id/peraturan/detail/2723/keputusan-bersama-menteri-agama-menteri-ketenagakerjaan-dan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-republik-indonesia-nomor-2-tahun-2025",
+      "https://jdih.menpan.go.id/dokumen-hukum/keputusan-bersama-menteri-agama-menteri-ketenagakerjaan-dan-menteri-pendayagunaan-aparatur-negara-2045"
+    ],
+    "note": "Diktum KEDUA SKB menyatakan penetapan tanggal 1 Ramadan 1447 Hijriah, Hari Raya Idul Fitri 1447 Hijriah, dan Hari Raya Idul Adha 1447 Hijriah ditetapkan dengan Keputusan Menteri Agama. Daftar di halaman ini mengikuti lampiran SKB."
+  },
+  "days": [
+    { "date": "2026-01-01", "weekday": "Kamis", "name": "Tahun Baru 2026 Masehi", "kind": "libur_nasional" },
+    { "date": "2026-01-16", "weekday": "Jumat", "name": "Isra Mikraj Nabi Muhammad S.A.W.", "kind": "libur_nasional" },
+    { "date": "2026-02-16", "weekday": "Senin", "name": "Tahun Baru Imlek 2577 Kongzili", "kind": "cuti_bersama" },
+    { "date": "2026-02-17", "weekday": "Selasa", "name": "Tahun Baru Imlek 2577 Kongzili", "kind": "libur_nasional" },
+    { "date": "2026-03-18", "weekday": "Rabu", "name": "Hari Suci Nyepi (Tahun Baru Saka 1948)", "kind": "cuti_bersama" },
+    { "date": "2026-03-19", "weekday": "Kamis", "name": "Hari Suci Nyepi (Tahun Baru Saka 1948)", "kind": "libur_nasional" },
+    { "date": "2026-03-20", "weekday": "Jumat", "name": "Idul Fitri 1447 Hijriah", "kind": "cuti_bersama" },
+    { "date": "2026-03-21", "weekday": "Sabtu", "name": "Idul Fitri 1447 Hijriah", "kind": "libur_nasional" },
+    { "date": "2026-03-22", "weekday": "Minggu", "name": "Idul Fitri 1447 Hijriah", "kind": "libur_nasional" },
+    { "date": "2026-03-23", "weekday": "Senin", "name": "Idul Fitri 1447 Hijriah", "kind": "cuti_bersama" },
+    { "date": "2026-03-24", "weekday": "Selasa", "name": "Idul Fitri 1447 Hijriah", "kind": "cuti_bersama" },
+    { "date": "2026-04-03", "weekday": "Jumat", "name": "Wafat Yesus Kristus", "kind": "libur_nasional" },
+    { "date": "2026-04-05", "weekday": "Minggu", "name": "Kebangkitan Yesus Kristus (Paskah)", "kind": "libur_nasional" },
+    { "date": "2026-05-01", "weekday": "Jumat", "name": "Hari Buruh Internasional", "kind": "libur_nasional" },
+    { "date": "2026-05-14", "weekday": "Kamis", "name": "Kenaikan Yesus Kristus", "kind": "libur_nasional" },
+    { "date": "2026-05-15", "weekday": "Jumat", "name": "Kenaikan Yesus Kristus", "kind": "cuti_bersama" },
+    { "date": "2026-05-27", "weekday": "Rabu", "name": "Idul Adha 1447 Hijriah", "kind": "libur_nasional" },
+    { "date": "2026-05-28", "weekday": "Kamis", "name": "Idul Adha 1447 Hijriah", "kind": "cuti_bersama" },
+    { "date": "2026-05-31", "weekday": "Minggu", "name": "Hari Raya Waisak 2570 BE", "kind": "libur_nasional" },
+    { "date": "2026-06-01", "weekday": "Senin", "name": "Hari Lahir Pancasila", "kind": "libur_nasional" },
+    { "date": "2026-06-16", "weekday": "Selasa", "name": "1 Muharam Tahun Baru Islam 1448 Hijriah", "kind": "libur_nasional" },
+    { "date": "2026-08-17", "weekday": "Senin", "name": "Proklamasi Kemerdekaan", "kind": "libur_nasional" },
+    { "date": "2026-08-25", "weekday": "Selasa", "name": "Maulid Nabi Muhammad S.A.W.", "kind": "libur_nasional" },
+    { "date": "2026-12-24", "weekday": "Kamis", "name": "Kelahiran Yesus Kristus", "kind": "cuti_bersama" },
+    { "date": "2026-12-25", "weekday": "Jumat", "name": "Kelahiran Yesus Kristus", "kind": "libur_nasional" }
+  ]
+}
