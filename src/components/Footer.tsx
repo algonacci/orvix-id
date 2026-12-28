@@ -2,6 +2,13 @@ import { apiStorePrivacyPath, siteName, uncensoredTermsPath } from "@/data/siteC
 import { useContent } from "@/i18n/content";
 import { LocalLink, withLocale } from "@/i18n/locale";
 
+export const SocialLinks = ({ centered = false }: { centered?: boolean }) => (
+  <div className={`mt-2 flex flex-wrap gap-x-5 text-sm text-text-secondary ${centered ? "justify-center" : ""}`}>
+    <a href="https://www.instagram.com/orvix_id" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center transition hover:text-foreground">Instagram</a>
+    <a href="https://www.linkedin.com/company/orvix-cloud-platform" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center transition hover:text-foreground">LinkedIn</a>
+  </div>
+);
+
 const Footer = () => {
   const { footer, nav } = useContent();
   return (
@@ -11,6 +18,7 @@ const Footer = () => {
           <div className="max-w-md">
             <LocalLink to="/" className="inline-flex items-center gap-2.5 font-display text-xl font-semibold text-foreground"><img src="/logo.svg" alt="" width={28} height={28} className="h-7 w-7" aria-hidden="true" />{siteName}</LocalLink>
             <p className="mt-3 text-sm leading-7 text-text-secondary">{footer.blurb}</p>
+            <SocialLinks />
           </div>
           <div>
             <p className="section-eyebrow text-text-muted">{nav.productsLabel}</p>
