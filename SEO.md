@@ -73,6 +73,8 @@ Sumber title/description/OG: **`scripts/seo-metadata.mjs`**. Semua title ≤60 k
 | `/` | cloud platform indonesia; AI API Indonesia | `og.jpg` |
 | `/harga` | harga api ai rupiah | `og/banner_harga.webp` |
 | `/ai-gateway` | ai api indonesia; openai compatible api indonesia | `og/banner_ai-gateway.webp` |
+| `/blog/alternatif-openrouter` | alternatif openrouter | `og/banner_blog-alternatif-openrouter.webp` |
+| `/en/openrouter-alternative` | openrouter alternative (pasangan bahasa Inggris artikel di atas) | `og/banner_openrouter-alternative_en.webp` |
 | `/ai-plan` | langganan ai murah, paket ai bulanan | `og/banner_ai-gateway.webp` |
 | `/token-plan` | paket token ai, beli token ai rupiah | `og/banner_harga.webp` |
 | `/uncensored-plan` | api ai uncensored, uncensored plan | `og/banner_uncensored-plan.webp` |

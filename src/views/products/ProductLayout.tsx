@@ -20,6 +20,28 @@ export function CodeExample({ label, code }: { label: string; code: string }) {
   );
 }
 
+export function ComparisonTable({ caption, columns, rows }: { caption: string; columns: string[]; rows: ReactNode[][] }) {
+  return (
+    <div className="mt-8 overflow-x-auto focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary" tabIndex={0} role="region" aria-label={caption}>
+      <table className="w-full min-w-[44rem] border-collapse text-left text-sm leading-6">
+        <thead>
+          <tr className="border-b border-white/20 align-bottom">
+            {columns.map((column) => <th key={column} scope="col" className="py-3 pr-6 font-bold text-foreground">{column}</th>)}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map(([head, ...cells], index) => (
+            <tr key={index} className="border-b border-white/10 align-top">
+              <th scope="row" className="py-4 pr-6 font-semibold text-foreground">{head}</th>
+              {cells.map((cell, at) => <td key={at} className="py-4 pr-6 text-text-secondary">{cell}</td>)}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 export type BreadcrumbItem = { name: string; path: string };
 
 export default function ProductLayout({ title, description, eyebrow = "Orvix Cloud Platform", actions, children, breadcrumb }: {

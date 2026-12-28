@@ -34,6 +34,7 @@
     "/services/private-hybrid-cloud",
     "/services/ai-saas-infrastructure",
     "/blog",
+    "/blog/alternatif-openrouter",
     "/blog/api-bmkg-gempa-dan-cuaca",
     "/blog/api-wilayah-indonesia",
     "/blog/arti-nik-ktp",
@@ -49,14 +50,11 @@
     "/blog/opencode-api-orvix",
     "/blog/token-ai-murah",
     "/blog/apa-itu-ai-gateway",
-    "/services",
-    "/about",
-    "/contact",
-    "/404",
     "/en",
     "/en/token-plan",
     "/en/pricing",
     "/en/ai-gateway",
+    "/en/openrouter-alternative",
     "/en/coding",
     "/en/api-store",
     "/en/api-store/privacy",
@@ -95,7 +93,11 @@
     "/kode-bank/mandiri",
     "/kode-bank/bni",
     "/kode-bank/bsi",
-    "/kbli"
+    "/kbli",
+    "/services",
+    "/about",
+    "/contact",
+    "/404"
   ],
   "metadata": {
     "/ai-plan": {
@@ -124,7 +126,7 @@
     },
     "/ai-gateway": {
       "title": "AI Gateway Indonesia, Kompatibel OpenAI | Orvix",
-      "description": "Gunakan satu API key untuk berbagai model AI dengan format kompatibel OpenAI. Coba di playground, pantau pemakaian tiap proyek, dan bayar dalam rupiah.",
+      "description": "Satu API key untuk berbagai model AI dengan format kompatibel OpenAI. Bandingkan paket prabayar dalam rupiah dan bayar lewat QRIS tanpa kartu kredit.",
       "image": "/og/banner_ai-gateway.webp",
       "keyword": "ai gateway indonesia"
     },
@@ -302,6 +304,12 @@
       "image": "/og/banner_blog.webp",
       "keyword": "blog ai developer indonesia"
     },
+    "/blog/alternatif-openrouter": {
+      "title": "Alternatif OpenRouter di Indonesia, Bayar Pakai QRIS | Orvix",
+      "description": "Bandingkan Orvix dan OpenRouter dari cara bayar, mata uang, biaya isi kredit, dan SDK. Ada contoh kode pindah dan cara mengujinya lebih dulu.",
+      "image": "/og/banner_blog-alternatif-openrouter.webp",
+      "keyword": "alternatif openrouter"
+    },
     "/blog/api-bmkg-gempa-dan-cuaca": {
       "title": "API BMKG: Ambil Data Gempa dan Prakiraan Cuaca | Orvix",
       "description": "Alamat API BMKG berubah pada Desember 2026. Ini endpoint terbarunya, bentuk JSON, contoh kode dengan cache, dan kewajiban atribusi.",
@@ -412,9 +420,15 @@
     },
     "/en/ai-gateway": {
       "title": "OpenAI-Compatible AI Gateway in Indonesia | Orvix",
-      "description": "Use one API key for many AI models in an OpenAI-compatible format. Try them in the playground, track usage per project, and pay in rupiah.",
+      "description": "One API key for many AI models in an OpenAI-compatible format. Compare prepaid plans in rupiah and pay with QRIS, no credit card needed.",
       "image": "/og/banner_ai-gateway_en.webp",
       "keyword": "ai gateway indonesia"
+    },
+    "/en/openrouter-alternative": {
+      "title": "OpenRouter Alternative Billed in Rupiah | Orvix",
+      "description": "Compare OpenRouter and Orvix on payment methods, currency, fees, and SDK compatibility, then switch by changing the base URL and the model ID.",
+      "image": "/og/banner_openrouter-alternative_en.webp",
+      "keyword": "openrouter alternative"
     },
     "/en/coding": {
       "title": "Coding Plan for AI Coding Agents | Orvix",
@@ -829,6 +843,11 @@
       "priority": "0.9"
     },
     {
+      "path": "/blog/alternatif-openrouter",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
       "path": "/blog/api-bmkg-gempa-dan-cuaca",
       "changefreq": "monthly",
       "priority": "0.8"
@@ -922,6 +941,11 @@
       "path": "/en/ai-gateway",
       "changefreq": "weekly",
       "priority": "0.9"
+    },
+    {
+      "path": "/en/openrouter-alternative",
+      "changefreq": "monthly",
+      "priority": "0.8"
     },
     {
       "path": "/en/coding",

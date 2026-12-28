@@ -1,7 +1,7 @@
 import catalog from "./apiCatalog.json";
 import type { LucideIcon } from "lucide-react";
 import { BarChart3, Bot, Boxes, Container, Database, Globe, HardDrive, Image, KeyRound, Layers, Rocket, Terminal, Zap } from "lucide-react";
-import { aiPlan, apiStorePricing, codingPlan, communityCampaignName, docsUrl, domainTldCount, formatIdr, formatNumber, formatTokens, imageCredits, modelCount, modelFamilies, platformUrl, pricingCopy } from "./pricing";
+import { aiPlan, aiPlanModelFamilies, apiStorePricing, codingPlan, communityCampaignName, docsUrl, domainTldCount, formatIdr, formatNumber, formatTokens, formatValidity, imageCredits, modelCount, modelFamilies, platformUrl, pricingCopy, startingPriceIdr, tokenPlans } from "./pricing";
 
 type ProductBase = {
   id: string;
@@ -157,6 +157,21 @@ export const billing = { status: "live" as const, currency: "IDR", paymentMethod
 export const community = { name: communityCampaignName, description: "Orvix mensponsori token untuk para builder dalam kampanye komunitas ini." };
 export const roadmapIntro = "Segera hadir. Produk berikut masih dalam roadmap dan belum tersedia untuk digunakan.";
 
+/** Payment facts read at openrouter.ai/docs/faq and openrouter.ai/pricing. */
+export const openRouterFacts = {
+  faqUrl: "https://openrouter.ai/docs/faq",
+  pricingUrl: "https://openrouter.ai/pricing",
+  cardFeePercent: 5.5,
+  cardFeeMinUsd: 0.8,
+};
+const smallestTokenPlan = tokenPlans[0];
+const smallestTokenOffer = `${formatIdr(smallestTokenPlan.priceIdr)} untuk ${formatTokens(smallestTokenPlan.tokens!)} dengan masa berlaku ${formatValidity(smallestTokenPlan.validityDays)}`;
+export const gatewayPlans = [
+  { name: "Token Plan", path: "/token-plan", price: `Mulai ${formatIdr(startingPriceIdr)}`, quota: "Bayar sekali per paket. Kuota terpakai sesuai tarif model yang dipilih.", fit: "Aplikasi dan percobaan yang memakai API umum, dengan jumlah pemakaian yang berubah-ubah." },
+  { name: "AI Plan", path: "/ai-plan", price: pricingCopy.aiPlanPrice, quota: `Hingga ${formatTokens(aiPlan.fairUse.dailyTokens)} terhitung per hari dengan batas pemakaian wajar.`, fit: "Pemakaian harian untuk asisten pribadi, coding ringan, dan proyek kecil." },
+  { name: codingPlan.name, path: "/coding", price: pricingCopy.codingPlanPrice, quota: `${formatTokens(codingPlan.tokens)} lewat endpoint khusus coding.`, fit: `Coding agent seperti ${codingPlugins.join(", ")}.` },
+];
+
 export const gatewayFaqs = [
   {
     question: "Bagaimana cara mulai memakai Orvix AI Gateway?",
@@ -173,5 +188,13 @@ export const gatewayFaqs = [
   {
     question: "Di mana saya bisa mencoba dan melihat model yang tersedia?",
     answer: "Gunakan playground untuk mencoba model. Katalog model di platform menampilkan model dan ID yang tersedia untuk proyek Anda.",
+  },
+  {
+    question: "Apa saja provider AI yang murah?",
+    answer: `Murah atau tidaknya bergantung pada model dan panjang jawaban, jadi bandingkan biaya per tugas yang selesai. Lewat satu API key Orvix Anda bisa menguji keluarga model seperti ${aiPlanModelFamilies.join(", ")}. Paket Token Plan terkecil seharga ${smallestTokenOffer}. Saat membandingkan dengan harga resmi penyedia dalam dolar, hitung juga kurs, pajak, dan biaya isi saldo.`,
+  },
+  {
+    question: "Bagaimana cara membayar API AI tanpa kartu kredit?",
+    answer: "Isi saldo organisasi di platform Orvix lewat QRIS dari aplikasi bank atau dompet digital, lalu beli Token Plan atau Coding Plan dari saldo itu. AI Plan bisa dibayar langsung dengan QRIS memakai alamat email, tanpa login lebih dulu.",
   },
 ];

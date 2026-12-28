@@ -7,7 +7,7 @@ import {
 } from "@/data/pricing";
 import {
   apiCatalog, apiStore, billing, codingIntro, codingSetup, community, dataApis, documentApis, domainContent, gatewayFaqs,
-  gatewayFeatures, liveProducts, roadmapIntro, roadmapProducts,
+  gatewayFeatures, gatewayPlans, liveProducts, roadmapIntro, roadmapProducts,
 } from "@/data/products";
 import {
   contactCopy, enterpriseIntro, enterpriseScopeNote, faqs, finalCta, footerCopy, heroContent, heroMetrics, navigation, orvixOne,
@@ -95,6 +95,7 @@ export const id = {
     domainContent,
     gatewayFeatures,
     gatewayFaqs,
+    gatewayPlans,
   },
   api: {
     catalog: apiCatalog,
@@ -280,6 +281,31 @@ export const id = {
     compare: "Bandingkan paket",
     catalog: "Lihat katalog model",
     playground: "Coba di playground",
+    plansTitle: "Tiga cara membayar pemakaian AI",
+    plansCopy: "Semua paket dibayar dalam rupiah. Bedanya ada pada cara kuota dihitung dan endpoint yang dipakai.",
+    plansColumns: ["Paket", "Harga", "Kuota", "Cocok untuk"],
+    plansMore: "Lihat semua ukuran paket dan masa berlakunya",
+    versusTitle: "Gateway rupiah, penyedia langsung, atau gateway dolar",
+    versusCopy: "Kalau aplikasi Anda hanya memakai satu model dan kartu kredit perusahaan sudah siap, langganan langsung ke penyedia model sering kali cukup. Gateway mulai berguna saat Anda ingin berganti model tanpa membuka akun baru.",
+    versusColumns: ["Yang dibandingkan", "Orvix AI Gateway", "Langsung ke penyedia model", "Gateway dolar, contoh OpenRouter"],
+    versusRows: (fee: { percent: string; minimum: string }) => [
+      ["Cara bayar", "QRIS dari aplikasi bank atau dompet digital", "Mengikuti metode yang diterima tiap penyedia", "Kartu kredit atau debit dan USDC. AliPay hanya untuk beberapa negara, Indonesia tidak termasuk"],
+      ["Mata uang", "Rupiah", "Mengikuti penyedia", "Dolar AS"],
+      ["Biaya di luar tarif model", "Harga paket sudah dalam rupiah", "Kurs dan pajak sesuai penyedia serta bank Anda", `${fee.percent}% tiap isi kredit dengan kartu, minimal ${fee.minimum}, belum termasuk pajak dan kurs`],
+      ["Akun dan API key", "Satu API key untuk semua model di katalog", "Satu akun dan API key per penyedia", "Satu API key untuk semua model di katalog"],
+      ["Integrasi", "Format OpenAI, cukup ganti base URL dan ID model", "SDK atau format milik penyedia", "Format OpenAI, cukup ganti base URL dan ID model"],
+    ],
+    versusSource: (faq: ReactNode, pricing: ReactNode) => <>Data OpenRouter dibaca dari {faq} dan {pricing} pada 28 Desember 2026 dan bisa berubah.</>,
+    versusFaq: "halaman FAQ",
+    versusPricing: "halaman harganya",
+    versusMore: "Baca perbandingan lengkap Orvix dan OpenRouter",
+    toolsTitle: "Data Indonesia untuk aplikasi AI Anda",
+    toolsCopy: "Halaman gratis ini bisa dipakai untuk memeriksa data sebelum aplikasi mengirimnya ke model.",
+    tools: [
+      { label: "Cek struktur NIK", path: "/cek-nik" },
+      { label: "Kalender hari libur nasional 2027", path: "/libur-nasional/2027" },
+      { label: "Kode wilayah dan kode pos Indonesia", path: "/wilayah" },
+    ],
     faqTitle: "Pertanyaan umum",
   },
   coding: {

@@ -5,6 +5,7 @@ const coreGuides = new Set([
   "apa-itu-ai-gateway",
   "token-ai-murah",
   "opencode-api-orvix",
+  "alternatif-openrouter",
 ]);
 const guides = [
   ...posts.filter((post) => coreGuides.has(post.slug)),
