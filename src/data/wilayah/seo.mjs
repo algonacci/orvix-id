@@ -43,7 +43,9 @@ export function provinceSeo(province, provinceData) {
   const kotaCount = regencyCount - kabupatenCount;
   return {
     title: firstFitting([
+      `Kabupaten & Kota di ${name} — Kode Pos | Orvix`,
       `Kabupaten & Kota di ${name} | Orvix`,
+      `Wilayah & Kode Pos ${name} | Orvix`,
       `Daftar Wilayah ${name} | Orvix`,
     ], 60),
     description: firstFitting([
@@ -51,31 +53,32 @@ export function provinceSeo(province, provinceData) {
       `Daftar ${regencyCount} kabupaten/kota di ${name} (kode ${code}): kode wilayah, ibukota, kecamatan, kode pos, dan contoh API Regional Indonesia.`,
       `Daftar ${regencyCount} kabupaten/kota di ${name} (kode ${code}), kode wilayah, ibukota, dan kode pos.`,
     ], 155),
-    keyword: `daftar kabupaten kota ${name.toLowerCase()}, kode wilayah ${name.toLowerCase()}`,
+    keyword: `daftar kabupaten kota ${name.toLowerCase()}, kode pos ${name.toLowerCase()}, kode wilayah ${name.toLowerCase()}`,
     image: WILAYAH_OG_IMAGE,
   };
 }
 
 export function regencySeo(regency, province) {
   const shortName = adminShortName(regency.name);
+  const bareName = shortName.replace(/^(Kabupaten|Kota) /, "");
   const districtCount = regency.districts.length;
   const capital = regency.capital ? ` dan ibukota ${regency.capital}` : "";
   return {
     title: firstFitting([
-      `${regency.name} — Kecamatan & Kode Pos | Orvix`,
-      `${regency.name} — Kecamatan | Orvix`,
-      `${shortName} — Kecamatan & Kode Pos | Orvix`,
-      `${shortName} — Kecamatan | Orvix`,
+      `Kode Pos ${regency.name} & Kecamatan | Orvix`,
+      `Kode Pos ${shortName} & Kecamatan | Orvix`,
+      `Kode Pos ${bareName} & Kecamatan | Orvix`,
+      `Kode Pos ${shortName} | Orvix`,
+      `Kode Pos ${bareName} | Orvix`,
       `${regency.name} | Orvix`,
     ], 60),
     description: firstFitting([
-      `${districtCount} kecamatan di ${regency.name} (kode ${regency.code}) lengkap dengan kode pos${capital}. Induk ${province.name}. Contoh API Regional Indonesia.`,
-      `${districtCount} kecamatan di ${regency.name} (kode ${regency.code}): daftar kode pos${capital}, induk ${province.name}. Contoh API Regional Indonesia.`,
-      `${districtCount} kecamatan di ${regency.name} (kode ${regency.code}): daftar kode pos${capital}, ${province.name}. Contoh API Regional Indonesia.`,
-      `${districtCount} kecamatan di ${regency.name} (kode ${regency.code}) dan kode posnya, induk ${province.name}. Contoh API Regional Indonesia.`,
-      `${districtCount} kecamatan di ${regency.name} (kode ${regency.code}) dan kode posnya.`,
+      `Kode pos ${regency.name} (${province.name}) untuk ${districtCount} kecamatan (kode ${regency.code})${capital}. Lengkap dengan contoh API Regional Indonesia.`,
+      `Kode pos ${regency.name} (${province.name}): daftar ${districtCount} kecamatan (kode ${regency.code})${capital}. Contoh API Regional Indonesia.`,
+      `Kode pos ${regency.name} (${province.name}), daftar ${districtCount} kecamatan (kode ${regency.code}), dan contoh API Regional Indonesia.`,
+      `Kode pos ${regency.name} (${province.name}) lengkap untuk ${districtCount} kecamatan (kode ${regency.code}).`,
     ], 155),
-    keyword: `kecamatan ${regency.name.toLowerCase()}, kode pos ${regency.name.toLowerCase()}`,
+    keyword: `kode pos ${regency.name.toLowerCase()}, kode pos ${bareName.toLowerCase()}, kecamatan ${regency.name.toLowerCase()}`,
     image: WILAYAH_OG_IMAGE,
   };
 }
