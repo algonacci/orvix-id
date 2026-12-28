@@ -25,6 +25,8 @@ const Footer = () => {
               <LocalLink to="/wilayah" className="block text-text-secondary transition hover:text-foreground">{footer.wilayah}</LocalLink>
               <LocalLink to="/libur-nasional" className="block text-text-secondary transition hover:text-foreground">{footer.holidays}</LocalLink>
               <LocalLink to="/cek-nik" className="block text-text-secondary transition hover:text-foreground">{footer.cekNik}</LocalLink>
+              <LocalLink to="/kode-bank" className="block text-text-secondary transition hover:text-foreground">{footer.banks}</LocalLink>
+              <LocalLink to="/kbli" className="block text-text-secondary transition hover:text-foreground">{footer.kbli}</LocalLink>
             </div>
           </div>
           <div>

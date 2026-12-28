@@ -34,6 +34,7 @@
     "/services/private-hybrid-cloud",
     "/services/ai-saas-infrastructure",
     "/blog",
+    "/blog/alternatif-openrouter",
     "/blog/api-bmkg-gempa-dan-cuaca",
     "/blog/api-wilayah-indonesia",
     "/blog/arti-nik-ktp",
@@ -49,14 +50,11 @@
     "/blog/opencode-api-orvix",
     "/blog/token-ai-murah",
     "/blog/apa-itu-ai-gateway",
-    "/services",
-    "/about",
-    "/contact",
-    "/404",
     "/en",
     "/en/token-plan",
     "/en/pricing",
     "/en/ai-gateway",
+    "/en/openrouter-alternative",
     "/en/coding",
     "/en/api-store",
     "/en/api-store/privacy",
@@ -89,8 +87,17 @@
     "/libur-nasional/2026",
     "/libur-nasional/2027",
     "/cek-nik",
-    "/blog/alternatif-openrouter",
-    "/en/openrouter-alternative"
+    "/kode-bank",
+    "/kode-bank/bri",
+    "/kode-bank/bca",
+    "/kode-bank/mandiri",
+    "/kode-bank/bni",
+    "/kode-bank/bsi",
+    "/kbli",
+    "/services",
+    "/about",
+    "/contact",
+    "/404"
   ],
   "metadata": {
     "/ai-plan": {
@@ -297,6 +304,12 @@
       "image": "/og/banner_blog.webp",
       "keyword": "blog ai developer indonesia"
     },
+    "/blog/alternatif-openrouter": {
+      "title": "Alternatif OpenRouter di Indonesia, Bayar Pakai QRIS | Orvix",
+      "description": "Bandingkan Orvix dan OpenRouter dari cara bayar, mata uang, biaya isi kredit, dan SDK. Ada contoh kode pindah dan cara mengujinya lebih dulu.",
+      "image": "/og/banner_blog-alternatif-openrouter.webp",
+      "keyword": "alternatif openrouter"
+    },
     "/blog/api-bmkg-gempa-dan-cuaca": {
       "title": "API BMKG: Ambil Data Gempa dan Prakiraan Cuaca | Orvix",
       "description": "Alamat API BMKG berubah pada Desember 2026. Ini endpoint terbarunya, bentuk JSON, contoh kode dengan cache, dan kewajiban atribusi.",
@@ -410,6 +423,12 @@
       "description": "One API key for many AI models in an OpenAI-compatible format. Compare prepaid plans in rupiah and pay with QRIS, no credit card needed.",
       "image": "/og/banner_ai-gateway_en.webp",
       "keyword": "ai gateway indonesia"
+    },
+    "/en/openrouter-alternative": {
+      "title": "OpenRouter Alternative Billed in Rupiah | Orvix",
+      "description": "Compare OpenRouter and Orvix on payment methods, currency, fees, and SDK compatibility, then switch by changing the base URL and the model ID.",
+      "image": "/og/banner_openrouter-alternative_en.webp",
+      "keyword": "openrouter alternative"
     },
     "/en/coding": {
       "title": "Coding Plan for AI Coding Agents | Orvix",
@@ -609,17 +628,47 @@
       "image": "/og/banner_api-store.webp",
       "keyword": "cek struktur nik, arti nik ktp"
     },
-    "/blog/alternatif-openrouter": {
-      "title": "Alternatif OpenRouter di Indonesia, Bayar Pakai QRIS | Orvix",
-      "description": "Bandingkan Orvix dan OpenRouter dari cara bayar, mata uang, biaya isi kredit, dan SDK. Ada contoh kode pindah dan cara mengujinya lebih dulu.",
-      "image": "/og/banner_blog-alternatif-openrouter.webp",
-      "keyword": "alternatif openrouter"
+    "/kode-bank": {
+      "title": "Kode Bank Transfer dan SWIFT 105 Bank | Orvix",
+      "description": "Cari kode bank 3 digit untuk transfer dan kode BIC/SWIFT 105 bank di Indonesia, termasuk BRI, BCA, Mandiri, BNI, dan BSI, lengkap dengan sumbernya.",
+      "image": "/og/banner_kode-bank.webp",
+      "keyword": "kode bank transfer, kode bank"
     },
-    "/en/openrouter-alternative": {
-      "title": "OpenRouter Alternative Billed in Rupiah | Orvix",
-      "description": "Compare OpenRouter and Orvix on payment methods, currency, fees, and SDK compatibility, then switch by changing the base URL and the model ID.",
-      "image": "/og/banner_openrouter-alternative_en.webp",
-      "keyword": "openrouter alternative"
+    "/kode-bank/bri": {
+      "title": "Kode Bank BRI 002 dan Kode SWIFT BRINIDJA | Orvix",
+      "description": "Kode bank BRI untuk transfer adalah 002, dan kode SWIFT-nya BRINIDJA. Lihat cara memakainya di ATM, mobile banking, dan kiriman luar negeri.",
+      "image": "/og/banner_kode-bank.webp",
+      "keyword": "kode bank bri, kode swift bri"
+    },
+    "/kode-bank/bca": {
+      "title": "Kode Bank BCA 014 dan Kode SWIFT CENAIDJA | Orvix",
+      "description": "Kode bank BCA untuk transfer adalah 014, dan kode SWIFT-nya CENAIDJA. Lihat cara memakainya di ATM, mobile banking, dan kiriman luar negeri.",
+      "image": "/og/banner_kode-bank.webp",
+      "keyword": "kode bank bca, kode swift bca"
+    },
+    "/kode-bank/mandiri": {
+      "title": "Kode Bank Mandiri 008 dan Kode SWIFT BMRIIDJA | Orvix",
+      "description": "Kode bank Mandiri untuk transfer adalah 008, dan kode SWIFT-nya BMRIIDJA. Lihat cara memakainya di ATM, mobile banking, dan kiriman luar negeri.",
+      "image": "/og/banner_kode-bank.webp",
+      "keyword": "kode bank mandiri, kode swift mandiri"
+    },
+    "/kode-bank/bni": {
+      "title": "Kode Bank BNI 009 dan Kode SWIFT BNINIDJA | Orvix",
+      "description": "Kode bank BNI untuk transfer adalah 009, dan kode SWIFT-nya BNINIDJA. Lihat cara memakainya di ATM, mobile banking, dan kiriman luar negeri.",
+      "image": "/og/banner_kode-bank.webp",
+      "keyword": "kode bank bni, kode swift bni"
+    },
+    "/kode-bank/bsi": {
+      "title": "Kode Bank BSI 451 dan Kode SWIFT BSMDIDJA | Orvix",
+      "description": "Kode bank BSI untuk transfer adalah 451, dan kode SWIFT-nya BSMDIDJA. Lihat cara memakainya di ATM, mobile banking, dan kiriman luar negeri.",
+      "image": "/og/banner_kode-bank.webp",
+      "keyword": "kode bank bsi, kode swift bsi"
+    },
+    "/kbli": {
+      "title": "KBLI 2025: Cari Kode Usaha 5 Digit dari BPS | Orvix",
+      "description": "Cari kode KBLI 2025 dari nama kegiatan usaha. Ada daftar untuk apotek, konstruksi, restoran, hotel, klinik, dan bidang lain, langsung dari publikasi BPS.",
+      "image": "/og/banner_kbli.webp",
+      "keyword": "kbli 2025, daftar kbli 2025"
     }
   },
   "sitemap": [
@@ -1055,6 +1104,41 @@
     },
     {
       "path": "/cek-nik",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/kode-bank",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/kode-bank/bri",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/kode-bank/bca",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/kode-bank/mandiri",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/kode-bank/bni",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/kode-bank/bsi",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/kbli",
       "changefreq": "monthly",
       "priority": "0.8"
     }

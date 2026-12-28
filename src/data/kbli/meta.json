@@ -1,0 +1,516 @@
+{
+ "snapshotDate": "2026-12-28",
+ "edition": 2025,
+ "source": {
+  "title": "Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025",
+  "publisher": "Badan Pusat Statistik",
+  "regulation": "Peraturan BPS Nomor 7 Tahun 2025",
+  "url": "https://www.bps.go.id/id/publication/2025/12/24/a9b2f130776c7bea36008556/klasifikasi-baku-lapangan-usaha-indonesia-kbli-2025-.html",
+  "sha256": "169ec324af12c3e535d081dbe3789e019f9131ab81460357c2453fd0651a56b3",
+  "retrievedAt": "2026-09-29"
+ },
+ "categories": [
+  {
+   "code": "A",
+   "title": "Pertanian, kehutanan, dan perikanan",
+   "divisions": [
+    {
+     "code": "01",
+     "title": "Pertanian tanaman, peternakan, perburuan, dan kegiatan jasa terkait"
+    },
+    {
+     "code": "02",
+     "title": "Pengelolaan kehutanan dan pemanenan kayu"
+    },
+    {
+     "code": "03",
+     "title": "Perikanan"
+    }
+   ],
+   "total": 122
+  },
+  {
+   "code": "B",
+   "title": "Pertambangan dan penggalian",
+   "divisions": [
+    {
+     "code": "05",
+     "title": "Pertambangan batu bara dan lignit"
+    },
+    {
+     "code": "06",
+     "title": "Pertambangan minyak bumi mentah dan gas alam"
+    },
+    {
+     "code": "07",
+     "title": "Pertambangan bijih logam"
+    },
+    {
+     "code": "08",
+     "title": "Pertambangan dan penggalian lainnya"
+    },
+    {
+     "code": "09",
+     "title": "Aktivitas jasa penunjang pertambangan"
+    }
+   ],
+   "total": 44
+  },
+  {
+   "code": "C",
+   "title": "Industri",
+   "divisions": [
+    {
+     "code": "10",
+     "title": "Industri makanan"
+    },
+    {
+     "code": "11",
+     "title": "Industri minuman"
+    },
+    {
+     "code": "12",
+     "title": "Industri produk tembakau"
+    },
+    {
+     "code": "13",
+     "title": "Industri tekstil"
+    },
+    {
+     "code": "14",
+     "title": "Industri pakaian jadi dan perlengkapannya (apparel)"
+    },
+    {
+     "code": "15",
+     "title": "Industri kulit dan produk sejenis"
+    },
+    {
+     "code": "16",
+     "title": "Industri kayu, barang dari kayu dan gabus (tidak termasuk furnitur); industri barang anyaman dari bambu, rotan, dan sejenisnya"
+    },
+    {
+     "code": "17",
+     "title": "Industri kertas dan barang dari kertas"
+    },
+    {
+     "code": "18",
+     "title": "Pencetakan dan reproduksi media rekaman"
+    },
+    {
+     "code": "19",
+     "title": "Industri produk dari batu bara dan pengilangan minyak bumi"
+    },
+    {
+     "code": "20",
+     "title": "Industri bahan kimia dan barang dari bahan kimia"
+    },
+    {
+     "code": "21",
+     "title": "Industri sediaan farmasi, obat kimia, dan obat tradisional"
+    },
+    {
+     "code": "22",
+     "title": "Industri barang dari karet dan plastik"
+    },
+    {
+     "code": "23",
+     "title": "Industri produk mineral nonlogam"
+    },
+    {
+     "code": "24",
+     "title": "Industri logam dasar"
+    },
+    {
+     "code": "25",
+     "title": "Industri produk logam pabrikasi bukan mesin dan peralatannya"
+    },
+    {
+     "code": "26",
+     "title": "Industri produk komputer, elektronik, dan optik"
+    },
+    {
+     "code": "27",
+     "title": "Industri peralatan listrik"
+    },
+    {
+     "code": "28",
+     "title": "Industri mesin dan perlengkapan YTDL"
+    },
+    {
+     "code": "29",
+     "title": "Industri kendaraan bermotor, trailer, dan semitrailer"
+    },
+    {
+     "code": "30",
+     "title": "Industri alat angkutan lainnya"
+    },
+    {
+     "code": "31",
+     "title": "Industri furnitur"
+    },
+    {
+     "code": "32",
+     "title": "Industri produk lainnya"
+    },
+    {
+     "code": "33",
+     "title": "Reparasi, pemeliharaan, dan pemasangan mesin dan peralatan"
+    }
+   ],
+   "total": 464
+  },
+  {
+   "code": "D",
+   "title": "Penyediaan listrik, gas, uap/air panas, dan udara dingin",
+   "divisions": [
+    {
+     "code": "35",
+     "title": "Penyediaan listrik, gas, uap/air panas, dan udara dingin"
+    }
+   ],
+   "total": 16
+  },
+  {
+   "code": "E",
+   "title": "Penyediaan air; pengelolaan air limbah, penanganan limbah, dan remediasi",
+   "divisions": [
+    {
+     "code": "36",
+     "title": "Penampungan, pengambilan, pengolahan, dan penyediaan air"
+    },
+    {
+     "code": "37",
+     "title": "Pengelolaan air limbah"
+    },
+    {
+     "code": "38",
+     "title": "Pengumpulan, pengolahan dan pembuangan limbah atau sampah; serta aktivitas pemulihan"
+    },
+    {
+     "code": "39",
+     "title": "Aktivitas remediasi dan pengelolaan limbah atau sampah lainnya"
+    }
+   ],
+   "total": 19
+  },
+  {
+   "code": "F",
+   "title": "Konstruksi",
+   "divisions": [
+    {
+     "code": "41",
+     "title": "Konstruksi gedung hunian dan gedung nonhunian"
+    },
+    {
+     "code": "42",
+     "title": "Konstruksi bangunan sipil"
+    },
+    {
+     "code": "43",
+     "title": "Konstruksi khusus"
+    }
+   ],
+   "total": 62
+  },
+  {
+   "code": "G",
+   "title": "Perdagangan besar dan eceran",
+   "divisions": [
+    {
+     "code": "46",
+     "title": "Perdagangan besar"
+    },
+    {
+     "code": "47",
+     "title": "Perdagangan eceran"
+    }
+   ],
+   "total": 199
+  },
+  {
+   "code": "H",
+   "title": "Transportasi dan penyimpanan",
+   "divisions": [
+    {
+     "code": "49",
+     "title": "Transportasi jalan, transportasi kereta api, dan transportasi melalui saluran pipa"
+    },
+    {
+     "code": "50",
+     "title": "Transportasi perairan"
+    },
+    {
+     "code": "51",
+     "title": "Transportasi udara"
+    },
+    {
+     "code": "52",
+     "title": "Pergudangan dan aktivitas penunjang transportasi"
+    },
+    {
+     "code": "53",
+     "title": "Aktivitas pos dan kurir"
+    }
+   ],
+   "total": 103
+  },
+  {
+   "code": "I",
+   "title": "Aktivitas penyediaan akomodasi dan makan minum",
+   "divisions": [
+    {
+     "code": "55",
+     "title": "Penyediaan akomodasi"
+    },
+    {
+     "code": "56",
+     "title": "Aktivitas penyediaan makanan dan minuman"
+    }
+   ],
+   "total": 26
+  },
+  {
+   "code": "J",
+   "title": "Aktivitas penerbitan, penyiaran, serta produksi dan distribusi konten",
+   "divisions": [
+    {
+     "code": "58",
+     "title": "Aktivitas penerbitan"
+    },
+    {
+     "code": "59",
+     "title": "Aktivitas produksi film, video, dan program televisi, serta perekaman suara dan penerbitan musik"
+    },
+    {
+     "code": "60",
+     "title": "Aktivitas pemrograman, penyiaran, kantor berita, dan distribusi konten lainnya"
+    }
+   ],
+   "total": 25
+  },
+  {
+   "code": "K",
+   "title": "Aktivitas telekomunikasi, pemrograman komputer, konsultansi, infrastruktur komputasi, dan jasa informasi lainnya",
+   "divisions": [
+    {
+     "code": "61",
+     "title": "Telekomunikasi"
+    },
+    {
+     "code": "62",
+     "title": "Aktivitas pemrograman, konsultansi komputer, dan aktivitas terkait"
+    },
+    {
+     "code": "63",
+     "title": "Aktivitas jasa infrastruktur komputasi, pengolahan data, hosting, dan informasi lainnya"
+    }
+   ],
+   "total": 31
+  },
+  {
+   "code": "L",
+   "title": "Aktivitas keuangan dan asuransi",
+   "divisions": [
+    {
+     "code": "64",
+     "title": "Aktivitas jasa keuangan, kecuali asuransi dan dana pensiun"
+    },
+    {
+     "code": "65",
+     "title": "Asuransi, penjaminan, reasuransi, dan dana pensiun, kecuali jaminan sosial wajib"
+    },
+    {
+     "code": "66",
+     "title": "Aktivitas penunjang jasa keuangan, asuransi, penjaminan dan dana pensiun"
+    }
+   ],
+   "total": 102
+  },
+  {
+   "code": "M",
+   "title": "Aktivitas real estat",
+   "divisions": [
+    {
+     "code": "68",
+     "title": "Aktivitas real estat"
+    }
+   ],
+   "total": 14
+  },
+  {
+   "code": "N",
+   "title": "Aktivitas profesional, ilmiah, dan teknis",
+   "divisions": [
+    {
+     "code": "69",
+     "title": "Aktivitas hukum dan akuntansi"
+    },
+    {
+     "code": "70",
+     "title": "Aktivitas kantor pusat dan konsultansi manajemen"
+    },
+    {
+     "code": "71",
+     "title": "Aktivitas arsitektural dan enjinering; pengujian dan analisis teknis"
+    },
+    {
+     "code": "72",
+     "title": "Penelitian dan pengembangan ilmiah"
+    },
+    {
+     "code": "73",
+     "title": "Aktivitas periklanan, penelitian pasar, dan kehumasan"
+    },
+    {
+     "code": "74",
+     "title": "Aktivitas profesional, ilmiah, dan teknis lainnya"
+    },
+    {
+     "code": "75",
+     "title": "Aktivitas kesehatan hewan (veteriner)"
+    }
+   ],
+   "total": 55
+  },
+  {
+   "code": "O",
+   "title": "Aktivitas administratif dan penunjang usaha",
+   "divisions": [
+    {
+     "code": "77",
+     "title": "Penyewaan dan sewa guna usaha"
+    },
+    {
+     "code": "78",
+     "title": "Aktivitas ketenagakerjaan"
+    },
+    {
+     "code": "79",
+     "title": "Aktivitas agen perjalanan, penyelenggara tur, dan jasa terkait"
+    },
+    {
+     "code": "80",
+     "title": "Aktivitas investigasi dan keamanan"
+    },
+    {
+     "code": "81",
+     "title": "Aktivitas jasa untuk bangunan dan lanskap"
+    },
+    {
+     "code": "82",
+     "title": "Aktivitas administratif, aktivitas penunjang kantor dan aktivitas penunjang usaha"
+    }
+   ],
+   "total": 55
+  },
+  {
+   "code": "P",
+   "title": "Administrasi pemerintahan dan pertahanan, serta jaminan sosial wajib",
+   "divisions": [
+    {
+     "code": "84",
+     "title": "Administrasi pemerintahan dan pertahanan, serta jaminan sosial wajib"
+    }
+   ],
+   "total": 33
+  },
+  {
+   "code": "Q",
+   "title": "Pendidikan",
+   "divisions": [
+    {
+     "code": "85",
+     "title": "Pendidikan"
+    }
+   ],
+   "total": 64
+  },
+  {
+   "code": "R",
+   "title": "Aktivitas kesehatan manusia dan aktivitas sosial",
+   "divisions": [
+    {
+     "code": "86",
+     "title": "Aktivitas kesehatan manusia"
+    },
+    {
+     "code": "87",
+     "title": "Aktivitas perawatan berbasis residensial"
+    },
+    {
+     "code": "88",
+     "title": "Aktivitas sosial tanpa akomodasi"
+    }
+   ],
+   "total": 35
+  },
+  {
+   "code": "S",
+   "title": "Kesenian, olahraga, dan rekreasi",
+   "divisions": [
+    {
+     "code": "90",
+     "title": "Aktivitas penciptaan karya seni dan seni pertunjukan"
+    },
+    {
+     "code": "91",
+     "title": "Perpustakaan, arsip, museum, dan kegiatan kebudayaan lainnya"
+    },
+    {
+     "code": "92",
+     "title": "Aktivitas perjudian dan pertaruhan"
+    },
+    {
+     "code": "93",
+     "title": "Aktivitas olahraga, hiburan, dan rekreasi"
+    }
+   ],
+   "total": 60
+  },
+  {
+   "code": "T",
+   "title": "Aktivitas jasa lainnya",
+   "divisions": [
+    {
+     "code": "94",
+     "title": "Aktivitas keanggotaan organisasi"
+    },
+    {
+     "code": "95",
+     "title": "Reparasi dan pemeliharaan komputer, barang keperluan pribadi dan perlengkapan rumah tangga, serta kendaraan bermotor dan sepeda motor"
+    },
+    {
+     "code": "96",
+     "title": "Aktivitas jasa perorangan"
+    }
+   ],
+   "total": 26
+  },
+  {
+   "code": "U",
+   "title": "Aktivitas rumah tangga sebagai pemberi kerja dan aktivitas produksi barang dan jasa oleh rumah tangga untuk keperluan sendiri yang tidak terdiferensiasi",
+   "divisions": [
+    {
+     "code": "97",
+     "title": "Aktivitas rumah tangga sebagai pemberi kerja bagi pekerja rumah tangga (PRT)"
+    },
+    {
+     "code": "98",
+     "title": "Aktivitas produksi beragam barang dan jasa oleh rumah tangga untuk keperluan sendiri"
+    }
+   ],
+   "total": 3
+  },
+  {
+   "code": "V",
+   "title": "Aktivitas badan internasional dan badan ekstra internasional lainnya",
+   "divisions": [
+    {
+     "code": "99",
+     "title": "Aktivitas badan internasional dan badan ekstra internasional lainnya"
+    }
+   ],
+   "total": 1
+  }
+ ]
+}

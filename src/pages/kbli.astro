@@ -1,0 +1,11 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import KbliIndex, { kbliBreadcrumb } from "@/views/kbli/KbliIndex";
+import { kbliSeo } from "@/data/kbli/seo.mjs";
+---
+<BaseLayout path="/kbli" seo={kbliSeo} breadcrumb={kbliBreadcrumb}>
+  <KbliIndex />
+</BaseLayout>
+<script>
+  import "@/scripts/kbli";
+</script>
