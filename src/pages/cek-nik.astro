@@ -1,0 +1,12 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import CekNik from "@/views/cek-nik/CekNik";
+import { cekNikBreadcrumb } from "@/views/holidays/helpers";
+import { cekNikSeo } from "@/data/holidays/seo.mjs";
+---
+<BaseLayout path="/cek-nik" seo={cekNikSeo} breadcrumb={cekNikBreadcrumb}>
+  <CekNik />
+</BaseLayout>
+<script>
+  import "@/scripts/cek-nik";
+</script>

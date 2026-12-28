@@ -42,6 +42,12 @@ function Integration({ api }: { api: StoreApi }) {
             {api.id === "regional-indonesia" && (
               <p><LocalLink to="/wilayah" className="font-semibold text-primary underline underline-offset-4">{t.wilayah}</LocalLink></p>
             )}
+            {api.id === "national-holidays" && (
+              <p><LocalLink to="/libur-nasional/2027" className="font-semibold text-primary underline underline-offset-4">{t.holidays}</LocalLink></p>
+            )}
+            {api.id === "nik-parser-indonesia" && (
+              <p><LocalLink to="/cek-nik" className="font-semibold text-primary underline underline-offset-4">{t.cekNik}</LocalLink></p>
+            )}
           </>
         )}
         <a href={api.docsUrl} className="inline-block font-semibold text-primary underline underline-offset-4">{t.docs(api.name)}</a>

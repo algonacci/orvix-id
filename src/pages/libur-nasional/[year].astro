@@ -1,0 +1,17 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import HolidaysYear from "@/views/holidays/HolidaysYear";
+import { holidaysYearBreadcrumb } from "@/views/holidays/helpers";
+import { holidaysYearSeo } from "@/data/holidays/seo.mjs";
+import { holidayYearList, loadHolidaySnapshot } from "../../../scripts/holidays-data.mjs";
+
+export function getStaticPaths() {
+  return holidayYearList().map((year: string) => ({ params: { year }, props: { year: Number(year) } }));
+}
+
+const { year } = Astro.props;
+loadHolidaySnapshot();
+---
+<BaseLayout path={`/libur-nasional/${year}`} seo={holidaysYearSeo(year)} breadcrumb={holidaysYearBreadcrumb(year)}>
+  <HolidaysYear year={year} />
+</BaseLayout>

@@ -23,6 +23,8 @@ const Footer = () => {
             <div className="mt-4 space-y-2 text-sm">
               {footer.items.map((item) => <LocalLink key={item.path} to={item.path} className="block text-text-secondary transition hover:text-foreground">{item.label}</LocalLink>)}
               <LocalLink to="/wilayah" className="block text-text-secondary transition hover:text-foreground">{footer.wilayah}</LocalLink>
+              <LocalLink to="/libur-nasional" className="block text-text-secondary transition hover:text-foreground">{footer.holidays}</LocalLink>
+              <LocalLink to="/cek-nik" className="block text-text-secondary transition hover:text-foreground">{footer.cekNik}</LocalLink>
             </div>
           </div>
           <div>

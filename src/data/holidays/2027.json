@@ -1,0 +1,48 @@
+{
+  "year": 2027,
+  "source": {
+    "title": "Keputusan Bersama Menteri Agama, Menteri Ketenagakerjaan, dan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi tentang Hari Libur Nasional dan Cuti Bersama Tahun 2027",
+    "numbers": {
+      "menteriAgama": "1205 Tahun 2026",
+      "menteriKetenagakerjaan": "3 Tahun 2026",
+      "menteriPanrb": "2 Tahun 2026"
+    },
+    "established": "2026-09-15",
+    "accessed": "2026-12-28",
+    "urls": [
+      "https://www.kemenkopmk.go.id/sites/default/files/pengumuman/2026-09/SKB%20Libur%20Nasional%20dan%20Cuti%20Bersama%20Tahun%202027.pdf",
+      "https://jdih.kemnaker.go.id/asset/data_puu/2026skb003.pdf",
+      "https://jdih.kemnaker.go.id/peraturan/detail/3089/keputusan-bersama-menteri-agama-menteri-ketenagakerjaan-dan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-nomor-3-tahun-2026",
+      "https://jdih.menpan.go.id/dokumen-hukum/keputusan-bersama-menteri-agama-menteri-ketenagakerjaan-dan-menteri-pendayagunaan-aparatur-negara-2131"
+    ],
+    "note": "Diktum KEDUA SKB menyatakan penetapan tanggal 1 Ramadan 1448 Hijriah, Hari Raya Idul Fitri 1448 Hijriah, dan Hari Raya Idul Adha 1448 Hijriah ditetapkan dengan Keputusan Menteri Agama. Daftar di halaman ini mengikuti lampiran SKB."
+  },
+  "days": [
+    { "date": "2027-01-01", "weekday": "Jumat", "name": "Tahun Baru 2027 Masehi", "kind": "libur_nasional" },
+    { "date": "2027-01-05", "weekday": "Selasa", "name": "Isra Mikraj Nabi Muhammad S.A.W. 1448 Hijriah", "kind": "libur_nasional" },
+    { "date": "2027-02-05", "weekday": "Jumat", "name": "Tahun Baru Imlek 2578 Kongzili", "kind": "cuti_bersama" },
+    { "date": "2027-02-06", "weekday": "Sabtu", "name": "Tahun Baru Imlek 2578 Kongzili", "kind": "libur_nasional" },
+    { "date": "2027-03-08", "weekday": "Senin", "name": "Hari Suci Nyepi (Tahun Baru Saka 1949)", "kind": "libur_nasional" },
+    { "date": "2027-03-09", "weekday": "Selasa", "name": "Idul Fitri 1448 Hijriah", "kind": "cuti_bersama" },
+    { "date": "2027-03-10", "weekday": "Rabu", "name": "Idul Fitri 1448 Hijriah", "kind": "libur_nasional" },
+    { "date": "2027-03-11", "weekday": "Kamis", "name": "Idul Fitri 1448 Hijriah", "kind": "libur_nasional" },
+    { "date": "2027-03-12", "weekday": "Jumat", "name": "Idul Fitri 1448 Hijriah", "kind": "cuti_bersama" },
+    { "date": "2027-03-15", "weekday": "Senin", "name": "Idul Fitri 1448 Hijriah", "kind": "cuti_bersama" },
+    { "date": "2027-03-25", "weekday": "Kamis", "name": "Wafat Yesus Kristus", "kind": "cuti_bersama" },
+    { "date": "2027-03-26", "weekday": "Jumat", "name": "Wafat Yesus Kristus", "kind": "libur_nasional" },
+    { "date": "2027-03-28", "weekday": "Minggu", "name": "Kebangkitan Yesus Kristus (Paskah)", "kind": "libur_nasional" },
+    { "date": "2027-05-01", "weekday": "Sabtu", "name": "Hari Buruh Internasional", "kind": "libur_nasional" },
+    { "date": "2027-05-06", "weekday": "Kamis", "name": "Kenaikan Yesus Kristus", "kind": "libur_nasional" },
+    { "date": "2027-05-17", "weekday": "Senin", "name": "Idul Adha 1448 Hijriah", "kind": "libur_nasional" },
+    { "date": "2027-05-18", "weekday": "Selasa", "name": "Idul Adha 1448 Hijriah", "kind": "cuti_bersama" },
+    { "date": "2027-05-19", "weekday": "Rabu", "name": "Hari Raya Waisak 2571 BE", "kind": "cuti_bersama" },
+    { "date": "2027-05-20", "weekday": "Kamis", "name": "Hari Raya Waisak 2571 BE", "kind": "libur_nasional" },
+    { "date": "2027-06-01", "weekday": "Selasa", "name": "Hari Lahir Pancasila", "kind": "libur_nasional" },
+    { "date": "2027-06-06", "weekday": "Minggu", "name": "1 Muharam Tahun Baru Islam 1449 Hijriah", "kind": "libur_nasional" },
+    { "date": "2027-08-15", "weekday": "Minggu", "name": "Maulid Nabi Muhammad S.A.W.", "kind": "libur_nasional" },
+    { "date": "2027-08-17", "weekday": "Selasa", "name": "Proklamasi Kemerdekaan", "kind": "libur_nasional" },
+    { "date": "2027-12-24", "weekday": "Jumat", "name": "Kelahiran Yesus Kristus", "kind": "cuti_bersama" },
+    { "date": "2027-12-25", "weekday": "Sabtu", "name": "Kelahiran Yesus Kristus", "kind": "libur_nasional" },
+    { "date": "2027-12-26", "weekday": "Minggu", "name": "Isra Mikraj Nabi Muhammad S.A.W. 1449 Hijriah", "kind": "libur_nasional" }
+  ]
+}

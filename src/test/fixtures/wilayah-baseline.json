@@ -84,7 +84,11 @@
     "/en/services/backup-disaster-recovery",
     "/en/services/monitoring-security",
     "/en/services/private-hybrid-cloud",
-    "/en/services/ai-saas-infrastructure"
+    "/en/services/ai-saas-infrastructure",
+    "/libur-nasional",
+    "/libur-nasional/2026",
+    "/libur-nasional/2027",
+    "/cek-nik"
   ],
   "metadata": {
     "/ai-plan": {
@@ -578,6 +582,30 @@
       "description": "Halaman yang Anda cari tidak ditemukan. Kembali ke beranda Orvix Cloud Platform untuk melihat produk, harga, dan layanan enterprise.",
       "image": "/og.jpg",
       "keyword": ""
+    },
+    "/libur-nasional": {
+      "title": "Hari Libur Nasional dan Cuti Bersama | Orvix",
+      "description": "Lihat hari libur nasional dan cuti bersama 2026 serta 2027 dari SKB 3 Menteri, termasuk rentetan libur dan contoh API.",
+      "image": "/og/banner_api-store.webp",
+      "keyword": "hari libur nasional, cuti bersama"
+    },
+    "/libur-nasional/2026": {
+      "title": "Hari Libur Nasional 2026 dan Cuti Bersama | Orvix",
+      "description": "Kalender hari libur nasional dan cuti bersama 2026 dari SKB 3 Menteri: tanggal, jenis hari, rentetan libur, dan contoh API.",
+      "image": "/og/banner_api-store.webp",
+      "keyword": "hari libur nasional 2026, cuti bersama 2026"
+    },
+    "/libur-nasional/2027": {
+      "title": "Hari Libur Nasional 2027 dan Cuti Bersama | Orvix",
+      "description": "Kalender hari libur nasional dan cuti bersama 2027 dari SKB 3 Menteri: tanggal, jenis hari, rentetan libur, dan contoh API.",
+      "image": "/og/banner_api-store.webp",
+      "keyword": "hari libur nasional 2027, cuti bersama 2027"
+    },
+    "/cek-nik": {
+      "title": "Cek Struktur NIK 16 Digit di Browser | Orvix",
+      "description": "Bedah 16 digit NIK di browser: kode wilayah, perkiraan tanggal lahir, dan jenis kelamin. Nomor tidak dikirim ke server Orvix.",
+      "image": "/og/banner_api-store.webp",
+      "keyword": "cek struktur nik, arti nik ktp"
     }
   },
   "sitemap": [
@@ -983,6 +1011,26 @@
     },
     {
       "path": "/en/services/ai-saas-infrastructure",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/libur-nasional",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/libur-nasional/2026",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/libur-nasional/2027",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/cek-nik",
       "changefreq": "monthly",
       "priority": "0.8"
     }
