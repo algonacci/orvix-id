@@ -90,7 +90,7 @@ function OpenRouterAlternative() {
       <section aria-labelledby="switch-title">
         <h2 id="switch-title" className="text-3xl font-bold">Switch by changing three values</h2>
         <p className={copy}>Point the OpenAI SDK at the Orvix base URL, use an Orvix API key, and pick a model ID from your project catalog. Managed Orvix models start with <code>orvix/</code>. With <code>{gatewayIntegration.model}</code>, the gateway picks a model and returns its name in the response.</p>
-        <div className="mt-8"><CodeExample label="JavaScript · OpenAI SDK" code={switchExample} /></div>
+        <div className="mt-8"><CodeExample language="javascript" label="JavaScript · OpenAI SDK" code={switchExample} /></div>
         <p className="mt-5 max-w-3xl leading-relaxed text-text-secondary">Before you move production traffic, send the same 20 or 30 real prompts through both gateways. Compare how many answers you can use, how long they take, and what each finished task costs.</p>
       </section>
 

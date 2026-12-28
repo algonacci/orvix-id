@@ -1,3 +1,4 @@
+import { highlightCode } from "./highlight.mjs";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -33,10 +34,10 @@ export function markdownToHtml(markdown) {
     const line = lines[i];
     if (line.startsWith("```")) {
       flushParagraph(); flushList();
-      const lang = line.slice(3).trim();
+      const lang = line.slice(3).trim().match(/^[\w-]+$/)?.[0];
       const body = [];
       while (++i < lines.length && !lines[i].startsWith("```")) body.push(lines[i]);
-      html.push(`<pre><code${lang ? ` class="language-${lang}"` : ""}>${escapeHtml(body.join("\n"))}</code></pre>`);
+      html.push(`<pre><code${lang ? ` class="language-${lang}"` : ""}>${highlightCode(body.join("\n"), lang)}</code></pre>`);
       continue;
     }
     if (line.startsWith("|") && /^\|(\s*:?-+:?\s*\|)+\s*$/.test(lines[i + 1] ?? "")) {

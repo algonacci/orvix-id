@@ -28,5 +28,5 @@ export function keyboardScrollable(html: string) {
       return `<table tabindex="0" aria-label="Tabel: ${columns.join(", ")}">${head}`;
     })
     .replace(/<pre>(<code(?: class="language-([\w-]+)")?)/g, (_, code: string, lang?: string) =>
-      `<pre tabindex="0" role="region" aria-label="Contoh kode${lang ? ` ${lang}` : ""}">${code}`);
+      `<pre${lang && lang !== "text" ? ` data-language="${lang}"` : ""} tabindex="0" role="region" aria-label="Contoh kode${lang ? ` ${lang}` : ""}">${code}`);
 }

@@ -60,11 +60,11 @@ function Integration({ api }: { api: StoreApi }) {
         {examples.javascript && <>
           <details className="rounded-2xl border border-white/10 bg-white/[0.03]">
             <summary className="cursor-pointer px-5 py-4 text-sm font-semibold">JavaScript (Node.js)</summary>
-            <CodeExample label="JavaScript" code={examples.javascript} />
+            <CodeExample language="javascript" label="JavaScript" code={examples.javascript} />
           </details>
           <details className="rounded-2xl border border-white/10 bg-white/[0.03]">
             <summary className="cursor-pointer px-5 py-4 text-sm font-semibold">Python (requests)</summary>
-            <CodeExample label="Python" code={examples.python} />
+            <CodeExample language="python" label="Python" code={examples.python} />
           </details>
         </>}
       </div>
@@ -92,7 +92,7 @@ function Result({ api }: { api: DocumentApi }) {
         </>}
         <p className="border-l-2 border-primary/60 pl-4">{rich(extraction.disclaimer)}</p>
       </div>
-      <CodeExample label={t.responseLabel} code={JSON.stringify({ data: extraction.result }, null, 2)} />
+      <CodeExample language="json" label={t.responseLabel} code={JSON.stringify({ data: extraction.result }, null, 2)} />
     </section>
   );
 }
