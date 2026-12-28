@@ -1,12 +1,15 @@
 import BlogGuides from "@/components/BlogGuides";
-import { gatewayExamples, gatewayIntegration, gatewayLinks } from "@/data/products";
+import { gatewayExamples, gatewayIntegration, gatewayLinks, openRouterFacts } from "@/data/products";
 import { modelFamilies } from "@/data/pricing";
 import { useContent } from "@/i18n/content";
-import { LocalLink, withLocale } from "@/i18n/locale";
-import ProductLayout, { CodeExample, PlatformLink } from "./ProductLayout";
+import { LocalLink, useLocale, withLocale } from "@/i18n/locale";
+import ProductLayout, { CodeExample, ComparisonTable, PlatformLink } from "./ProductLayout";
 
 const AiGateway = () => {
-  const { gateway: t, plans: { pricingCopy }, products: { gatewayFaqs, gatewayFeatures } } = useContent();
+  const { common, gateway: t, plans: { pricingCopy }, products: { gatewayFaqs, gatewayFeatures, gatewayPlans } } = useContent();
+  const locale = useLocale();
+  const amount = (value: number, digits = 0) => value.toLocaleString(locale === "en" ? "en-US" : "id-ID", { minimumFractionDigits: digits });
+  const textLink = "font-semibold text-primary underline underline-offset-4";
   const docsLink = (href: string, label: string) => <a className="font-semibold text-primary underline underline-offset-4" href={href}>{label}</a>;
   return (
   <ProductLayout title={t.title} description={t.description} actions={<><PlatformLink href={gatewayLinks.apiKeys}>{t.createKey}</PlatformLink><a href={gatewayIntegration.quickstartUrl} className="text-sm font-semibold text-primary hover:underline">{t.quickstart}</a></>}>
@@ -41,6 +44,21 @@ const AiGateway = () => {
       <p className="mt-6 text-sm leading-relaxed text-text-secondary">{pricingCopy.tokenRate} <LocalLink to="/harga" className="font-semibold text-primary underline underline-offset-4">{t.compare}</LocalLink>.</p>
       <div className="mt-6 flex flex-wrap gap-4"><PlatformLink href={gatewayLinks.models}>{t.catalog}</PlatformLink><PlatformLink href={gatewayLinks.playground}>{t.playground}</PlatformLink></div>
     </section>
+
+    <section aria-labelledby="plans-title">
+      <h2 id="plans-title" className="text-3xl font-bold">{t.plansTitle}</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-text-secondary">{t.plansCopy}</p>
+      <ComparisonTable caption={t.plansTitle} columns={t.plansColumns} rows={gatewayPlans.map((plan) => [<LocalLink to={plan.path} suffix={common.inIndonesian} className={textLink}>{plan.name}</LocalLink>, plan.price, plan.quota, plan.fit])} />
+      <p className="mt-5 text-sm leading-relaxed text-text-secondary">{pricingCopy.footnote} <LocalLink to="/harga" className={textLink}>{t.plansMore}</LocalLink>.</p>
+    </section>
+
+    <section aria-labelledby="versus-title">
+      <h2 id="versus-title" className="text-3xl font-bold">{t.versusTitle}</h2>
+      <p className="mt-4 max-w-3xl leading-relaxed text-text-secondary">{t.versusCopy}</p>
+      <ComparisonTable caption={t.versusTitle} columns={t.versusColumns} rows={t.versusRows({ percent: amount(openRouterFacts.cardFeePercent), minimum: `US$${amount(openRouterFacts.cardFeeMinUsd, 2)}` })} />
+      <p className="mt-5 text-sm leading-relaxed text-text-secondary">{t.versusSource(docsLink(openRouterFacts.faqUrl, t.versusFaq), docsLink(openRouterFacts.pricingUrl, t.versusPricing))}</p>
+      <p className="mt-3 text-sm"><LocalLink to="/blog/alternatif-openrouter" className={textLink}>{t.versusMore}</LocalLink></p>
+    </section>
     <BlogGuides />
     <section aria-labelledby="service-faq-title" className="bg-background text-foreground">
       <div>
@@ -54,6 +72,14 @@ const AiGateway = () => {
           ))}
         </div>
       </div>
+    </section>
+
+    <section aria-labelledby="tools-title">
+      <h2 id="tools-title" className="text-2xl font-bold">{t.toolsTitle}</h2>
+      <p className="mt-3 max-w-3xl leading-relaxed text-text-secondary">{t.toolsCopy}</p>
+      <ul className="mt-5 flex flex-wrap gap-x-8 gap-y-3">
+        {t.tools.map((tool) => <li key={tool.path}><LocalLink to={tool.path} suffix={common.inIndonesian} className={textLink}>{tool.label}</LocalLink></li>)}
+      </ul>
     </section>
   </ProductLayout>
   );
