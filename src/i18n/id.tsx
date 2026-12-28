@@ -118,12 +118,12 @@ export const id = {
     packages,
   },
   hero: {
-    headlineStart: "Akses AI,",
-    headlineEnd: "bangun aplikasi Anda.",
+    headlineStart: "Banyak model AI,",
+    headlineEnd: "satu API key.",
     note: "Pendaftaran gratis. Pemakaian mengikuti paket dan tarif yang dipilih.",
-    windowTitle: "Satu pintu ke AI",
-    windowSubtitle: "API kompatibel OpenAI untuk aplikasi Anda",
-    config: "Konfigurasi integrasi",
+    windowTitle: "Orvix AI Gateway",
+    windowSubtitle: "Gunakan SDK OpenAI dengan alamat server Orvix.",
+    config: "Contoh konfigurasi",
     openPlatform: "Buka platform",
   },
   home: {

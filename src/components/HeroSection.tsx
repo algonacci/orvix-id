@@ -1,4 +1,4 @@
-import { ArrowRight, Check, CircleDot, Code2, WalletCards } from "lucide-react";
+import { ArrowRight, CircleDot, Code2, WalletCards } from "lucide-react";
 import { platformUrl } from "@/data/siteContent";
 import { gatewayIntegration } from "@/data/products";
 import { useContent } from "@/i18n/content";
@@ -49,15 +49,8 @@ const HeroSection = () => {
               <Code2 size={14} />
             </div>
             <div className="p-5 sm:p-7">
-              <div className="flex items-start justify-between gap-4">
-                <div>
-                  <p className="font-display text-lg font-semibold text-foreground">{hero.windowTitle}</p>
-                  <p className="mt-1 text-xs text-text-muted">{hero.windowSubtitle}</p>
-                </div>
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-300/20 bg-emerald-300/[0.08] px-2.5 py-1 text-[10px] font-semibold text-emerald-300">
-                  <Check size={11} /> Live
-                </span>
-              </div>
+              <p className="font-display text-lg font-semibold text-foreground">{hero.windowTitle}</p>
+              <p className="mt-1 text-xs text-text-muted">{hero.windowSubtitle}</p>
               <div className="mt-6 rounded-xl border border-white/10 bg-[#070d18] p-4 font-mono text-[11px] leading-6 text-text-secondary">
                 <p className="mb-3 text-text-muted">{hero.config}</p>
                 <p className="break-all"><span className="text-primary">baseURL</span>: <span className="text-foreground">{gatewayIntegration.baseUrl}</span></p>

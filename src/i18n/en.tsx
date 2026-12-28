@@ -413,7 +413,7 @@ export const en: Content = {
     extractions: enExtractions,
   },
   site: {
-    heroContent: { ...heroContent, headline: "Access AI, build your app.", description: `One API key for ${number(modelCount)} models with rupiah billing, built in Indonesia.`, primaryCta: { ...heroContent.primaryCta, label: "Sign up free" }, secondaryCta: { ...heroContent.secondaryCta, label: "See pricing" } },
+    heroContent: { ...heroContent, headline: "Many AI models, one API key.", description: `Choose from ${number(modelCount)} models, track usage by project and pay in Indonesian rupiah.`, primaryCta: { ...heroContent.primaryCta, label: "Sign up free" }, secondaryCta: { ...heroContent.secondaryCta, label: "See pricing" } },
     heroMetrics: [
       { ...heroMetrics[0], value: `${number(modelCount)} models`, label: "AI Gateway", detail: "Text and image models through your Orvix API key." },
       { ...heroMetrics[1], value: "OpenAI-compatible", label: "API integration", detail: "Use the OpenAI-compatible API pattern." },
@@ -431,12 +431,12 @@ export const en: Content = {
     packages: enPackages,
   },
   hero: {
-    headlineStart: "Access AI,",
-    headlineEnd: "build your app.",
+    headlineStart: "Many AI models,",
+    headlineEnd: "one API key.",
     note: "Sign-up is free. Usage follows the plan and rates you choose.",
-    windowTitle: "One door to AI",
-    windowSubtitle: "An OpenAI-compatible API for your app",
-    config: "Integration settings",
+    windowTitle: "Orvix AI Gateway",
+    windowSubtitle: "Point the OpenAI SDK at the Orvix server.",
+    config: "Sample configuration",
     openPlatform: "Open the platform",
   },
   home: {
