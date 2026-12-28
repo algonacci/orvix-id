@@ -626,8 +626,8 @@ export const navigation = { productsLabel: "Produk", products: productNavItems, 
 export const footerCopy = { copyright: `© ${lastVerified.slice(0, 4)} ${siteName}`, billing: "Saldo rupiah, top-up melalui QRIS" };
 export const heroContent = {
   title: platformName,
-  headline: "Akses AI, bangun aplikasi Anda.",
-  description: `Satu API key untuk ${formatNumber(modelCount)} model dengan billing rupiah, dibuat di Indonesia.`,
+  headline: "Banyak model AI, satu API key.",
+  description: `Pilih dari ${formatNumber(modelCount)} model, pantau pemakaian tiap proyek, dan bayar dalam rupiah.`,
   primaryCta: { label: "Daftar gratis", url: platformUrl },
   secondaryCta: { label: "Lihat harga", path: "/harga" },
 };
