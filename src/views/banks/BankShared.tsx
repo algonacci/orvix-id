@@ -27,7 +27,7 @@ export function BankDevelopers({ code, name }: { code: string; name: string }) {
           Untuk formulir pendaftaran bisnis, Anda juga bisa membaca kartu lewat <a href="/api-store/npwp-ocr" className={link}>API NPWP OCR</a> dan mencari kode usaha lewat <a href="/api-store/kbli-indonesia" className={link}>API KBLI 2025</a>. Pilihan lain ada di <a href="/api-store" className={link}>API Store</a>.
         </p>
       </div>
-      <CodeExample label="Contoh · JSON" code={JSON.stringify({ bank_code: code, bank_name: name, account_number: "0123456789" }, null, 2)} />
+      <CodeExample language="json" label="Contoh · JSON" code={JSON.stringify({ bank_code: code, bank_name: name, account_number: "0123456789" }, null, 2)} />
     </section>
   );
 }

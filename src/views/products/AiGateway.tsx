@@ -19,7 +19,7 @@ const AiGateway = () => {
       <p className="mt-3 max-w-3xl text-sm leading-relaxed text-text-secondary">{t.startNote(<code>openai</code>, <code>ORVIX_API_KEY</code>)}</p>
       <div className="mt-8 grid min-w-0 gap-6 lg:grid-cols-2">
         <CodeExample label="curl · Chat Completions" code={gatewayExamples.curl} />
-        <CodeExample label="JavaScript · OpenAI SDK" code={gatewayExamples.javascript} />
+        <CodeExample language="javascript" label="JavaScript · OpenAI SDK" code={gatewayExamples.javascript} />
       </div>
       <p className="mt-4 text-sm text-text-secondary">{t.docsLinks(docsLink(gatewayIntegration.quickstartUrl, "Quickstart"), docsLink(gatewayIntegration.modelsDocsUrl, t.modelsDocs))}</p>
     </section>

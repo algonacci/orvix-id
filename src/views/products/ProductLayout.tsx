@@ -1,3 +1,4 @@
+import { highlightCode } from "../../../scripts/highlight.mjs";
 import type { ReactNode } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { useContent } from "@/i18n/content";
@@ -11,11 +12,11 @@ export function PlatformLink({ href, children }: { href: string; children: React
   );
 }
 
-export function CodeExample({ label, code }: { label: string; code: string }) {
+export function CodeExample({ label, code, language = "bash" }: { label: string; code: string; language?: "bash" | "javascript" | "python" | "json" }) {
   return (
-    <figure className="min-w-0 overflow-hidden rounded-2xl border border-white/10 bg-background text-foreground">
-      <figcaption className="border-b border-white/10 px-5 py-3 text-xs font-semibold tracking-wide text-text-secondary">{label}</figcaption>
-      <pre className="whitespace-pre-wrap p-5 text-xs leading-7 [overflow-wrap:anywhere] sm:text-sm sm:leading-5"><code>{code}</code></pre>
+    <figure className="code-example">
+      <figcaption>{label}</figcaption>
+      <pre tabIndex={0} aria-label={label}><code className={`language-${language}`} dangerouslySetInnerHTML={{ __html: highlightCode(code, language) }} /></pre>
     </figure>
   );
 }
