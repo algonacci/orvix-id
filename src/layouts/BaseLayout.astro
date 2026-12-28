@@ -3,7 +3,7 @@ import "@/index.css";
 import SEOHead from "@/components/SEOHead.astro";
 import Logo from "@/components/Logo";
 import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
+import Footer, { SocialLinks } from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import type { HeadProps } from "@/lib/seo";
 import { apiStorePrivacyPath } from "@/data/siteContent";
@@ -36,7 +36,10 @@ const locale = localeOf(path);
         <slot />
       </main>
       {aiPlan
-        ? <footer class="border-t border-white/10 p-8 text-center text-sm text-text-secondary">Orvix Cloud Platform · <a href="/" class="text-primary">Kembali ke beranda</a> · <a href={apiStorePrivacyPath + "#website"} class="text-primary">{content[locale].footer.privacy}</a></footer>
+        ? <footer class="border-t border-white/10 p-8 text-center text-sm text-text-secondary">
+            Orvix Cloud Platform · <a href="/" class="text-primary">Kembali ke beranda</a> · <a href={apiStorePrivacyPath + "#website"} class="text-primary">{content[locale].footer.privacy}</a>
+            <SocialLinks centered />
+          </footer>
         : <Footer locale={locale} />}
       <WhatsAppButton path={path} locale={locale} />
     </div>
