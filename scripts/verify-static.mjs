@@ -5,7 +5,7 @@ import { join, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { JSDOM } from "jsdom";
 import { cspAllows } from "./csp.mjs";
-import { apiStorePaths, documentPaths, getPrerenderPaths, getAllPages, getServiceSlugs, holidayYearPaths, ROOT, SITE, wilayahProvincePaths, wilayahRegencyPaths } from "./routes.mjs";
+import { apiStorePaths, bankPaths, documentPaths, getPrerenderPaths, getAllPages, getServiceSlugs, holidayYearPaths, ROOT, SITE, wilayahProvincePaths, wilayahRegencyPaths } from "./routes.mjs";
 import { loadHolidaySnapshot } from "./holidays-data.mjs";
 import { canonicalPath, getMetadata, getPost, metadata, posts } from "./seo-metadata.mjs";
 import { englishPaths, indonesianPaths, isEnglishPath } from "./seo-base.mjs";
@@ -53,6 +53,7 @@ export function verifyRouteContract() {
     if (path === "/wilayah/:province") return wilayahProvincePaths;
     if (path === "/wilayah/:province/:regency") return wilayahRegencyPaths;
     if (path === "/libur-nasional/:year") return holidayYearPaths;
+    if (path === "/kode-bank/:slug") return bankPaths;
     return [path];
   });
   assert.deepEqual(getPrerenderPaths().sort(), concrete.sort(), "Astro page routes and route inventory must agree");

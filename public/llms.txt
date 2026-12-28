@@ -103,6 +103,8 @@ Produk berikut masih dalam roadmap dan belum bisa digunakan: Orvix Managed Datab
 - [Layanan](https://orvix.id/layanan)
 - [Blog](https://orvix.id/blog)
 - [Wilayah Indonesia](https://orvix.id/wilayah): daftar provinsi, kabupaten/kota, dan kecamatan beserta kode wilayah dan kode pos
+- [Kode bank dan SWIFT](https://orvix.id/kode-bank): kode transfer 3 digit dan BIC 105 bank di Indonesia dari tabel BCA dan daftar peserta SKNBI Bank Indonesia
+- [KBLI 2025](https://orvix.id/kbli): pencarian 1.559 kode usaha 5 digit dari publikasi BPS
 - [Kontak](https://orvix.id/kontak)
 - WhatsApp: +62 821-2560-9413
 - Email: hello@orvix.id

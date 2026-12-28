@@ -1,0 +1,15 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import BankDetail from "@/views/banks/BankDetail";
+import { bankBreadcrumb, bankByBic, featured } from "@/views/banks/helpers";
+import { bankPath, bankSeo } from "@/data/banks/seo.mjs";
+
+export function getStaticPaths() {
+  return featured.map((bank) => ({ params: { slug: bank.slug }, props: { bank } }));
+}
+
+const { bank } = Astro.props;
+---
+<BaseLayout path={bankPath(bank.slug)} seo={bankSeo(bank, bankByBic(bank.bic))} breadcrumb={bankBreadcrumb(bank)}>
+  <BankDetail bank={bank} />
+</BaseLayout>

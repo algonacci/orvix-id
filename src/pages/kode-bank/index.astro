@@ -1,0 +1,12 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import BanksIndex from "@/views/banks/BanksIndex";
+import { banks, banksBreadcrumb } from "@/views/banks/helpers";
+import { banksIndexSeo } from "@/data/banks/seo.mjs";
+---
+<BaseLayout path="/kode-bank" seo={banksIndexSeo(banks.length)} breadcrumb={banksBreadcrumb}>
+  <BanksIndex />
+</BaseLayout>
+<script>
+  import "@/scripts/kode-bank";
+</script>

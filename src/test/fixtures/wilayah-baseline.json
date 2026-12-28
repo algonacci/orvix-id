@@ -88,7 +88,14 @@
     "/libur-nasional",
     "/libur-nasional/2026",
     "/libur-nasional/2027",
-    "/cek-nik"
+    "/cek-nik",
+    "/kode-bank",
+    "/kode-bank/bri",
+    "/kode-bank/bca",
+    "/kode-bank/mandiri",
+    "/kode-bank/bni",
+    "/kode-bank/bsi",
+    "/kbli"
   ],
   "metadata": {
     "/ai-plan": {
@@ -606,6 +613,48 @@
       "description": "Bedah 16 digit NIK di browser: kode wilayah, perkiraan tanggal lahir, dan jenis kelamin. Nomor tidak dikirim ke server Orvix.",
       "image": "/og/banner_api-store.webp",
       "keyword": "cek struktur nik, arti nik ktp"
+    },
+    "/kode-bank": {
+      "title": "Kode Bank Transfer dan SWIFT 105 Bank | Orvix",
+      "description": "Cari kode bank 3 digit untuk transfer dan kode BIC/SWIFT 105 bank di Indonesia, termasuk BRI, BCA, Mandiri, BNI, dan BSI, lengkap dengan sumbernya.",
+      "image": "/og/banner_kode-bank.webp",
+      "keyword": "kode bank transfer, kode bank"
+    },
+    "/kode-bank/bri": {
+      "title": "Kode Bank BRI 002 dan Kode SWIFT BRINIDJA | Orvix",
+      "description": "Kode bank BRI untuk transfer adalah 002, dan kode SWIFT-nya BRINIDJA. Lihat cara memakainya di ATM, mobile banking, dan kiriman luar negeri.",
+      "image": "/og/banner_kode-bank.webp",
+      "keyword": "kode bank bri, kode swift bri"
+    },
+    "/kode-bank/bca": {
+      "title": "Kode Bank BCA 014 dan Kode SWIFT CENAIDJA | Orvix",
+      "description": "Kode bank BCA untuk transfer adalah 014, dan kode SWIFT-nya CENAIDJA. Lihat cara memakainya di ATM, mobile banking, dan kiriman luar negeri.",
+      "image": "/og/banner_kode-bank.webp",
+      "keyword": "kode bank bca, kode swift bca"
+    },
+    "/kode-bank/mandiri": {
+      "title": "Kode Bank Mandiri 008 dan Kode SWIFT BMRIIDJA | Orvix",
+      "description": "Kode bank Mandiri untuk transfer adalah 008, dan kode SWIFT-nya BMRIIDJA. Lihat cara memakainya di ATM, mobile banking, dan kiriman luar negeri.",
+      "image": "/og/banner_kode-bank.webp",
+      "keyword": "kode bank mandiri, kode swift mandiri"
+    },
+    "/kode-bank/bni": {
+      "title": "Kode Bank BNI 009 dan Kode SWIFT BNINIDJA | Orvix",
+      "description": "Kode bank BNI untuk transfer adalah 009, dan kode SWIFT-nya BNINIDJA. Lihat cara memakainya di ATM, mobile banking, dan kiriman luar negeri.",
+      "image": "/og/banner_kode-bank.webp",
+      "keyword": "kode bank bni, kode swift bni"
+    },
+    "/kode-bank/bsi": {
+      "title": "Kode Bank BSI 451 dan Kode SWIFT BSMDIDJA | Orvix",
+      "description": "Kode bank BSI untuk transfer adalah 451, dan kode SWIFT-nya BSMDIDJA. Lihat cara memakainya di ATM, mobile banking, dan kiriman luar negeri.",
+      "image": "/og/banner_kode-bank.webp",
+      "keyword": "kode bank bsi, kode swift bsi"
+    },
+    "/kbli": {
+      "title": "KBLI 2025: Cari Kode Usaha 5 Digit dari BPS | Orvix",
+      "description": "Cari kode KBLI 2025 dari nama kegiatan usaha. Ada daftar untuk apotek, konstruksi, restoran, hotel, klinik, dan bidang lain, langsung dari publikasi BPS.",
+      "image": "/og/banner_kbli.webp",
+      "keyword": "kbli 2025, daftar kbli 2025"
     }
   },
   "sitemap": [
@@ -1031,6 +1080,41 @@
     },
     {
       "path": "/cek-nik",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/kode-bank",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/kode-bank/bri",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/kode-bank/bca",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/kode-bank/mandiri",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/kode-bank/bni",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/kode-bank/bsi",
+      "changefreq": "monthly",
+      "priority": "0.8"
+    },
+    {
+      "path": "/kbli",
       "changefreq": "monthly",
       "priority": "0.8"
     }

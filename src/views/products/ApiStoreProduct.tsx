@@ -48,6 +48,9 @@ function Integration({ api }: { api: StoreApi }) {
             {api.id === "nik-parser-indonesia" && (
               <p><LocalLink to="/cek-nik" className="font-semibold text-primary underline underline-offset-4">{t.cekNik}</LocalLink></p>
             )}
+            {api.id === "kbli-indonesia" && (
+              <p><LocalLink to="/kbli" className="font-semibold text-primary underline underline-offset-4">{t.kbli}</LocalLink></p>
+            )}
           </>
         )}
         <a href={api.docsUrl} className="inline-block font-semibold text-primary underline underline-offset-4">{t.docs(api.name)}</a>
