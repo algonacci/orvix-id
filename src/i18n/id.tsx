@@ -61,6 +61,7 @@ export const id = {
     copyright: footerCopy.copyright,
     privacy: "Privasi situs dan API Store",
     uncensoredTerms: "Ketentuan Uncensored Plan",
+    network: "Bagian dari Algo Network Indonesia",
   },
   seo: {
     home: "Beranda",

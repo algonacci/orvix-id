@@ -351,6 +351,7 @@ export const en: Content = {
     copyright: `© ${lastVerified.slice(0, 4)} Orvix.id`,
     privacy: "Website and API Store privacy",
     uncensoredTerms: "Uncensored Plan terms",
+    network: "Part of Algo Network Indonesia",
   },
   seo: {
     home: "Home",
