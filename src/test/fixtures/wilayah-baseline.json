@@ -46,6 +46,7 @@
     "/blog/validasi-hasil-ekstraksi-cv",
     "/blog/ai-gateway-indonesia-atau-provider-langsung",
     "/blog/api-hari-libur-nasional",
+    "/blog/api-key-bocor",
     "/blog/bayar-api-ai-pakai-qris",
     "/blog/opencode-api-orvix",
     "/blog/token-ai-murah",
@@ -309,6 +310,12 @@
       "description": "Bandingkan Orvix dan OpenRouter dari cara bayar, mata uang, biaya isi kredit, dan SDK. Ada contoh kode pindah dan cara mengujinya lebih dulu.",
       "image": "/og/banner_blog-alternatif-openrouter.webp",
       "keyword": "alternatif openrouter"
+    },
+    "/blog/api-key-bocor": {
+      "title": "API Key Bocor: Langkah Pertama dan Cara Mengusutnya | Orvix",
+      "description": "Cabut key, simpan log, cari sumber kebocoran di riwayat Git, lalu nilai dampaknya. Ada perintah siap pakai dan tanda kapan perlu ahli forensik.",
+      "image": "/og/banner_blog-api-key-bocor.webp",
+      "keyword": "api key bocor"
     },
     "/blog/api-bmkg-gempa-dan-cuaca": {
       "title": "API BMKG: Ambil Data Gempa dan Prakiraan Cuaca | Orvix",
@@ -841,6 +848,11 @@
       "path": "/blog",
       "changefreq": "weekly",
       "priority": "0.9"
+    },
+    {
+      "path": "/blog/api-key-bocor",
+      "changefreq": "monthly",
+      "priority": "0.8"
     },
     {
       "path": "/blog/alternatif-openrouter",
