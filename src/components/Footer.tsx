@@ -1,6 +1,6 @@
 import { apiStorePrivacyPath, siteName, uncensoredTermsPath } from "@/data/siteContent";
 import { useContent } from "@/i18n/content";
-import { LocalLink, withLocale } from "@/i18n/locale";
+import { LocalLink, useLocale, withLocale } from "@/i18n/locale";
 
 export const SocialLinks = ({ centered = false }: { centered?: boolean }) => (
   <div className={`mt-2 flex flex-wrap gap-x-5 text-sm text-text-secondary ${centered ? "justify-center" : ""}`}>
@@ -11,6 +11,7 @@ export const SocialLinks = ({ centered = false }: { centered?: boolean }) => (
 
 const Footer = () => {
   const { footer, nav } = useContent();
+  const locale = useLocale();
   return (
     <footer className="border-t border-white/10 px-4 pb-10 pt-14 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl px-2 py-8 sm:px-0">
@@ -43,7 +44,7 @@ const Footer = () => {
             <p className="mt-3 text-sm leading-6 text-text-secondary">{footer.billing}</p>
           </div>
         </div>
-        <div className="mt-10 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-text-muted sm:flex-row sm:items-center sm:justify-between"><span>{footer.copyright}</span><span className="flex flex-wrap gap-x-5 gap-y-2"><LocalLink to={apiStorePrivacyPath} className="hover:text-foreground">{footer.privacy}</LocalLink><LocalLink to={uncensoredTermsPath} className="hover:text-foreground">{footer.uncensoredTerms}</LocalLink><span>Orvix Cloud Platform</span></span></div>
+        <div className="mt-10 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-text-muted sm:flex-row sm:items-center sm:justify-between"><span>{footer.copyright}</span><span className="flex flex-wrap gap-x-5 gap-y-2"><LocalLink to={apiStorePrivacyPath} className="hover:text-foreground">{footer.privacy}</LocalLink><LocalLink to={uncensoredTermsPath} className="hover:text-foreground">{footer.uncensoredTerms}</LocalLink><span>Orvix Cloud Platform</span><a href={locale === "en" ? "https://algonetwork.id/en" : "https://algonetwork.id/"} className="hover:text-foreground">{footer.network}</a></span></div>
       </div>
     </footer>
   );
