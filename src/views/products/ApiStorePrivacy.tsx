@@ -29,7 +29,7 @@ function ApiStorePrivacy() {
     >
       <Part id="cakupan" title={t.scopeTitle}>
         <p>{t.scope((label) => <LocalLink to="/api-store" className="font-semibold text-primary underline underline-offset-4">{label}</LocalLink>)}</p>
-        <p className="border-l-2 border-primary/60 pl-4"><strong className="text-foreground">{t.notGatewayTitle}</strong>{t.notGateway}</p>
+        <p className="border-l-2 border-primary/60 pl-4"><strong className="text-foreground">{t.aiApiTitle}</strong>{t.aiApi}</p>
       </Part>
 
       <Part id="peran" title={t.rolesTitle}>
