@@ -12,9 +12,9 @@ function inline(text) {
   const code = [];
   let out = escapeHtml(text).replace(/`([^`]+)`/g, (_, c) => `\u0000${code.push(c) - 1}\u0000`);
   out = out
-    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, href) => {
+    .replace(/\[([^\]]+)\]\(([^)\s]+)( &quot;nofollow&quot;)?\)/g, (_, label, href, nofollow) => {
       const external = /^https?:\/\//.test(href) && !href.startsWith("https://orvix.id");
-      return `<a href="${href}"${external ? ' target="_blank" rel="noopener noreferrer"' : ""}>${label}</a>`;
+      return `<a href="${href}"${external ? ` target="_blank" rel="noopener noreferrer${nofollow ? " nofollow" : ""}"` : ""}>${label}</a>`;
     })
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
     .replace(/(^|[^*])\*([^*\s][^*]*)\*/g, "$1<em>$2</em>");

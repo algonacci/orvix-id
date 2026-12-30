@@ -19,6 +19,12 @@ describe("article tables", () => {
   });
 });
 
+describe("article links", () => {
+  it("marks only the links that ask for it as nofollow", () => {
+    expect(markdownToHtml('[A](https://a.test/x "nofollow") [B](https://b.test/y)')).toBe('<p><a href="https://a.test/x" target="_blank" rel="noopener noreferrer nofollow">A</a> <a href="https://b.test/y" target="_blank" rel="noopener noreferrer">B</a></p>');
+  });
+});
+
 describe("article scroll areas", () => {
   it("lets keyboard users reach every table and code block with a name", () => {
     let count = 0;
