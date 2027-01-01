@@ -58,6 +58,55 @@ for (const width of [390, 1440]) {
     });
   }
 }
+const android = "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36";
+const phones = {
+  android,
+  iphone: "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+  instagram: `${android.replace("Pixel 7", "Pixel 7; wv")} Instagram 350.0.0.0`,
+};
+for (const [phone, userAgent] of Object.entries(phones)) {
+  test.describe(`paying on the same phone: ${phone}`, () => {
+    test.use({ userAgent, viewport: { width: 360, height: 640 }, isMobile: true, hasTouch: true });
+    test("QR reaches the gallery without a second device", async ({ page }) => {
+      await page.addInitScript(() => {
+        const shared: string[] = [];
+        let cancelled = false;
+        Object.assign(window, { shared });
+        Object.assign(navigator, { canShare: () => true, share: async ({ files }: ShareData) => {
+          if (!cancelled) { cancelled = true; throw new DOMException("cancelled", "AbortError"); }
+          shared.push(files![0].name);
+        } });
+      });
+      await mock(page, "qr");
+      await page.goto("/ai-plan");
+      await page.getByLabel("Email", { exact: true }).fill("test@example.com");
+      await page.getByLabel("Konfirmasi email").fill("test@example.com");
+      await page.getByRole("button", { name: /Bayar Rp/ }).tap();
+      await expect(page.getByRole("heading", { name: "Bayar QRIS dari HP ini" })).toBeInViewport();
+      await expect(page.getByRole("img", { name: "QRIS pembayaran AI Plan" })).toBeInViewport({ ratio: 1 });
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+      const save = page.getByRole("button", { name: "Simpan QR" });
+      if (phone === "instagram") {
+        await expect(save).toHaveCount(0);
+        await expect(page.locator("#checkout")).toContainText("Screenshot halaman ini");
+      } else {
+        await expect(save).toBeInViewport({ ratio: 1 });
+      }
+      await mkdir("docs/screenshots/ai-plan", { recursive: true });
+      await page.locator("#checkout").screenshot({ path: `docs/screenshots/ai-plan/360-qr-${phone}.png` });
+      if (phone === "android") {
+        const [download] = await Promise.all([page.waitForEvent("download"), save.tap()]);
+        expect(download.suggestedFilename()).toBe("qris-orvix-ai-plan.png");
+        await expect(page.getByRole("status")).toContainText("QR sudah disimpan");
+      }
+      if (phone === "iphone") {
+        await save.tap();
+        await save.tap();
+        await expect.poll(() => page.evaluate(() => (window as unknown as { shared: string[] }).shared)).toEqual(["qris-orvix-ai-plan.png"]);
+      }
+    });
+  });
+}
 test("QR refresh restoration, paid continues polling, fulfilled Purchase is deduped", async ({ page }) => {
   let state = "pending";
   let gets = 0;

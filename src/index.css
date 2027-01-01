@@ -582,6 +582,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+
   .hero-orb,
   .deployment-progress,
   .hero-spark-line,
