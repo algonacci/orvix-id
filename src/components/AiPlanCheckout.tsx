@@ -5,6 +5,8 @@ import { aiPlan, formatIdr, pricingCopy } from "@/data/pricing";
 import { whatsappFor } from "@/data/siteContent";
 import { captureAttribution, type Checkout, CheckoutError, checkoutRequest, checkoutSchema, type CheckoutStatus, errorCopy, gatewayUrl, restoreCheckout, saveCheckout, statusSchema } from "@/lib/aiCheckout";
 import { startPixel, trackPixel } from "@/lib/aiPixel";
+import { isPhone } from "@/lib/qrisImage";
+import QrisPhonePay from "@/components/QrisPhonePay";
 
 const button = "min-h-12 w-full rounded-xl bg-primary px-5 py-3 font-bold text-primary-foreground transition hover:brightness-110 disabled:opacity-50";
 const LAPSE_GRACE_MS = 30_000;
@@ -22,6 +24,7 @@ export default function AiPlanCheckout() {
   const [checkedAt, setCheckedAt] = useState(0);
   const [attribution] = useState(captureAttribution);
   const openController = useRef<AbortController>();
+  const section = useRef<HTMLElement>(null);
   useEffect(() => { startPixel(); return () => openController.current?.abort(); }, []);
   const state = invalid ? "invalid" : status?.status ?? (checkout ? "pending" : "form");
   const serverState = status?.status;
@@ -98,9 +101,11 @@ export default function AiPlanCheckout() {
   const remaining = Math.max(0, Math.ceil((expiresAt - now) / 1000));
   // The gateway can report `pending` long after the QR expires, and a new POST already returns a fresh QR.
   const view = state === "pending" && checkedAt - expiresAt >= LAPSE_GRACE_MS ? "expired" : state;
-  return <section id="checkout" aria-labelledby="checkout-title" className="scroll-mt-24 rounded-3xl border border-primary/30 bg-[#101923] p-6 shadow-[0_0_70px_-30px_#4de4ff55] sm:p-8">
+  const phone = view === "pending" && isPhone();
+  useEffect(() => { if (phone) section.current?.scrollIntoView(); }, [phone]);
+  return <section ref={section} id="checkout" aria-labelledby="checkout-title" className="scroll-mt-24 rounded-3xl border border-primary/30 bg-[#101923] p-6 shadow-[0_0_70px_-30px_#4de4ff55] sm:p-8">
     <div className="flex items-center justify-between"><span className="text-xs font-bold uppercase tracking-[.2em] text-primary">Checkout langsung</span><LockKeyhole size={18} className="text-primary" aria-hidden="true" /></div>
-    <h2 id="checkout-title" className="mt-4 text-2xl font-bold">{view === "form" ? "Mulai dengan email Anda" : view === "pending" ? (remaining > 0 ? "Scan QRIS untuk membayar" : "Memeriksa pembayaran") : view === "paid" ? "Pembayaran diterima" : view === "fulfilled" ? "AI Plan Anda aktif" : view === "expired" ? "QRIS sudah kedaluwarsa" : view === "failed" ? "Aktivasi perlu bantuan" : "Buka kembali checkout"}</h2>
+    <h2 id="checkout-title" className="mt-4 text-2xl font-bold">{view === "form" ? "Mulai dengan email Anda" : view === "pending" ? (remaining <= 0 ? "Memeriksa pembayaran" : phone ? "Bayar QRIS dari HP ini" : "Scan QRIS untuk membayar") : view === "paid" ? "Pembayaran diterima" : view === "fulfilled" ? "AI Plan Anda aktif" : view === "expired" ? "QRIS sudah kedaluwarsa" : view === "failed" ? "Aktivasi perlu bantuan" : "Buka kembali checkout"}</h2>
     {view === "form" && <form onSubmit={open} className="mt-5 space-y-4">
       <p className="text-sm text-text-secondary">{pricingCopy.aiPlanPrice}. Link masuk dikirim ke email setelah aktivasi.</p>
       <label className="block text-sm font-medium" htmlFor="checkout-email">Email<input id="checkout-email" type="email" autoComplete="email" required maxLength={254} value={email} onChange={(e) => setEmail(e.target.value)} className="mt-2 min-h-12 w-full rounded-xl border border-white/15 bg-background px-4 text-base" placeholder="nama@email.com" /></label>
@@ -108,14 +113,15 @@ export default function AiPlanCheckout() {
       {email && <p className="text-sm text-text-secondary">Link masuk akan dikirim ke <strong className="break-all text-foreground">{email}</strong>.</p>}
       <button className={button} disabled={busy || !gatewayUrl()}>{busy ? "Menyiapkan QRIS…" : `Bayar ${formatIdr(aiPlan.priceIdr)} dengan QRIS`}</button>
       {!gatewayUrl() && <p role="status" className="text-sm text-amber-200">Pembayaran belum tersedia. Hubungi kami atau coba lagi nanti.</p>}
+      <p className="hidden text-sm leading-relaxed text-text-secondary pointer-coarse:block">Bisa dibayar dari HP ini. Simpan QR, lalu pilih dari galeri di e-wallet atau m-banking.</p>
       <p className="text-xs leading-relaxed text-text-secondary">Pastikan email benar sebelum membayar. Akses akun hanya melalui link di email.</p>
     </form>}
     {view === "pending" && checkout && <div className="mt-5 text-center">
       <p className="text-3xl font-bold">{formatIdr(checkout.amountIdr)}</p>
       {remaining > 0 ? <><div className="mx-auto my-5 w-fit rounded-2xl bg-white p-4"><QRCodeSVG value={checkout.qrisPayload} size={224} marginSize={4} title="QRIS pembayaran AI Plan" /></div><p className="font-mono text-sm text-primary">Berlaku {Math.floor(remaining / 60)}:{String(remaining % 60).padStart(2, "0")}</p></> : <p className="my-6 text-amber-200">Waktu QR habis. Memeriksa status terakhir… Jangan bayar QR ini.</p>}
-      {remaining > 0 && <p className="mt-3 text-sm leading-relaxed text-text-secondary">Scan dengan m-banking atau e-wallet. Di HP yang sama, screenshot QR lalu pilih gambar dari galeri di aplikasi pembayaran.</p>}
+      {remaining > 0 && (phone ? <QrisPhonePay checkout={checkout} buttonClass={button} /> : <p className="mt-3 text-sm leading-relaxed text-text-secondary">Scan dengan m-banking atau e-wallet di HP Anda.</p>)}
       <p className="mt-4 text-sm">Email tujuan: <strong className="break-all">{status?.emailMasked ?? checkout.emailMasked}</strong></p>
-      <p className="mt-3 flex items-center justify-center gap-2 text-xs text-text-secondary"><QrCode size={15} /> Status diperbarui otomatis</p>
+      {!phone && <p className="mt-3 flex items-center justify-center gap-2 text-xs text-text-secondary"><QrCode size={15} /> Status diperbarui otomatis</p>}
     </div>}
     {view === "paid" && <div className="mt-6 space-y-4"><CheckCircle2 className="text-primary" size={40} /><p>Pembayaran berhasil diterima. AI Plan sedang diaktifkan.</p><p className="text-sm text-text-secondary">Kami terus memeriksa aktivasi. Tidak perlu membayar lagi.</p></div>}
     {view === "fulfilled" && <div className="mt-6 space-y-4"><CheckCircle2 className="text-primary" size={40} /><p>Pembayaran diterima.{status?.planExpiresAt && ` AI Plan aktif sampai ${new Date(status.planExpiresAt).toLocaleString("id-ID", { dateStyle: "long", timeStyle: "short", timeZone: "Asia/Jakarta" })} WIB.`}</p><p className="text-text-secondary">Cek email <strong className="break-all text-foreground">{status?.emailMasked}</strong> untuk masuk. Periksa juga folder spam.</p><button onClick={resend} disabled={busy} className={button}><Mail className="mr-2 inline" size={18} />{busy ? "Mengirim…" : "Kirim ulang link masuk"}</button></div>}

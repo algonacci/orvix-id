@@ -34,7 +34,7 @@ export const fairUseLimits = [
 ];
 
 export const aiSteps = [
-  { title: "Bayar dengan QRIS", copy: "Masukkan dan konfirmasi email Anda di halaman ini. Pindai QRIS dengan aplikasi bank atau dompet digital tanpa perlu login ke Orvix." },
+  { title: "Bayar dengan QRIS", copy: "Masukkan dan konfirmasi email Anda di halaman ini. Pindai QRIS dengan aplikasi bank atau dompet digital tanpa perlu login ke Orvix. Dari HP yang sama, simpan QR lalu pilih dari galeri di aplikasi pembayaran." },
   { title: "Buka link masuk", copy: "Setelah AI Plan aktif, buka link yang dikirim ke email Anda. Periksa folder spam jika email belum terlihat." },
   { title: "Pilih cara memakai AI", copy: "Buka Orvix One atau gunakan API key AI Plan lewat API yang kompatibel dengan OpenAI. " + aiIntro.models },
 ];

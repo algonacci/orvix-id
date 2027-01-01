@@ -3,6 +3,7 @@ import { act, cleanup, fireEvent, render, screen, waitFor } from "@testing-libra
 import AiPlanCheckout from "@/components/AiPlanCheckout";
 import { captureAttribution, checkoutKey, checkoutRequest, restoreCheckout, saveCheckout } from "@/lib/aiCheckout";
 import { pixelAllowed, trackPixel } from "@/lib/aiPixel";
+import { isPhone, qrSaveMode } from "@/lib/qrisImage";
 const fixture = { checkoutId: "test-id", checkoutSecret: "test-secret", amountIdr: 100000, qrisPayload: "MOCK-NOT-PAYABLE", expiresAt: "2099-01-01T00:00:00Z", emailMasked: "t***@example.com" };
 const response = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status });
 beforeEach(() => { sessionStorage.clear(); vi.stubEnv("VITE_GATEWAY_URL", "https://gateway.invalid"); vi.stubEnv("VITE_META_PIXEL_ID", ""); });
@@ -85,6 +86,22 @@ describe("checkout security contract", () => {
     vi.resetModules();
     const reloaded = await import("@/lib/aiPixel"); reloaded.trackPixel("Purchase", 100000, "purchase-test", "ledger-id");
     expect(fbq).toHaveBeenCalledTimes(1); delete window.fbq;
+  });
+});
+
+describe("saving the QR on a phone", () => {
+  const android = "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 Chrome/130.0.0.0 Mobile Safari/537.36";
+  const iphone = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Version/18.0 Mobile/15E148 Safari/604.1";
+  it.each([
+    ["Android Chrome", android, true, "download"],
+    ["Instagram on Android", android.replace("Pixel 7", "Pixel 7; wv") + " Instagram 350.0.0.0", true, "screenshot"],
+    ["iPhone Safari", iphone, true, "share"],
+    ["iPhone without file sharing", iphone, false, "screenshot"],
+  ])("never offers a save button that does nothing: %s", (_name, userAgent, canShare, mode) => {
+    vi.spyOn(navigator, "userAgent", "get").mockReturnValue(userAgent);
+    vi.stubGlobal("navigator", Object.assign(Object.create(navigator), { canShare: () => canShare }));
+    expect(isPhone()).toBe(true);
+    expect(qrSaveMode()).toBe(mode);
   });
 });
 
